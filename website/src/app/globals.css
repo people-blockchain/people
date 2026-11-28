@@ -1,4 +1,6 @@
+@layer turnkey, theme, base, components, utilities;
 @import "tailwindcss";
+@import "@turnkey/react-wallet-kit/styles.css" layer(turnkey);
 
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -522,8 +524,24 @@ html.js-motion .reveal.is-visible {
 }
 
 @media (min-width: 768px) {
+  .header-brand-anchor {
+    flex: none;
+    width: max-content;
+    min-width: max-content;
+  }
+
   .header-brand-bundle {
     --header-lockup-h: 2.5rem;
+    width: max-content;
+    max-width: none;
+    min-width: max-content;
+    grid-template-columns: max-content;
+  }
+
+  .header-brand-lockup-column {
+    width: max-content;
+    min-width: max-content;
+    max-width: none;
   }
 }
 
@@ -581,6 +599,20 @@ html.dark img.header-lockup-theme-dark {
   display: inline-grid;
   grid-template-columns: max-content;
   max-width: 100%;
+}
+
+@media (min-width: 768px) {
+  .header-brand-anchor,
+  .header-brand-bundle,
+  .header-brand-lockup-column {
+    flex: none;
+    width: max-content;
+    min-width: max-content;
+    max-width: none;
+  }
+  .header-brand-bundle {
+    grid-template-columns: max-content;
+  }
 }
 
 /* Text column under the PEOPLE wordmark (not under the symbol). Inset matches

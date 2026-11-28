@@ -75,12 +75,6 @@ function ThemeToggleButton({
 
 const HOW_IT_WORKS_HREF = "/how-it-works";
 const DISCOVER_HREF = "/discover";
-const DESKTOP_NAV_MIN_WIDTH = 1024;
-/** Tailwind `xl`: the brand slogan is reserved for this width and up so a
- *  long locale line cannot size the brand slot and push Sign in off-screen
- *  at 1024px (DE «Anmelden» center was 0.5px past the viewport edge). */
-const SLOGAN_VISIBLE_MIN_WIDTH = 1280;
-
 type NavLink = {
   label: string;
   href: string;
@@ -242,41 +236,33 @@ export function Navbar() {
   };
 
   const sloganRef = useHeaderSloganFit(`${lang}:${t.slogan}`);
-  const brandBundleRef = useRef<HTMLDivElement>(null);
 
-  // Desktop only: collapsed brand flex slot lets primary nav slide under the lockup.
-  // Layout width from bundle scrollWidth — logo/slogan/tagline styles unchanged.
   useLayoutEffect(() => {
-    const bundle = brandBundleRef.current;
-    const brand = bundle?.closest("a");
-    if (!bundle || !brand) return;
+    const applyBrandAnchorMinWidth = () => {
+      const anchor = document.querySelector<HTMLElement>(".header-brand-anchor");
+      if (!anchor) return;
 
-    const sync = () => {
-      if (window.innerWidth < DESKTOP_NAV_MIN_WIDTH) {
-        brand.style.width = "";
+      if (window.innerWidth < 768) {
+        anchor.style.removeProperty("min-width");
         return;
       }
-      // Below xl the slogan is hidden. Size the slot to the lockup, not
-      // bundle.scrollWidth (which includes the slogan while it is still in
-      // the grid), so long DE/FR copy cannot push Sign in off-screen.
-      const lockup = bundle.querySelector("[data-testid='header-brand-lockup']");
-      const width =
-        window.innerWidth < SLOGAN_VISIBLE_MIN_WIDTH
-          ? (lockup instanceof HTMLElement && lockup.scrollWidth > 0
-              ? lockup.scrollWidth
-              : bundle.scrollWidth)
-          : bundle.scrollWidth;
-      if (width > 0) brand.style.width = `${width}px`;
+
+      const lockup = anchor.querySelector<HTMLElement>('[data-testid="header-brand-lockup"]');
+      const slogan = anchor.querySelector<HTMLElement>('[data-testid="header-brand-slogan"]');
+      if (!lockup || !slogan) return;
+
+      const w = Math.ceil(Math.max(slogan.scrollWidth, lockup.getBoundingClientRect().width));
+      if (w > 0) {
+        anchor.style.minWidth = `${w}px`;
+      }
     };
 
-    sync();
-    const observer = new ResizeObserver(sync);
-    observer.observe(bundle);
-    window.addEventListener("resize", sync);
+    applyBrandAnchorMinWidth();
+    window.addEventListener("resize", applyBrandAnchorMinWidth);
     return () => {
-      observer.disconnect();
-      window.removeEventListener("resize", sync);
-      brand.style.width = "";
+      window.removeEventListener("resize", applyBrandAnchorMinWidth);
+      const anchor = document.querySelector<HTMLElement>(".header-brand-anchor");
+      anchor?.style.removeProperty("min-width");
     };
   }, [lang, t.slogan]);
 
@@ -310,7 +296,6 @@ export function Navbar() {
             </div>
           </div>
           <div
-            ref={brandBundleRef}
             className="header-brand-bundle hidden w-full min-w-0 md:grid"
             dir="ltr"
           >
