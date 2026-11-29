@@ -499,10 +499,7 @@ export function Navbar() {
           )
         : null}
     </header>
-    <div
-      id="founding-progress-slot"
-      className={showFoundingProgressSlot ? "min-h-10" : undefined}
-    />
+    {showFoundingProgressSlot ? <div id="founding-progress-slot" /> : null}
     </>
   );
 }
