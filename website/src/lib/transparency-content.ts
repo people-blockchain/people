@@ -181,7 +181,7 @@ const en: TransparencyCopy = {
       },
       {
         title: "PEOPLE Mainnet Beta and the PPL sale",
-        body: "The PPL sale opens on 1 December 2026 as PEOPLE Mainnet Beta: you pay in USDC or USDT on Base (PplCurveHub), and PPL are credited immediately on PEOPLE Mainnet Beta. Transfers between people open after about 1,000 verified participants.",
+        body: "The PPL sale opens on 10 December 2026 as PEOPLE Mainnet Beta: you pay in USDC or USDT on Base (PplCurveHub), and PPL are credited immediately on PEOPLE Mainnet Beta. Transfers between people open after about 1,000 verified participants.",
       },
     ],
   },
@@ -325,7 +325,7 @@ const ru: TransparencyCopy = {
       },
       {
         title: "PEOPLE Mainnet Beta и продажа PPL",
-        body: "Продажа PPL открывается 1 декабря 2026 года как PEOPLE Mainnet Beta: вы платите USDC или USDT в сети Base (PplCurveHub), а PPL сразу зачисляются в PEOPLE Mainnet Beta. Переводы между людьми открываются после примерно 1 000 подтверждённых участников.",
+        body: "Продажа PPL открывается 10 декабря 2026 года как PEOPLE Mainnet Beta: вы платите USDC или USDT в сети Base (PplCurveHub), а PPL сразу зачисляются в PEOPLE Mainnet Beta. Переводы между людьми открываются после примерно 1 000 подтверждённых участников.",
       },
     ],
   },

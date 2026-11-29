@@ -207,7 +207,7 @@ const NAV_FOOTER_SAME_AS_EN_OK = new Set([
   "Menu",
   "Architecture",
   // Official launch label: kept in English for `ru` so public PEOPLE UI never looks like a Russian project.
-  "PEOPLE Mainnet Beta · Opens Dec 1",
+  "PEOPLE Mainnet Beta · Opens Dec 10",
 ]);
 
 test("header, nav and footer strings on legal pages are localized in every locale", () => {

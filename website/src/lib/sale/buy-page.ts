@@ -42,7 +42,7 @@ export function buyPagePhase(input: {
 }
 
 /**
- * "1 December 2026" in the reader's language, always in UTC. A trailing dot
+ * "10 December 2026" in the reader's language, always in UTC. A trailing dot
  * (RU "2026 г.") is dropped because the sentence supplies its own.
  */
 export function formatOpenDate(openDate: Date, lang: string): string {

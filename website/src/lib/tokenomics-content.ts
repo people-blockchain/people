@@ -150,7 +150,7 @@ const en: TokenomicsCopy = {
   ],
   launchOrderTitle: "Launch sequence",
   launchOrderBody:
-    "The PPL sale opens on 1 December 2026 as PEOPLE Mainnet Beta. Transfers between people are enabled after about 1,000 verified participants.",
+    "The PPL sale opens on 10 December 2026 as PEOPLE Mainnet Beta. Transfers between people are enabled after about 1,000 verified participants.",
   feeTitle: "Network fee split",
   feeLead: "Every protocol fee on PEOPLE follows the approved Model A routing:",
   feeNote: FEE_SPLIT_PLAIN.en,
@@ -262,7 +262,7 @@ const ru: TokenomicsCopy = {
   ],
   launchOrderTitle: "Порядок запуска",
   launchOrderBody:
-    "Продажа PPL открывается 1 декабря 2026 года как PEOPLE Mainnet Beta. Переводы между людьми открываются после примерно 1 000 подтверждённых участников.",
+    "Продажа PPL открывается 10 декабря 2026 года как PEOPLE Mainnet Beta. Переводы между людьми открываются после примерно 1 000 подтверждённых участников.",
   feeTitle: "Деление сетевой комиссии",
   feeLead: "Каждая протокольная комиссия в PEOPLE следует утверждённой Model A:",
   feeNote: FEE_SPLIT_PLAIN.ru,

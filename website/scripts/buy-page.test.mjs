@@ -48,8 +48,8 @@ test("page phase: legacy follows the hub gate, V2 follows the contract phase", (
 });
 
 test("countdown counts whole days, hours and minutes and stops at the target", () => {
-  const target = Date.UTC(2026, 11, 1);
-  assert.deepEqual(countdownTo(target, Date.UTC(2026, 9, 28, 12, 0, 0)), { days: 33, hours: 12, minutes: 0, done: false });
+  const target = Date.UTC(2026, 11, 10);
+  assert.deepEqual(countdownTo(target, Date.UTC(2026, 9, 28, 12, 0, 0)), { days: 42, hours: 12, minutes: 0, done: false });
   assert.deepEqual(countdownTo(target, target - 90_000), { days: 0, hours: 0, minutes: 2, done: false });
   assert.deepEqual(countdownTo(target, target - 1), { days: 0, hours: 0, minutes: 1, done: false });
   assert.equal(countdownTo(target, target).done, true);
@@ -75,15 +75,15 @@ test("the live position is recovered from the contract spot price", () => {
 });
 
 test("the opening date reads naturally inside the hero sentence in every language", () => {
-  const date = new Date(Date.UTC(2026, 11, 1));
-  assert.equal(formatOpenDate(date, "en"), "December 1, 2026");
+  const date = new Date(Date.UTC(2026, 11, 10));
+  assert.equal(formatOpenDate(date, "en"), "December 10, 2026");
   assert.equal(
     fillCopy(buy.en.hero.subUpcoming, { date: formatOpenDate(date, "en") }),
-    "The PPL sale opens on December 1, 2026 as PEOPLE Mainnet Beta.",
+    "The PPL sale opens on December 10, 2026 as PEOPLE Mainnet Beta.",
   );
   assert.equal(
     fillCopy(buy.ru.hero.subUpcoming, { date: formatOpenDate(date, "ru") }),
-    "Продажа PPL как PEOPLE Mainnet Beta открывается 1 декабря 2026 г.",
+    "Продажа PPL как PEOPLE Mainnet Beta открывается 10 декабря 2026 г.",
   );
   for (const lang of LANGS) {
     const sentence = fillCopy(buy[lang].hero.subUpcoming, { date: formatOpenDate(date, lang) });

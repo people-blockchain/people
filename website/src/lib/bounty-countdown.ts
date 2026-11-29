@@ -1,5 +1,5 @@
 export const PPL_V2_OPEN_DATE_ENV = "NEXT_PUBLIC_PPL_V2_OPEN_DATE";
-export const PPL_V2_OPEN_DATE_FALLBACK = "2026-12-01T00:00:00.000Z";
+export const PPL_V2_OPEN_DATE_FALLBACK = "2026-12-10T00:00:00.000Z";
 
 export type CountdownParts = {
   open: boolean;

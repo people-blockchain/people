@@ -95,7 +95,7 @@ export const PAY_FROM_OTHER_CHAINS = { evm: true, tron: true, solana: true, ton:
  * ISO date the sale opens (UTC). `null` until announced; the page then says so.
  * Same date as the `/buy` hero countdown (`V2_OPEN_DATE_DEFAULT` in `v2/stats-copy.ts`).
  */
-export const SALE_OPENING_DATE_UTC: string | null = "2026-12-01";
+export const SALE_OPENING_DATE_UTC: string | null = "2026-12-10";
 
 /** Minimum native balance (ETH) needed on Base to pay the network fee. */
 export const MIN_GAS_ETH = 0.00002;

@@ -10,7 +10,7 @@ export type StatsStatusCopy = {
   hint: string;
 };
 
-export const V2_OPEN_DATE_DEFAULT = "2026-12-01";
+export const V2_OPEN_DATE_DEFAULT = "2026-12-10";
 
 /** Strict `YYYY-MM-DD` in UTC; anything else falls back to the default date. */
 export function parseV2OpenDate(raw: string | null | undefined): Date {

@@ -323,11 +323,11 @@ test("v2 copy never uses banned explorer or Safe wording", () => {
 });
 
 test("the v2 open date defaults, rejects invalid values and accepts a custom ISO date", () => {
-  assert.equal(V2_OPEN_DATE_DEFAULT, "2026-12-01");
-  assert.equal(parseV2OpenDate(undefined).toISOString(), "2026-12-01T00:00:00.000Z");
-  assert.equal(parseV2OpenDate("").toISOString(), "2026-12-01T00:00:00.000Z");
-  assert.equal(parseV2OpenDate("not-a-date").toISOString(), "2026-12-01T00:00:00.000Z");
-  assert.equal(parseV2OpenDate("2026-02-30").toISOString(), "2026-12-01T00:00:00.000Z");
+  assert.equal(V2_OPEN_DATE_DEFAULT, "2026-12-10");
+  assert.equal(parseV2OpenDate(undefined).toISOString(), "2026-12-10T00:00:00.000Z");
+  assert.equal(parseV2OpenDate("").toISOString(), "2026-12-10T00:00:00.000Z");
+  assert.equal(parseV2OpenDate("not-a-date").toISOString(), "2026-12-10T00:00:00.000Z");
+  assert.equal(parseV2OpenDate("2026-02-30").toISOString(), "2026-12-10T00:00:00.000Z");
   assert.equal(parseV2OpenDate("2027-02-15").toISOString(), "2027-02-15T00:00:00.000Z");
 });
 
@@ -342,7 +342,7 @@ test("the v2 sale window contains the locale-formatted opening date", () => {
   assert.match(value, /24 months/);
   assert.equal(
     v2SaleWindowValue({ copy: en, lang: "en", openDate: "bogus" }),
-    "From 1 Dec 2026, for up to 24 months, verified people only",
+    "From 10 Dec 2026, for up to 24 months, verified people only",
   );
 });
 

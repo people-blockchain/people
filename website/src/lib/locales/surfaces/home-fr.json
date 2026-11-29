@@ -13,7 +13,7 @@
       "pas aux baleines."
     ],
     "sub": "PEOPLE Blockchain, c'est là où les créateurs lancent des tokens à prix équitable dès le premier bloc, et la communauté reçoit une part de tout ce qu'elle aide à faire grandir.",
-    "testnetBadge": "PEOPLE Mainnet Beta · Ouvre le 1er décembre",
+    "testnetBadge": "PEOPLE Mainnet Beta · Ouvre le 10 décembre",
     "ctaCreate": "Créer un token",
     "ctaWallet": "Ouvrir le portefeuille",
     "flowAria": "Quatre étapes : du portefeuille au trading du token",
@@ -69,7 +69,7 @@
     }
   ],
   "footerCta": {
-    "title": "PEOPLE Mainnet Beta · Ouvre le 1er décembre",
+    "title": "PEOPLE Mainnet Beta · Ouvre le 10 décembre",
     "body": "Soyez en avance, cassez des choses, dites-nous ce qui cloche.",
     "cta": "Commencer sur le testnet"
   },
