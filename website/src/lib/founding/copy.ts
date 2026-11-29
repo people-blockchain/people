@@ -1087,13 +1087,13 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Founding 1,000 Vault",
       messageFull:
-        "PEOPLE Mainnet Beta · Mở 1/12 · Founding 1,000 Vault niêm phong đến khi đủ 1.000 ví",
-      messageCompact: "PEOPLE Mainnet Beta · 1/12 · Founding 1,000 Vault niêm phong đến khi đủ 1.000 ví",
+        "PEOPLE Mainnet Beta · Mở 10/12 · Founding 1,000 Vault niêm phong đến khi đủ 1.000 ví",
+      messageCompact: "PEOPLE Mainnet Beta · 10/12 · Founding 1,000 Vault niêm phong đến khi đủ 1.000 ví",
       cta: "Giữ vị trí (60 giây)",
       daysShort: "ng",
       hoursShort: "g",
       minutesShort: "p",
-      messageMobile: "Founding 1,000 Vault · 1/12",
+      messageMobile: "Founding 1,000 Vault · 10/12",
       ctaShort: "Giữ vị trí",
     },
     drawer: {
@@ -1103,10 +1103,10 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       byRoute: {
         docs: {
           title: "Đang đọc kiến trúc? Hãy giữ sớm vị trí Founding 1,000.",
-          body: "Xác minh qua Telegram trong 20 giây (chưa cần ví). Danh sách & thứ tự giữ niêm phong cho đến khi đủ 1.000 ví xác minh trước ngày 1/12.",
+          body: "Xác minh qua Telegram trong 20 giây (chưa cần ví). Danh sách & thứ tự giữ niêm phong cho đến khi đủ 1.000 ví xác minh trước ngày 10/12.",
         },
         roadmap: {
-          title: "PEOPLE Mainnet Beta mở ngày 1/12 — tham gia Founding 1,000.",
+          title: "PEOPLE Mainnet Beta mở ngày 10/12 — tham gia Founding 1,000.",
           body: "Bắt đầu với bước kiểm tra 20 giây trên Telegram để giữ chỗ chờ và nhận liên kết giới thiệu 7% USDC.",
         },
         create: {
@@ -1122,22 +1122,22 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "Bước 1 chỉ mất 20 giây trên Telegram; Bước 2 niêm phong ví của bạn vào danh sách Founding 1,000.",
         },
         bounty: {
-          title: "Tham gia Quay thưởng Founding 1,000 PPL trước ngày 1/12.",
+          title: "Tham gia Quay thưởng Founding 1,000 PPL trước ngày 10/12.",
           body: "Xác minh Telegram trong 20 giây không cần ví, sau đó kết nối ví để niêm phong vị trí của bạn.",
         },
         home: {
-          title: "Founding 1,000 Vault đang mở trước thềm PEOPLE Mainnet Beta (1/12).",
+          title: "Founding 1,000 Vault đang mở trước thềm PEOPLE Mainnet Beta (10/12).",
           body: "Danh sách & thứ tự được niêm phong cho đến khi đủ 1.000 ví xác minh. Xác minh Telegram trong 20 giây.",
         },
         default: {
-          title: "Giữ vị trí miễn phí trong Founding 1,000 Vault trước ngày 1/12.",
+          title: "Giữ vị trí miễn phí trong Founding 1,000 Vault trước ngày 10/12.",
           body: "Danh sách & thứ tự giữ niêm phong đến khi đủ 1.000 ví xác minh. Bắt đầu trên Telegram trong 20 giây.",
         },
       },
     },
     modal: {
-      eyebrow: "Founding 1,000 Vault · PEOPLE Mainnet Beta (1/12)",
-      title: "Giữ vị trí miễn phí trong Founding 1,000 Vault trước ngày 1/12",
+      eyebrow: "Founding 1,000 Vault · PEOPLE Mainnet Beta (10/12)",
+      title: "Giữ vị trí miễn phí trong Founding 1,000 Vault trước ngày 10/12",
       lead: "Tham gia Quay thưởng Founding 1,000 Bounty Draw để nhận PPL thưởng từ quỹ Mùa 1 và kích hoạt liên kết giới thiệu 7% USDC ngay từ giao dịch đầu tiên.",
       rewardNote: "Phần thưởng từ quỹ bounty, không phải lợi tức tài chính.",
       sealedFraming:
@@ -1210,13 +1210,13 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Founding 1,000 Vault",
       messageFull:
-        "PEOPLE Mainnet Beta · Dibuka 1 Des · Founding 1,000 Vault tersegel hingga 1.000 dompet",
-      messageCompact: "PEOPLE Mainnet Beta · 1 Des · Founding 1,000 Vault tersegel hingga 1.000 dompet",
+        "PEOPLE Mainnet Beta · Dibuka 10 Des · Founding 1,000 Vault tersegel hingga 1.000 dompet",
+      messageCompact: "PEOPLE Mainnet Beta · 10 Des · Founding 1,000 Vault tersegel hingga 1.000 dompet",
       cta: "Klaim Kursi (60d)",
       daysShort: "h",
       hoursShort: "j",
       minutesShort: "m",
-      messageMobile: "Founding 1,000 Vault · 1 Des",
+      messageMobile: "Founding 1,000 Vault · 10 Des",
       ctaShort: "Klaim Kursi",
     },
     drawer: {
@@ -1226,7 +1226,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       byRoute: {
         docs: {
           title: "Sedang membaca arsitektur? Kunci kursi Founding 1,000 Anda.",
-          body: "Verifikasi di Telegram dalam 20 detik (belum perlu dompet). Daftar & urutan tetap tersegel hingga 1.000 dompet terverifikasi terkunci sebelum PEOPLE Mainnet Beta pada 1 Des.",
+          body: "Verifikasi di Telegram dalam 20 detik (belum perlu dompet). Daftar & urutan tetap tersegel hingga 1.000 dompet terverifikasi terkunci sebelum PEOPLE Mainnet Beta pada 10 Des.",
         },
         roadmap: {
           title: "PEOPLE Mainnet Beta dibuka 10 Desember — bergabunglah di Founding 1,000.",
@@ -1245,22 +1245,22 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "Langkah 1 hanya 20 detik di Telegram; Langkah 2 menyegel dompet Anda ke dalam daftar Founding 1,000.",
         },
         bounty: {
-          title: "Ikuti Undian Bounty Founding 1,000 PPL sebelum 1 Des.",
+          title: "Ikuti Undian Bounty Founding 1,000 PPL sebelum 10 Des.",
           body: "Verifikasi di Telegram dalam 20 detik tanpa dompet, lalu hubungkan dompet Anda untuk menyegel kursi.",
         },
         home: {
-          title: "Founding 1,000 Vault terbuka menjelang PEOPLE Mainnet Beta (1 Des).",
+          title: "Founding 1,000 Vault terbuka menjelang PEOPLE Mainnet Beta (10 Des).",
           body: "Daftar & urutan tetap tersegel hingga 1.000 dompet terverifikasi terkunci. Verifikasi di Telegram dalam 20 detik.",
         },
         default: {
-          title: "Klaim kursi gratis di Founding 1,000 Vault sebelum 1 Des.",
+          title: "Klaim kursi gratis di Founding 1,000 Vault sebelum 10 Des.",
           body: "Daftar & urutan tetap tersegel hingga 1.000 dompet terverifikasi terkunci. Mulai di Telegram dalam 20 detik.",
         },
       },
     },
     modal: {
-      eyebrow: "Founding 1,000 Vault · PEOPLE Mainnet Beta (1 Des)",
-      title: "Klaim kursi gratis di Founding 1,000 Vault sebelum 1 Des",
+      eyebrow: "Founding 1,000 Vault · PEOPLE Mainnet Beta (10 Des)",
+      title: "Klaim kursi gratis di Founding 1,000 Vault sebelum 10 Des",
       lead: "Ikuti Undian Bounty Founding 1,000 untuk bonus PPL dari pool Musim 1 dan aktifkan tautan referral 7% USDC Anda sejak pembelian pertama.",
       rewardNote: "Hadiah pool bounty, bukan imbal hasil finansial.",
       sealedFraming:
@@ -1456,7 +1456,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Founding 1,000 Vault",
       messageFull:
-        "PEOPLE Mainnet Beta · يفتح 1 ديسمبر · Founding 1,000 Vault مختوم حتى 1,000 محفظة",
+        "PEOPLE Mainnet Beta · يفتح 10 ديسمبر · Founding 1,000 Vault مختوم حتى 1,000 محفظة",
       messageCompact: "PEOPLE Mainnet Beta · 10 ديسمبر · Founding 1,000 Vault مختوم حتى 1,000 محفظة",
       cta: "احجز مقعدك (60 ثانية)",
       daysShort: "ي",
