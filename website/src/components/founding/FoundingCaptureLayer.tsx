@@ -448,8 +448,22 @@ export function FoundingCaptureLayer() {
       setFoundersSlot(null);
       return;
     }
-    setProgressSlot(document.getElementById("founding-progress-slot"));
-    setFoundersSlot(document.getElementById("founding-progress-founders-slot"));
+
+    const syncSlots = () => {
+      const progress = document.getElementById("founding-progress-slot");
+      const founders = document.getElementById("founding-progress-founders-slot");
+      setProgressSlot((prev) => (prev === progress ? prev : progress));
+      setFoundersSlot((prev) => (prev === founders ? prev : founders));
+    };
+
+    syncSlots();
+
+    const observer = new MutationObserver(syncSlots);
+    observer.observe(document.body, { childList: true, subtree: true });
+
+    return () => {
+      observer.disconnect();
+    };
   }, [mounted, skipCapture, pathname]);
 
   if (skipCapture) return null;
