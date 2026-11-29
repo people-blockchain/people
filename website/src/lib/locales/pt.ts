@@ -2,7 +2,7 @@ import type { LocaleContent } from "./types";
 
 export const pt: LocaleContent = {
   "nav": {
-    "statusBadge": "PEOPLE Mainnet Beta · Abre em 1 dez",
+    "statusBadge": "PEOPLE Mainnet Beta · Abre em 10 dez",
     "links": [
       {
         "label": "Como funciona",

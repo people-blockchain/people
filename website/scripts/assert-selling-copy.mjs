@@ -190,10 +190,10 @@ test("owner-approved EN hero copy on homepage", () => {
   assert.doesNotMatch(en.hero.headlineAccent, /Up to 27/i);
   assert.equal(
     en.hero.testnetBadge,
-    "PEOPLE Mainnet Beta · Opens Dec 1",
+    "PEOPLE Mainnet Beta · Opens Dec 10",
   );
   const warmEn = JSON.parse(src("src/lib/locales/surfaces/home-warm-en.json"));
-  assert.equal(warmEn.hero.betaBadge, "PEOPLE Mainnet Beta · launches 1 Dec");
+  assert.equal(warmEn.hero.betaBadge, "PEOPLE Mainnet Beta · launches 10 Dec");
   const enLocale = src("src/lib/locales/en.ts");
   assert.match(
     enLocale,
@@ -314,7 +314,7 @@ test("nav uses the single localized Sign in label and PEOPLE Mainnet Beta footer
   const en = src("src/lib/locales/en.ts");
   assert.match(en, /"login": "Sign in"/);
   assert.match(en, /"signIn": "Sign in"/);
-  assert.match(en, /"statusBadge": "PEOPLE Mainnet Beta · Opens Dec 1"/);
+  assert.match(en, /"statusBadge": "PEOPLE Mainnet Beta · Opens Dec 10"/);
   assert.doesNotMatch(footer, /baselineNote/);
   // The footer keeps nav.login; the header renders nav.signIn exactly once and
   // no longer duplicates the action as a nav link.

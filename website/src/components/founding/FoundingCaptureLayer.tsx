@@ -691,7 +691,7 @@ export function FoundingCaptureLayer() {
           <div className="flex min-w-0 flex-1 items-center gap-1.5 sm:gap-2">
             <Lock className="h-3.5 w-3.5 shrink-0 text-warm" aria-hidden="true" />
             <p className="min-w-0 whitespace-nowrap text-[11px] font-semibold leading-none text-ink sm:text-xs">
-              <span className="xl:hidden">{copy.stickyBar.messageMobile ?? "Founding 1,000 Vault · Dec 1"}</span>
+              <span className="xl:hidden">{copy.stickyBar.messageMobile ?? "Founding 1,000 Vault · Dec 10"}</span>
               <span className="hidden xl:inline">{copy.stickyBar.messageFull}</span>
             </p>
           </div>

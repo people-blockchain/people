@@ -13,7 +13,7 @@ import { isAnalyticsExcludedPathname } from "@/lib/analytics/paths";
 export const FOUNDING_TELEGRAM_BOT_USERNAME = "PeopleVerifyBot";
 
 /** PEOPLE Mainnet Beta opening (matches PPL_V2_OPEN_DATE_FALLBACK in bounty-countdown.ts). */
-export const FOUNDING_MAINNET_BETA_OPEN_ISO = "2026-12-01T00:00:00.000Z";
+export const FOUNDING_MAINNET_BETA_OPEN_ISO = "2026-12-10T00:00:00.000Z";
 
 /** Size of the sealed Founding roster. Used in copy only, never as a live counter. */
 export const FOUNDING_ROSTER_SIZE = 1_000;

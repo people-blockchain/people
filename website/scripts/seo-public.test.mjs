@@ -44,5 +44,5 @@ test("JSON-LD FAQ and Event use site copy", () => {
   const graph = jsonLdGraph(mainnetBetaEventJsonLd(), faq);
   const event = graph["@graph"].find((n) => n["@type"] === "Event");
   assert.equal(event?.name, "PEOPLE Mainnet Beta");
-  assert.match(event?.startDate ?? "", /^2026-12-01$/);
+  assert.match(event?.startDate ?? "", /^2026-12-10$/);
 });

@@ -39,7 +39,7 @@ ${buyFaq}
 
 ## Policies
 - Testnet tokens and demo balances are not income. See risk sections on /buy and /tokenomics.
-- The 1 December 2026 opening is PEOPLE Mainnet Beta (mainnet at an early stage), not a testnet.
+- The 10 December 2026 opening is PEOPLE Mainnet Beta (mainnet at an early stage), not a testnet.
 - Canonical origin: ${SITE_URL}
 `;
 }

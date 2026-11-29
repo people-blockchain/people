@@ -2,7 +2,7 @@ import type { LocaleContent } from "./types";
 
 export const zh: LocaleContent = {
   "nav": {
-    "statusBadge": "PEOPLE Mainnet Beta · 12月1日开启",
+    "statusBadge": "PEOPLE Mainnet Beta · 12月10日开启",
     "links": [
       {
         "label": "运作方式",
