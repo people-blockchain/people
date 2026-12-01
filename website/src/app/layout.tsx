@@ -23,6 +23,7 @@ import { ChainProviders } from "@/components/ChainProviders";
 import { Suspense } from "react";
 import { VercelWebAnalytics } from "@/components/analytics/VercelWebAnalytics";
 import { AnalyticsTracker } from "@/components/analytics/AnalyticsTracker";
+import { GoogleAnalytics } from "@/components/google-analytics";
 import { ReferralRefCapture } from "@/components/ReferralRefCapture";
 import { DocumentTitle } from "@/components/DocumentTitle";
 import { BugReportButton } from "@/components/BugReportButton";
@@ -190,6 +191,11 @@ export default async function RootLayout({
               <Suspense fallback={null}>
                 <AnalyticsTracker />
               </Suspense>
+              {process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ? (
+                <Suspense fallback={null}>
+                  <GoogleAnalytics measurementId={process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID} />
+                </Suspense>
+              ) : null}
               <Suspense fallback={null}>
                 <FoundingCaptureLayer />
               </Suspense>

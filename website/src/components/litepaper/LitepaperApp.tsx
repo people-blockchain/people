@@ -208,7 +208,7 @@ function SectionBody({
       return (
         <>
           {lead ? renderLitepaperBlocks([lead]) : null}
-          <div className="mt-6 grid gap-6 lg:grid-cols-2">
+          <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] print:break-inside-avoid">
             <WarmCard testId="litepaper-allocation-donut-card">
               <LitepaperAllocationDonut lang={lang} />
             </WarmCard>

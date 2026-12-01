@@ -89,8 +89,8 @@ const en: TokenomicsCopy = {
     validators: "Validators & staking",
     team: "Team & founders",
     treasury: "Ecosystem treasury (DAO)",
-    sale: "Sold on the public curve on Base (PplCurveHub). PPL is credited on PEOPLE Mainnet Beta right after purchase; transfers between people open after about 1,000 verified participants.",
-    liquidity: "PPL/USDC pool at graduation; LP tokens locked for 24 months.",
+    sale: "Community sale",
+    liquidity: "Liquidity",
   },
   bucketNotes: {
     community:
