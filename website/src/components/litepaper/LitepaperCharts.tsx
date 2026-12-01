@@ -105,7 +105,7 @@ const FEE_FLOW_W = 640;
 const FEE_FLOW_H = 380;
 const FEE_SRC_X = 10;
 const FEE_SRC_Y = 40;
-const FEE_SRC_W = 120;
+const FEE_SRC_W = 150;
 const FEE_SRC_H = 300;
 const FEE_TARGET_X = 330;
 const FEE_GAP_Y = 10;
@@ -230,8 +230,8 @@ export function FeeFlowDiagram({ copy, lang }: { copy: LitepaperCopy; lang: Lang
 function LoopBox({ label, color, highlight = false }: { label: string; color: string; highlight?: boolean }) {
   return (
     <div
-      className={`min-w-[12rem] rounded-2xl border px-5 py-3 text-center text-sm font-semibold [overflow-wrap:anywhere] ${
-        highlight ? "border-brand/40 bg-brand text-brand-ink" : "border-line bg-canvas-2 text-ink"
+      className={`rounded-2xl border px-5 py-3 text-center text-sm font-semibold ${
+        highlight ? "border-brand/40 bg-brand text-brand-ink" : "whitespace-nowrap border-line bg-canvas-2 text-ink"
       }`}
     >
       <span className="mr-2 inline-block h-2.5 w-2.5 rounded-full align-middle" style={{ background: highlight ? "currentColor" : color }} aria-hidden="true" />
@@ -242,7 +242,7 @@ function LoopBox({ label, color, highlight = false }: { label: string; color: st
 
 function LoopArrow() {
   return (
-    <svg viewBox="0 0 40 24" className="h-6 w-10 shrink-0 rotate-90 text-ink-3 sm:rotate-0" aria-hidden="true">
+    <svg viewBox="0 0 40 24" className="h-6 w-10 shrink-0 rotate-90 text-ink-3 @md:rotate-0" aria-hidden="true">
       <path d="M2 12h30" stroke="currentColor" strokeWidth="2" fill="none" />
       <path d="M26 5l10 7-10 7" stroke="currentColor" strokeWidth="2" fill="none" strokeLinejoin="round" strokeLinecap="round" />
     </svg>
@@ -256,9 +256,9 @@ export function BuybackLoop({ copy }: { copy: LitepaperCopy }) {
 
   return (
     <LazyMount testId="litepaper-buyback-loop" minHeight={180}>
-      <div className="rounded-2xl border border-line bg-surface p-5">
+      <div className="@container rounded-2xl border border-line bg-surface p-5">
         <p className="text-sm text-ink-2">{c.buybackLead}</p>
-        <div className="mt-5 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
+        <div className="mt-5 flex flex-col items-center gap-4 @md:flex-row @md:justify-center">
           <div className="flex flex-col gap-3">
             <LoopBox color="var(--c-violet)" label={`${c.buybackTreasuryLabel} ${treasuryPct}%`} />
             <LoopBox color="var(--c-warm)" label={`${c.buybackLiquidityLabel} ${liquidityPct}%`} />
