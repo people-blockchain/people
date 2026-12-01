@@ -230,7 +230,7 @@ export function FeeFlowDiagram({ copy, lang }: { copy: LitepaperCopy; lang: Lang
 function LoopBox({ label, color, highlight = false }: { label: string; color: string; highlight?: boolean }) {
   return (
     <div
-      className={`rounded-2xl border px-4 py-3 text-center text-sm font-semibold ${
+      className={`min-w-[12rem] rounded-2xl border px-5 py-3 text-center text-sm font-semibold [overflow-wrap:anywhere] ${
         highlight ? "border-brand/40 bg-brand text-brand-ink" : "border-line bg-canvas-2 text-ink"
       }`}
     >

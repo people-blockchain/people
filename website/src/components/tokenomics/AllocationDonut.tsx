@@ -61,7 +61,7 @@ export function AllocationDonut({ copy }: { copy: TokenomicsCopy }) {
   }, []);
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-start">
+    <div className="grid gap-8 lg:grid-cols-[minmax(0,0.8fr)_minmax(15rem,1.2fr)] lg:items-start">
       <div className="relative mx-auto w-full max-w-[280px]">
         <svg viewBox="0 0 240 240" className="w-full touch-manipulation" role="img" aria-label={copy.donutTitle}>
           {slices.map((s) => {
@@ -114,17 +114,17 @@ export function AllocationDonut({ copy }: { copy: TokenomicsCopy }) {
         </ul>
       </div>
 
-      <div className="rounded-2xl border border-line bg-surface p-5">
+      <div className="min-w-0 rounded-2xl border border-line bg-surface p-5 [overflow-wrap:anywhere] [hyphens:auto] print:break-inside-avoid">
         <h3 className="text-lg font-semibold text-ink">{copy.bucketLabels[focusSlice.id]}</h3>
         <p className="mt-2 text-sm text-ink-2">{copy.bucketNotes[focusSlice.id]}</p>
-        <dl className="mt-4 grid grid-cols-2 gap-4 text-sm">
+        <dl className="mt-4 grid grid-cols-[minmax(0,auto)_minmax(0,1fr)] gap-4 text-sm">
           <div>
             <dt className="text-ink-3">{copy.shareLabel}</dt>
             <dd className="font-mono text-xl font-semibold text-ink">{focusSlice.pct}%</dd>
           </div>
           <div>
             <dt className="text-ink-3">{copy.amountLabel}</dt>
-            <dd className="font-mono text-xl font-semibold text-brand">
+            <dd className="whitespace-nowrap font-mono text-xl font-semibold text-brand">
               {formatPpl(focusSlice.amountPpl)} PPL
             </dd>
           </div>
