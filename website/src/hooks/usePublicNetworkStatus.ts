@@ -21,8 +21,8 @@ async function fetchHealthOk(): Promise<boolean> {
 }
 
 /**
- * Resolves public testnet reachability for UI chips. Starts neutral (`checking`);
- * only marks `offline` after config says testnet is configured and health checks fail.
+ * Resolves public network reachability for UI chips. Starts neutral (`checking`);
+ * only marks `offline` after config says the network is configured and health checks fail.
  */
 export function usePublicNetworkStatus(): {
   phase: PublicNetworkPhase;
@@ -48,7 +48,7 @@ export function usePublicNetworkStatus(): {
       if (cancelled) return;
       setConfig(cfg);
 
-      if (cfg?.networkStatus !== "testnet") {
+      if (cfg?.networkStatus !== "live") {
         setPhase("offline");
         return;
       }

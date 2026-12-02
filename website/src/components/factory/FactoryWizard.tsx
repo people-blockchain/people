@@ -227,8 +227,8 @@ function PeopleFactoryWizard({ kind }: Props) {
         {!configLoaded ? (
           <Chip tone="neutral">{u.checking}</Chip>
         ) : (
-          <Chip tone={config.networkStatus === "testnet" ? "value" : "warm"}>
-            {config.networkStatus === "testnet" ? copy.hub.statusTestnet : copy.hub.statusUnavailable}
+          <Chip tone={config.networkStatus === "live" ? "value" : "warm"}>
+            {config.networkStatus === "live" ? copy.hub.statusTestnet : copy.hub.statusUnavailable}
           </Chip>
         )}
       </p>

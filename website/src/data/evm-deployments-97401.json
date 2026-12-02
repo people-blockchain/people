@@ -199,7 +199,7 @@
       "owner": "0x040b538dcb60eea5bdb78779d3097d25f38d44c4",
       "creator": "0x040b538dcb60eea5bdb78779d3097d25f38d44c4",
       "name": "PitPat Founding Parent",
-      "description": "Testnet demo by the People team. No real value. A thank-you badge for the first parents who joined PitPat's neighbourhood mutual aid demo. https://pit-pat.org",
+      "description": "Demo by the People team. No real value. A thank-you badge for the first parents who joined PitPat's neighbourhood mutual aid demo. https://pit-pat.org",
       "imageUri": "https://www.peopleblockchain.network/seed/nft-pitpat-founding-parent.png"
     },
     {
@@ -209,7 +209,7 @@
       "owner": "0x040b538dcb60eea5bdb78779d3097d25f38d44c4",
       "creator": "0x040b538dcb60eea5bdb78779d3097d25f38d44c4",
       "name": "Goodwill Planet Early Supporter",
-      "description": "Testnet demo by the People team. No real value. A badge for early supporters of the Goodwill Planet demo. https://goodwillplanet.org",
+      "description": "Demo by the People team. No real value. A badge for early supporters of the Goodwill Planet demo. https://goodwillplanet.org",
       "imageUri": "https://www.peopleblockchain.network/seed/nft-goodwill-early-supporter.png"
     }
   ],

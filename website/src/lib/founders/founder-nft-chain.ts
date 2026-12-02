@@ -54,7 +54,7 @@ export function founderNftLogWindows(
 export function createFounderNftViemClient(config: FounderNftPublicConfig, rpcUrl: string): PublicClient {
   const chain = defineChain({
     id: config.chainId,
-    name: "PEOPLE Blockchain testnet",
+    name: "PEOPLE Mainnet Beta",
     nativeCurrency: { name: "People", symbol: "PPL", decimals: 18 },
     rpcUrls: { default: { http: [rpcUrl] } },
   });

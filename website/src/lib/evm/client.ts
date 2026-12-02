@@ -18,7 +18,7 @@ import { SALE_CHAIN } from "@/lib/sale/config";
 export function peopleViemChain(rpcUrl: string): Chain {
   return {
     id: PEOPLE_EIP155_CHAIN_ID,
-    name: "PEOPLE Blockchain testnet",
+    name: "PEOPLE Mainnet Beta",
     nativeCurrency: { name: "People", symbol: "PPL", decimals: 18 },
     rpcUrls: { default: { http: [rpcUrl] } },
   };

@@ -63,6 +63,6 @@ export function evmContractsReady(): boolean {
 
 export const peopleEvmChain = {
   id: PEOPLE_EIP155_CHAIN_ID,
-  name: "PEOPLE Blockchain testnet",
+  name: "PEOPLE Mainnet Beta",
   nativeCurrency: { name: "People", symbol: "PPL", decimals: 18 },
 } as const;

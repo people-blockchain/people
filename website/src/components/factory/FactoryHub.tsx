@@ -89,8 +89,8 @@ export function FactoryHub() {
       <p className="mt-3 max-w-2xl text-lead text-ink-2">{t.hub.subtitle}</p>
       {config ? (
         <p className="mt-4">
-          <Chip tone={config.networkStatus === "testnet" ? "value" : "warm"}>
-            {config.networkStatus === "testnet" ? t.hub.statusTestnet : t.hub.statusUnavailable}
+          <Chip tone={config.networkStatus === "live" ? "value" : "warm"}>
+            {config.networkStatus === "live" ? t.hub.statusTestnet : t.hub.statusUnavailable}
           </Chip>
         </p>
       ) : (
