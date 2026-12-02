@@ -48,12 +48,14 @@ const TreasuryMultisigAddress = "people1e9ymgxdtdgszjg7knu0gk9uy2dff8sm4pd0zl2"
 // history byte-for-byte with the same binary.
 const MainnetChainID = "people_97400-1"
 
-// MainnetTreasuryMultisigAddress is the mainnet 2-of-3 treasury multisig (owner, co-founder,
-// owner's cold key). It must equal chain/emission/allocation-mainnet.json
-// `treasury_multisig.address`, which validate-emission-genesis.py cross-checks. Empty means
-// "not chosen yet": a mainnet node then refuses to produce block 1 (see
+// MainnetTreasuryMultisigAddress is the mainnet 2-of-3 treasury multisig: LegacyAminoPubKey,
+// threshold 2, eth_secp256k1 keys in the order alex (owner), kirill (co-founder), safepal
+// (owner's cold key), the owners of the Base sale Safe. It must equal
+// chain/emission/allocation-mainnet.json `treasury_multisig.address`, which
+// validate-emission-genesis.py cross-checks; treasury_multisig_test.go recomputes it from the
+// keys. Empty would mean "not chosen yet": a mainnet node then refuses to produce block 1 (see
 // CheckMainnetConfig), so a placeholder can never reach a live mainnet.
-const MainnetTreasuryMultisigAddress = ""
+const MainnetTreasuryMultisigAddress = "people103ce98mpm02y4mn5gmrxdgxlsnmemtxtfnk4yr"
 
 // ErrMainnetTreasuryUnset is returned on mainnet while MainnetTreasuryMultisigAddress is empty.
 var ErrMainnetTreasuryUnset = errors.New("peoplefees: mainnet treasury multisig address is not set in this binary")
@@ -62,11 +64,15 @@ var ErrMainnetTreasuryUnset = errors.New("peoplefees: mainnet treasury multisig 
 // fee shares on chainID. Mainnet uses its own multisig; every other chain (testnet 97401,
 // local nets) keeps the testnet multisig.
 func TreasuryMultisigAddressFor(chainID string) (string, error) {
+	return treasuryMultisigAddressFor(chainID, MainnetTreasuryMultisigAddress)
+}
+
+func treasuryMultisigAddressFor(chainID, mainnetAddr string) (string, error) {
 	if chainID == MainnetChainID {
-		if MainnetTreasuryMultisigAddress == "" {
+		if mainnetAddr == "" {
 			return "", ErrMainnetTreasuryUnset
 		}
-		return MainnetTreasuryMultisigAddress, nil
+		return mainnetAddr, nil
 	}
 	return TreasuryMultisigAddress, nil
 }
