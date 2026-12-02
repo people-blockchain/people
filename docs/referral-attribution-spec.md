@@ -1,7 +1,7 @@
 # End-to-End Referral, Partner & KOL Attribution Specification (`public/main`)
 
 **Status:** `APPROVED FOR IMPLEMENTATION` (Aligned with `public/main` `eeded8fe` / PR #92)  
-**Target Launch Gate:** Public PPL Bonding-Curve Sale Opening — **December 1, 2026**  
+**Target Launch Gate:** Public PPL Bonding-Curve Sale Opening — **December 10, 2026**  
 **Scope:** Unified referral invite link (`/?ref=<code>` from PR #92) and `people_partner_ref` 30-day cookie, cookie-timestamp attribution window & automatic first-sign-in attach fix, depth 2 (`MAX_PARTNER_REFERRAL_DEPTH = 2`) verification, off-chain `PplCurveHub` (`0x84388772788B7a383Dc2a0bDCd655D15A8279DC8` on Base) `Bought`/`Sold` event matching, volume-tiered KOL commissions (`7% / 9% / 12%` USDC on Base + `3%` PPL on PEOPLE mainnet), payouts ledger (`pending / approved / paid / void`), anti-abuse & sell-back clawbacks, DB migration `0023`, API routes, and English-only Partner Cabinet UI design.
 
 > [!IMPORTANT]

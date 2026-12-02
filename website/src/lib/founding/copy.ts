@@ -965,12 +965,12 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       badge: "Founding 1,000 Vault",
       messageFull:
         "PEOPLE Mainnet Beta · 10 Aralık'ta açılır · Founding 1,000 Vault 1.000 cüzdana kadar mühürlü",
-      messageCompact: "PEOPLE Mainnet Beta · 1 Ara · Founding 1,000 Vault 1.000 cüzdana kadar mühürlü",
+      messageCompact: "PEOPLE Mainnet Beta · 10 Ara · Founding 1,000 Vault 1.000 cüzdana kadar mühürlü",
       cta: "Koltuk Ayır (60sn)",
       daysShort: "g",
       hoursShort: "s",
       minutesShort: "dk",
-      messageMobile: "Founding 1,000 Vault · 1 Ara",
+      messageMobile: "Founding 1,000 Vault · 10 Ara",
       ctaShort: "Koltuk Ayır",
     },
     drawer: {
@@ -1352,7 +1352,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "在 Telegram 中 20 秒完成验证（暂无需钱包）。名单与顺序在 1,000 个验证钱包锁定前保持密封。",
         },
         roadmap: {
-          title: "PEOPLE Mainnet Beta 于 12 月 1 日开启 — 加入 Founding 1,000。",
+          title: "PEOPLE Mainnet Beta 于 12 月 10 日开启 — 加入 Founding 1,000。",
           body: "通过 20 秒 Telegram 验证预留待定席位，并立即激活首单即享的 7% USDC 邀请链接。",
         },
         create: {
@@ -1368,7 +1368,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "第 1 步在 Telegram 仅需 20 秒；第 2 步连接钱包即可在 Founding 1,000 名单中密封席位。",
         },
         bounty: {
-          title: "在 12 月 1 日前参与 Founding 1,000 PPL 奖金池抽奖。",
+          title: "在 12 月 10 日前参与 Founding 1,000 PPL 奖金池抽奖。",
           body: "无需钱包 20 秒在 Telegram 完成验证，再连接钱包锁定席位并激活第 1 季积分。",
         },
         home: {
@@ -1376,14 +1376,14 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "名单与顺序在 1,000 个验证钱包锁定前保持密封。20 秒在 Telegram 完成验证。",
         },
         default: {
-          title: "在 12 月 1 日前免费领取 Founding 1,000 Vault 席位。",
+          title: "在 12 月 10 日前免费领取 Founding 1,000 Vault 席位。",
           body: "名单与顺序在 1,000 个验证钱包锁定前保持密封。20 秒在 Telegram 开始验证。",
         },
       },
     },
     modal: {
       eyebrow: "Founding 1,000 Vault · PEOPLE Mainnet Beta (12月10日)",
-      title: "在 12 月 1 日前免费领取 Founding 1,000 Vault 席位",
+      title: "在 12 月 10 日前免费领取 Founding 1,000 Vault 席位",
       lead: "参与 Founding 1,000 奖金池抽奖以获取第 1 季奖池的额外 PPL，并激活首单起即享的 7% USDC 邀请链接。",
       rewardNote: "赏金池奖励，非金融理财收益。",
       sealedFraming:

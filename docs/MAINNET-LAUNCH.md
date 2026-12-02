@@ -1,8 +1,9 @@
 # PEOPLE mainnet launch runbook
 
-**Status (2026-11-10):** tooling ready and rehearsed; mainnet is **not live**. Genesis:
-**2026-11-30 12:00 UTC** (owner decision 2026-11-09), 12 hours before the PPL sale opens on
-2026-12-01 00:00 UTC, in sale mode (buyers receive PPL on mainnet). Testnet `people_97401-1` keeps running.
+**Status (2026-12-02):** tooling ready and rehearsed; mainnet is **not live**. The PPL sale opens on
+**2026-12-10 00:00 UTC**. Genesis time: **TBD by the owner** (the earlier 2026-11-30 plan was set for the
+1 December sale and no longer applies); it must land before the sale opens, in sale mode (buyers receive PPL on
+mainnet). Testnet `people_97401-1` keeps running.
 Launching, and every action with real keys or funds, needs the owner's explicit go-ahead.
 
 ## Network identity
@@ -77,7 +78,8 @@ block max gas 40M, 2 s commit timeout.
 4. **Are PPL transfers open from day 1?** Recommended yes: locks (team, treasury, quest rewards) are
    enforced by vesting accounts, and sell-back only accepts sale-purchased PPL.
 5. **Servers**: 3 to 4 validators on separate hosts (ideally 2+ providers), plus 1 to 2 RPC nodes.
-6. **Genesis time**: DONE, **2026-11-30T12:00:00Z** (owner decision 2026-11-09).
+6. **Genesis time**: **TBD by the owner.** The 2026-11-30T12:00:00Z decision (2026-11-09) was set for the
+   1 December sale and no longer applies; genesis must come before the sale opens on 2026-12-10 00:00 UTC.
 
 ## Ceremony (scripts in `chain/scripts/mainnet/`)
 
@@ -118,8 +120,8 @@ throwaway binary that knows the rehearsal multisig and asserts the chain runs wi
 
 ## After genesis (sale)
 
-Everything below happens between genesis (**2026-11-30 12:00 UTC**) and the sale opening
-(**2026-12-01 00:00 UTC**), so buyers get PPL on 97400 from the first purchase. `PplCurveHubV2` must
+Everything below happens between genesis (**time TBD by the owner**) and the sale opening
+(**2026-12-10 00:00 UTC**), so buyers get PPL on 97400 from the first purchase. `PplCurveHubV2` must
 already be deployed on Base (closed) so its address can be passed as `BASE_HUB`.
 
 1. **EVM owner on 97400.** The native 2-of-3 treasury multisig is a Cosmos multisig and cannot sign
