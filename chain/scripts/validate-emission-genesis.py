@@ -5,7 +5,6 @@ from __future__ import annotations
 import base64
 import importlib.util
 import json
-import os
 import re
 import sys
 import unittest
@@ -28,6 +27,7 @@ BPS = ALLOCATION["fee_split_bps"]
 VALIDATOR_ANNUAL = ALLOCATION["validator_vesting_annual_ppl"]
 VALIDATOR_ADDR = ALLOCATION["buckets"]["validators"]["account"]
 TEAM_BUCKET = ALLOCATION["buckets"]["team"]
+COMMUNITY_BUCKET = ALLOCATION["buckets"]["community"]
 TREASURY_BUCKET = ALLOCATION["buckets"]["treasury"]
 LIQUIDITY_BUCKET = ALLOCATION["buckets"]["liquidity"]
 MULTISIG = ALLOCATION["treasury_multisig"]
@@ -63,6 +63,22 @@ def check_cliff_linear(name: str, acc: dict, bucket: dict, genesis_time: int, er
     got_end = int(base_vesting.get("end_time", 0))
     if got_end != want_end:
         errors.append(f"{name} end_time want cliff+{bucket['vesting_linear_months']} months ({want_end}), got {got_end}")
+
+
+def check_multisig_pubkey(name: str, acc: dict, ms: dict, errors: list[str]) -> None:
+    """The genesis account carries exactly the declared 2-of-3 LegacyAminoPubKey (keys in order)."""
+    base = acc.get("base_vesting_account", {}).get("base_account", {}) or acc
+    pub_key = base.get("pub_key") or {}
+    if not pub_key.get("@type", "").endswith("LegacyAminoPubKey"):
+        errors.append(f"{name} pub_key must be a LegacyAminoPubKey")
+        return
+    if pub_key.get("threshold") != ms["threshold"]:
+        errors.append(f"{name} threshold want {ms['threshold']}, got {pub_key.get('threshold')}")
+        return
+    want_keys = [base64.b64encode(bytes.fromhex(h)).decode() for h in ms["public_keys_secp256k1_hex"]]
+    got_keys = [pk.get("key") for pk in pub_key.get("public_keys", [])]
+    if got_keys != want_keys:
+        errors.append(f"{name} public_keys do not match allocation.json")
 
 
 def load_genesis(path: Path) -> dict:
@@ -131,10 +147,22 @@ def cross_check_feesplit_go() -> list[str]:
             errors.append(f"feesplit.go MainnetChainID want {ALLOCATION['chain_id']}")
         # The Go test derives the address from these keys, so they must be the allocation's keys.
         test_text = MULTISIG_TEST_GO.read_text() if MULTISIG_TEST_GO.is_file() else ""
-        m = re.search(r"mainnetTreasuryMultisigPubkeysHex = \[\]string\{([^}]*)\}", test_text)
-        got_keys = re.findall(r'"([0-9a-fA-F]+)"', m.group(1)) if m else None
-        if got_keys != MULTISIG["public_keys_secp256k1_hex"]:
+
+        def go_keys(var: str) -> list[str] | None:
+            m = re.search(rf"{var} = \[\]string\{{([^}}]*)\}}", test_text)
+            return re.findall(r'"([0-9a-fA-F]+)"', m.group(1)) if m else None
+
+        if go_keys("mainnetTreasuryMultisigPubkeysHex") != MULTISIG["public_keys_secp256k1_hex"]:
             errors.append("treasury_multisig_test.go mainnetTreasuryMultisigPubkeysHex does not match allocation-mainnet.json")
+        for bucket_name, go_name in (("team", "Team"), ("community", "Community")):
+            ctrl = ALLOCATION["buckets"][bucket_name].get("controller_multisig")
+            if not ctrl:
+                continue
+            if go_keys(f"mainnet{go_name}MultisigPubkeysHex") != ctrl["public_keys_secp256k1_hex"]:
+                errors.append(f"treasury_multisig_test.go mainnet{go_name}MultisigPubkeysHex does not match allocation-mainnet.json")
+            m = re.search(rf'\bmainnet{go_name}MultisigAddress\s*=\s*"([^"]*)"', test_text)
+            if not m or m.group(1) != ctrl["address"]:
+                errors.append(f"treasury_multisig_test.go mainnet{go_name}MultisigAddress does not match allocation-mainnet.json")
 
     want_validator_addr = VALIDATOR_ADDR
     got_validator_addr = const_str("ValidatorPoolAddress")
@@ -294,6 +322,27 @@ def validate_file(path: Path) -> list[str]:
         got_balance = account_balance(g, TEAM_BUCKET["account"])
         if got_balance != team_total:
             errors.append(f"team balance want {team_total}, got {got_balance}")
+        if TEAM_BUCKET.get("controller_multisig"):
+            check_multisig_pubkey("team", team_acc, TEAM_BUCKET["controller_multisig"], errors)
+
+    # Community: ContinuousVestingAccount from genesis over vesting_years; its balance is the
+    # bucket minus the genesis validator reserves (and testnet extra accounts) carved out of it.
+    comm_acc = find_account(g, COMMUNITY_BUCKET["account"])
+    if comm_acc is None or not comm_acc.get("@type", "").endswith("ContinuousVestingAccount"):
+        errors.append("community bucket must be a ContinuousVestingAccount")
+    else:
+        bva = comm_acc.get("base_vesting_account", {})
+        want_end = genesis_time + int(COMMUNITY_BUCKET["vesting_years"]) * SECONDS_PER_YEAR
+        if int(comm_acc.get("start_time", 0)) != genesis_time:
+            errors.append(f"community start_time want genesis ({genesis_time}), got {comm_acc.get('start_time')}")
+        if int(bva.get("end_time", 0)) != want_end:
+            errors.append(f"community end_time want genesis+{COMMUNITY_BUCKET['vesting_years']}y ({want_end}), got {bva.get('end_time')}")
+        got_locked = int(bva.get("original_vesting", [{}])[0].get("amount", 0))
+        got_balance = account_balance(g, COMMUNITY_BUCKET["account"])
+        if got_locked != got_balance or not 0 < got_balance <= int(COMMUNITY_BUCKET["amount_appl"]):
+            errors.append(f"community original_vesting {got_locked} / balance {got_balance} out of line with the bucket")
+        if COMMUNITY_BUCKET.get("controller_multisig"):
+            check_multisig_pubkey("community", comm_acc, COMMUNITY_BUCKET["controller_multisig"], errors)
 
     # M11-2: treasury + liquidity share one 2-of-3 multisig account with a known pub_key.
     # A11: it is a ContinuousVestingAccount locking only the treasury bucket (same schedule as
@@ -305,17 +354,7 @@ def validate_file(path: Path) -> list[str]:
         errors.append("treasury_multisig must be a ContinuousVestingAccount (A11 treasury schedule)")
     else:
         check_cliff_linear("treasury", multisig_acc, TREASURY_BUCKET, genesis_time, errors)
-        base = multisig_acc.get("base_vesting_account", {}).get("base_account", {})
-        pub_key = base.get("pub_key") or {}
-        if not pub_key.get("@type", "").endswith("LegacyAminoPubKey"):
-            errors.append("treasury_multisig pub_key must be a LegacyAminoPubKey")
-        elif pub_key.get("threshold") != MULTISIG["threshold"]:
-            errors.append(f"treasury_multisig threshold want {MULTISIG['threshold']}, got {pub_key.get('threshold')}")
-        else:
-            want_keys = [base64.b64encode(bytes.fromhex(h)).decode() for h in MULTISIG["public_keys_secp256k1_hex"]]
-            got_keys = [pk.get("key") for pk in pub_key.get("public_keys", [])]
-            if got_keys != want_keys:
-                errors.append("treasury_multisig public_keys do not match allocation.json")
+        check_multisig_pubkey("treasury_multisig", multisig_acc, MULTISIG, errors)
         want_balance = int(TREASURY_BUCKET["amount_appl"]) + int(LIQUIDITY_BUCKET["amount_appl"])
         if ALLOCATION["buckets"]["sale"].get("account_kind") == "multisig_2of3":
             want_balance += int(ALLOCATION["buckets"]["sale"]["amount_appl"])
@@ -369,12 +408,6 @@ def main() -> None:
     failed = False
 
     feesplit_errors = cross_check_feesplit_go()
-    if feesplit_errors and os.environ.get("PEOPLE_REHEARSAL") == "1":
-        # scripts/mainnet/rehearse.sh only: its throwaway multisig is not compiled into the
-        # binary (that mismatch is exactly what makes the node refuse to start, which the
-        # rehearsal asserts). Never set this for the real ceremony.
-        print(f"SKIP {FEESPLIT_GO} (rehearsal): " + "; ".join(feesplit_errors))
-        feesplit_errors = []
     if feesplit_errors:
         failed = True
         print(f"FAIL {FEESPLIT_GO}:")

@@ -3,6 +3,7 @@
 instead of duplicating validator_reserve_appl balances / desyncing bank.supply."""
 from __future__ import annotations
 
+import base64
 import importlib.util
 import json
 import unittest
@@ -219,41 +220,91 @@ class CliffLinearVestingTests(unittest.TestCase):
 
 
 class MainnetAllocationTests(unittest.TestCase):
-    """The committed mainnet allocation must be refused until every placeholder is real, a
-    completed one must pass, and testnet/mainnet allocations can never cross chains."""
+    """The committed mainnet allocation carries the real 2-of-3 multisigs and must pass; any
+    placeholder, wrong key, wrong order or shared account must be refused, and testnet/mainnet
+    allocations can never cross chains."""
 
     MAINNET = ROOT / "emission" / "allocation-mainnet.json"
     TESTNET = ROOT / "emission" / "allocation.json"
+    SIGNERS = {
+        "alex": ("03e0aa819a400c417d99cb9f742a19cc6f5daaeaa8cf921af4dba3ff56862ce695", "people12y9ju28fxmfkau0dmf7fafvjudv6kh2gj8akjs"),
+        "kirill": ("02360831c9c8c8bc4b61a7b04f0b22535701902e1351a9232a3c60bd380e1cbc50", "people1dp000n5e5lyth3aauzcjt9phv93am49jfk8764"),
+        "safepal": ("0242af099c8cb1e86bbd999f003977bd38cebc5375547bde7f30d4b9cfbbb08651", "people1ellj2a7srvjffcrfntz7p5005ey9l7xsmvh9fc"),
+    }
+    MULTISIGS = {
+        "treasury": (("alex", "kirill", "safepal"), "people103ce98mpm02y4mn5gmrxdgxlsnmemtxtfnk4yr", "7C71929F61DBD44AEE7446C666A0DF84F79DACCB"),
+        "team": (("safepal", "kirill", "alex"), "people1tshwvqz8d7ntr4jszle6ez4h0z99a6ejf63svg", "5C2EE600476FA6B1D65017F3AC8AB7788A5EEB32"),
+        "community": (("kirill", "alex", "safepal"), "people185pjlmex5n4aksxvsxl33njcydytly7vjvm6pe", "3D032FEF26A4EBDB40CC81BF18CE582348BF93CC"),
+    }
 
     def load(self, path: Path) -> dict:
         return json.loads(path.read_text())
 
     def completed(self) -> dict:
-        d = self.load(self.MAINNET)
-        ms = "people1j5ued7s75g85wefxqhem9n5uuwvup0r5klxkjt"
-        d["treasury_multisig"].update({
-            "address": ms,
-            "placeholder": False,
-            "public_keys_secp256k1_hex": ["02" + "11" * 32, "03" + "22" * 32, "02" + "33" * 32],
-        })
-        for name, b in d["buckets"].items():
-            b["owner_placeholder"] = False
-            if b.get("account_kind", "").startswith("multisig") or name == "treasury":
-                b["account"] = ms
-        d["buckets"]["team"]["account"] = "people1rnw7un6lm0xg2gwjrtkf6q3a4pqyqy9zxhf907"
-        return d
+        return self.load(self.MAINNET)
 
-    def test_committed_mainnet_allocation_is_refused(self) -> None:
-        errors = apply_emission_genesis.mainnet_blockers(self.load(self.MAINNET))
-        self.assertTrue(any("treasury_multisig" in e for e in errors), errors)
-        self.assertTrue(any("bucket team" in e for e in errors), errors)
-        self.assertTrue(any("bucket community" in e for e in errors), errors)
+    def test_committed_mainnet_allocation_passes(self) -> None:
+        self.assertEqual(apply_emission_genesis.mainnet_blockers(self.completed()), [])
+
+    def test_multisig_addresses_recompute_from_pubkeys(self) -> None:
+        d = self.completed()
+        declared = {
+            "treasury": d["treasury_multisig"],
+            "team": d["buckets"]["team"]["controller_multisig"],
+            "community": d["buckets"]["community"]["controller_multisig"],
+        }
+        for name, (order, address, hex_addr) in self.MULTISIGS.items():
+            keys = [self.SIGNERS[s][0] for s in order]
+            derived = apply_emission_genesis.legacy_amino_multisig_address(keys, 2)
+            self.assertEqual(derived, address, name)
+            self.assertEqual(apply_emission_genesis.bech32_encode("people", bytes.fromhex(hex_addr)), address, name)
+            self.assertEqual(declared[name]["public_keys_secp256k1_hex"], keys, name)
+            self.assertEqual(declared[name]["address"], address, name)
+            self.assertEqual(declared[name].get("signer_order"), list(order), name)
+        self.assertEqual(len({a for _, a, _ in self.MULTISIGS.values()}), 3)
+        # Testnet multisig recomputes the same way (cross-checks the encoder against a live chain).
+        t = self.load(self.TESTNET)["treasury_multisig"]
+        self.assertEqual(apply_emission_genesis.legacy_amino_multisig_address(t["public_keys_secp256k1_hex"], 2), t["address"])
+
+    def test_bucket_accounts_map_to_the_right_multisig(self) -> None:
+        d = self.completed()
+        treasury, team, community = (self.MULTISIGS[n][1] for n in ("treasury", "team", "community"))
+        self.assertEqual(d["treasury_multisig"]["address"], treasury)
+        for name in ("treasury", "sale", "liquidity"):
+            self.assertEqual(d["buckets"][name]["account"], treasury, name)
+        self.assertEqual(d["buckets"]["team"]["account"], team)
+        self.assertEqual(d["buckets"]["community"]["account"], community)
+        self.assertFalse(d["treasury_multisig"]["placeholder"])
+        self.assertFalse(any(b["owner_placeholder"] for b in d["buckets"].values()))
+        for name, (key, addr) in self.SIGNERS.items():
+            self.assertEqual(d["signers"][name]["public_key_secp256k1_hex"], key, name)
+            self.assertEqual(d["signers"][name]["address"], addr, name)
+
+    def test_placeholders_and_bad_multisigs_are_refused(self) -> None:
+        blockers = apply_emission_genesis.mainnet_blockers
+        d = self.completed()
+        d["treasury_multisig"]["placeholder"] = True
+        self.assertTrue(any("placeholder" in e for e in blockers(d)))
+        d = self.completed()
+        d["buckets"]["community"]["owner_placeholder"] = True
+        self.assertTrue(any("bucket community" in e for e in blockers(d)))
+        d = self.completed()
+        keys = d["treasury_multisig"]["public_keys_secp256k1_hex"]
+        keys[0], keys[1] = keys[1], keys[0]
+        self.assertTrue(any("does not recompute" in e for e in blockers(d)))
+        d = self.completed()
+        d["buckets"]["team"]["controller_multisig"]["address"] = d["buckets"]["community"]["account"]
+        self.assertTrue(any("bucket team" in e for e in blockers(d)))
+        d = self.completed()
+        d["buckets"]["community"]["account"] = d["buckets"]["team"]["account"]
+        d["buckets"]["community"]["controller_multisig"] = d["buckets"]["team"]["controller_multisig"]
+        self.assertTrue(any("community bucket must not share" in e for e in blockers(d)))
+        d = self.completed()
+        d["signers"]["alex"]["public_key_secp256k1_hex"] = "02" + "11" * 32
+        self.assertTrue(any("not in signers" in e for e in blockers(d)))
 
     def test_testnet_allocation_has_no_mainnet_blockers(self) -> None:
         self.assertEqual(apply_emission_genesis.mainnet_blockers(self.load(self.TESTNET)), [])
-
-    def test_completed_allocation_passes(self) -> None:
-        self.assertEqual(apply_emission_genesis.mainnet_blockers(self.completed()), [])
 
     def test_supply_and_buckets_match_testnet(self) -> None:
         m, t = self.load(self.MAINNET), self.load(self.TESTNET)
@@ -277,6 +328,48 @@ class MainnetAllocationTests(unittest.TestCase):
         d = self.completed()
         d["treasury_multisig"]["threshold"] = 1
         self.assertTrue(any("threshold" in e for e in apply_emission_genesis.mainnet_blockers(d)))
+
+    def test_mainnet_genesis_builds_and_validates(self) -> None:
+        """apply + validate with PEOPLE_ALLOCATION=allocation-mainnet.json on a minimal mainnet
+        genesis: every rule passes except the gentx count (real gentxs come from the ceremony),
+        and team/community/treasury carry their own multisig pub_keys."""
+        import os
+        import tempfile
+
+        old = os.environ.get("PEOPLE_ALLOCATION")
+        os.environ["PEOPLE_ALLOCATION"] = str(self.MAINNET)
+        try:
+            mods = {}
+            for name, path in (("apply_m", MODULE_PATH), ("validate_m", VALIDATE_PATH)):
+                s = importlib.util.spec_from_file_location(name, path)
+                mods[name] = importlib.util.module_from_spec(s)
+                s.loader.exec_module(mods[name])
+        finally:
+            if old is None:
+                os.environ.pop("PEOPLE_ALLOCATION")
+            else:
+                os.environ["PEOPLE_ALLOCATION"] = old
+        apply_m, validate_m = mods["apply_m"], mods["validate_m"]
+        self.assertTrue(validate_m.IS_MAINNET)
+        self.assertEqual(validate_m.cross_check_feesplit_go(), [])
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "genesis.json"
+            g = minimal_genesis()
+            g["chain_id"] = "people_97400-1"
+            g["genesis_time"] = "2026-12-05T12:00:00Z"
+            path.write_text(json.dumps(g))
+            apply_m.apply_emission(path, apply_m.load_allocation())
+            errors = validate_m.validate_file(path)
+            built = json.loads(path.read_text())
+        self.assertEqual([e for e in errors if "gentx" not in e], [], "\n".join(errors))
+        for name, (order, address, _) in self.MULTISIGS.items():
+            acc = validate_m.find_account(built, address)
+            self.assertIsNotNone(acc, name)
+            self.assertTrue(acc["@type"].endswith("ContinuousVestingAccount"), name)
+            pk = acc["base_vesting_account"]["base_account"]["pub_key"]
+            self.assertEqual(pk["threshold"], 2, name)
+            want = [base64.b64encode(bytes.fromhex(self.SIGNERS[s][0])).decode() for s in order]
+            self.assertEqual([k["key"] for k in pk["public_keys"]], want, name)
 
     def test_chain_ids_never_cross(self) -> None:
         check = apply_emission_genesis.check_chain_matches
