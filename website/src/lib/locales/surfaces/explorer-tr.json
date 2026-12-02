@@ -1,6 +1,6 @@
 {
   "title": "Kaşif",
-  "lead": "Genel testnette bloklar, işlemler, adresler, tokenlar ve NFT’ler.",
+  "lead": "PEOPLE Mainnet Beta'da bloklar, işlemler, adresler, tokenlar ve NFT’ler.",
   "search": "Ara",
   "searchHint": "Adres, işlem kimliği veya blok yüksekliği",
   "blocks": "Bloklar",
@@ -18,7 +18,7 @@
   "amount": "Tutar",
   "fee": "Ücret",
   "empty": "Henüz gösterilecek bir şey yok.",
-  "testnet": "Testnet",
+  "testnet": "PEOPLE Mainnet Beta",
   "notFound": "Bu düğümde bulunamadı (geçmiş budanmış olabilir).",
   "owner": "Sahip",
   "creator": "Oluşturan",

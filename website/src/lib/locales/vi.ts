@@ -128,7 +128,7 @@ export const vi: LocaleContent = {
     "principles": [
       {
         "label": "Nền tảng Sổ cái",
-        "value": "Testnet đa tài sản"
+        "value": "Mainnet Beta đa tài sản"
       },
       {
         "label": "Động cơ Đồng thuận",
@@ -193,7 +193,7 @@ export const vi: LocaleContent = {
       },
       {
         "title": "Kinh tế học Cộng đồng",
-        "desc": "Mỗi token được tạo theo khuôn mẫu testnet chuẩn mực sẽ phân bổ một cách tất định 10% nguồn cung ban đầu và một phần phí giao dịch vào Quỹ Cộng đồng (tham số tạm thời).",
+        "desc": "Mỗi token được tạo theo khuôn mẫu chuẩn mực sẽ phân bổ một cách tất định 10% nguồn cung ban đầu và một phần phí giao dịch vào Quỹ Cộng đồng (tham số tạm thời).",
         "tag": "Tái chế Giá trị"
       },
       {
@@ -822,7 +822,7 @@ export const vi: LocaleContent = {
       "simulationNotice": {
         "badge": "TRẠNG THÁI MÔ PHỎNG — KHÔNG PHẢI QUY TẮC CUỐI CÙNG",
         "headline": "Tỷ lệ Phân bổ Đang được Đánh giá Trong Mô phỏng",
-        "body": "Trong mô phỏng giao thức (v0.1), các phân bổ từ Quỹ Cộng đồng vào Quỹ Người tham gia Năng động đang được thử nghiệm ở các tỷ lệ 50%, 60% và 70% (với 60% là ứng viên trung tâm). Con số 60% KHÔNG PHẢI là quy tắc giao thức đã được hoàn thiện. Các giá trị cuối cùng vẫn phải trải qua thử nghiệm chịu tải trên testnet trực tiếp và quản trị giao thức."
+        "body": "Trong mô phỏng giao thức (v0.1), các phân bổ từ Quỹ Cộng đồng vào Quỹ Người tham gia Năng động đang được thử nghiệm ở các tỷ lệ 50%, 60% và 70% (với 60% là ứng viên trung tâm). Con số 60% KHÔNG PHẢI là quy tắc giao thức đã được hoàn thiện. Các giá trị cuối cùng vẫn phải trải qua thử nghiệm chịu tải trên PEOPLE Mainnet Beta và quản trị giao thức."
       }
     },
     "section7": {
@@ -1043,7 +1043,7 @@ export const vi: LocaleContent = {
         "headline": "Xây dựng Sự tham gia Kinh tế Chung",
         "desc": "Dành cho các cộng đồng phi tập trung, các nhóm xã hội và tổ chức đang tìm kiếm một cấu trúc tài chính gắn kết, nơi sự phát triển của dự án làm giàu trực tiếp cho quỹ cộng đồng chung.",
         "features": [
-          "Phân bổ 10% cho Quỹ Cộng đồng — Đường cơ sở Testnet (tạm thời)",
+          "Phân bổ 10% cho Quỹ Cộng đồng — Đường cơ sở PEOPLE Mainnet Beta (tạm thời)",
           "Dòng tiền liên tục từ phí giao dịch giao thức 1.00%",
           "Theo dõi kho bạc đa tài sản trên tất cả các token",
           "Kế toán phân bổ trên chuỗi minh bạch"
@@ -1256,12 +1256,12 @@ export const vi: LocaleContent = {
   "invariants": {
     "tag": "TÍNH TOÀN VẸN & TẤT ĐỊNH CỦA GIAO THỨC",
     "title": "Các Bất biến Toán học",
-    "subtitle": "Đây là các bất biến mục tiêu của testnet thử nghiệm. Kế toán số nguyên hoàn toàn và bảo toàn nguồn cung cần được kiểm chứng thêm.",
+    "subtitle": "Đây là các bất biến mục tiêu của PEOPLE Mainnet Beta (giai đoạn đầu). Kế toán số nguyên hoàn toàn và bảo toàn nguồn cung cần được kiểm chứng thêm.",
     "inv1Title": "Độ chính xác kế toán",
     "inv1Desc": "Kế toán Growth và phân chia phí sử dụng micro-PPL số nguyên. Số dư tài khoản vẫn dùng số JavaScript; kế toán hoàn toàn bằng số nguyên đã được lên kế hoạch.",
     "inv1Formula": "div(n, d) = ⌊n / d⌋; rem = n % d",
     "inv2Title": "Bất biến Bảo toàn Nguồn cung",
-    "inv2Desc": "Đây là các bất biến mục tiêu của testnet thử nghiệm. Kế toán số nguyên hoàn toàn và bảo toàn nguồn cung cần được kiểm chứng thêm.",
+    "inv2Desc": "Đây là các bất biến mục tiêu của PEOPLE Mainnet Beta (giai đoạn đầu). Kế toán số nguyên hoàn toàn và bảo toàn nguồn cung cần được kiểm chứng thêm.",
     "inv2Formula": "∑(balances) + reserves ≡ TotalSupply",
     "inv3Title": "Bất biến Tách rời Đồng thuận",
     "inv3Desc": "Sức mạnh Tham gia được tách biệt về mặt cấu trúc khỏi quyền biểu quyết của validator. Dữ liệu đo kiểm của người tham gia và điểm danh của người dùng không bao giờ có thể ảnh hưởng đến an toàn đồng thuận BFT hoặc túc số quyết định khối.",
@@ -1285,11 +1285,11 @@ export const vi: LocaleContent = {
     "termsLink": "Điều khoản dịch vụ"
   },
   "networkMode": {
-    "label": "Chế độ mạng",
-    "mainnet": "Mạng chính",
+    "label": "PEOPLE Mainnet Beta",
+    "mainnet": "Đợt bán PPL",
     "mainnetTitle": "PEOPLE Mainnet Beta: thanh toán bằng USDC hoặc USDT trên Base; PPL được ghi có trên mạng PEOPLE.",
-    "testnet": "Mạng thử nghiệm",
-    "testnetTitle": "Mạng thử nghiệm: mạng thử nghiệm PEOPLE để tạo token và NFT"
+    "testnet": "Tạo mới",
+    "testnetTitle": "PEOPLE Mainnet Beta: tạo token và NFT"
   },
   "a11y": {
     "skipToContent": "Chuyển đến nội dung",

@@ -8,7 +8,7 @@
     "lead": "Ein Agent ist Software, die Transaktionen aus einer gemeinsamen Wallet senden kann — nur innerhalb der Regeln, die deine Community festlegt und genehmigt."
   },
   "liveAgent": {
-    "badge": "Live auf Testnet",
+    "badge": "Live in der Mainnet Beta",
     "title": "Community-Agent Nr. 1",
     "lead": "Ein echtes CommunityAgentWallet v2 gibt bereits kleine Beträge on-chain aus — innerhalb strikter Limits, die jeder prüfen kann.",
     "walletLabel": "Wallet",

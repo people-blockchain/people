@@ -35,7 +35,7 @@ export const DISCOVER_SEED_PROJECTS = [
     id: `${DISCOVER_SEED_MARKER}-swap`,
     title: "PEOPLE Swap",
     idea: "Exchange demo community tokens against PPL in the browser — no separate exchange account.",
-    audience: "People trying testnet assets before they commit to a project.",
+    audience: "People trying demo assets before they commit to a project.",
     whyToken: "Liquidity pairs show real price discovery for new launches on the network.",
     tokenAssetId: "ppl",
     tokenLink: "/swap",

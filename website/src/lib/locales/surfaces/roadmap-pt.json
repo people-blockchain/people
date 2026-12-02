@@ -8,20 +8,20 @@
     "done": "No ar",
     "in_progress": "Em curso",
     "planned_unapproved": "Planejado",
-    "live_on_testnet": "Na testnet",
+    "live_on_testnet": "Na Mainnet Beta",
     "proposed_pending_vote": "Proposto / voto pendente"
   },
   "sectionTitles": {
     "done": "No ar",
     "in_progress": "Em curso",
     "planned_unapproved": "Planejado",
-    "live_on_testnet": "Na testnet",
+    "live_on_testnet": "Na Mainnet Beta",
     "proposed_pending_vote": "Proposto / voto pendente"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "Testnet PEOPLE Blockchain (EVM)",
-      "summary": "Evolução do testnet PEOPLE Blockchain em EVM. Etapa 1 (chain/) em curso; o testnet público atual ainda no nó legacy people-node com RPC só leitura."
+      "title": "PEOPLE Mainnet Beta (EVM)",
+      "summary": "Evolução da PEOPLE Mainnet Beta em EVM. Etapa 1 (chain/) em curso; a rede pública atual ainda no nó legacy people-node com RPC só leitura."
     },
     "genesis-snapshot-0x": {
       "title": "Estado en genesis",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: fábrica, curva, AMM, NFT",
-      "summary": "Os módulos de protocolo já funcionam no nó testnet; o alvo é Solidity auditado no testnet PEOPLE Blockchain, incluindo AMM estilo Uniswap V2."
+      "summary": "Os módulos de protocolo já funcionam no nó atual; o alvo é Solidity auditado na PEOPLE Mainnet Beta, incluindo AMM estilo Uniswap V2."
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
@@ -84,7 +84,7 @@
       "summary": "Conecte ou crie uma carteira em um modal em qualquer página, sem sair da tela atual. Integração em todo o site."
     },
     "cosmos-evm-smart-accounts": {
-      "title": "Contas inteligentes no testnet",
+      "title": "Contas inteligentes na Mainnet Beta",
       "summary": "ERC-4337 ou equivalente: login com Google, e-mail ou passkey; carteira criada automaticamente, sem frase semente (exportação opcional). No cadastro: «Criar carteira com Google/e-mail» ou «Conectar a sua». Sem gas: as primeiras N transações de novatos pagas por paymaster do fundo da comunidade ou do projeto."
     },
     "ai-monthly-community-report": {
@@ -101,7 +101,7 @@
     },
     "founders-stage2-points-antibot": {
       "title": "Um milhão de fundadores — etapa 2: pontos e anti-bot",
-      "summary": "Pontos diários por ações reais na testnet (swap, feed, token, NFT, pool, voto) e pontuação anti-Sybil; pontos de indicação só após o convidado verificar e agir."
+      "summary": "Pontos diários por ações reais on-chain (swap, feed, token, NFT, pool, voto) e pontuação anti-Sybil; pontos de indicação só após o convidado verificar e agir."
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Um milhão de fundadores — etapa 3: registro e parte Growth",
@@ -140,8 +140,8 @@
       "summary": "Launch form captures goal, distribution, vesting, team and links; the site builds a project page with a tokenomics chart and short lightpaper (extendable to a white paper), PDF download and embed. Planning only."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Mainnet migration via testnet snapshot",
-      "summary": "Move projects to mainnet using a testnet balance snapshot; each project confirms its tokenomics before migration. Planning only."
+      "title": "Mainnet migration via Mainnet Beta snapshot",
+      "summary": "Move projects to mainnet using a Mainnet Beta balance snapshot; each project confirms its tokenomics before migration. Planning only."
     },
     "ambassador-promo-kit": {
       "title": "Ambassador promo kit",

@@ -8,7 +8,7 @@
   "hub": {
     "tag": "无代码构建器",
     "title": "无代码构建器",
-    "subtitle": "Token、NFT、托管、众筹、自然语言合约和 Lavka —— 已在公共测试网上运行的向导。",
+    "subtitle": "Token、NFT、托管、众筹、自然语言合约和 Lavka —— 已在 PEOPLE Mainnet Beta 上运行的向导。",
     "tokenCta": "启动 Token",
     "nftCta": "铸造 NFT",
     "contractCta": "构建合约",
@@ -19,7 +19,7 @@
     "crowdfundLead": "众筹模板示例：设定目标并以 PPL 或测试稳定币筹集。",
     "lavkaLead": "面向本地商店的忠诚度通行证和商家托管。",
     "statusUnavailable": "网络暂时不可用",
-    "statusTestnet": "测试网"
+    "statusTestnet": "PEOPLE Mainnet Beta"
   },
   "token": {
     "title": "创建代币",

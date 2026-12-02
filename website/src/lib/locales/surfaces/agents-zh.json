@@ -8,7 +8,7 @@
     "lead": "代理是一种软件，可以从共享钱包发送交易——但只能在社区设定并批准的规则范围内。"
   },
   "liveAgent": {
-    "badge": "测试网上线",
+    "badge": "已在 Mainnet Beta 上线",
     "title": "社区代理 #1",
     "lead": "一个真实的 CommunityAgentWallet v2 已在链上进行小额支出，并受任何人都可核实的严格限额约束。",
     "walletLabel": "钱包",

@@ -58,7 +58,7 @@
     {
       "id": "everyone",
       "title": "Para todos",
-      "body": "Solo necesitas un móvil o un navegador. Sin rigs de minería ni gran stake. Crea una cartera en 30 segundos y pruébalo en el testnet."
+      "body": "Solo necesitas un móvil o un navegador. Sin rigs de minería ni gran stake. Crea una cartera en 30 segundos y pruébalo en PEOPLE Mainnet Beta."
     },
     {
       "id": "contracts",
@@ -71,7 +71,7 @@
   "footerCta": {
     "title": "PEOPLE Mainnet Beta · Abre el 10 de diciembre",
     "body": "Sé de los primeros, rompe cosas, cuéntanos qué falla.",
-    "cta": "Empezar en testnet"
+    "cta": "Empezar en PEOPLE Mainnet Beta"
   },
   "notInvestmentDisclaimer": "Es participación en una red, no una inversión.",
   "visuals": {
@@ -121,7 +121,7 @@
   },
   "foundersTeaser": {
     "eyebrow": "Un millón de fundadores",
-    "lead": "Las personas verificadas obtienen su número, bonificación por entrada temprana y puntos de actividad en el testnet de PEOPLE Blockchain.",
+    "lead": "Las personas verificadas obtienen su número, bonificación por entrada temprana y puntos de actividad en PEOPLE Mainnet Beta.",
     "cta": "Unirse a fundadores",
     "href": "/founders",
     "titleWithNumber": "Sé fundador n.º {{n}} antes de PEOPLE Mainnet Beta",

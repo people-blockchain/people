@@ -13,8 +13,8 @@
       {
         "title": "Für wen diese Erklärung gilt",
         "body": [
-          "Diese Erklärung beschreibt die Website www.peopleblockchain.network (die „Website“), die von den Betreibern des Projekts PEOPLE Blockchain („wir“, „uns“) betrieben wird. Sie gilt, wenn Sie öffentliche Seiten besuchen, die Wallet im Browser nutzen, das Testnetz erkunden oder sich im Partnerportal anmelden.",
-          "Diese Erklärung ändert nichts am öffentlichen Charakter von Blockchain-Daten. Aktivitäten im Testnetz der PEOPLE Blockchain sind für jeden einsehbar und können nach ihrer Bestätigung nicht mehr privat gemacht werden."
+          "Diese Erklärung beschreibt die Website www.peopleblockchain.network (die „Website“), die von den Betreibern des Projekts PEOPLE Blockchain („wir“, „uns“) betrieben wird. Sie gilt, wenn Sie öffentliche Seiten besuchen, die Wallet im Browser nutzen, die PEOPLE Mainnet Beta erkunden oder sich im Partnerportal anmelden.",
+          "Diese Erklärung ändert nichts am öffentlichen Charakter von Blockchain-Daten. Aktivitäten in der PEOPLE Mainnet Beta sind für jeden einsehbar und können nach ihrer Bestätigung nicht mehr privat gemacht werden."
         ]
       },
       {
@@ -45,14 +45,14 @@
       {
         "title": "Wie wir Informationen verwenden",
         "body": [
-          "Wir verwenden die genannten Daten, um die Website zu betreiben, Partner zu authentifizieren, von Ihnen angeforderte Magic-Link-E-Mails zu versenden, Ihren Partnerbereich anzuzeigen, Empfehlungen bei der Registrierung zuzuordnen, den Besitz einer Wallet beim Verknüpfen einer Adresse zu prüfen und öffentliche Testnetz-Daten für Guthaben zu lesen, die Sie einsehen möchten.",
+          "Wir verwenden die genannten Daten, um die Website zu betreiben, Partner zu authentifizieren, von Ihnen angeforderte Magic-Link-E-Mails zu versenden, Ihren Partnerbereich anzuzeigen, Empfehlungen bei der Registrierung zuzuordnen, den Besitz einer Wallet beim Verknüpfen einer Adresse zu prüfen und öffentliche Daten der PEOPLE Mainnet Beta für Guthaben zu lesen, die Sie einsehen möchten.",
           "Wir verkaufen Ihre personenbezogenen Daten nicht."
         ]
       },
       {
-        "title": "Blockchain und Testnetz",
+        "title": "Blockchain und PEOPLE Mainnet Beta",
         "body": [
-          "PEOPLE Blockchain wird als öffentliches Testnetz (Beta) angeboten. Transaktionen, Adressen und Guthaben in der Chain sind öffentlich und dauerhaft, sobald sie aufgenommen wurden. Test-PPL haben keinen Geldwert und sind kein Versprechen auf künftigen Wert oder Einkommen. Käufe im Rahmen des PPL-Verkaufs sind öffentliche Transaktionen auf Base.",
+          "PEOPLE Blockchain wird als PEOPLE Mainnet Beta angeboten. Transaktionen, Adressen und Guthaben in der Chain sind öffentlich und dauerhaft, sobald sie aufgenommen wurden. Test-PPL haben keinen Geldwert und sind kein Versprechen auf künftigen Wert oder Einkommen. Käufe im Rahmen des PPL-Verkaufs sind öffentliche Transaktionen auf Base.",
           "Die Löschung Ihres Website-Kontos entfernt oder ändert die On-Chain-Historie nicht."
         ]
       },
@@ -112,10 +112,10 @@
         ]
       },
       {
-        "title": "Testnetz und Beta-Status",
+        "title": "Status der PEOPLE Mainnet Beta",
         "body": [
           "PEOPLE Blockchain wird als Test-/Beta-Netzwerk bereitgestellt. Funktionen können sich ändern, ausfallen oder ohne Vorankündigung entfernt werden. Die Website und das Netzwerk werden „wie besehen“ und „wie verfügbar“ bereitgestellt.",
-          "Am 10. Dezember 2026 startet das PEOPLE-Netzwerk als PEOPLE Mainnet Beta: Es ist das echte Hauptnetz in einer frühen Phase. Sie zahlen in USDC oder USDT auf Base, und PPL werden sofort in der PEOPLE Mainnet Beta gutgeschrieben. „Beta“ kennzeichnet diese frühe Phase und die damit verbundenen Limits, etwa dass Überweisungen zwischen Menschen ab rund 1.000 verifizierten Teilnehmern öffnen. Ein separates öffentliches Testnetz kann weiterhin zum Ausprobieren des Produkts angeboten werden; Test-Token dort haben keinen Geldwert."
+          "Am 10. Dezember 2026 startet das PEOPLE-Netzwerk als PEOPLE Mainnet Beta: Es ist das echte Hauptnetz in einer frühen Phase. Sie zahlen in USDC oder USDT auf Base, und PPL werden sofort in der PEOPLE Mainnet Beta gutgeschrieben. „Beta“ kennzeichnet diese frühe Phase und die damit verbundenen Limits, etwa dass Überweisungen zwischen Menschen ab rund 1.000 verifizierten Teilnehmern öffnen. Eine separate öffentliche Testumgebung kann weiterhin zum Ausprobieren des Produkts angeboten werden; Test-Token dort haben keinen Geldwert."
         ]
       },
       {
@@ -133,7 +133,7 @@
         "title": "Keine Anlage- oder Finanzberatung",
         "body": [
           "Nichts auf dieser Website stellt Anlage-, Steuer- oder Rechtsberatung dar. Wir versprechen weder Gewinne, Erträge, Tokenkurse, Börsennotierungen noch Einkommen irgendeiner Art.",
-          "Test-PPL und andere Testnetz-Vermögenswerte haben keinen Geldwert. Das Halten oder Verdienen von Test-Token berechtigt Sie nicht zu Mainnet-Token, Geld oder künftigen Zuteilungen, es sei denn, wir veröffentlichen ein gesondertes, verbindliches Programm – und ein solches wird hier nicht zugesagt."
+          "Test-PPL und andere Test-Vermögenswerte haben keinen Geldwert. Das Halten oder Verdienen von Test-Token berechtigt Sie nicht zu Mainnet-Token, Geld oder künftigen Zuteilungen, es sei denn, wir veröffentlichen ein gesondertes, verbindliches Programm – und ein solches wird hier nicht zugesagt."
         ]
       },
       {
@@ -175,7 +175,7 @@
       {
         "title": "Haftungsausschlüsse",
         "body": [
-          "Soweit gesetzlich zulässig, schließen wir Gewährleistungen der Marktgängigkeit, der Eignung für einen bestimmten Zweck und der Nichtverletzung von Rechten aus. Wir haften nicht für indirekte, zufällige oder Folgeschäden, die aus der Nutzung der Website oder des Testnetzes entstehen, einschließlich des Verlusts von Token, Schlüsseln oder Daten.",
+          "Soweit gesetzlich zulässig, schließen wir Gewährleistungen der Marktgängigkeit, der Eignung für einen bestimmten Zweck und der Nichtverletzung von Rechten aus. Wir haften nicht für indirekte, zufällige oder Folgeschäden, die aus der Nutzung der Website oder der PEOPLE Mainnet Beta entstehen, einschließlich des Verlusts von Token, Schlüsseln oder Daten.",
           "Einige Rechtsordnungen lassen bestimmte Beschränkungen nicht zu; in diesen Fällen ist unsere Haftung auf das gesetzlich zulässige Höchstmaß beschränkt."
         ]
       },

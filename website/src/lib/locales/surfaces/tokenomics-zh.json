@@ -5,7 +5,7 @@
   "banner": "初步方案 — 待社区治理投票。",
   "supplyTitle": "固定供应",
   "supplyBody": "总供应固定为 1,000,000,000 PPL（十亿）。第 1–4 年：0% 通胀——除计划解锁外不增发。第 5 年起额外发行每年最多 2%，且须社区治理投票。",
-  "testnetNote": "内部测试网曾用 1M PPL 预挖做实验，不结转 — Mainnet Beta 从零记账。",
+  "testnetNote": "早期内部网络曾用 1M PPL 预挖做实验，不结转 — Mainnet Beta 从零记账。",
   "allocationTitle": "创世分配",
   "allocationLead": "上线时六个桶。点按或悬停查看占比、数量与解锁路径。",
   "bucketLabels": {
@@ -45,7 +45,7 @@
   "feeLead": "PEOPLE 上每笔协议手续费遵循已批准的 Model A：",
   "feeNote": "每笔协议费：30% 验证者，25% 社区池，20% 金库，10% 流动性，15% Growth，0% 销毁。",
   "buybackTitle": "回购",
-  "buybackBody": "100% 的代币和 NFT 发行费用（USDC/USDT）用于公开的 PPL 回购。StableFeeGateway 合约已在测试网上实现并部署：每笔稳定币发行费用都进入公开回购接收地址。30% 的网络费用用于公开的 PPL 回购（金库 20% + 流动性 10%）。剩余 70% 的网络费用分配给验证者（30%）、社区池（25%）和 Growth Pool（15%）——最终全部回馈给参与者。回购的 PPL 随后由 2-of-3 金库多签按 30/25/20/10/15 分配——该分配是已发布的多签政策，而非链上强制执行的规则。",
+  "buybackBody": "100% 的代币和 NFT 发行费用（USDC/USDT）用于公开的 PPL 回购。StableFeeGateway 合约已在 PEOPLE Mainnet Beta 上实现并部署：每笔稳定币发行费用都进入公开回购接收地址。30% 的网络费用用于公开的 PPL 回购（金库 20% + 流动性 10%）。剩余 70% 的网络费用分配给验证者（30%）、社区池（25%）和 Growth Pool（15%）——最终全部回馈给参与者。回购的 PPL 随后由 2-of-3 金库多签按 30/25/20/10/15 分配——该分配是已发布的多签政策，而非链上强制执行的规则。",
   "contractsTitle": "合约地址",
   "contractsLead": "每个地址都会在合约创建后立即在此公布——不使用占位地址。",
   "contractRows": [

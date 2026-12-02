@@ -4,7 +4,7 @@
     "description": "Produits et outils construits sur PEOPLE Blockchain et pour elle."
   },
   "eyebrow": "Écosystème PEOPLE",
-  "intro": "Produits et outils sur PEOPLE Blockchain. Les statuts indiquent ce qui est disponible aujourd'hui sur le réseau de test.",
+  "intro": "Produits et outils sur PEOPLE Blockchain. Les statuts indiquent ce qui est disponible aujourd'hui sur PEOPLE Mainnet Beta.",
   "openLabel": "Ouvrir",
   "categories": {
     "payments": "Paiements",
@@ -12,7 +12,7 @@
     "tools": "Outils"
   },
   "statusLabels": {
-    "testnet": "Réseau de test",
+    "testnet": "PEOPLE Mainnet Beta",
     "in_development": "En développement",
     "live": "Disponible"
   },
@@ -39,10 +39,10 @@
       "summaryCloud": "Un portefeuille PPL non dépositaire dans le navigateur, avec connexion email facultative."
     },
     "people-explorer": {
-      "summary": "Blocs, transactions, adresses, jetons et NFT sur le réseau de test public."
+      "summary": "Blocs, transactions, adresses, jetons et NFT sur PEOPLE Mainnet Beta."
     },
     "people-peoplescan": {
-      "summary": "Explorateur de blocs PEOPLE indépendant, créé par la communauté : parcourez les blocs, transactions, jetons, NFT et contrats sur le réseau de test."
+      "summary": "Explorateur de blocs PEOPLE indépendant, créé par la communauté : parcourez les blocs, transactions, jetons, NFT et contrats sur PEOPLE Mainnet Beta."
     }
   }
 }

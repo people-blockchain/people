@@ -1,6 +1,6 @@
 {
   "title": "Explorer",
-  "lead": "Blöcke, Transaktionen, Adressen, Token und NFTs im öffentlichen Testnet.",
+  "lead": "Blöcke, Transaktionen, Adressen, Token und NFTs in der PEOPLE Mainnet Beta.",
   "search": "Suchen",
   "searchHint": "Adresse, Transaktions-ID oder Blockhöhe",
   "blocks": "Blöcke",
@@ -18,7 +18,7 @@
   "amount": "Betrag",
   "fee": "Gebühr",
   "empty": "Noch nichts anzuzeigen.",
-  "testnet": "Testnet",
+  "testnet": "PEOPLE Mainnet Beta",
   "notFound": "Auf diesem Node nicht gefunden (Historie kann gekürzt sein).",
   "owner": "Inhaber",
   "creator": "Ersteller",

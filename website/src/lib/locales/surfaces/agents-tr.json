@@ -8,7 +8,7 @@
     "lead": "Ajan, paylaşılan bir cüzdandan işlem gönderebilen bir yazılımdır — yalnızca topluluğunuzun belirlediği ve onayladığı kurallar içinde."
   },
   "liveAgent": {
-    "badge": "Testnet'te canlı",
+    "badge": "Mainnet Beta'da canlı",
     "title": "Topluluk ajanı #1",
     "lead": "Gerçek bir CommunityAgentWallet v2, herkesin denetleyebileceği sıkı limitler dahilinde zaten zincir üzerinde küçük tutarlar harcıyor.",
     "walletLabel": "Cüzdan",

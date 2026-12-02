@@ -13,8 +13,8 @@
       {
         "title": "À qui s'adresse cette politique",
         "body": [
-          "La présente politique décrit le site web www.peopleblockchain.network (le « site »), exploité par les opérateurs du projet PEOPLE Blockchain (« nous »). Elle s'applique lorsque vous consultez les pages publiques, utilisez le portefeuille intégré au navigateur, explorez le réseau de test ou vous connectez au portail partenaire.",
-          "La présente politique ne remet pas en cause le caractère public des données de la blockchain. L'activité on-chain sur le réseau de test PEOPLE Blockchain est visible par tous et ne peut plus être rendue privée une fois confirmée."
+          "La présente politique décrit le site web www.peopleblockchain.network (le « site »), exploité par les opérateurs du projet PEOPLE Blockchain (« nous »). Elle s'applique lorsque vous consultez les pages publiques, utilisez le portefeuille intégré au navigateur, explorez PEOPLE Mainnet Beta ou vous connectez au portail partenaire.",
+          "La présente politique ne remet pas en cause le caractère public des données de la blockchain. L'activité on-chain sur PEOPLE Mainnet Beta est visible par tous et ne peut plus être rendue privée une fois confirmée."
         ]
       },
       {
@@ -45,14 +45,14 @@
       {
         "title": "Comment nous utilisons les informations",
         "body": [
-          "Nous utilisons les données ci-dessus pour faire fonctionner le site, authentifier les partenaires, envoyer les e-mails de lien magique que vous demandez, afficher votre espace partenaire, attribuer les parrainages à l'inscription, vérifier la propriété du portefeuille lorsque vous associez une adresse, et lire les données publiques du réseau de test pour les soldes que vous choisissez de consulter.",
+          "Nous utilisons les données ci-dessus pour faire fonctionner le site, authentifier les partenaires, envoyer les e-mails de lien magique que vous demandez, afficher votre espace partenaire, attribuer les parrainages à l'inscription, vérifier la propriété du portefeuille lorsque vous associez une adresse, et lire les données publiques de PEOPLE Mainnet Beta pour les soldes que vous choisissez de consulter.",
           "Nous ne vendons pas vos données personnelles."
         ]
       },
       {
-        "title": "Blockchain et réseau de test",
+        "title": "Blockchain et PEOPLE Mainnet Beta",
         "body": [
-          "PEOPLE Blockchain est proposée comme réseau de test public (bêta). Les transactions, adresses et soldes sur la chaîne sont publics et permanents dès leur inclusion. Les PPL de test n'ont aucune valeur monétaire et ne constituent ni une promesse de valeur future ni de revenu. Les achats dans le cadre de la vente de PPL sont des transactions publiques sur Base.",
+          "PEOPLE Blockchain est proposée sous le nom de PEOPLE Mainnet Beta (stade initial). Les transactions, adresses et soldes sur la chaîne sont publics et permanents dès leur inclusion. Les PPL de test n'ont aucune valeur monétaire et ne constituent ni une promesse de valeur future ni de revenu. Les achats dans le cadre de la vente de PPL sont des transactions publiques sur Base.",
           "La suppression de votre compte sur le site n'efface ni ne modifie l'historique on-chain."
         ]
       },
@@ -112,10 +112,10 @@
         ]
       },
       {
-        "title": "Réseau de test et statut bêta",
+        "title": "Statut PEOPLE Mainnet Beta",
         "body": [
-          "PEOPLE Blockchain est fournie en tant que réseau de test / bêta. Les fonctionnalités peuvent changer, cesser de fonctionner ou être retirées sans préavis. Le site et le réseau sont fournis « en l'état » et « selon disponibilité ».",
-          "Le 10 décembre 2026, le réseau PEOPLE ouvre sous le nom de PEOPLE Mainnet Beta : c’est le vrai réseau principal, à un stade initial. Vous payez en USDC ou USDT sur Base, et les PPL sont crédités immédiatement sur PEOPLE Mainnet Beta. « Beta » désigne ce stade initial et les limites qui l’accompagnent, comme l’ouverture des transferts entre personnes après environ 1 000 participants vérifiés. Un réseau de test public distinct peut toujours être proposé pour essayer le produit ; les jetons de test n’y ont aucune valeur monétaire."
+          "PEOPLE Blockchain est fournie en tant que PEOPLE Mainnet Beta, à un stade initial. Les fonctionnalités peuvent changer, cesser de fonctionner ou être retirées sans préavis. Le site et le réseau sont fournis « en l'état » et « selon disponibilité ».",
+          "Le 10 décembre 2026, le réseau PEOPLE ouvre sous le nom de PEOPLE Mainnet Beta : c’est le vrai réseau principal, à un stade initial. Vous payez en USDC ou USDT sur Base, et les PPL sont crédités immédiatement sur PEOPLE Mainnet Beta. « Beta » désigne ce stade initial et les limites qui l’accompagnent, comme l’ouverture des transferts entre personnes après environ 1 000 participants vérifiés. Un environnement de test public distinct peut toujours être proposé pour essayer le produit ; les jetons de test n’y ont aucune valeur monétaire."
         ]
       },
       {
@@ -133,7 +133,7 @@
         "title": "Aucun conseil en investissement ou financier",
         "body": [
           "Rien sur ce site ne constitue un conseil en investissement, fiscal ou juridique. Nous ne promettons aucun profit, rendement, prix de jeton, cotation ni revenu, de quelque nature que ce soit.",
-          "Les PPL de test et les autres actifs du réseau de test n'ont aucune valeur monétaire. Détenir ou gagner des jetons de test ne vous donne droit ni à des jetons du mainnet, ni à de l'argent, ni à de futures attributions, sauf si nous publions un programme distinct et contraignant — et aucun n'est promis ici."
+          "Les PPL de test et les autres actifs de test n'ont aucune valeur monétaire. Détenir ou gagner des jetons de test ne vous donne droit ni à des jetons du mainnet, ni à de l'argent, ni à de futures attributions, sauf si nous publions un programme distinct et contraignant — et aucun n'est promis ici."
         ]
       },
       {
@@ -175,7 +175,7 @@
       {
         "title": "Exclusions de garantie",
         "body": [
-          "Dans toute la mesure permise par la loi, nous excluons toute garantie de qualité marchande, d'adéquation à un usage particulier et d'absence de contrefaçon. Nous ne sommes pas responsables des dommages indirects, accessoires ou consécutifs résultant de l'utilisation du site ou du réseau de test, y compris la perte de jetons, de clés ou de données.",
+          "Dans toute la mesure permise par la loi, nous excluons toute garantie de qualité marchande, d'adéquation à un usage particulier et d'absence de contrefaçon. Nous ne sommes pas responsables des dommages indirects, accessoires ou consécutifs résultant de l'utilisation du site ou du réseau, y compris la perte de jetons, de clés ou de données.",
           "Certaines juridictions n'autorisent pas certaines limitations ; dans ce cas, notre responsabilité est limitée au maximum autorisé par la loi."
         ]
       },

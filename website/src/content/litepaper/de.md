@@ -25,7 +25,7 @@ status: public-draft
 | Netzwerk­gebühren verbrannt | **0%** — jede Gebühr wird geteilt |
 | Wer Belohnungen erhält | **Verifizierte Menschen** (Telegram-Telefon oder Human Passport) |
 | Finanzierung | **Self-finanziert.** Keine VCs. Keine Investor-Zuteilungen. |
-| Netzwerk heute | Öffentliches **Testnet** — Cosmos EVM, Chain-ID `people_97401-1` / EVM `97401` |
+| Netzwerk heute | **PEOPLE Mainnet Beta** — Cosmos EVM, Chain-ID `people_97401-1` / EVM `97401` |
 
 ---
 
@@ -53,11 +53,11 @@ Was du ohne Code tun kannst:
 
 | Tool | Was es tut | Status |
 |---|---|---|
-| **No-Code-Token** | Name, Ticker, Bild, Angebot. Der Token läuft auf seiner eigenen Bonding Curve live; der erste Trade setzt den Preis. 10 % des Angebots gehen beim Start an den Community-Fonds des Tokens (bis zu ~17 % mehr aus dem unverkauften Kurvenrest, wenn der Ersteller dies wählt); der Anteil des Erstellers wird über 180 Tage freigegeben. | Live auf Testnet |
-| **NFT-Club-Karten** | Mitglieds­karten für einen Club, ein Café oder eine Community — eine pro Mitglied, mit einem Bild, das du hochlädst oder generierst. | Live auf Testnet |
-| **Fundraising** | Sammeln von Unterstützung für ein Projekt mit überprüften Vertrags­vorlagen: Escrow, Vesting, Token-gestütztes Abstimmen. Deine Community kauft auf der Curve ein, also setzt Nachfrage den Preis — nicht eine private Runde. | Live auf Testnet |
-| **KI-Verträge** | Beschreibe einen Smart Contract in einfachen Worten. Er wird aus OpenZeppelin-Vorlagen zusammengesetzt und du siehst das Ergebnis, bevor du es einsetzt. | Live auf Testnet |
-| **Community-KI-Agenten** | Agenten, die für eine Gruppe arbeiten: eine auf Safe basierende Community-Wallet mit Ausgabelimits, Whitelists und einem Notfall-Freeze. Parameter ändern sich nur durch Token-Abstimmung; jede Aktion ist im Explorer sichtbar. | Testnet: 1 Community-Agent aktiv |
+| **No-Code-Token** | Name, Ticker, Bild, Angebot. Der Token läuft auf seiner eigenen Bonding Curve live; der erste Trade setzt den Preis. 10 % des Angebots gehen beim Start an den Community-Fonds des Tokens (bis zu ~17 % mehr aus dem unverkauften Kurvenrest, wenn der Ersteller dies wählt); der Anteil des Erstellers wird über 180 Tage freigegeben. | Live in der Mainnet Beta |
+| **NFT-Club-Karten** | Mitglieds­karten für einen Club, ein Café oder eine Community — eine pro Mitglied, mit einem Bild, das du hochlädst oder generierst. | Live in der Mainnet Beta |
+| **Fundraising** | Sammeln von Unterstützung für ein Projekt mit überprüften Vertrags­vorlagen: Escrow, Vesting, Token-gestütztes Abstimmen. Deine Community kauft auf der Curve ein, also setzt Nachfrage den Preis — nicht eine private Runde. | Live in der Mainnet Beta |
+| **KI-Verträge** | Beschreibe einen Smart Contract in einfachen Worten. Er wird aus OpenZeppelin-Vorlagen zusammengesetzt und du siehst das Ergebnis, bevor du es einsetzt. | Live in der Mainnet Beta |
+| **Community-KI-Agenten** | Agenten, die für eine Gruppe arbeiten: eine auf Safe basierende Community-Wallet mit Ausgabelimits, Whitelists und einem Notfall-Freeze. Parameter ändern sich nur durch Token-Abstimmung; jede Aktion ist im Explorer sichtbar. | Mainnet Beta: 1 Community-Agent aktiv |
 
 ---
 
@@ -71,15 +71,15 @@ Was du ohne Code tun kannst:
 | EVM Chain-ID | `97401` |
 | Systemeigene Münze | PPL (Basis-Denom `appl`, 18 Dezimalstellen) |
 | Adressprefix | `people1…` (und dieselbe Adresse als `0x…` in EVM) |
-| Netzwerk­status | Öffentliches Testnet live; PEOPLE Mainnet Beta startet am 10. Dezember 2026 |
+| Netzwerk­status | PEOPLE Mainnet Beta startet am 10. Dezember 2026 |
 
-**Validatoren.** Validatoren betreiben das Netzwerk und werden vom vorab zugeordneten Validator-Fonds plus 30% jeder Netzwerk­gebühr bezahlt. Testnet-Validatoren laufen nur zum Testen; die Öffnung von Validierung und Staking für die Öffentlichkeit ist eine spätere Roadmap-Etappe.
+**Validatoren.** Validatoren betreiben das Netzwerk und werden vom vorab zugeordneten Validator-Fonds plus 30% jeder Netzwerk­gebühr bezahlt. In der PEOPLE Mainnet Beta sind die Validatoren noch nicht öffentlich; die Öffnung von Validierung und Staking für die Öffentlichkeit ist eine spätere Roadmap-Etappe.
 
 **Verifizierung — eine Überprüfung, dass du eine Person bist.** Kostenlos, einmalig:
 
 - **Stufe 1 — Telegram:** Teile deine Telefonnummer einmal in unserem Telegram-Bot. Eine Nummer pro Gründer. Verdient 50% der Basispunkte.
 - **Stufe 2 — Human Passport:** Verifiziere dich mit Human Passport. Verdient 100% der Basispunkte.
-- **Keine Verifizierung, keine Punkte.** Keine Gründerpunkte auf dem Testnet und keine persönlichen PPL-Belohnungen auf dem Mainnet ohne Verifizierung.
+- **Keine Verifizierung, keine Punkte.** Keine Gründerpunkte in der PEOPLE Mainnet Beta und keine persönlichen PPL-Belohnungen auf dem Mainnet ohne Verifizierung.
 
 ---
 
@@ -117,7 +117,7 @@ Jede Protokollgebühr, einschließlich Bruchgebühren, wird auf die gleiche Weis
 
 **Rückkäufe.** Die Treasury- (20%) und Liquiditäts- (10%) Anteile werden für öffentliche PPL-Rückkäufe verwendet. Nichts wird verbrannt, um Knappheit vorzutäuschen — Gebühren gehen zurück an das Netzwerk und seine Menschen.
 
-**Token-Launch-Gebühr.** Live im Testnet: Die bereitgestellten Fabriken verlangen weiterhin eine feste PPL-Gebühr — 1,045005 PPL für einen Token-Launch und 2,925 PPL für ein NFT-Minting. Der genehmigte Plan ist eine feste Gebühr von **5 USD pro Token-Launch und 10 USD pro NFT-Mint**, zahlbar in PPL, USDT oder USDC, mit 20 % Rabatt bei Zahlung in PPL zu einem TWAP-Preis. Die Stablecoin-Option und der TWAP-Rabatt sind noch nicht im bereitgestellten Code. 100 % der Launch-Gebühren fließen in den öffentlichen PPL-Rückkauf, und der zurückgekaufte PPL wird vom Treasury-Multisig im Verhältnis 30/25/20/10/15 aufgeteilt, wie bei jedem anderen Rückkauf.
+**Token-Launch-Gebühr.** Live in der PEOPLE Mainnet Beta: Die bereitgestellten Fabriken verlangen weiterhin eine feste PPL-Gebühr — 1,045005 PPL für einen Token-Launch und 2,925 PPL für ein NFT-Minting. Der genehmigte Plan ist eine feste Gebühr von **5 USD pro Token-Launch und 10 USD pro NFT-Mint**, zahlbar in PPL, USDT oder USDC, mit 20 % Rabatt bei Zahlung in PPL zu einem TWAP-Preis. Die Stablecoin-Option und der TWAP-Rabatt sind noch nicht im bereitgestellten Code. 100 % der Launch-Gebühren fließen in den öffentlichen PPL-Rückkauf, und der zurückgekaufte PPL wird vom Treasury-Multisig im Verhältnis 30/25/20/10/15 aufgeteilt, wie bei jedem anderen Rückkauf.
 
 ---
 
@@ -125,7 +125,7 @@ Jede Protokollgebühr, einschließlich Bruchgebühren, wird auf die gleiche Weis
 
 **Sei einer der ersten Million verifizierter Menschen.** Erhalte eine Gründernummer, lade Freunde ein und verdiene Punkte, wenn *sie* echte Dinge im Netzwerk tun.
 
-**Punkte kommen von echten Handlungen, nicht von Anmeldungen.** Du erhältst Einladungspunkte erst, nachdem dein Einladener verifiziert wurde, eine Wallet erstellt hat und mindestens eine echte Testnet-Aktion durchgeführt hat (Swap, Liquiditätsfonds, NFT-Prägung, Token-Start oder Governance-Abstimmung). Eine Anmeldung allein = 0.
+**Punkte kommen von echten Handlungen, nicht von Anmeldungen.** Du erhältst Einladungspunkte erst, nachdem dein Einladener verifiziert wurde, eine Wallet erstellt hat und mindestens eine echte On-Chain-Aktion durchgeführt hat (Swap, Liquiditätsfonds, NFT-Prägung, Token-Start oder Governance-Abstimmung). Eine Anmeldung allein = 0.
 
 **Wie Punkte zu PPL werden:**
 
@@ -143,7 +143,7 @@ Jede Protokollgebühr, einschließlich Bruchgebühren, wird auf die gleiche Weis
 
 | Etappe | Was passiert | Gate |
 |---|---|---|
-| **Season 0 — Öffentliches Testnet** | Wallets, Verifizierung, Token-Starts, NFT-Karten, Swaps, Million Founders Punkte. | Jetzt |
+| **Season 0 — PEOPLE Mainnet Beta** | Wallets, Verifizierung, Token-Starts, NFT-Karten, Swaps, Million Founders Punkte. | Jetzt |
 | **PEOPLE Mainnet Beta + PPL-Verkauf** | Die PEOPLE Mainnet Beta startet am 10. Dezember 2026: Sie zahlen in USDC oder USDT auf Base (PplCurveHub), und PPL werden sofort in der PEOPLE Mainnet Beta gutgeschrieben. Veröffentlichte Parameter (Exponentialkurve ab **0,005 $** pro PPL, bis **100M PPL** auf der Kurve, Graduation bei **4 M$**) auf `/buy`. Überweisungen zwischen Menschen öffnen ab etwa 1.000 verifizierten Teilnehmern. | 10. Dezember 2026 · PplCurveHub auf Base und empfangende Multisig veröffentlicht |
 | **Staking & Validatoren** | Staking und Validator-Beteiligung öffnen sich über das Projekt hinaus. | Nach Mainnet |
 
@@ -174,7 +174,7 @@ Es werden keine Daten versprochen. Jede Etappe beginnt, wenn ihr Gate erfüllt i
 
 - **Keine Einkommensgarantie.** PPL, Punkte und Belohnungen sind kein Anlage­produkt. Nichts hier verspricht Gewinn, Rendite oder Gewinne.
 - **Preise können auf Null gehen.** Token-Preise können steigen, fallen oder auf Null gehen.
-- **Testnet ist nicht Mainnet.** Testnet-Token und -Guthaben haben keinen Wert. Punkte sind eine Aufzeichnung von Aktivität, keine Auszahlungsgarantie.
+- **Test-Token sind keine Mainnet-Token.** Test-Token und Test-Guthaben haben keinen Wert. Punkte sind eine Aufzeichnung von Aktivität, keine Auszahlungsgarantie.
 - **Alles ist vorläufig.** Zahlen, Zeitpläne und Regeln können sich vor dem Mainnet ändern und unterliegen Community-Abstimmungen.
 - **Technologie­risiko.** Software kann Fehler haben. Eine Prüfung reduziert das Risiko; es beseitigt es nicht.
 - **Regulierung.** Die Regeln variieren je nach Land und können sich ändern. Die PPL-Verkaufsparameter stehen auf `/buy` (Kurve ab **0,005 $** pro PPL); Käufe bleiben deaktiviert, bis der Sale-Hub deployed ist. Zum Kauf ist eine kostenlose einmalige Prüfung nötig, dass Sie ein Mensch sind (Telegram oder Human Passport); Ausweisdokumente (KYC) werden nicht erhoben.
@@ -224,5 +224,5 @@ Nur überprüfbare öffentliche Fakten über andere Netzwerke. Quellen unten.
 - Der **PPL-Community-Verkauf** nutzt die veröffentlichte Exponentialkurve auf `/buy` (Start **0,005 $** pro PPL; Preise und Limits öffentlich; Kauf bleibt bis zum Hub aus). Zum Kauf ist eine kostenlose einmalige Prüfung nötig, dass Sie ein Mensch sind (Telegram oder Human Passport); Ausweisdokumente (KYC) werden nicht erhoben.
 - Sicherheit: Von KI-Modellen geprüft: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (durchgeführt vom Projektteam). Das ist kein Sicherheitsaudit. Ein externes Audit gibt es noch nicht.; Bug bounty on every page.
 - Multisigs. Treasury der Netzwerkgebühren: eine 2-von-3-Multisig im PEOPLE-Netzwerk. Verkaufserlöse: die Multisig des Projekts auf Base; Adresse und Signaturschwelle werden vor dem Verkaufsstart veröffentlicht.
-- Ist die Bonding-Curve eines Tokens **180 Tage** nach dem Launch nicht ausverkauft, kann jeder sie abschließen; die unverkauften Token gehen in den Community-Pool dieses Tokens. Eine ausverkaufte Curve geht wie bisher in die Liquidität. (Im Testnet live.)
+- Ist die Bonding-Curve eines Tokens **180 Tage** nach dem Launch nicht ausverkauft, kann jeder sie abschließen; die unverkauften Token gehen in den Community-Pool dieses Tokens. Eine ausverkaufte Curve geht wie bisher in die Liquidität. (In der PEOPLE Mainnet Beta live.)
 - Der Verkauf läuft, bis er ausverkauft ist (die Kurve schließt bei 4 Mio. $ Einnahmen), oder 24 Monate ab Öffnung — je nachdem, was zuerst eintritt. Keine Verlängerung. Nicht verkaufte PPL gehen in den Community Pool. Keine Rückerstattung: Jeder Kauf ist endgültig.

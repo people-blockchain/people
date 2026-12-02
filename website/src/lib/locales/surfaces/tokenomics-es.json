@@ -5,7 +5,7 @@
   "banner": "Preliminar — sujeto a voto de gobernanza comunitaria.",
   "supplyTitle": "Oferta fija",
   "supplyBody": "Oferta total fija: 1.000.000.000 PPL (mil millones). Años 1–4: 0% de inflación — sin monedas nuevas más allá de los desbloqueos programados. Desde el año 5, emisión adicional máx. 2% anual solo por voto de gobernanza.",
-  "testnetNote": "La red de prueba interna usó un premine de 1M PPL para experimentos. No se transfiere — la contabilidad de Mainnet Beta empieza desde cero.",
+  "testnetNote": "La red interna anterior usó un premine de 1M PPL para experimentos. No se transfiere — la contabilidad de Mainnet Beta empieza desde cero.",
   "allocationTitle": "Asignación genesis",
   "allocationLead": "Seis reservas al lanzamiento. Toca o pasa el cursor para ver la parte, el volumen y el desbloqueo.",
   "bucketLabels": {
@@ -45,7 +45,7 @@
   "feeLead": "Cada comisión de protocolo en PEOPLE sigue Model A aprobada:",
   "feeNote": "Cada comisión de protocolo se reparte: 30% validadores, 25% pool comunitario, 20% tesorería, 10% liquidez, 15% Growth, 0% quemado.",
   "buybackTitle": "Recompras",
-  "buybackBody": "100% de las tarifas de lanzamiento de tokens y NFT (USDC/USDT) se destinan a recompras públicas de PPL. El contrato StableFeeGateway está implementado y desplegado en la testnet: cada tarifa de lanzamiento de stablecoin va al receptor público de recompras. 30% de las tarifas de red se destinan a recompras públicas de PPL (tesorería 20% + liquidez 10%). El 70% restante de las tarifas de red se destina a validadores (30%), el fondo comunitario (25%) y el Growth Pool (15%) — y todo vuelve finalmente a los participantes. El PPL recomprado se divide luego 30/25/20/10/15 por el multisig de tesorería 2-de-3 — esa división es una política de multisig publicada, no una regla aplicada on-chain.",
+  "buybackBody": "100% de las tarifas de lanzamiento de tokens y NFT (USDC/USDT) se destinan a recompras públicas de PPL. El contrato StableFeeGateway está implementado y desplegado en PEOPLE Mainnet Beta: cada tarifa de lanzamiento de stablecoin va al receptor público de recompras. 30% de las tarifas de red se destinan a recompras públicas de PPL (tesorería 20% + liquidez 10%). El 70% restante de las tarifas de red se destina a validadores (30%), el fondo comunitario (25%) y el Growth Pool (15%) — y todo vuelve finalmente a los participantes. El PPL recomprado se divide luego 30/25/20/10/15 por el multisig de tesorería 2-de-3 — esa división es una política de multisig publicada, no una regla aplicada on-chain.",
   "contractsTitle": "Direcciones de contratos",
   "contractsLead": "Cada dirección se publica aquí en cuanto existe el contrato, sin marcadores provisionales.",
   "contractRows": [

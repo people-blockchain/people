@@ -304,7 +304,7 @@
       },
       {
         "label": "الشبكة العامة",
-        "value": "شبكة الاختبار العامة v2 تعمل. تفتح PEOPLE Mainnet Beta في 10 ديسمبر 2026."
+        "value": "تفتح PEOPLE Mainnet Beta في 10 ديسمبر 2026."
       }
     ],
     "caveat": ""
@@ -436,9 +436,9 @@
       },
       {
         "id": "testnet",
-        "title": "TESTNET",
+        "title": "MAINNET BETA",
         "items": [
-          "شبكة اختبار عامة قيد التشغيل.",
+          "PEOPLE Mainnet Beta قيد التشغيل.",
           "تفتح PEOPLE Mainnet Beta في 10 ديسمبر 2026؛ الرموز التجريبية بلا قيمة."
         ]
       },

@@ -13,8 +13,8 @@
       {
         "title": "Who this policy is for",
         "body": [
-          "This policy describes the website at www.peopleblockchain.network (the \"site\"), operated by the PEOPLE Blockchain project operators (\"we\", \"us\"). It applies when you visit public pages, use the in-browser wallet, explore the test network, or sign in to the partner portal.",
-          "This policy does not replace the public nature of blockchain data. On-chain activity on the PEOPLE Blockchain test network is visible to anyone and cannot be made private after it is confirmed."
+          "This policy describes the website at www.peopleblockchain.network (the \"site\"), operated by the PEOPLE Blockchain project operators (\"we\", \"us\"). It applies when you visit public pages, use the in-browser wallet, explore PEOPLE Mainnet Beta, or sign in to the partner portal.",
+          "This policy does not replace the public nature of blockchain data. On-chain activity on PEOPLE Mainnet Beta is visible to anyone and cannot be made private after it is confirmed."
         ]
       },
       {
@@ -45,14 +45,14 @@
       {
         "title": "How we use information",
         "body": [
-          "We use the data above to operate the site, authenticate partners, send magic-link emails you request, display your partner cabinet, attribute referrals at registration, verify wallet ownership when you bind an address, and read public test-network data for balances you choose to view.",
+          "We use the data above to operate the site, authenticate partners, send magic-link emails you request, display your partner cabinet, attribute referrals at registration, verify wallet ownership when you bind an address, and read public PEOPLE Mainnet Beta data for balances you choose to view.",
           "We do not sell your personal information."
         ]
       },
       {
-        "title": "Blockchain and test network",
+        "title": "Blockchain and PEOPLE Mainnet Beta",
         "body": [
-          "PEOPLE Blockchain is offered as a public test network (beta). Transactions, addresses, and balances on the chain are public and permanent once included. Test PPL has no monetary value and is not a promise of future value or income. Purchases in the PPL sale are public transactions on Base.",
+          "PEOPLE Blockchain is offered as PEOPLE Mainnet Beta. Transactions, addresses, and balances on the chain are public and permanent once included. Test PPL has no monetary value and is not a promise of future value or income. Purchases in the PPL sale are public transactions on Base.",
           "Deleting your website account does not remove or change on-chain history."
         ]
       },
@@ -95,7 +95,7 @@
   },
   "terms": {
     "title": "Terms of Service",
-    "subtitle": "Rules for using the PEOPLE Blockchain website and partner tools while the network is in test/beta.",
+    "subtitle": "Rules for using the PEOPLE Blockchain website and partner tools while the network is in PEOPLE Mainnet Beta.",
     "effectiveLabel": "Effective date",
     "effectiveDate": "23 October 2026",
     "backHome": "Back to home",
@@ -112,10 +112,10 @@
         ]
       },
       {
-        "title": "Test network and beta status",
+        "title": "PEOPLE Mainnet Beta status",
         "body": [
-          "PEOPLE Blockchain is provided as a test / beta network. Features may change, break, or be withdrawn without notice. The site and network are provided \"as is\" and \"as available\".",
-          "On 10 December 2026 the PEOPLE network opens as PEOPLE Mainnet Beta: it is the real mainnet, at an early stage. You pay in USDC or USDT on Base, and PPL are credited immediately on PEOPLE Mainnet Beta. \"Beta\" marks that early stage and the limits that come with it, such as transfers between people opening after about 1,000 verified participants. A separate public testnet may still be offered for trying the product; test tokens there have no monetary value."
+          "PEOPLE Blockchain is provided as PEOPLE Mainnet Beta, an early-stage network. Features may change, break, or be withdrawn without notice. The site and network are provided \"as is\" and \"as available\".",
+          "On 10 December 2026 the PEOPLE network opens as PEOPLE Mainnet Beta: it is the real mainnet, at an early stage. You pay in USDC or USDT on Base, and PPL are credited immediately on PEOPLE Mainnet Beta. \"Beta\" marks that early stage and the limits that come with it, such as transfers between people opening after about 1,000 verified participants. A separate public test environment may still be offered for trying the product; test tokens there have no monetary value."
         ]
       },
       {
@@ -133,7 +133,7 @@
         "title": "No investment or financial advice",
         "body": [
           "Nothing on this site is investment, tax, or legal advice. We do not promise profits, returns, token price, listing, or income of any kind.",
-          "Test PPL and other test-network assets have no monetary value. Holding or earning test tokens does not entitle you to mainnet tokens, money, or future allocations unless we publish a separate, binding program—and none is promised here."
+          "Test PPL and other test assets have no monetary value. Holding or earning test tokens does not entitle you to mainnet tokens, money, or future allocations unless we publish a separate, binding program—and none is promised here."
         ]
       },
       {
@@ -175,7 +175,7 @@
       {
         "title": "Disclaimers",
         "body": [
-          "To the fullest extent permitted by law, we disclaim warranties of merchantability, fitness for a particular purpose, and non-infringement. We are not liable for indirect, incidental, or consequential damages arising from use of the site or test network, including loss of tokens, keys, or data.",
+          "To the fullest extent permitted by law, we disclaim warranties of merchantability, fitness for a particular purpose, and non-infringement. We are not liable for indirect, incidental, or consequential damages arising from use of the site or PEOPLE Mainnet Beta, including loss of tokens, keys, or data.",
           "Some jurisdictions do not allow certain limitations; in those cases our liability is limited to the maximum allowed by law."
         ]
       },

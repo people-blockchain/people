@@ -8,7 +8,7 @@
   "hub": {
     "tag": "PEMBUAT TANPA KODE",
     "title": "Pembuat tanpa kode",
-    "subtitle": "Token, NFT, escrow, crowdfunding, kontrak bahasa sederhana dan Lavka — wizard yang sudah ada di testnet publik.",
+    "subtitle": "Token, NFT, escrow, crowdfunding, kontrak bahasa sederhana dan Lavka — wizard yang sudah ada di PEOPLE Mainnet Beta.",
     "tokenCta": "Luncurkan token",
     "nftCta": "Cetak NFT",
     "contractCta": "Bangun kontrak",
@@ -19,7 +19,7 @@
     "crowdfundLead": "Contoh template crowdfund: tetapkan tujuan dan kumpulkan dalam PPL atau stablecoin uji coba.",
     "lavkaLead": "Pass loyalitas dan escrow pedagang untuk toko lokal.",
     "statusUnavailable": "Jaringan sementara tidak tersedia",
-    "statusTestnet": "Testnet"
+    "statusTestnet": "PEOPLE Mainnet Beta"
   },
   "token": {
     "title": "Buat token",

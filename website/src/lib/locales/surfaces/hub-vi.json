@@ -304,7 +304,7 @@
       },
       {
         "label": "Mạng công khai",
-        "value": "Testnet công khai v2 đang chạy. PEOPLE Mainnet Beta mở vào ngày 10 tháng 12 năm 2026."
+        "value": "PEOPLE Mainnet Beta mở vào ngày 10 tháng 12 năm 2026."
       }
     ],
     "caveat": ""
@@ -436,9 +436,9 @@
       },
       {
         "id": "testnet",
-        "title": "TESTNET",
+        "title": "MAINNET BETA",
         "items": [
-          "Một testnet công khai đang chạy.",
+          "PEOPLE Mainnet Beta đang chạy.",
           "PEOPLE Mainnet Beta mở vào ngày 10 tháng 12 năm 2026; token thử nghiệm không có giá trị."
         ]
       },

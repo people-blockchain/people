@@ -4,7 +4,7 @@
     "description": "Sản phẩm và công cụ được xây dựng trên PEOPLE Blockchain và vì nó."
   },
   "eyebrow": "Hệ sinh thái PEOPLE",
-  "intro": "Sản phẩm và công cụ trên PEOPLE Blockchain. Trạng thái phản ánh những gì đang có trên mạng thử nghiệm hôm nay.",
+  "intro": "Sản phẩm và công cụ trên PEOPLE Blockchain. Trạng thái phản ánh những gì đang có trên PEOPLE Mainnet Beta hôm nay.",
   "openLabel": "Mở",
   "categories": {
     "payments": "Thanh toán",
@@ -12,7 +12,7 @@
     "tools": "Công cụ"
   },
   "statusLabels": {
-    "testnet": "Mạng thử nghiệm",
+    "testnet": "PEOPLE Mainnet Beta",
     "in_development": "Đang phát triển",
     "live": "Có sẵn"
   },
@@ -39,10 +39,10 @@
       "summaryCloud": "Ví PPL không lưu ký trên trình duyệt, có thể đăng nhập bằng email."
     },
     "people-explorer": {
-      "summary": "Khối, giao dịch, địa chỉ, token và NFT trên mạng thử nghiệm công khai."
+      "summary": "Khối, giao dịch, địa chỉ, token và NFT trên PEOPLE Mainnet Beta."
     },
     "people-peoplescan": {
-      "summary": "Trình khám phá khối độc lập của cộng đồng cho PEOPLE: duyệt khối, giao dịch, token, NFT và hợp đồng trên mạng thử nghiệm."
+      "summary": "Trình khám phá khối độc lập của cộng đồng cho PEOPLE: duyệt khối, giao dịch, token, NFT và hợp đồng trên PEOPLE Mainnet Beta."
     }
   }
 }

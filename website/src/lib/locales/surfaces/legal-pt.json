@@ -13,8 +13,8 @@
       {
         "title": "A quem se destina esta política",
         "body": [
-          "Esta política descreve o site www.peopleblockchain.network (o «site»), operado pelos operadores do projeto PEOPLE Blockchain («nós»). Ela se aplica quando você visita páginas públicas, usa a carteira no navegador, explora a rede de teste ou entra no portal de parceiros.",
-          "Esta política não altera o caráter público dos dados da blockchain. A atividade on-chain na rede de teste da PEOPLE Blockchain é visível a qualquer pessoa e não pode ser tornada privada depois de confirmada."
+          "Esta política descreve o site www.peopleblockchain.network (o «site»), operado pelos operadores do projeto PEOPLE Blockchain («nós»). Ela se aplica quando você visita páginas públicas, usa a carteira no navegador, explora a PEOPLE Mainnet Beta ou entra no portal de parceiros.",
+          "Esta política não altera o caráter público dos dados da blockchain. A atividade on-chain na PEOPLE Mainnet Beta é visível a qualquer pessoa e não pode ser tornada privada depois de confirmada."
         ]
       },
       {
@@ -45,14 +45,14 @@
       {
         "title": "Como usamos as informações",
         "body": [
-          "Usamos os dados acima para operar o site, autenticar parceiros, enviar os e-mails com link mágico que você solicitar, exibir seu painel de parceiro, atribuir indicações no cadastro, verificar a titularidade da carteira quando você vincular um endereço e ler dados públicos da rede de teste para os saldos que você escolher consultar.",
+          "Usamos os dados acima para operar o site, autenticar parceiros, enviar os e-mails com link mágico que você solicitar, exibir seu painel de parceiro, atribuir indicações no cadastro, verificar a titularidade da carteira quando você vincular um endereço e ler dados públicos da PEOPLE Mainnet Beta para os saldos que você escolher consultar.",
           "Não vendemos suas informações pessoais."
         ]
       },
       {
-        "title": "Blockchain e rede de teste",
+        "title": "Blockchain e PEOPLE Mainnet Beta",
         "body": [
-          "A PEOPLE Blockchain é oferecida como uma rede de teste pública (beta). Transações, endereços e saldos na cadeia são públicos e permanentes depois de incluídos. O PPL de teste não tem valor monetário e não é promessa de valor ou renda futura. As compras na venda de PPL são transações públicas na Base.",
+          "A PEOPLE Blockchain é oferecida como PEOPLE Mainnet Beta, uma rede pública em estágio inicial. Transações, endereços e saldos na cadeia são públicos e permanentes depois de incluídos. O PPL de teste não tem valor monetário e não é promessa de valor ou renda futura. As compras na venda de PPL são transações públicas na Base.",
           "Excluir sua conta do site não remove nem altera o histórico on-chain."
         ]
       },
@@ -95,7 +95,7 @@
   },
   "terms": {
     "title": "Termos de serviço",
-    "subtitle": "Regras para usar o site PEOPLE Blockchain e as ferramentas de parceiro enquanto a rede está em fase de teste/beta.",
+    "subtitle": "Regras para usar o site PEOPLE Blockchain e as ferramentas de parceiro enquanto a rede está na fase PEOPLE Mainnet Beta.",
     "effectiveLabel": "Data de vigência",
     "effectiveDate": "23 de outubro de 2026",
     "backHome": "Voltar ao início",
@@ -112,10 +112,10 @@
         ]
       },
       {
-        "title": "Rede de teste e status beta",
+        "title": "PEOPLE Mainnet Beta e status beta",
         "body": [
-          "A PEOPLE Blockchain é oferecida como uma rede de teste/beta. Os recursos podem mudar, falhar ou ser retirados sem aviso prévio. O site e a rede são fornecidos «no estado em que se encontram» e «conforme a disponibilidade».",
-          "Em 10 de dezembro de 2026, a rede PEOPLE abre como PEOPLE Mainnet Beta: é a rede principal real, em um estágio inicial. Você paga em USDC ou USDT na Base e os PPL são creditados imediatamente na PEOPLE Mainnet Beta. «Beta» marca esse estágio inicial e os limites que o acompanham, como as transferências entre pessoas abrirem após cerca de 1.000 participantes verificados. Uma rede de testes pública separada ainda pode ser oferecida para experimentar o produto; os tokens de teste nela não têm valor monetário."
+          "A PEOPLE Blockchain é oferecida como PEOPLE Mainnet Beta. Os recursos podem mudar, falhar ou ser retirados sem aviso prévio. O site e a rede são fornecidos «no estado em que se encontram» e «conforme a disponibilidade».",
+          "Em 10 de dezembro de 2026, a rede PEOPLE abre como PEOPLE Mainnet Beta: é a rede principal real, em um estágio inicial. Você paga em USDC ou USDT na Base e os PPL são creditados imediatamente na PEOPLE Mainnet Beta. «Beta» marca esse estágio inicial e os limites que o acompanham, como as transferências entre pessoas abrirem após cerca de 1.000 participantes verificados. Uma rede pública separada, só para experimentar o produto, ainda pode ser oferecida; os tokens de teste nela não têm valor monetário."
         ]
       },
       {
@@ -133,7 +133,7 @@
         "title": "Sem aconselhamento financeiro ou de investimento",
         "body": [
           "Nada neste site constitui aconselhamento de investimento, tributário ou jurídico. Não prometemos lucros, retornos, preço de token, listagem ou renda de qualquer tipo.",
-          "O PPL de teste e outros ativos da rede de teste não têm valor monetário. Possuir ou ganhar tokens de teste não dá direito a tokens da mainnet, dinheiro ou alocações futuras, a menos que publiquemos um programa separado e vinculante; nenhum é prometido aqui."
+          "O PPL de teste e outros ativos de teste não têm valor monetário. Possuir ou ganhar tokens de teste não dá direito a tokens da mainnet, dinheiro ou alocações futuras, a menos que publiquemos um programa separado e vinculante; nenhum é prometido aqui."
         ]
       },
       {
@@ -175,7 +175,7 @@
       {
         "title": "Isenções de responsabilidade",
         "body": [
-          "Na máxima extensão permitida por lei, isentamo-nos de garantias de comercialização, de adequação a uma finalidade específica e de não violação. Não somos responsáveis por danos indiretos, incidentais ou consequenciais decorrentes do uso do site ou da rede de teste, incluindo perda de tokens, chaves ou dados.",
+          "Na máxima extensão permitida por lei, isentamo-nos de garantias de comercialização, de adequação a uma finalidade específica e de não violação. Não somos responsáveis por danos indiretos, incidentais ou consequenciais decorrentes do uso do site ou da rede, incluindo perda de tokens, chaves ou dados.",
           "Algumas jurisdições não permitem certas limitações; nesses casos, nossa responsabilidade se limita ao máximo permitido por lei."
         ]
       },

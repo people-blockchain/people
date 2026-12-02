@@ -8,7 +8,7 @@
     "lead": "Um agente é um software que pode enviar transações de uma carteira compartilhada — apenas dentro das regras que sua comunidade define e aprova."
   },
   "liveAgent": {
-    "badge": "Ativo em testnet",
+    "badge": "Ativo na Mainnet Beta",
     "title": "Agente comunitário nº 1",
     "lead": "Um CommunityAgentWallet v2 real já está gastando pequenas quantias on-chain, dentro de limites rígidos que qualquer pessoa pode verificar.",
     "walletLabel": "Carteira",

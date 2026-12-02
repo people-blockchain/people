@@ -4,7 +4,7 @@
     "description": "在 PEOPLE Blockchain 上并为它构建的产品和工具。"
   },
   "eyebrow": "PEOPLE 生态系统",
-  "intro": "PEOPLE Blockchain 上的产品和工具。状态反映测试网当前可用的内容。",
+  "intro": "PEOPLE Blockchain 上的产品和工具。状态反映 PEOPLE Mainnet Beta 当前可用的内容。",
   "openLabel": "打开",
   "categories": {
     "payments": "支付",
@@ -12,7 +12,7 @@
     "tools": "工具"
   },
   "statusLabels": {
-    "testnet": "测试网",
+    "testnet": "Mainnet Beta",
     "in_development": "开发中",
     "live": "可用"
   },
@@ -39,10 +39,10 @@
       "summaryCloud": "浏览器中的非托管 PPL 钱包，可选择使用邮箱登录。"
     },
     "people-explorer": {
-      "summary": "公共测试网上的区块、交易、地址、代币和 NFT。"
+      "summary": "PEOPLE Mainnet Beta 上的区块、交易、地址、代币和 NFT。"
     },
     "people-peoplescan": {
-      "summary": "面向 PEOPLE 的独立社区区块浏览器：在测试网上浏览区块、交易、代币、NFT 和合约。"
+      "summary": "面向 PEOPLE 的独立社区区块浏览器：在 PEOPLE Mainnet Beta 上浏览区块、交易、代币、NFT 和合约。"
     }
   }
 }

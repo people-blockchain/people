@@ -80,7 +80,7 @@ const en: TokenomicsCopy = {
   supplyBody:
     "Total supply is fixed at 1,000,000,000 PPL (one billion). In years 1–4 there is 0% inflation — no new coins beyond the unlock schedules below. From year 5, any additional emission is capped at 2% per year and only by community vote.",
   testnetNote:
-    "The internal testnet used a 1M PPL premine for experiments. That balance does not carry over — Mainnet Beta accounting starts from zero.",
+    "The earlier internal network used a 1M PPL premine for experiments. That balance does not carry over — Mainnet Beta accounting starts from zero.",
   allocationTitle: "Genesis allocation",
   allocationLead:
     "Six buckets at launch. Tap or hover a slice to see its share, size and unlock path.",
@@ -156,7 +156,7 @@ const en: TokenomicsCopy = {
   feeNote: FEE_SPLIT_PLAIN.en,
   buybackTitle: "Buybacks",
   buybackBody:
-    "100% of token and NFT launch fees (USDC/USDT) go to public PPL buybacks. The StableFeeGateway contract is implemented and deployed on the testnet: every stablecoin launch fee goes to the public buyback recipient. 30% of network fees go to public PPL buybacks (treasury 20% + liquidity 10%). The remaining 70% of network fees go to validators (30%), the community pool (25%) and the Growth Pool (15%) — and it all ultimately goes back to participants. Bought-back PPL is then split 30/25/20/10/15 by the 2-of-3 treasury multisig — that split is a published multisig policy, not a rule enforced on-chain.",
+    "100% of token and NFT launch fees (USDC/USDT) go to public PPL buybacks. The StableFeeGateway contract is implemented and deployed on PEOPLE Mainnet Beta: every stablecoin launch fee goes to the public buyback recipient. 30% of network fees go to public PPL buybacks (treasury 20% + liquidity 10%). The remaining 70% of network fees go to validators (30%), the community pool (25%) and the Growth Pool (15%) — and it all ultimately goes back to participants. Bought-back PPL is then split 30/25/20/10/15 by the 2-of-3 treasury multisig — that split is a published multisig policy, not a rule enforced on-chain.",
   buybackNote: "Not the same as sell-back: in a sell-back you sell PPL to the sale reserve.",
   curveTableUnreachable: "Not reachable: the curve closes at $4M.",
   contractsTitle: "Contract addresses",
@@ -192,7 +192,7 @@ const ru: TokenomicsCopy = {
   supplyBody:
     "Общий выпуск фиксирован: 1 000 000 000 PPL (один миллиард). В годы 1–4 инфляция 0% — новых монет сверх графиков разблокировки нет. С 5-го года дополнительная эмиссия — не более 2% в год и только по голосованию сообщества.",
   testnetNote:
-    "Во внутренней тестовой сети использовался премайн 1M PPL для экспериментов. Он не переносится — учёт в Mainnet Beta начинается с нуля.",
+    "В ранней внутренней сети использовался премайн 1M PPL для экспериментов. Он не переносится — учёт в Mainnet Beta начинается с нуля.",
   allocationTitle: "Распределение genesis",
   allocationLead:
     "Шесть корзин при запуске. Наведите или нажмите на сектор, чтобы увидеть долю, объём и график разблокировки.",
@@ -268,7 +268,7 @@ const ru: TokenomicsCopy = {
   feeNote: FEE_SPLIT_PLAIN.ru,
   buybackTitle: "Выкуп",
   buybackBody:
-    "100% комиссий за запуск токенов и NFT (USDC/USDT) идут на публичный выкуп PPL. Контракт StableFeeGateway реализован и развёрнут в тестнете: каждая комиссия в стейблкоине идёт получателю публичного выкупа. 30% сетевых комиссий идут на публичный выкуп PPL (казна 20% + ликвидность 10%). Оставшиеся 70% сетевых комиссий идут валидаторам (30%), в пул сообщества (25%) и в Growth Pool (15%) — и в итоге всё возвращается участникам. Выкупленный PPL затем делится 30/25/20/10/15 мультисигом казны 2-из-3 — это опубликованная политика мультисига, а не правило, зашитое в контракт.",
+    "100% комиссий за запуск токенов и NFT (USDC/USDT) идут на публичный выкуп PPL. Контракт StableFeeGateway реализован и развёрнут в PEOPLE Mainnet Beta: каждая комиссия в стейблкоине идёт получателю публичного выкупа. 30% сетевых комиссий идут на публичный выкуп PPL (казна 20% + ликвидность 10%). Оставшиеся 70% сетевых комиссий идут валидаторам (30%), в пул сообщества (25%) и в Growth Pool (15%) — и в итоге всё возвращается участникам. Выкупленный PPL затем делится 30/25/20/10/15 мультисигом казны 2-из-3 — это опубликованная политика мультисига, а не правило, зашитое в контракт.",
   buybackNote: "Это не то же самое, что продажа обратно в резерв: там вы сами продаёте PPL в резерв продажи.",
   curveTableUnreachable: "Недостижимо: кривая закрывается на $4M.",
   contractsTitle: "Адреса контрактов",

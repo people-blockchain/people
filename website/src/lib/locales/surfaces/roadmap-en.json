@@ -8,20 +8,20 @@
     "done": "Live today",
     "in_progress": "In progress",
     "planned_unapproved": "Planned",
-    "live_on_testnet": "Live on testnet",
+    "live_on_testnet": "Live on Mainnet Beta",
     "proposed_pending_vote": "Proposed / pending vote"
   },
   "sectionTitles": {
     "done": "Live today",
     "in_progress": "In progress",
     "planned_unapproved": "Planned",
-    "live_on_testnet": "Live on testnet",
+    "live_on_testnet": "Live on Mainnet Beta",
     "proposed_pending_vote": "Proposed / pending vote"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "PEOPLE Blockchain testnet (EVM)",
-      "summary": "Growing the PEOPLE Blockchain testnet on EVM. Stage 1 (chain build) is underway; the current public testnet still runs on the legacy people-node node with read-only RPC."
+      "title": "PEOPLE Mainnet Beta (EVM)",
+      "summary": "Growing PEOPLE Mainnet Beta on EVM. Stage 1 (chain build) is underway; the current public network still runs on the legacy people-node node with read-only RPC."
     },
     "genesis-snapshot-0x": {
       "title": "State snapshot into genesis",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: factory, curve, AMM, NFT",
-      "summary": "Protocol modules already work on the testnet node; the target is audited Solidity on the PEOPLE Blockchain testnet, including a Uniswap V2-style AMM."
+      "summary": "Protocol modules already work on the public node; the target is audited Solidity on PEOPLE Mainnet Beta, including a Uniswap V2-style AMM."
     },
     "fee-split-model-a": {
       "title": "Network fee split (Model A)",
@@ -84,7 +84,7 @@
       "summary": "Connect or create a wallet in a modal on any page — no redirect to a separate screen. Rolling out across the site."
     },
     "cosmos-evm-smart-accounts": {
-      "title": "Smart accounts on the testnet",
+      "title": "Smart accounts on Mainnet Beta",
       "summary": "ERC-4337 or equivalent: sign in with Google, email, or a passkey; wallet created automatically with no seed phrase (optional key export). At signup, choose “Create wallet with Google/email” or “Connect your own”. Gasless: the first N transactions for newcomers paid by a paymaster from a community or project fund."
     },
     "ai-monthly-community-report": {
@@ -101,7 +101,7 @@
     },
     "founders-stage2-points-antibot": {
       "title": "Million founders — stage 2: points & anti-bot",
-      "summary": "Daily points for real actions on testnet (swap, feed, token, NFT, pool, vote) and Sybil-resistant scoring; referral points only after invitee is verified and acts."
+      "summary": "Daily points for real actions on Mainnet Beta (swap, feed, token, NFT, pool, vote) and Sybil-resistant scoring; referral points only after invitee is verified and acts."
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Million founders — stage 3: on-chain registry & Growth share",
@@ -140,8 +140,8 @@
       "summary": "Launch form captures goal, distribution, vesting, team and links; the site builds a project page with a tokenomics chart and short lightpaper (extendable to a white paper), PDF download and embed. Planning only."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Mainnet migration via testnet snapshot",
-      "summary": "Move projects to mainnet using a testnet balance snapshot; each project confirms its tokenomics before migration. Planning only."
+      "title": "Mainnet migration via Mainnet Beta snapshot",
+      "summary": "Move projects to mainnet using a Mainnet Beta balance snapshot; each project confirms its tokenomics before migration. Planning only."
     },
     "ambassador-promo-kit": {
       "title": "Ambassador promo kit",

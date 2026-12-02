@@ -1,7 +1,7 @@
 {
   "tag": "GRÜNDER",
   "title": "Eine Million Gründer",
-  "lead": "Schließen Sie sich einer Million verifizierter Menschen an, die PEOPLE Blockchain vor der PEOPLE Mainnet Beta aufbauen. Ihre Gründernummer und Aktivitätspunkte werden heute im Testnet erfasst.",
+  "lead": "Schließen Sie sich einer Million verifizierter Menschen an, die PEOPLE Blockchain aufbauen. Ihre Gründernummer und Aktivitätspunkte werden heute in der PEOPLE Mainnet Beta erfasst.",
   "preliminaryBanner": "Vorläufig — Punktgewichte, Multiplikatoren und Tageslimits können sich vor der PEOPLE Mainnet Beta ändern.",
   "counterLabel": "Verifizierte Gründer",
   "goalLabel": "Ziel vor der PEOPLE Mainnet Beta",
@@ -56,13 +56,13 @@
     },
     {
       "id": "swap",
-      "label": "Swap im PEOPLE Blockchain-Testnet (97401), min. {{swapMin}} PPL",
+      "label": "Swap in der PEOPLE Mainnet Beta (97401), min. {{swapMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
     {
       "id": "stake",
-      "label": "PPL auf dem PEOPLE-Blockchain-Testnet staken (neue Delegation), min. {{stakeMin}} PPL",
+      "label": "PPL in der PEOPLE Mainnet Beta staken (neue Delegation), min. {{stakeMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
@@ -134,18 +134,18 @@
   "visibilityError": "Speichern fehlgeschlagen.",
   "loading": "Laden…",
   "discoverCta": "Projekt-Feed",
-  "swapCta": "Im Testnet tauschen",
+  "swapCta": "In der PEOPLE Mainnet Beta tauschen",
   "createTokenCta": "Token starten",
   "refresh": "Aktualisieren",
   "live": "Live",
   "mainnetRulesTitle": "Mainnet-Belohnungsregeln (vorläufig)",
-  "mainnetRulesPoh": "Ohne Proof of Humanity wird nichts angesammelt: keine Gründerpunkte im Testnet und keine persönlichen PPL-Belohnungen auf dem Mainnet, bis Konto verifiziert und Wallet verknüpft ist.",
+  "mainnetRulesPoh": "Ohne Proof of Humanity wird nichts angesammelt: keine Gründerpunkte in der PEOPLE Mainnet Beta und keine persönlichen PPL-Belohnungen auf dem Mainnet, bis Konto verifiziert und Wallet verknüpft ist.",
   "mainnetRulesVestingTitle": "Freischaltung der persönlichen Belohnung",
   "mainnetRulesVestingBullets": [
     "Am ersten Mainnet-Tag werden 10 % Ihrer umgewandelten persönlichen Belohnung freigeschaltet (nur verifizierte Gründer).",
     "Die restlichen 90 % werden in gleichen Wochenanteilen über genau 12 Monate freigeschaltet.",
     "Pro Kalendermonat mindestens eine qualifizierende On-Chain- oder Projekt-Feed-Aktion. Ohne Aktivität pausiert die wöchentliche Freischaltung bis zur Rückkehr — verpasste Wochen springen nicht vor.",
-    "Testnet-Punkte sind getrennt; diese Regeln gelten für PPL auf dem Mainnet."
+    "Aktivitätspunkte sind getrennt; diese Regeln gelten für PPL auf dem Mainnet."
   ],
   "mainnetRulesSaleFeeTitle": "Frühverkaufsgebühr (erste 30 Mainnet-Tage)",
   "mainnetRulesSaleFeeBody": "Beim Verkauf freigeschalteter PPL in den ersten 30 Tagen nach Start wird eine Gebühr in PPL einbehalten: 10 % am ersten Tag, linear bis 0 % am Tag 30. Sie geht in den Community-Pool.",
@@ -158,8 +158,8 @@
   "heroEyebrow": "STAND",
   "heroTitleWithNumber": "Werde Gründer Nr. {{n}} vor der PEOPLE Mainnet Beta",
   "heroTitleFallback": "Gehöre zu den ersten Gründern vor der PEOPLE Mainnet Beta",
-  "heroSub": "Verifizierte Teilnehmer erhalten ihre Nummer, einen Früheinstiegsbonus und Aktivitätspunkte im PEOPLE Blockchain-Testnet.",
-  "demoAirdropTitle": "Testnet demo tokens",
+  "heroSub": "Verifizierte Teilnehmer erhalten ihre Nummer, einen Früheinstiegsbonus und Aktivitätspunkte in der PEOPLE Mainnet Beta.",
+  "demoAirdropTitle": "Demo-Token",
   "demoAirdropReceived": "Erhalten: 100 × 6 Token",
   "demoAirdropPending": "Demo tokens are sent automatically after level 1 verification.",
   "demoAirdropClaiming": "Sending demo tokens…",

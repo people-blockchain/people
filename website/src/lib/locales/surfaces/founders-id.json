@@ -1,7 +1,7 @@
 {
   "tag": "PENDIRI",
   "title": "Sejuta pendiri",
-  "lead": "Bergabung dengan sejuta orang terverifikasi yang membangun PEOPLE Blockchain sebelum PEOPLE Mainnet Beta. Nomor pendiri dan poin aktivitas Anda dicatat di testnet hari ini.",
+  "lead": "Bergabung dengan sejuta orang terverifikasi yang membangun PEOPLE Blockchain. Nomor pendiri dan poin aktivitas Anda dicatat di PEOPLE Mainnet Beta hari ini.",
   "preliminaryBanner": "Sementara — bobot poin, pengali, dan batas harian dapat berubah sebelum PEOPLE Mainnet Beta.",
   "counterLabel": "Pendiri terverifikasi",
   "goalLabel": "Target sebelum PEOPLE Mainnet Beta",
@@ -56,13 +56,13 @@
     },
     {
       "id": "swap",
-      "label": "Swap di testnet PEOPLE Blockchain (97401), min {{swapMin}} PPL",
+      "label": "Swap di PEOPLE Mainnet Beta (97401), min {{swapMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
     {
       "id": "stake",
-      "label": "Stake PPL di testnet PEOPLE Blockchain (delegasi baru), min. {{stakeMin}} PPL",
+      "label": "Stake PPL di PEOPLE Mainnet Beta (delegasi baru), min. {{stakeMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
@@ -134,18 +134,18 @@
   "visibilityError": "Gagal menyimpan.",
   "loading": "Memuat…",
   "discoverCta": "Feed proyek",
-  "swapCta": "Tukar di testnet",
+  "swapCta": "Tukar di Mainnet Beta",
   "createTokenCta": "Luncurkan token",
   "refresh": "Segarkan",
   "live": "Langsung",
   "mainnetRulesTitle": "Aturan hadiah mainnet (sementara)",
-  "mainnetRulesPoh": "Tanpa bukti kemanusiaan tidak ada akumulasi: tidak ada poin pendiri di testnet dan tidak ada hadiah PPL pribadi di mainnet sampai akun terverifikasi dan dompet tertaut.",
+  "mainnetRulesPoh": "Tanpa bukti kemanusiaan tidak ada akumulasi: tidak ada poin pendiri di PEOPLE Mainnet Beta dan tidak ada hadiah PPL pribadi di mainnet sampai akun terverifikasi dan dompet tertaut.",
   "mainnetRulesVestingTitle": "Pembukaan hadiah pribadi",
   "mainnetRulesVestingBullets": [
     "Hari pertama mainnet, 10% hadiah pribadi yang dikonversi terbuka (hanya pendiri terverifikasi).",
     "90% sisanya terbuka dalam irisan mingguan sama selama tepat 12 bulan.",
     "Setiap bulan kalender perlu minimal satu aksi memenuhi syarat on-chain atau di Feed proyek. Bulan tanpa aktivitas menjeda pembukaan mingguan sampai kembali; minggu terlewat tidak dilompati.",
-    "Poin testnet terpisah; aturan ini untuk PPL di mainnet."
+    "Poin aktivitas terpisah; aturan ini untuk PPL di mainnet."
   ],
   "mainnetRulesSaleFeeTitle": "Biaya jual awal (30 hari pertama mainnet)",
   "mainnetRulesSaleFeeBody": "Saat menjual PPL terbuka dalam 30 hari pertama setelah peluncuran, biaya dipotong dalam PPL: 10% hari pertama, turun linear ke 0% hari ke-30. Masuk ke pool komunitas.",
@@ -158,8 +158,8 @@
   "heroEyebrow": "STAND",
   "heroTitleWithNumber": "Jadilah pendiri #{{n}} sebelum PEOPLE Mainnet Beta",
   "heroTitleFallback": "Jadilah salah satu pendiri pertama sebelum PEOPLE Mainnet Beta",
-  "heroSub": "Peserta terverifikasi mendapat nomor, bonus masuk awal, dan poin aktivitas di testnet PEOPLE Blockchain.",
-  "demoAirdropTitle": "Testnet demo tokens",
+  "heroSub": "Peserta terverifikasi mendapat nomor, bonus masuk awal, dan poin aktivitas di PEOPLE Mainnet Beta.",
+  "demoAirdropTitle": "Token demo",
   "demoAirdropReceived": "Diterima: 100 × 6 token",
   "demoAirdropPending": "Demo tokens are sent automatically after level 1 verification.",
   "demoAirdropClaiming": "Sending demo tokens…",

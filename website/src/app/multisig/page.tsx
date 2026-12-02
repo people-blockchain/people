@@ -4,8 +4,8 @@ import { Footer } from "@/components/Footer";
 import { MultisigPanel } from "@/components/multisig/MultisigPanel";
 
 export const metadata: Metadata = {
-  title: "Testnet multisig | PEOPLE Blockchain",
-  description: "PEOPLE's own 2-of-3 multisig on the PEOPLE testnet: owners, threshold and transactions.",
+  title: "PEOPLE multisig | PEOPLE Blockchain",
+  description: "PEOPLE's own 2-of-3 multisig on PEOPLE Mainnet Beta: owners, threshold and transactions.",
   alternates: { canonical: "/multisig" },
   robots: { index: false },
 };

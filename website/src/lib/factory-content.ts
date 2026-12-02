@@ -167,7 +167,7 @@ const baseFactoryCopy: Record<string, FactoryCopyContent> = {
       tag: "NO-CODE BUILDER",
       title: "No-code builder",
       subtitle:
-        "Token, NFT, escrow, crowdfunding, plain-language contracts and Lavka — wizards that already exist on the public testnet.",
+        "Token, NFT, escrow, crowdfunding, plain-language contracts and Lavka — wizards that already exist on PEOPLE Mainnet Beta.",
       tokenCta: "Launch a token",
       nftCta: "Mint an NFT",
       contractCta: "Build a contract",
@@ -178,7 +178,7 @@ const baseFactoryCopy: Record<string, FactoryCopyContent> = {
       crowdfundLead: "Sample crowdfund template: set a goal and raise in PPL or a test stablecoin.",
       lavkaLead: "Loyalty passes and merchant escrow for local shops.",
       statusUnavailable: "Network temporarily unavailable",
-      statusTestnet: "Testnet",
+      statusTestnet: "PEOPLE Mainnet Beta",
     },
     token: {
       title: "Create a token",
@@ -319,7 +319,7 @@ const baseFactoryCopy: Record<string, FactoryCopyContent> = {
       tag: "КОНСТРУКТОР БЕЗ КОДА",
       title: "Конструктор без кода",
       subtitle:
-        "Токен, NFT, эскроу, краудфандинг, контракты простыми словами и Lavka — мастеры, которые уже есть в публичном тестнете.",
+        "Токен, NFT, эскроу, краудфандинг, контракты простыми словами и Lavka — мастеры, которые уже есть в PEOPLE Mainnet Beta.",
       tokenCta: "Запустить токен",
       nftCta: "Выпустить NFT",
       contractCta: "Собрать контракт",
@@ -330,7 +330,7 @@ const baseFactoryCopy: Record<string, FactoryCopyContent> = {
       crowdfundLead: "Образец краудфандинга: цель и сбор в PPL или тестовом стейблкоине.",
       lavkaLead: "Карты лояльности и эскроу для локальных точек.",
       statusUnavailable: "Сеть временно недоступна",
-      statusTestnet: "Testnet",
+      statusTestnet: "PEOPLE Mainnet Beta",
     },
     token: {
       title: "Создать токен",

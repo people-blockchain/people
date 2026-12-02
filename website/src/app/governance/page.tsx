@@ -7,11 +7,11 @@ import { SITE_NAME } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Governance | PEOPLE Blockchain",
   description:
-    "Browse on-chain governance proposals on PEOPLE Blockchain testnet and vote with your PEOPLE Wallet.",
+    "Browse on-chain governance proposals on PEOPLE Mainnet Beta and vote with your PEOPLE Wallet.",
   alternates: { canonical: "/governance" },
   openGraph: {
     title: "Governance",
-    description: "See live proposals, tallies and cast your vote on PEOPLE Blockchain testnet.",
+    description: "See live proposals, tallies and cast your vote on PEOPLE Mainnet Beta.",
     type: "website",
     siteName: SITE_NAME,
     url: "/governance",

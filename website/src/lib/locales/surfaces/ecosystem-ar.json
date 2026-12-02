@@ -4,7 +4,7 @@
     "description": "منتجات وأدوات مبنية على PEOPLE Blockchain ولأجلها."
   },
   "eyebrow": "نظام PEOPLE البيئي",
-  "intro": "منتجات وأدوات على PEOPLE Blockchain. تعكس الحالات ما هو متاح اليوم على الشبكة التجريبية.",
+  "intro": "منتجات وأدوات على PEOPLE Blockchain. تعكس الحالات ما هو متاح اليوم على PEOPLE Mainnet Beta.",
   "openLabel": "فتح",
   "categories": {
     "payments": "المدفوعات",
@@ -12,7 +12,7 @@
     "tools": "الأدوات"
   },
   "statusLabels": {
-    "testnet": "الشبكة التجريبية",
+    "testnet": "PEOPLE Mainnet Beta",
     "in_development": "قيد التطوير",
     "live": "متاح"
   },
@@ -39,10 +39,10 @@
       "summaryCloud": "محفظة PPL غير احتجازية في المتصفح، مع تسجيل دخول اختياري عبر email."
     },
     "people-explorer": {
-      "summary": "الكتل والمعاملات والعناوين والرموز وNFT على الشبكة التجريبية العامة."
+      "summary": "الكتل والمعاملات والعناوين والرموز وNFT على PEOPLE Mainnet Beta."
     },
     "people-peoplescan": {
-      "summary": "مستكشف كتل مجتمعي مستقل لشبكة PEOPLE: تصفّح الكتل والمعاملات والرموز وNFT والعقود على الشبكة التجريبية."
+      "summary": "مستكشف كتل مجتمعي مستقل لشبكة PEOPLE: تصفّح الكتل والمعاملات والرموز وNFT والعقود على PEOPLE Mainnet Beta."
     }
   }
 }

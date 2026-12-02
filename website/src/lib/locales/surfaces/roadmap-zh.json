@@ -8,20 +8,20 @@
     "done": "已上线",
     "in_progress": "进行中",
     "planned_unapproved": "计划中",
-    "live_on_testnet": "测试网上线",
+    "live_on_testnet": "已在 Mainnet Beta 上线",
     "proposed_pending_vote": "提案 / 待治理投票"
   },
   "sectionTitles": {
     "done": "已上线",
     "in_progress": "进行中",
     "planned_unapproved": "计划中",
-    "live_on_testnet": "测试网上线",
+    "live_on_testnet": "已在 Mainnet Beta 上线",
     "proposed_pending_vote": "提案 / 待治理投票"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "PEOPLE Blockchain 测试网（EVM）",
-      "summary": "在 EVM 上扩展 PEOPLE Blockchain 测试网。阶段 1（chain/）进行中；当前公开测试网仍在 legacy people-node 节点上，RPC 只读。"
+      "title": "PEOPLE Mainnet Beta（EVM）",
+      "summary": "在 EVM 上扩展 PEOPLE Mainnet Beta。阶段 1（chain/）进行中；当前公开网络仍在 legacy people-node 节点上，RPC 只读。"
     },
     "genesis-snapshot-0x": {
       "title": "Estado en genesis",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: fábrica, curva, AMM, NFT",
-      "summary": "协议模块已在测试网节点运行；目标是在 PEOPLE Blockchain 测试网上部署经审计的 Solidity，包括 Uniswap V2 风格 AMM。"
+      "summary": "协议模块已在网络节点运行；目标是在 PEOPLE Mainnet Beta 上部署经审计的 Solidity，包括 Uniswap V2 风格 AMM。"
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
@@ -84,7 +84,7 @@
       "summary": "在任意页面通过弹窗连接或创建钱包，无需跳转到单独页面。正在全站推广。"
     },
     "cosmos-evm-smart-accounts": {
-      "title": "测试网智能账户",
+      "title": "Mainnet Beta 智能账户",
       "summary": "ERC-4337 或同等方案：Google、邮箱或 passkey 登录；自动创建钱包，默认无助记词（可选导出密钥）。注册时可选「用 Google/邮箱创建钱包」或「连接自有钱包」。免 gas：新用户前 N 笔交易由社区/项目资金的 paymaster 代付。"
     },
     "ai-monthly-community-report": {
@@ -101,7 +101,7 @@
     },
     "founders-stage2-points-antibot": {
       "title": "百万创始人 — 阶段 2：积分与反机器人",
-      "summary": "测试网上真实行为每日积分（swap、动态、代币、NFT、池、投票）与反 Sybil 评分；推荐积分仅在受邀者验证并行动后发放。"
+      "summary": "PEOPLE Mainnet Beta 上真实行为每日积分（swap、动态、代币、NFT、池、投票）与反 Sybil 评分；推荐积分仅在受邀者验证并行动后发放。"
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "百万创始人 — 阶段 3：链上注册与 Growth 分成",
@@ -140,8 +140,8 @@
       "summary": "Launch form captures goal, distribution, vesting, team and links; the site builds a project page with a tokenomics chart and short lightpaper (extendable to a white paper), PDF download and embed. Planning only."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Mainnet migration via testnet snapshot",
-      "summary": "Move projects to mainnet using a testnet balance snapshot; each project confirms its tokenomics before migration. Planning only."
+      "title": "Mainnet migration via Mainnet Beta snapshot",
+      "summary": "Move projects to mainnet using a Mainnet Beta balance snapshot; each project confirms its tokenomics before migration. Planning only."
     },
     "ambassador-promo-kit": {
       "title": "Ambassador promo kit",

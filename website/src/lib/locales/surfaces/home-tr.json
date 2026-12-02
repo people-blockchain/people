@@ -58,7 +58,7 @@
     {
       "id": "everyone",
       "title": "Herkes için",
-      "body": "Telefon veya tarayıcı yeter. Madencilik rig'i veya büyük stake yok. 30 saniyede cüzdan açın, testnette deneyin."
+      "body": "Telefon veya tarayıcı yeter. Madencilik rig'i veya büyük stake yok. 30 saniyede cüzdan açın, PEOPLE Mainnet Beta'da deneyin."
     },
     {
       "id": "contracts",
@@ -71,7 +71,7 @@
   "footerCta": {
     "title": "PEOPLE Mainnet Beta · 10 Aralık'ta açılıyor",
     "body": "Erken gelin, bir şeyleri kırın, neyin kötü olduğunu söyleyin.",
-    "cta": "Testnette başla"
+    "cta": "Mainnet Beta'da başla"
   },
   "notInvestmentDisclaimer": "Bu bir ağa katılım, yatırım değil.",
   "visuals": {
@@ -121,7 +121,7 @@
   },
   "foundersTeaser": {
     "eyebrow": "Bir milyon kurucu",
-    "lead": "Doğrulanmış katılımcılar numara, erken giriş bonusu ve PEOPLE Blockchain testnet aktivite puanları alır.",
+    "lead": "Doğrulanmış katılımcılar numara, erken giriş bonusu ve aktivite puanları alır.",
     "cta": "Kuruculara katıl",
     "href": "/founders",
     "titleWithNumber": "PEOPLE Mainnet Beta öncesi {{n}}. kurucu olun",

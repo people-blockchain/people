@@ -1,6 +1,6 @@
 {
   "title": "Penjelajah",
-  "lead": "Blok, transaksi, alamat, token, dan NFT di testnet publik.",
+  "lead": "Blok, transaksi, alamat, token, dan NFT di PEOPLE Mainnet Beta.",
   "search": "Cari",
   "searchHint": "Alamat, id transaksi, atau tinggi blok",
   "blocks": "Blok",
@@ -18,7 +18,7 @@
   "amount": "Jumlah",
   "fee": "Biaya",
   "empty": "Belum ada yang ditampilkan.",
-  "testnet": "Testnet",
+  "testnet": "PEOPLE Mainnet Beta",
   "notFound": "Tidak ditemukan pada node ini (riwayat mungkin sudah dipangkas).",
   "owner": "Pemilik",
   "creator": "Pembuat",

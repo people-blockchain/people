@@ -234,8 +234,8 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "available-now",
     topic: "network",
-    q: { en: "What can I use on the test network today?", ru: "Что уже работает в тестовой сети?" },
-    source: { kind: "docs", section: "product-phases", item: 0, title: "Available now · test network" },
+    q: { en: "What can I use on PEOPLE Mainnet Beta today?", ru: "Что уже работает в PEOPLE Mainnet Beta?" },
+    source: { kind: "docs", section: "product-phases", item: 0, title: "Available now · PEOPLE Mainnet Beta" },
     links: ["/wallet", "/swap", "/create"],
     status: "published",
   },

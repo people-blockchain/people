@@ -10,11 +10,11 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Blocks | PEOPLE Blockchain",
-  description: "The latest blocks produced by the PEOPLE Blockchain testnet, with height, hash and time.",
+  description: "The latest blocks produced by PEOPLE Mainnet Beta, with height, hash and time.",
   alternates: { canonical: "/explorer/blocks" },
   openGraph: {
     title: "Blocks",
-    description: "The latest blocks produced by the PEOPLE Blockchain testnet.",
+    description: "The latest blocks produced by PEOPLE Mainnet Beta.",
     type: "website",
     siteName: SITE_NAME,
     url: "/explorer/blocks",

@@ -335,7 +335,7 @@ const rawHub = {
         },
         {
           label: "Public network",
-          value: "Public testnet v2 is running. PEOPLE Mainnet Beta opens 10 December 2026.",
+          value: "PEOPLE Mainnet Beta opens 10 December 2026.",
         },
       ],
       caveat: "",
@@ -437,9 +437,9 @@ const rawHub = {
         },
         {
           id: "testnet",
-          title: "TESTNET",
+          title: "MAINNET BETA",
           items: [
-            "A public testnet is running.",
+            "PEOPLE Mainnet Beta is running.",
             "PEOPLE Mainnet Beta opens 10 December 2026; test tokens carry no value.",
           ],
         },
@@ -788,7 +788,7 @@ const rawHub = {
         },
         {
           label: "Публичная сеть",
-          value: "Публичный testnet v2 работает. PEOPLE Mainnet Beta открывается 10 декабря 2026 года.",
+          value: "PEOPLE Mainnet Beta открывается 10 декабря 2026 года.",
         },
       ],
       caveat: "",
@@ -890,9 +890,9 @@ const rawHub = {
         },
         {
           id: "testnet",
-          title: "TESTNET",
+          title: "MAINNET BETA",
           items: [
-            "Публичный testnet работает.",
+            "PEOPLE Mainnet Beta работает.",
             "PEOPLE Mainnet Beta открывается 10 декабря 2026 года; тестовые токены не имеют ценности.",
           ],
         },

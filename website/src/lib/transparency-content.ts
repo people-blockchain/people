@@ -164,12 +164,12 @@ const en: TransparencyCopy = {
   },
   launch: {
     eyebrow: "LAUNCH PLAN",
-    title: "Million Founders, testnet, PEOPLE Mainnet Beta",
+    title: "Million Founders and PEOPLE Mainnet Beta",
     lead: "The order is fixed, and each step opens only after the previous one is done.",
     steps: [
       {
-        title: "Public testnet with points",
-        body: "The network is open to everyone today. Founders get their number, invite people and earn points for real actions on the testnet.",
+        title: "Public network with points",
+        body: "The network is open to everyone today. Founders get their number, invite people and earn points for real actions on PEOPLE Mainnet Beta.",
       },
       {
         title: "1,000 verified people",
@@ -308,12 +308,12 @@ const ru: TransparencyCopy = {
   },
   launch: {
     eyebrow: "ПЛАН ЗАПУСКА",
-    title: "Миллион основателей, testnet, PEOPLE Mainnet Beta",
+    title: "Миллион основателей и PEOPLE Mainnet Beta",
     lead: "Порядок фиксирован, и каждый шаг открывается только после предыдущего.",
     steps: [
       {
-        title: "Публичный testnet с баллами",
-        body: "Сеть уже открыта для всех. Основатели получают номер, приглашают людей и зарабатывают баллы за реальные действия в тестовой сети.",
+        title: "Публичная сеть с баллами",
+        body: "Сеть уже открыта для всех. Основатели получают номер, приглашают людей и зарабатывают баллы за реальные действия в PEOPLE Mainnet Beta.",
       },
       {
         title: "1 000 verified people",

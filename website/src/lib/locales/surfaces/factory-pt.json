@@ -8,7 +8,7 @@
   "hub": {
     "tag": "CONSTRUTOR NO-CODE",
     "title": "Construtor no-code",
-    "subtitle": "Token, NFT, escrow, crowdfunding, contratos em linguagem simples e Lavka — assistentes que já existem na testnet pública.",
+    "subtitle": "Token, NFT, escrow, crowdfunding, contratos em linguagem simples e Lavka — assistentes que já existem na PEOPLE Mainnet Beta.",
     "tokenCta": "Lançar um token",
     "nftCta": "Cunhar um NFT",
     "contractCta": "Criar um contrato",
@@ -19,7 +19,7 @@
     "crowdfundLead": "Modelo de crowdfund de exemplo: definir uma meta e arrecadar em PPL ou uma stablecoin de teste.",
     "lavkaLead": "Passes de fidelidade e escrow para comerciantes locais.",
     "statusUnavailable": "Rede temporariamente indisponível",
-    "statusTestnet": "Testnet"
+    "statusTestnet": "PEOPLE Mainnet Beta"
   },
   "token": {
     "title": "Criar um token",

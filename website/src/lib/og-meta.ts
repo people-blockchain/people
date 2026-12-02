@@ -16,7 +16,7 @@ export const OG_IMAGE_BY_LANG: Partial<Record<Language, string>> = {
 
 const FOUNDERS_DESCRIPTION: Partial<Record<Language, string>> = {
   en: "Join the Founding 1,000 Vault. Seats are open now; roster and order stay sealed until 1,000 verified wallets lock in.",
-  ru: "Станьте одним из первых миллиона людей, строящих блокчейн для всех. Получите номер основателя, приглашайте друзей и зарабатывайте баллы в тестовой сети PEOPLE.",
+  ru: "Станьте одним из первых миллиона людей, строящих блокчейн для всех. Получите номер основателя, приглашайте друзей и зарабатывайте баллы в PEOPLE Mainnet Beta.",
 };
 
 export function absoluteUrl(path: string): string {

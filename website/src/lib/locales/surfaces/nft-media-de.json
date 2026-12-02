@@ -68,7 +68,7 @@
   "errNotCollection": "Diese Adresse ist keine Kollektion dieser Factory. Prüfe sie oder wechsle zu einem einzelnen Objekt.",
   "errInvalidAddress": "Gib eine gültige 0x-Adresse ein.",
   "errFactoryMissing": "Die NFT-Factory ist in diesem Netzwerk noch nicht bereitgestellt.",
-  "errWrongNetwork": "Deine Wallet ist in einem anderen Netzwerk. Wechsle zum Testnetz von PEOPLE Blockchain und versuche es erneut.",
+  "errWrongNetwork": "Deine Wallet ist in einem anderen Netzwerk. Wechsle zur PEOPLE Mainnet Beta und versuche es erneut.",
   "errTimeout": "Die Transaktion dauert zu lange. Sie wurde nicht erneut gesendet; prüfe sie mit „Mint fortsetzen“.",
   "errUnknown": "Etwas ist schiefgelaufen. Es wurde nicht doppelt geminted. Versuche es erneut.",
   "errStableFeeUnavailable": "Stablecoin-Zahlung ist vorübergehend nicht verfügbar. Bitte zahlen Sie in PPL.",

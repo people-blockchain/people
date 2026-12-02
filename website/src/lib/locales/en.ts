@@ -126,7 +126,7 @@ export const en = {
     "principles": [
       {
         "label": "Ledger Foundation",
-        "value": "Multi-asset testnet"
+        "value": "Multi-asset Mainnet Beta"
       },
       {
         "label": "Consensus Engine",
@@ -191,7 +191,7 @@ export const en = {
       },
       {
         "title": "Community Economics",
-        "desc": "Every token created under the standard testnet template deterministically routes 10% of its initial supply and a share of trading fees to the Community Pool (provisional parameter).",
+        "desc": "Every token created under the standard template deterministically routes 10% of its initial supply and a share of trading fees to the Community Pool (provisional parameter).",
         "tag": "Value Recycling"
       },
       {
@@ -820,7 +820,7 @@ export const en = {
       "simulationNotice": {
         "badge": "SIMULATION STATUS — NOT A FINAL RULE",
         "headline": "Allocation Ratios Are Being Evaluated in Simulation",
-        "body": "In protocol simulation (v0.1), allocations from the Community Pool into the Dynamic Participant Pool are being tested across 50%, 60%, and 70% ratios (with 60% as central candidate). The 60% figure is NOT a finalized protocol rule. Final values remain subject to live testnet stress testing and protocol governance."
+        "body": "In protocol simulation (v0.1), allocations from the Community Pool into the Dynamic Participant Pool are being tested across 50%, 60%, and 70% ratios (with 60% as central candidate). The 60% figure is NOT a finalized protocol rule. Final values remain subject to live network stress testing and protocol governance."
       }
     },
     "section7": {
@@ -1041,7 +1041,7 @@ export const en = {
         "headline": "Build Shared Economic Participation",
         "desc": "For decentralized communities, social groups, and organizations seeking an aligned financial structure where project growth directly enriches the shared community pool.",
         "features": [
-          "10% Community Pool allocation — Testnet baseline (provisional)",
+          "10% Community Pool allocation — Mainnet Beta baseline (provisional)",
           "Continuous inflows from 1.00% protocol trading fee",
           "Multi-asset treasury tracking across all tokens",
           "Transparent on-chain allocation accounting"
@@ -1254,12 +1254,12 @@ export const en = {
   "invariants": {
     "tag": "PROTOCOL INTEGRITY & DETERMINISM",
     "title": "Mathematical Invariants",
-    "subtitle": "These are target invariants for an experimental testnet. Full integer accounting and supply conservation require further verification.",
+    "subtitle": "These are target invariants for PEOPLE Mainnet Beta (early stage). Full integer accounting and supply conservation require further verification.",
     "inv1Title": "Accounting precision",
     "inv1Desc": "Growth accounting and fee splits use integer micro-PPL. Account balances still use JavaScript numbers; full integer accounting is planned.",
     "inv1Formula": "div(n, d) = ⌊n / d⌋; rem = n % d",
     "inv2Title": "Supply Conservation Invariant",
-    "inv2Desc": "These are target invariants for an experimental testnet. Full integer accounting and supply conservation require further verification.",
+    "inv2Desc": "These are target invariants for PEOPLE Mainnet Beta (early stage). Full integer accounting and supply conservation require further verification.",
     "inv2Formula": "∑(balances) + reserves ≡ TotalSupply",
     "inv3Title": "Decoupled Consensus Invariant",
     "inv3Desc": "Participation Power is structurally separated from validator voting power. Participant telemetry and consumer check-ins can never compromise BFT consensus safety or block finality quorums.",
@@ -1283,11 +1283,11 @@ export const en = {
     "termsLink": "Terms of Service"
   },
   "networkMode": {
-    "label": "Network mode",
-    "mainnet": "Mainnet",
+    "label": "PEOPLE Mainnet Beta",
+    "mainnet": "PPL sale",
     "mainnetTitle": "PEOPLE Mainnet Beta: pay USDC or USDT on Base; PPL are credited on the PEOPLE network.",
-    "testnet": "Testnet",
-    "testnetTitle": "Testnet: the PEOPLE test network for creating tokens and NFTs"
+    "testnet": "Create",
+    "testnetTitle": "PEOPLE Mainnet Beta: create tokens and NFTs"
   },
   "a11y": {
     "skipToContent": "Skip to content",

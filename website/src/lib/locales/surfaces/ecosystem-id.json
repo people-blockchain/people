@@ -4,7 +4,7 @@
     "description": "Produk dan alat yang dibangun di atas dan untuk PEOPLE Blockchain."
   },
   "eyebrow": "Ekosistem PEOPLE",
-  "intro": "Produk dan alat di PEOPLE Blockchain. Status mencerminkan apa yang tersedia di jaringan uji hari ini.",
+  "intro": "Produk dan alat di PEOPLE Blockchain. Status mencerminkan apa yang tersedia di PEOPLE Mainnet Beta hari ini.",
   "openLabel": "Buka",
   "categories": {
     "payments": "Pembayaran",
@@ -12,7 +12,7 @@
     "tools": "Alat"
   },
   "statusLabels": {
-    "testnet": "Jaringan uji",
+    "testnet": "PEOPLE Mainnet Beta",
     "in_development": "Dalam pengembangan",
     "live": "Tersedia"
   },
@@ -39,10 +39,10 @@
       "summaryCloud": "Dompet PPL non-kustodial di browser, dengan login email opsional."
     },
     "people-explorer": {
-      "summary": "Blok, transaksi, alamat, token, dan NFT di jaringan uji publik."
+      "summary": "Blok, transaksi, alamat, token, dan NFT di PEOPLE Mainnet Beta."
     },
     "people-peoplescan": {
-      "summary": "Penjelajah blok PEOPLE independen buatan komunitas: telusuri blok, transaksi, token, NFT, dan kontrak di jaringan uji."
+      "summary": "Penjelajah blok PEOPLE independen buatan komunitas: telusuri blok, transaksi, token, NFT, dan kontrak di PEOPLE Mainnet Beta."
     }
   }
 }

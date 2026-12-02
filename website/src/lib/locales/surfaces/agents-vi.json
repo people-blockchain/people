@@ -8,7 +8,7 @@
     "lead": "Agent là phần mềm có thể gửi giao dịch từ một ví chung — chỉ trong phạm vi quy tắc mà cộng đồng của bạn đặt ra và phê duyệt."
   },
   "liveAgent": {
-    "badge": "Hoạt động trên testnet",
+    "badge": "Hoạt động trên Mainnet Beta",
     "title": "Agent cộng đồng số 1",
     "lead": "Một CommunityAgentWallet v2 thực sự đã chi những khoản nhỏ on-chain, trong giới hạn chặt mà ai cũng có thể kiểm tra.",
     "walletLabel": "Ví",

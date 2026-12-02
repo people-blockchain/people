@@ -304,7 +304,7 @@
       },
       {
         "label": "Genel ağ",
-        "value": "Genel testnet v2 çalışıyor. PEOPLE Mainnet Beta 10 Aralık 2026'da açılıyor."
+        "value": "PEOPLE Mainnet Beta 10 Aralık 2026'da açılıyor."
       }
     ],
     "caveat": ""
@@ -436,9 +436,9 @@
       },
       {
         "id": "testnet",
-        "title": "TESTNET",
+        "title": "MAINNET BETA",
         "items": [
-          "Bir genel testnet çalışıyor.",
+          "PEOPLE Mainnet Beta çalışıyor.",
           "PEOPLE Mainnet Beta 10 Aralık 2026'da açılıyor; test token'larının değeri yoktur."
         ]
       },

@@ -9,7 +9,7 @@ import { linkPartnerWalletFromVaultIfAbsent } from "@/lib/partner/service";
 
 export const metadata: Metadata = {
   title: "Local shop | PEOPLE",
-  description: "Merchant loyalty passes and checkout QR on PEOPLE Blockchain testnet.",
+  description: "Merchant loyalty passes and checkout QR on PEOPLE Mainnet Beta.",
   alternates: { canonical: "/lavka" },
   robots: { index: false, follow: false },
 };

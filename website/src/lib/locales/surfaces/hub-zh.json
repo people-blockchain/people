@@ -304,7 +304,7 @@
       },
       {
         "label": "公开网络",
-        "value": "公开测试网 v2 正在运行。PEOPLE Mainnet Beta 将于 2026 年 12 月 10 日开启。"
+        "value": "PEOPLE Mainnet Beta 将于 2026 年 12 月 10 日开启。"
       }
     ],
     "caveat": ""
@@ -436,9 +436,9 @@
       },
       {
         "id": "testnet",
-        "title": "TESTNET",
+        "title": "MAINNET BETA",
         "items": [
-          "公开测试网正在运行。",
+          "PEOPLE Mainnet Beta 正在运行。",
           "PEOPLE Mainnet Beta 将于 2026 年 12 月 10 日开启；测试代币没有价值。"
         ]
       },

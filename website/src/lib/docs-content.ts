@@ -18,8 +18,8 @@ export const docsContent: Record<Language, Guide> = {
     "eyebrow": "БАЗА ЗНАНИЙ / PEOPLE",
     "title": "Разберитесь.\nПопробуйте.\nУчаствуйте.",
     "description": "От первого кошелька до своей ноды — понятное руководство по PEOPLE Blockchain.",
-    "notice": "Тестовая сеть",
-    "noticeText": "Эта документация описывает публичную тестовую сеть. 10 декабря 2026 года открывается PEOPLE Mainnet Beta: вы платите USDC или USDT в сети Base, а PPL сразу зачисляются в PEOPLE Mainnet Beta. Доступность операций зависит от подключения сайта и версии сети. Тестовые монеты не являются обещанием дохода.",
+    "notice": "PEOPLE Mainnet Beta",
+    "noticeText": "Эта документация описывает PEOPLE Mainnet Beta. 10 декабря 2026 года открывается продажа PPL: вы платите USDC или USDT в сети Base, а PPL сразу зачисляются в PEOPLE Mainnet Beta. Доступность операций зависит от подключения сайта и версии сети. Тестовые монеты не являются обещанием дохода.",
     "contents": "В этом руководстве",
     "search": "Найти в документации",
     "empty": "Ничего не найдено. Попробуйте «кошелёк», «награды» или «нода».",
@@ -28,7 +28,7 @@ export const docsContent: Record<Language, Guide> = {
     "read": "Перейти к инструкции",
     "nodeQuickStart": {
       "title": "Своя нода — одна команда",
-      "intro": "Установите и запустите Docker. Команда ниже запускает обычную проверяющую ноду с постоянным хранилищем в публичной тестовой сети. Кошелёк, залог и приватные ключи не нужны.",
+      "intro": "Установите и запустите Docker. Команда ниже запускает обычную проверяющую ноду с постоянным хранилищем в PEOPLE Mainnet Beta. Кошелёк, залог и приватные ключи не нужны.",
       "copy": "Копировать",
       "copied": "Скопировано",
       "copyManual": "Выделите команду и скопируйте вручную.",
@@ -112,7 +112,7 @@ export const docsContent: Record<Language, Guide> = {
           },
           {
             "title": "02 · Проверьте подключение",
-            "text": "В кошельке должен отображаться статус Testnet. Если видите, что сеть недоступна, подождите и обновите страницу."
+            "text": "В кошельке должен отображаться статус PEOPLE Mainnet Beta. Если видите, что сеть недоступна, подождите и обновите страницу."
           },
           {
             "title": "03 · Получите тестовые PPL",
@@ -173,7 +173,7 @@ export const docsContent: Record<Language, Guide> = {
       },
       {
         "id": "create",
-        "title": "Создавайте в тестовой сети",
+        "title": "Создавайте в PEOPLE Mainnet Beta",
         "lead": "Выберите подходящий инструмент и проверьте результат в сканере.",
         "items": [
           {
@@ -240,7 +240,7 @@ export const docsContent: Record<Language, Guide> = {
           },
           {
             "title": "02 · Проверьте блок выше",
-            "text": "Используйте команду в блоке выше. Она закреплена за текущим публичным выпуском тестовой сети. Не подставляйте другие образы или адреса сети."
+            "text": "Используйте команду в блоке выше. Она закреплена за текущим публичным выпуском сети. Не подставляйте другие образы или адреса сети."
           },
           {
             "title": "03 · Скопируйте и выполните команду",
@@ -401,10 +401,10 @@ export const docsContent: Record<Language, Guide> = {
       {
         "id": "product-phases",
         "title": "Что уже можно использовать",
-        "lead": "Что уже работает в тестовой сети и что будет дальше. PEOPLE Mainnet Beta открывается 10 декабря 2026 года.",
+        "lead": "Что уже работает в сети PEOPLE и что будет дальше. PEOPLE Mainnet Beta открывается 10 декабря 2026 года.",
         "items": [
           {
-            "title": "Доступно сейчас · тестовая сеть",
+            "title": "Доступно сейчас · PEOPLE Mainnet Beta",
             "text": "Кошелёк, фабрика токенов и NFT, обмен на тестовые PPL, контракты и распределение комиссий."
           },
           {
@@ -489,8 +489,8 @@ export const docsContent: Record<Language, Guide> = {
     "eyebrow": "KNOWLEDGE BASE / PEOPLE",
     "title": "Understand.\nTry it.\nTake part.",
     "description": "From your first wallet to your own node — a practical guide to PEOPLE Blockchain.",
-    "notice": "Test network",
-    "noticeText": "This documentation covers the public testnet. PEOPLE Mainnet Beta opens on 10 December 2026: you pay in USDC or USDT on Base, and PPL are credited immediately on PEOPLE Mainnet Beta. Available operations depend on the site connection and network version. Test coins are not a promise of income.",
+    "notice": "PEOPLE Mainnet Beta",
+    "noticeText": "This documentation covers PEOPLE Mainnet Beta. The PPL sale opens on 10 December 2026: you pay in USDC or USDT on Base, and PPL are credited immediately on PEOPLE Mainnet Beta. Available operations depend on the site connection and network version. Test coins are not a promise of income.",
     "contents": "In this guide",
     "search": "Search documentation",
     "empty": "No results. Try “wallet”, “rewards” or “node”.",
@@ -499,7 +499,7 @@ export const docsContent: Record<Language, Guide> = {
     "read": "Read the guide",
     "nodeQuickStart": {
       "title": "Your node — one command",
-      "intro": "Install and start Docker. The command below runs a verifying follower node with persistent storage on the public testnet. No wallet, bond or private keys are required.",
+      "intro": "Install and start Docker. The command below runs a verifying follower node with persistent storage on PEOPLE Mainnet Beta. No wallet, bond or private keys are required.",
       "copy": "Copy",
       "copied": "Copied",
       "copyManual": "Select the command and copy it manually.",
@@ -583,7 +583,7 @@ export const docsContent: Record<Language, Guide> = {
           },
           {
             "title": "02 · Check the connection",
-            "text": "The wallet should show Testnet status. If the network seems unavailable, wait a moment and refresh the page."
+            "text": "The wallet should show PEOPLE Mainnet Beta status. If the network seems unavailable, wait a moment and refresh the page."
           },
           {
             "title": "03 · Get test PPL",
@@ -644,7 +644,7 @@ export const docsContent: Record<Language, Guide> = {
       },
       {
         "id": "create",
-        "title": "Build on the test network",
+        "title": "Build on PEOPLE Mainnet Beta",
         "lead": "Choose a tool and verify the result in the explorer.",
         "items": [
           {
@@ -711,7 +711,7 @@ export const docsContent: Record<Language, Guide> = {
           },
           {
             "title": "02 · Check the panel above",
-            "text": "Use the command in the panel above. It is pinned to the current public testnet release. Do not substitute other images or network URLs."
+            "text": "Use the command in the panel above. It is pinned to the current public network release. Do not substitute other images or network URLs."
           },
           {
             "title": "03 · Copy and run the command",
@@ -872,10 +872,10 @@ export const docsContent: Record<Language, Guide> = {
       {
         "id": "product-phases",
         "title": "What you can use",
-        "lead": "What already works on the test network and what comes next. PEOPLE Mainnet Beta opens on 10 December 2026.",
+        "lead": "What already works on the PEOPLE network and what comes next. PEOPLE Mainnet Beta opens on 10 December 2026.",
         "items": [
           {
-            "title": "Available now · test network",
+            "title": "Available now · PEOPLE Mainnet Beta",
             "text": "Wallet, token and NFT factory, swaps for test PPL, contracts and fee routing."
           },
           {

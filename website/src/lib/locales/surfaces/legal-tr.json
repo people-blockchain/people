@@ -13,8 +13,8 @@
       {
         "title": "Bu politika kimler için geçerlidir",
         "body": [
-          "Bu politika, PEOPLE Blockchain proje operatörleri (\"biz\") tarafından işletilen www.peopleblockchain.network web sitesini (\"site\") açıklar. Herkese açık sayfaları ziyaret ettiğinizde, tarayıcı içi cüzdanı kullandığınızda, test ağını incelediğinizde veya iş ortağı portalında oturum açtığınızda geçerlidir.",
-          "Bu politika, blokzincir verilerinin herkese açık doğasını değiştirmez. PEOPLE Blockchain test ağındaki zincir üstü etkinlik herkes tarafından görülebilir ve onaylandıktan sonra gizli hale getirilemez."
+          "Bu politika, PEOPLE Blockchain proje operatörleri (\"biz\") tarafından işletilen www.peopleblockchain.network web sitesini (\"site\") açıklar. Herkese açık sayfaları ziyaret ettiğinizde, tarayıcı içi cüzdanı kullandığınızda, PEOPLE Mainnet Beta'yı incelediğinizde veya iş ortağı portalında oturum açtığınızda geçerlidir.",
+          "Bu politika, blokzincir verilerinin herkese açık doğasını değiştirmez. PEOPLE Mainnet Beta'daki zincir üstü etkinlik herkes tarafından görülebilir ve onaylandıktan sonra gizli hale getirilemez."
         ]
       },
       {
@@ -45,14 +45,14 @@
       {
         "title": "Bilgileri nasıl kullanırız",
         "body": [
-          "Yukarıdaki verileri siteyi işletmek, iş ortaklarının kimliğini doğrulamak, talep ettiğiniz sihirli bağlantı e-postalarını göndermek, iş ortağı panelinizi görüntülemek, kayıt sırasında referansları atamak, bir adresi bağladığınızda cüzdan sahipliğini doğrulamak ve görüntülemeyi seçtiğiniz bakiyeler için herkese açık test ağı verilerini okumak amacıyla kullanırız.",
+          "Yukarıdaki verileri siteyi işletmek, iş ortaklarının kimliğini doğrulamak, talep ettiğiniz sihirli bağlantı e-postalarını göndermek, iş ortağı panelinizi görüntülemek, kayıt sırasında referansları atamak, bir adresi bağladığınızda cüzdan sahipliğini doğrulamak ve görüntülemeyi seçtiğiniz bakiyeler için herkese açık PEOPLE Mainnet Beta verilerini okumak amacıyla kullanırız.",
           "Kişisel bilgilerinizi satmayız."
         ]
       },
       {
-        "title": "Blokzincir ve test ağı",
+        "title": "Blokzincir ve PEOPLE Mainnet Beta",
         "body": [
-          "PEOPLE Blockchain, herkese açık bir test ağı (beta) olarak sunulmaktadır. Zincirdeki işlemler, adresler ve bakiyeler herkese açıktır ve zincire dahil edildikten sonra kalıcıdır. Test PPL'nin parasal bir değeri yoktur ve gelecekteki bir değerin veya gelirin vaadi değildir. PPL satışındaki alımlar Base üzerinde herkese açık işlemlerdir.",
+          "PEOPLE Blockchain, PEOPLE Mainnet Beta olarak sunulmaktadır. Zincirdeki işlemler, adresler ve bakiyeler herkese açıktır ve zincire dahil edildikten sonra kalıcıdır. Test PPL'nin parasal bir değeri yoktur ve gelecekteki bir değerin veya gelirin vaadi değildir. PPL satışındaki alımlar Base üzerinde herkese açık işlemlerdir.",
           "Web sitesi hesabınızı silmek, zincir üstü geçmişi kaldırmaz veya değiştirmez."
         ]
       },
@@ -95,7 +95,7 @@
   },
   "terms": {
     "title": "Hizmet Şartları",
-    "subtitle": "Ağ test/beta aşamasındayken PEOPLE Blockchain web sitesinin ve iş ortağı araçlarının kullanımına ilişkin kurallar.",
+    "subtitle": "Ağ beta aşamasındayken PEOPLE Blockchain web sitesinin ve iş ortağı araçlarının kullanımına ilişkin kurallar.",
     "effectiveLabel": "Yürürlük tarihi",
     "effectiveDate": "23 Ekim 2026",
     "backHome": "Ana sayfaya dön",
@@ -112,10 +112,10 @@
         ]
       },
       {
-        "title": "Test ağı ve beta durumu",
+        "title": "PEOPLE Mainnet Beta durumu",
         "body": [
-          "PEOPLE Blockchain, bir test / beta ağı olarak sunulmaktadır. Özellikler önceden bildirilmeksizin değişebilir, bozulabilir veya kaldırılabilir. Site ve ağ \"olduğu gibi\" ve \"mevcut olduğu şekilde\" sunulmaktadır.",
-          "10 Aralık 2026 tarihinde PEOPLE ağı PEOPLE Mainnet Beta olarak açılır: bu, erken bir aşamadaki gerçek ana ağdır. Base üzerinde USDC veya USDT ile ödeme yaparsınız ve PPL anında PEOPLE Mainnet Beta üzerinde tanımlanır. \"Beta\", bu erken aşamayı ve kişiler arasındaki transferlerin yaklaşık 1.000 doğrulanmış katılımcıdan sonra açılması gibi beraberindeki sınırları ifade eder. Ürünü denemek için ayrı bir halka açık test ağı sunulmaya devam edebilir; oradaki test token'larının parasal değeri yoktur."
+          "PEOPLE Blockchain, PEOPLE Mainnet Beta (erken aşama) olarak sunulmaktadır. Özellikler önceden bildirilmeksizin değişebilir, bozulabilir veya kaldırılabilir. Site ve ağ \"olduğu gibi\" ve \"mevcut olduğu şekilde\" sunulmaktadır.",
+          "10 Aralık 2026 tarihinde PEOPLE ağı PEOPLE Mainnet Beta olarak açılır: bu, erken bir aşamadaki gerçek ana ağdır. Base üzerinde USDC veya USDT ile ödeme yaparsınız ve PPL anında PEOPLE Mainnet Beta üzerinde tanımlanır. \"Beta\", bu erken aşamayı ve kişiler arasındaki transferlerin yaklaşık 1.000 doğrulanmış katılımcıdan sonra açılması gibi beraberindeki sınırları ifade eder. Ürünü denemek için ayrı bir halka açık deneme ortamı sunulmaya devam edebilir; oradaki test token'larının parasal değeri yoktur."
         ]
       },
       {
@@ -133,7 +133,7 @@
         "title": "Yatırım veya finansal tavsiye değildir",
         "body": [
           "Bu sitedeki hiçbir şey yatırım, vergi veya hukuki tavsiye değildir. Kâr, getiri, token fiyatı, borsa listelemesi veya herhangi bir türde gelir vaat etmeyiz.",
-          "Test PPL ve diğer test ağı varlıklarının parasal bir değeri yoktur. Test tokenlarına sahip olmak veya kazanmak, ayrı ve bağlayıcı bir program yayımlamadıkça sizi ana ağ tokenlarına, paraya veya gelecekteki tahsislere hak sahibi kılmaz; burada böyle bir program vaat edilmemektedir."
+          "Test PPL ve diğer test varlıklarının parasal bir değeri yoktur. Test tokenlarına sahip olmak veya kazanmak, ayrı ve bağlayıcı bir program yayımlamadıkça sizi ana ağ tokenlarına, paraya veya gelecekteki tahsislere hak sahibi kılmaz; burada böyle bir program vaat edilmemektedir."
         ]
       },
       {
@@ -175,7 +175,7 @@
       {
         "title": "Sorumluluk reddi",
         "body": [
-          "Yasaların izin verdiği azami ölçüde; ticarete elverişlilik, belirli bir amaca uygunluk ve ihlal etmeme garantilerini reddederiz. Siteyi veya test ağını kullanmaktan kaynaklanan, token, anahtar veya veri kaybı dahil dolaylı, arızi ya da sonuç olarak ortaya çıkan zararlardan sorumlu değiliz.",
+          "Yasaların izin verdiği azami ölçüde; ticarete elverişlilik, belirli bir amaca uygunluk ve ihlal etmeme garantilerini reddederiz. Siteyi veya ağı kullanmaktan kaynaklanan, token, anahtar veya veri kaybı dahil dolaylı, arızi ya da sonuç olarak ortaya çıkan zararlardan sorumlu değiliz.",
           "Bazı yargı bölgeleri belirli sınırlamalara izin vermez; bu durumlarda sorumluluğumuz yasaların izin verdiği azami ölçüyle sınırlıdır."
         ]
       },

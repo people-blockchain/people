@@ -58,7 +58,7 @@
     {
       "id": "everyone",
       "title": "面向所有人",
-      "body": "只需手机或浏览器。无需矿机和大额质押。30 秒创建钱包，在测试网上试用。"
+      "body": "只需手机或浏览器。无需矿机和大额质押。30 秒创建钱包，在 PEOPLE Mainnet Beta 上试用。"
     },
     {
       "id": "contracts",
@@ -71,7 +71,7 @@
   "footerCta": {
     "title": "PEOPLE Mainnet Beta · 12 月 10 日开启",
     "body": "早来、折腾、告诉我们哪里不好用。",
-    "cta": "在测试网开始"
+    "cta": "开始使用 PEOPLE Mainnet Beta"
   },
   "notInvestmentDisclaimer": "这是参与网络，不是投资。",
   "visuals": {
@@ -121,7 +121,7 @@
   },
   "foundersTeaser": {
     "eyebrow": "百万创始人",
-    "lead": "已验证参与者获得编号、早期入场奖励，以及在 PEOPLE Blockchain 测试网上的活动积分。",
+    "lead": "已验证参与者获得编号、早期入场奖励，以及在 PEOPLE Mainnet Beta 上的活动积分。",
     "cta": "加入创始人计划",
     "href": "/founders",
     "titleWithNumber": "在 PEOPLE Mainnet Beta 前成为第 {{n}} 号创始人",

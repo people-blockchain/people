@@ -63,7 +63,7 @@ export type ExplorerCopyContent = {
 const baseExplorerCopy: Record<string, ExplorerCopyContent> = {
   en: {
     title: "Explorer",
-    lead: "Blocks, transactions, addresses, tokens, and NFTs on the public testnet.",
+    lead: "Blocks, transactions, addresses, tokens, and NFTs on PEOPLE Mainnet Beta.",
     search: "Search",
     searchHint: "Address, transaction id, or block height",
     blocks: "Blocks",
@@ -90,7 +90,7 @@ const baseExplorerCopy: Record<string, ExplorerCopyContent> = {
     failed: "Failed",
     empty: "Nothing to show yet.",
     networkUnavailable: "Network temporarily unavailable",
-    testnet: "Testnet",
+    testnet: "PEOPLE Mainnet Beta",
     notFound: "Not found on this node (history may be pruned).",
     owner: "Owner",
     creator: "Creator",
@@ -112,7 +112,7 @@ const baseExplorerCopy: Record<string, ExplorerCopyContent> = {
   },
   ru: {
     title: "Сканер",
-    lead: "Блоки, транзакции, адреса, токены и NFT в публичном testnet.",
+    lead: "Блоки, транзакции, адреса, токены и NFT в PEOPLE Mainnet Beta.",
     search: "Поиск",
     searchHint: "Адрес, id транзакции или высота блока",
     blocks: "Блоки",
@@ -139,7 +139,7 @@ const baseExplorerCopy: Record<string, ExplorerCopyContent> = {
     failed: "Ошибка",
     empty: "Пока нечего показать.",
     networkUnavailable: "Сеть временно недоступна",
-    testnet: "Testnet",
+    testnet: "PEOPLE Mainnet Beta",
     notFound: "На этой ноде не найдено (история могла быть обрезана).",
     owner: "Владелец",
     creator: "Автор",

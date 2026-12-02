@@ -128,7 +128,7 @@ export const es: LocaleContent = {
     "principles": [
       {
         "label": "Base del libro mayor",
-        "value": "Testnet multiactivo"
+        "value": "Mainnet Beta multiactivo"
       },
       {
         "label": "Motor de consenso",
@@ -193,7 +193,7 @@ export const es: LocaleContent = {
       },
       {
         "title": "Economía comunitaria",
-        "desc": "Cada token creado bajo la plantilla estándar de testnet asigna de forma determinista el 10% de su suministro inicial y una fracción de las tarifas de negociación al Community Pool (parámetro provisional).",
+        "desc": "Cada token creado bajo la plantilla estándar asigna de forma determinista el 10% de su suministro inicial y una fracción de las tarifas de negociación al Community Pool (parámetro provisional).",
         "tag": "Reciclaje de valor"
       },
       {
@@ -822,7 +822,7 @@ export const es: LocaleContent = {
       "simulationNotice": {
         "badge": "ESTADO DE SIMULACIÓN — NO ES UNA REGLA FINAL",
         "headline": "Los ratios de asignación se están evaluando en simulación",
-        "body": "En la simulación del protocolo (v0.1), las asignaciones desde el Community Pool hacia el Dynamic Participant Pool se prueban en proporciones de 50%, 60% y 70% (con 60% como candidato central). La cifra del 60% NO es una regla de protocolo finalizada. Los valores finales siguen sujetos a pruebas de estrés en la testnet en vivo y gobernanza del protocolo."
+        "body": "En la simulación del protocolo (v0.1), las asignaciones desde el Community Pool hacia el Dynamic Participant Pool se prueban en proporciones de 50%, 60% y 70% (con 60% como candidato central). La cifra del 60% NO es una regla de protocolo finalizada. Los valores finales siguen sujetos a pruebas de estrés en PEOPLE Mainnet Beta y gobernanza del protocolo."
       }
     },
     "section7": {
@@ -1043,7 +1043,7 @@ export const es: LocaleContent = {
         "headline": "Construye participación económica compartida",
         "desc": "Para comunidades descentralizadas, grupos sociales y organizaciones que buscan una estructura financiera alineada donde el crecimiento del proyecto enriquece directamente el fondo comunitario compartido.",
         "features": [
-          "10% de asignación al Community Pool — Línea base de Testnet (provisional)",
+          "10% de asignación al Community Pool — Línea base de PEOPLE Mainnet Beta (provisional)",
           "Entradas continuas por la tarifa de negociación del protocolo del 1.00%",
           "Seguimiento de tesorería multi-activo en todos los tokens",
           "Contabilidad transparente de asignaciones en cadena"
@@ -1256,12 +1256,12 @@ export const es: LocaleContent = {
   "invariants": {
     "tag": "INTEGRIDAD Y DETERMINISMO DEL PROTOCOLO",
     "title": "Invariantes matemáticos",
-    "subtitle": "Son invariantes objetivo de una testnet experimental. La contabilidad enteramente en enteros y la conservación de la oferta requieren más verificación.",
+    "subtitle": "Son invariantes objetivo para PEOPLE Mainnet Beta (etapa inicial). La contabilidad enteramente en enteros y la conservación de la oferta requieren más verificación.",
     "inv1Title": "Precisión contable",
     "inv1Desc": "La contabilidad Growth y el reparto de comisiones usan micro-PPL enteros. Los saldos aún usan números JavaScript; la contabilidad completamente entera está prevista.",
     "inv1Formula": "div(n, d) = ⌊n / d⌋; rem = n % d",
     "inv2Title": "Invariante de conservación de suministro",
-    "inv2Desc": "Son invariantes objetivo de una testnet experimental. La contabilidad enteramente en enteros y la conservación de la oferta requieren más verificación.",
+    "inv2Desc": "Son invariantes objetivo para PEOPLE Mainnet Beta (etapa inicial). La contabilidad enteramente en enteros y la conservación de la oferta requieren más verificación.",
     "inv2Formula": "∑(balances) + reserves ≡ TotalSupply",
     "inv3Title": "Invariante de consenso desacoplado",
     "inv3Desc": "El Poder de Participación está estructuralmente separado del poder de voto de los validadores. La telemetría y los check-ins de los participantes nunca pueden comprometer la seguridad del consenso BFT ni los quórums de finalidad de bloque.",
@@ -1285,11 +1285,11 @@ export const es: LocaleContent = {
     "termsLink": "Términos de servicio"
   },
   "networkMode": {
-    "label": "Modo de red",
-    "mainnet": "Red principal",
+    "label": "PEOPLE Mainnet Beta",
+    "mainnet": "Venta de PPL",
     "mainnetTitle": "PEOPLE Mainnet Beta: paga con USDC o USDT en Base; los PPL se acreditan en la red PEOPLE.",
-    "testnet": "Red de pruebas",
-    "testnetTitle": "Red de pruebas: la red de pruebas PEOPLE para crear tokens y NFT"
+    "testnet": "Crear",
+    "testnetTitle": "PEOPLE Mainnet Beta: crea tokens y NFT"
   },
   "a11y": {
     "skipToContent": "Saltar al contenido",

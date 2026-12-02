@@ -68,7 +68,7 @@
   "errNotCollection": "That address is not a collection made by this factory. Check it, or switch to a single item.",
   "errInvalidAddress": "Enter a valid 0x address.",
   "errFactoryMissing": "The NFT factory is not deployed on this network yet.",
-  "errWrongNetwork": "Your wallet is on a different network. Switch to PEOPLE Blockchain testnet and try again.",
+  "errWrongNetwork": "Your wallet is on a different network. Switch to PEOPLE Mainnet Beta and try again.",
   "errTimeout": "The transaction is taking too long. It was not sent again; use Continue to check it.",
   "errUnknown": "Something went wrong. Nothing was minted twice. Try again.",
   "errStableFeeUnavailable": "Stablecoin payment is temporarily unavailable. Please pay in PPL.",

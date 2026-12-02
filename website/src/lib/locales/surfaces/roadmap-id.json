@@ -8,20 +8,20 @@
     "done": "Sudah jalan",
     "in_progress": "Sedang dikerjakan",
     "planned_unapproved": "Direncanakan",
-    "live_on_testnet": "Di testnet",
+    "live_on_testnet": "Di Mainnet Beta",
     "proposed_pending_vote": "Diusulkan / menunggu voting"
   },
   "sectionTitles": {
     "done": "Sudah jalan",
     "in_progress": "Sedang dikerjakan",
     "planned_unapproved": "Direncanakan",
-    "live_on_testnet": "Di testnet",
+    "live_on_testnet": "Di Mainnet Beta",
     "proposed_pending_vote": "Diusulkan / menunggu voting"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "Testnet PEOPLE Blockchain (EVM)",
-      "summary": "Mengembangkan testnet PEOPLE Blockchain di EVM. Tahap 1 (chain/) berjalan; testnet publik saat ini masih di node legacy people-node dengan RPC baca-saja."
+      "title": "PEOPLE Mainnet Beta (EVM)",
+      "summary": "Mengembangkan PEOPLE Mainnet Beta di EVM. Tahap 1 (chain/) berjalan; jaringan publik saat ini masih di node legacy people-node dengan RPC baca-saja."
     },
     "genesis-snapshot-0x": {
       "title": "Estado en genesis",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: fábrica, curva, AMM, NFT",
-      "summary": "Modul protokol sudah berjalan di node testnet; targetnya Solidity diaudit di testnet PEOPLE Blockchain, termasuk AMM gaya Uniswap V2."
+      "summary": "Modul protokol sudah berjalan di node jaringan saat ini; targetnya Solidity diaudit di PEOPLE Mainnet Beta, termasuk AMM gaya Uniswap V2."
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
@@ -84,7 +84,7 @@
       "summary": "Hubungkan atau buat dompet lewat modal di halaman mana pun — tanpa pindah layar. Diluncurkan di seluruh situs."
     },
     "cosmos-evm-smart-accounts": {
-      "title": "Akun pintar di testnet",
+      "title": "Akun pintar di Mainnet Beta",
       "summary": "ERC-4337 atau setara: masuk dengan Google, email, atau passkey; dompet otomatis tanpa seed phrase (opsional ekspor kunci). Saat daftar: «Buat dompet dengan Google/email» atau «Hubungkan milik Anda». Tanpa gas: N transaksi pertama pengguna baru dibayar paymaster dari dana komunitas/proyek."
     },
     "ai-monthly-community-report": {
@@ -101,7 +101,7 @@
     },
     "founders-stage2-points-antibot": {
       "title": "Sejuta pendiri — tahap 2: poin & anti-bot",
-      "summary": "Poin harian untuk aksi nyata di testnet (swap, feed, token, NFT, pool, vote) dan skor anti-Sybil; poin referral hanya setelah undangan terverifikasi dan bertindak."
+      "summary": "Poin harian untuk aksi on-chain nyata (swap, feed, token, NFT, pool, vote) dan skor anti-Sybil; poin referral hanya setelah undangan terverifikasi dan bertindak."
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Sejuta pendiri — tahap 3: registri & bagian Growth",
@@ -140,8 +140,8 @@
       "summary": "Launch form captures goal, distribution, vesting, team and links; the site builds a project page with a tokenomics chart and short lightpaper (extendable to a white paper), PDF download and embed. Planning only."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Mainnet migration via testnet snapshot",
-      "summary": "Move projects to mainnet using a testnet balance snapshot; each project confirms its tokenomics before migration. Planning only."
+      "title": "Migrasi mainnet via snapshot Mainnet Beta",
+      "summary": "Pindahkan proyek ke mainnet menggunakan snapshot saldo Mainnet Beta; setiap proyek mengonfirmasi tokenomiknya sebelum migrasi. Hanya perencanaan."
     },
     "ambassador-promo-kit": {
       "title": "Ambassador promo kit",

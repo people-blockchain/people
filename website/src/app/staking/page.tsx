@@ -7,11 +7,11 @@ import { SITE_NAME } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Staking | PEOPLE Blockchain",
   description:
-    "Delegate test PPL to a validator on PEOPLE Blockchain testnet, earn a share of rewards, and help secure the network.",
+    "Delegate PPL to a validator on PEOPLE Mainnet Beta, earn a share of rewards, and help secure the network.",
   alternates: { canonical: "/staking" },
   openGraph: {
     title: "Stake PPL",
-    description: "Delegate, undelegate, redelegate and claim staking rewards on the testnet.",
+    description: "Delegate, undelegate, redelegate and claim staking rewards on PEOPLE Mainnet Beta.",
     type: "website",
     siteName: SITE_NAME,
     url: "/staking",

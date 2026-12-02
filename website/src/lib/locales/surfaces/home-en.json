@@ -58,7 +58,7 @@
     {
       "id": "everyone",
       "title": "For everyone",
-      "body": "All you need is a phone or a browser. No mining rigs and no big stake. Create a wallet in 30 seconds and try it on the testnet."
+      "body": "All you need is a phone or a browser. No mining rigs and no big stake. Create a wallet in 30 seconds and try it on PEOPLE Mainnet Beta."
     },
     {
       "id": "contracts",
@@ -71,7 +71,7 @@
   "footerCta": {
     "title": "PEOPLE Mainnet Beta · Opens Dec 10",
     "body": "Be early, break things, tell us what sucks.",
-    "cta": "Start on testnet"
+    "cta": "Start on Mainnet Beta"
   },
   "notInvestmentDisclaimer": "This is participation in a network, not an investment.",
   "visuals": {
@@ -96,7 +96,7 @@
   },
   "foundersTeaser": {
     "eyebrow": "Million founders",
-    "lead": "Verified participants get their number, an early-entry bonus, and activity points on the PEOPLE Blockchain testnet.",
+    "lead": "Verified participants get their number, an early-entry bonus, and activity points on PEOPLE Mainnet Beta.",
     "cta": "Join founders",
     "href": "/founders",
     "titleWithNumber": "Become founder № {{n}} before PEOPLE Mainnet Beta",

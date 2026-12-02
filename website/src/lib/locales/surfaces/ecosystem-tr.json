@@ -4,7 +4,7 @@
     "description": "PEOPLE Blockchain üzerinde ve onun için geliştirilen ürünler ve araçlar."
   },
   "eyebrow": "PEOPLE Ekosistemi",
-  "intro": "PEOPLE Blockchain üzerindeki ürünler ve araçlar. Durumlar test ağında bugün nelerin kullanılabilir olduğunu gösterir.",
+  "intro": "PEOPLE Blockchain üzerindeki ürünler ve araçlar. Durumlar PEOPLE Mainnet Beta'da bugün nelerin kullanılabilir olduğunu gösterir.",
   "openLabel": "Aç",
   "categories": {
     "payments": "Ödemeler",
@@ -12,7 +12,7 @@
     "tools": "Araçlar"
   },
   "statusLabels": {
-    "testnet": "Test ağı",
+    "testnet": "PEOPLE Mainnet Beta",
     "in_development": "Geliştirme aşamasında",
     "live": "Kullanılabilir"
   },
@@ -39,10 +39,10 @@
       "summaryCloud": "Tarayıcıda isteğe bağlı email girişi olan, saklamasız bir PPL cüzdanı."
     },
     "people-explorer": {
-      "summary": "Herkese açık test ağında bloklar, işlemler, adresler, tokenlar ve NFT'ler."
+      "summary": "PEOPLE Mainnet Beta'da bloklar, işlemler, adresler, tokenlar ve NFT'ler."
     },
     "people-peoplescan": {
-      "summary": "PEOPLE için bağımsız, topluluk tarafından geliştirilen blok gezgini: test ağında blokları, işlemleri, tokenları, NFT'leri ve sözleşmeleri inceleyin."
+      "summary": "PEOPLE için bağımsız, topluluk tarafından geliştirilen blok gezgini: PEOPLE Mainnet Beta'da blokları, işlemleri, tokenları, NFT'leri ve sözleşmeleri inceleyin."
     }
   }
 }

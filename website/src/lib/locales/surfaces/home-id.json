@@ -58,7 +58,7 @@
     {
       "id": "everyone",
       "title": "Untuk semua orang",
-      "body": "Cukup ponsel atau browser. Tanpa rig mining dan stake besar. Buat dompet dalam 30 detik dan coba di testnet."
+      "body": "Cukup ponsel atau browser. Tanpa rig mining dan stake besar. Buat dompet dalam 30 detik dan coba di PEOPLE Mainnet Beta."
     },
     {
       "id": "contracts",
@@ -71,7 +71,7 @@
   "footerCta": {
     "title": "PEOPLE Mainnet Beta · Dibuka 10 Desember",
     "body": "Datang lebih awal, rusakkan hal-hal, beri tahu apa yang jelek.",
-    "cta": "Mulai di testnet"
+    "cta": "Mulai di Mainnet Beta"
   },
   "notInvestmentDisclaimer": "Ini partisipasi di jaringan, bukan investasi.",
   "visuals": {
@@ -121,7 +121,7 @@
   },
   "foundersTeaser": {
     "eyebrow": "Sejuta pendiri",
-    "lead": "Peserta terverifikasi mendapat nomor, bonus masuk awal, dan poin aktivitas di testnet PEOPLE Blockchain.",
+    "lead": "Peserta terverifikasi mendapat nomor, bonus masuk awal, dan poin aktivitas di PEOPLE Mainnet Beta.",
     "cta": "Gabung pendiri",
     "href": "/founders",
     "titleWithNumber": "Jadilah pendiri #{{n}} sebelum PEOPLE Mainnet Beta",

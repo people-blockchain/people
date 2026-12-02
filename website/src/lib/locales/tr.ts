@@ -128,7 +128,7 @@ export const tr: LocaleContent = {
     "principles": [
       {
         "label": "Defter Temeli",
-        "value": "Çok varlıklı test ağı"
+        "value": "Çok varlıklı Mainnet Beta"
       },
       {
         "label": "Konsensüs Motoru",
@@ -193,7 +193,7 @@ export const tr: LocaleContent = {
       },
       {
         "title": "Topluluk Ekonomisi",
-        "desc": "Standart testnet şablonu altında oluşturulan her token, ilk arzının %10'unu ve işlem ücretlerinin bir payını deterministik olarak Topluluk Havuzuna yönlendirir (geçici parametre).",
+        "desc": "Standart şablon altında oluşturulan her token, ilk arzının %10'unu ve işlem ücretlerinin bir payını deterministik olarak Topluluk Havuzuna yönlendirir (geçici parametre).",
         "tag": "Değer Geri Kazanımı"
       },
       {
@@ -822,7 +822,7 @@ export const tr: LocaleContent = {
       "simulationNotice": {
         "badge": "SİMÜLASYON DURUMU — NİHAİ KURAL DEĞİLDİR",
         "headline": "Tahsisat Oranları Simülasyonda Değerlendirilmektedir",
-        "body": "Protokol simülasyonunda (v0.1), Topluluk Havuzundan Dinamik Katılımcı Havuzuna yapılan tahsisatlar %50, %60 ve %70 oranlarında test edilmektedir (merkezi aday olarak %60 ile). %60 rakamı kesinleşmiş bir protokol kuralı DEĞİLDİR. Nihai değerler canlı testnet stres testine ve protokol yönetişimine tabidir."
+        "body": "Protokol simülasyonunda (v0.1), Topluluk Havuzundan Dinamik Katılımcı Havuzuna yapılan tahsisatlar %50, %60 ve %70 oranlarında test edilmektedir (merkezi aday olarak %60 ile). %60 rakamı kesinleşmiş bir protokol kuralı DEĞİLDİR. Nihai değerler canlı PEOPLE Mainnet Beta stres testine ve protokol yönetişimine tabidir."
       }
     },
     "section7": {
@@ -1043,7 +1043,7 @@ export const tr: LocaleContent = {
         "headline": "Ortak Ekonomik Katılım İnşa Edin",
         "desc": "Proje büyümesinin ortak topluluk havuzunu doğrudan zenginleştirdiği uyumlu bir finansal yapı arayan merkeziyetsiz topluluklar, sosyal gruplar ve kuruluşlar için.",
         "features": [
-          "%10 Topluluk Havuzu tahsisatı — Testnet taban çizgisi (geçici)",
+          "%10 Topluluk Havuzu tahsisatı — Mainnet Beta taban çizgisi (geçici)",
           "%1.00 protokol işlem ücretinden sürekli girişler",
           "Tüm tokenlar genelinde çok varlıklı hazine takibi",
           "Şeffaf zincir üstü tahsisat muhasebesi"
@@ -1256,12 +1256,12 @@ export const tr: LocaleContent = {
   "invariants": {
     "tag": "PROTOKOL BÜTÜNLÜĞÜ VE DETERMINİZM",
     "title": "Matematiksel Değişmezler",
-    "subtitle": "Bunlar deneysel bir test ağının hedef değişmezleridir. Tam sayı muhasebesi ve arzın korunması daha fazla doğrulama gerektirir.",
+    "subtitle": "Bunlar PEOPLE Mainnet Beta'nın (erken aşama) hedef değişmezleridir. Tam sayı muhasebesi ve arzın korunması daha fazla doğrulama gerektirir.",
     "inv1Title": "Muhasebe hassasiyeti",
     "inv1Desc": "Growth muhasebesi ve ücret dağılımı tam sayı mikro-PPL kullanır. Hesap bakiyeleri hâlâ JavaScript sayıları kullanır; tamamen tam sayı muhasebesi planlanmıştır.",
     "inv1Formula": "div(n, d) = ⌊n / d⌋; rem = n % d",
     "inv2Title": "Arz Korunumu Değişmezi",
-    "inv2Desc": "Bunlar deneysel bir test ağının hedef değişmezleridir. Tam sayı muhasebesi ve arzın korunması daha fazla doğrulama gerektirir.",
+    "inv2Desc": "Bunlar PEOPLE Mainnet Beta'nın (erken aşama) hedef değişmezleridir. Tam sayı muhasebesi ve arzın korunması daha fazla doğrulama gerektirir.",
     "inv2Formula": "∑(balances) + reserves ≡ TotalSupply",
     "inv3Title": "Ayrık Konsensüs Değişmezi",
     "inv3Desc": "Katılım Gücü, yapısal olarak doğrulayıcı oy gücünden ayrılmıştır. Katılımcı telemetrisi ve kullanıcı kontrolleri asla BFT konsensüs güvenliğini veya blok kesinlik kitlelerini tehlikeye atamaz.",
@@ -1285,11 +1285,11 @@ export const tr: LocaleContent = {
     "termsLink": "Hizmet Şartları"
   },
   "networkMode": {
-    "label": "Ağ modu",
-    "mainnet": "Ana ağ",
+    "label": "PEOPLE Mainnet Beta",
+    "mainnet": "PPL satışı",
     "mainnetTitle": "PEOPLE Mainnet Beta: Base üzerinde USDC veya USDT ile ödeyin; PPL, PEOPLE ağında tanımlanır.",
-    "testnet": "Test ağı",
-    "testnetTitle": "Test ağı: token ve NFT oluşturmak için PEOPLE test ağı"
+    "testnet": "Oluştur",
+    "testnetTitle": "PEOPLE Mainnet Beta: token ve NFT oluşturun"
   },
   "a11y": {
     "skipToContent": "İçeriğe geç",

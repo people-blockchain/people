@@ -8,20 +8,20 @@
     "done": "مُفعَّل",
     "in_progress": "قيد التنفيذ",
     "planned_unapproved": "مخطط",
-    "live_on_testnet": "على الشبكة التجريبية",
+    "live_on_testnet": "على Mainnet Beta",
     "proposed_pending_vote": "مقترح / بانتظار التصويت"
   },
   "sectionTitles": {
     "done": "مُفعَّل",
     "in_progress": "قيد التنفيذ",
     "planned_unapproved": "مخطط",
-    "live_on_testnet": "على الشبكة التجريبية",
+    "live_on_testnet": "على Mainnet Beta",
     "proposed_pending_vote": "مقترح / بانتظار التصويت"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "شبكة PEOPLE Blockchain التجريبية (EVM)",
-      "summary": "توسيع شبكة PEOPLE Blockchain التجريبية على EVM. المرحلة 1 (chain/) جارية؛ الشبكة التجريبية العامة ما زالت على عقدة legacy people-node مع RPC للقراءة فقط."
+      "title": "PEOPLE Mainnet Beta (EVM)",
+      "summary": "توسيع PEOPLE Mainnet Beta على EVM. المرحلة 1 (chain/) جارية؛ الشبكة العامة الحالية ما زالت على عقدة legacy people-node مع RPC للقراءة فقط."
     },
     "genesis-snapshot-0x": {
       "title": "Estado en genesis",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: fábrica, curva, AMM, NFT",
-      "summary": "وحدات البروتوكول تعمل على عقدة الاختبار؛ الهدف Solidity مُدقَّق على شبكة PEOPLE Blockchain التجريبية، بما فيها AMM بأسلوب Uniswap V2."
+      "summary": "وحدات البروتوكول تعمل على عقدة الشبكة؛ الهدف Solidity مُدقَّق على PEOPLE Mainnet Beta، بما فيها AMM بأسلوب Uniswap V2."
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
@@ -84,7 +84,7 @@
       "summary": "اربط أو أنشئ محفظة في نافذة منبثقة على أي صفحة دون الانتقال لشاشة منفصلة. طرح على كامل الموقع."
     },
     "cosmos-evm-smart-accounts": {
-      "title": "حسابات ذكية على الشبكة التجريبية",
+      "title": "حسابات ذكية على Mainnet Beta",
       "summary": "ERC-4337 أو ما يعادله: تسجيل عبر Google أو البريد أو passkey؛ محفظة تُنشأ تلقائيًا بلا عبارة استرداد (تصدير المفتاح اختياري). عند التسجيل: «إنشاء محفظة بـ Google/البريد» أو «ربط محفظتك». بدون غاز: أول N معاملة للوافدين يدفعها paymaster من صندوق المجتمع أو المشروع."
     },
     "ai-monthly-community-report": {
@@ -101,7 +101,7 @@
     },
     "founders-stage2-points-antibot": {
       "title": "مليون مؤسس — المرحلة 2: نقاط ومكافحة البوت",
-      "summary": "نقاط يومية لأفعال حقيقية على testnet (swap، الخلاصة، token، NFT، pool، تصويت) وتقييم anti-Sybil؛ نقاط الإحالة فقط بعد تحقق المدعو وفعله."
+      "summary": "نقاط يومية لأفعال حقيقية على PEOPLE Mainnet Beta (swap، الخلاصة، token، NFT، pool، تصويت) وتقييم anti-Sybil؛ نقاط الإحالة فقط بعد تحقق المدعو وفعله."
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "مليون مؤسس — المرحلة 3: سجل و حصة Growth",
@@ -140,8 +140,8 @@
       "summary": "Launch form captures goal, distribution, vesting, team and links; the site builds a project page with a tokenomics chart and short lightpaper (extendable to a white paper), PDF download and embed. Planning only."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Mainnet migration via testnet snapshot",
-      "summary": "Move projects to mainnet using a testnet balance snapshot; each project confirms its tokenomics before migration. Planning only."
+      "title": "Mainnet migration via Mainnet Beta snapshot",
+      "summary": "Move projects to mainnet using a Mainnet Beta balance snapshot; each project confirms its tokenomics before migration. Planning only."
     },
     "ambassador-promo-kit": {
       "title": "Ambassador promo kit",

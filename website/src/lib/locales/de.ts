@@ -128,7 +128,7 @@ export const de: LocaleContent = {
     "principles": [
       {
         "label": "Ledger-Fundament",
-        "value": "Testnetz mit mehreren Assets"
+        "value": "Multi-Asset-Mainnet-Beta"
       },
       {
         "label": "Konsens-Engine",
@@ -193,7 +193,7 @@ export const de: LocaleContent = {
       },
       {
         "title": "Community-Ökonomie",
-        "desc": "Jeder Token, der nach der standardmäßigen Testnet-Vorlage erstellt wird, leitet deterministisch 10% seines anfänglichen Angebots und einen Teil der Handelsgebühren an den Community-Pool weiter (vorläufiger Parameter).",
+        "desc": "Jeder Token, der nach der Standardvorlage erstellt wird, leitet deterministisch 10% seines anfänglichen Angebots und einen Teil der Handelsgebühren an den Community-Pool weiter (vorläufiger Parameter).",
         "tag": "Wert-Recycling"
       },
       {
@@ -822,7 +822,7 @@ export const de: LocaleContent = {
       "simulationNotice": {
         "badge": "SIMULATIONSSTATUS — KEINE FINALE REGEL",
         "headline": "Allokationsverhältnisse werden in Simulationen evaluiert",
-        "body": "In der Protokollsimulation (v0.1) werden Zuweisungen aus dem Community-Pool in den dynamischen Teilnehmerpool über Raten von 50%, 60% und 70% getestet (mit 60% als zentralem Kandidaten). Der 60%-Wert ist KEINE finale Protokollregel. Die endgültigen Werte unterliegen Belastungstests im Testnet und der Protokoll-Governance."
+        "body": "In der Protokollsimulation (v0.1) werden Zuweisungen aus dem Community-Pool in den dynamischen Teilnehmerpool über Raten von 50%, 60% und 70% getestet (mit 60% als zentralem Kandidaten). Der 60%-Wert ist KEINE finale Protokollregel. Die endgültigen Werte unterliegen Belastungstests in der PEOPLE Mainnet Beta und der Protokoll-Governance."
       }
     },
     "section7": {
@@ -1043,7 +1043,7 @@ export const de: LocaleContent = {
         "headline": "Gemeinsame wirtschaftliche Teilhabe aufbauen",
         "desc": "Für dezentrale Gemeinschaften, soziale Gruppen und Organisationen, die eine abgestimmte finanzielle Struktur suchen, bei der Projektwachstum direkt dem gemeinsamen Community-Pool zugutekommt.",
         "features": [
-          "10% Community-Pool-Allokation – Testnet-Baseline (vorläufig)",
+          "10% Community-Pool-Allokation – Baseline der PEOPLE Mainnet Beta (vorläufig)",
           "Kontinuierliche Zuflüsse aus 1,00% Protokollhandelsgebühr",
           "Multi-Asset-Treasury-Tracking über alle Token hinweg",
           "Transparente On-Chain-Allokationsbuchführung"
@@ -1256,12 +1256,12 @@ export const de: LocaleContent = {
   "invariants": {
     "tag": "PROTOKOLLINTEGRITÄT & DETERMINISMUS",
     "title": "Mathematische Invarianten",
-    "subtitle": "Dies sind angestrebte Invarianten eines experimentellen Testnetzes. Ganzzahlige Buchführung und Erhaltung der Gesamtmenge müssen weiter geprüft werden.",
+    "subtitle": "Dies sind angestrebte Invarianten für die PEOPLE Mainnet Beta (frühe Phase). Ganzzahlige Buchführung und Erhaltung der Gesamtmenge müssen weiter geprüft werden.",
     "inv1Title": "Genauigkeit der Buchführung",
     "inv1Desc": "Growth-Buchführung und Gebührenverteilung verwenden ganzzahlige Mikro-PPL. Kontostände verwenden noch JavaScript-Zahlen; eine vollständig ganzzahlige Buchführung ist geplant.",
     "inv1Formula": "div(n, d) = ⌊n / d⌋; rem = n % d",
     "inv2Title": "Invariante der Angebotskonservierung",
-    "inv2Desc": "Dies sind angestrebte Invarianten eines experimentellen Testnetzes. Ganzzahlige Buchführung und Erhaltung der Gesamtmenge müssen weiter geprüft werden.",
+    "inv2Desc": "Dies sind angestrebte Invarianten für die PEOPLE Mainnet Beta (frühe Phase). Ganzzahlige Buchführung und Erhaltung der Gesamtmenge müssen weiter geprüft werden.",
     "inv2Formula": "∑(balances) + reserves ≡ TotalSupply",
     "inv3Title": "Invariante des entkoppelten Konsenses",
     "inv3Desc": "Participation Power ist strukturell von der Stimmkraft der Validatoren getrennt. Teilnehmer-Telemetrie und mobile Check-ins können niemals die BFT-Konsenssicherheit oder Quoren der Blockfinalität gefährden.",
@@ -1285,11 +1285,11 @@ export const de: LocaleContent = {
     "termsLink": "Nutzungsbedingungen"
   },
   "networkMode": {
-    "label": "Netzwerkmodus",
-    "mainnet": "Hauptnetz",
+    "label": "PEOPLE Mainnet Beta",
+    "mainnet": "PPL-Verkauf",
     "mainnetTitle": "PEOPLE Mainnet Beta: Zahlung in USDC oder USDT auf Base; PPL werden im PEOPLE-Netzwerk gutgeschrieben.",
-    "testnet": "Testnetz",
-    "testnetTitle": "Testnetz: das PEOPLE-Testnetz zum Erstellen von Token und NFTs"
+    "testnet": "Erstellen",
+    "testnetTitle": "PEOPLE Mainnet Beta: Token und NFTs erstellen"
   },
   "a11y": {
     "skipToContent": "Zum Inhalt springen",

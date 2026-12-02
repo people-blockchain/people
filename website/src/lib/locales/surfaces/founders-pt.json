@@ -1,7 +1,7 @@
 {
   "tag": "FUNDADORES",
   "title": "Um milhão de fundadores",
-  "lead": "Junte-se a um milhão de pessoas verificadas que construem a PEOPLE Blockchain antes da PEOPLE Mainnet Beta. O seu número de fundador e os pontos de atividade são registados hoje no testnet.",
+  "lead": "Junte-se a um milhão de pessoas verificadas que construem a PEOPLE Blockchain. O seu número de fundador e os pontos de atividade são registados hoje na PEOPLE Mainnet Beta.",
   "preliminaryBanner": "Preliminar — pesos de pontos, multiplicadores e limites diários podem mudar antes da PEOPLE Mainnet Beta.",
   "counterLabel": "Fundadores verificados",
   "goalLabel": "Meta antes da PEOPLE Mainnet Beta",
@@ -56,13 +56,13 @@
     },
     {
       "id": "swap",
-      "label": "Troca no testnet PEOPLE Blockchain (97401), min {{swapMin}} PPL",
+      "label": "Troca na PEOPLE Mainnet Beta (97401), min {{swapMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
     {
       "id": "stake",
-      "label": "Fazer stake de PPL na testnet da PEOPLE Blockchain (nova delegação), mín. {{stakeMin}} PPL",
+      "label": "Fazer stake de PPL na PEOPLE Mainnet Beta (nova delegação), mín. {{stakeMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
@@ -134,18 +134,18 @@
   "visibilityError": "Não foi possível salvar.",
   "loading": "A carregar…",
   "discoverCta": "Feed de projetos",
-  "swapCta": "Trocar no testnet",
+  "swapCta": "Trocar na Mainnet Beta",
   "createTokenCta": "Lançar um token",
   "refresh": "Atualizar",
   "live": "Ao vivo",
   "mainnetRulesTitle": "Regras de recompensa no mainnet (preliminar)",
-  "mainnetRulesPoh": "Sem prova de humanidade nada acumula: nem pontos de fundador no testnet nem recompensas pessoais em PPL no mainnet até a conta estar verificada e a carteira ligada.",
+  "mainnetRulesPoh": "Sem prova de humanidade nada acumula: nem pontos de fundador na PEOPLE Mainnet Beta nem recompensas pessoais em PPL no mainnet até a conta estar verificada e a carteira ligada.",
   "mainnetRulesVestingTitle": "Desbloqueio da recompensa pessoal",
   "mainnetRulesVestingBullets": [
     "No primeiro dia do mainnet desbloqueia-se 10% da sua recompensa pessoal convertida (apenas fundadores verificados).",
     "Os 90% restantes desbloqueiam-se em fatias semanais iguais durante exatamente 12 meses.",
     "Cada mês civil precisa de pelo menos uma ação qualificada on-chain ou no Feed de projetos. Sem atividade num mês, o desbloqueio semanal pausa até voltar; semanas perdidas não avançam.",
-    "Pontos de testnet são separados; estas regras aplicam-se ao PPL no mainnet."
+    "Pontos de atividade são separados; estas regras aplicam-se ao PPL no mainnet."
   ],
   "mainnetRulesSaleFeeTitle": "Taxa de venda antecipada (primeiros 30 dias do mainnet)",
   "mainnetRulesSaleFeeBody": "Ao vender PPL desbloqueado nos primeiros 30 dias após o lançamento, retém-se uma taxa em PPL: 10% no dia um, linear até 0% no dia 30. Vai para o pool da comunidade.",
@@ -158,8 +158,8 @@
   "heroEyebrow": "STAND",
   "heroTitleWithNumber": "Seja o fundador n.º {{n}} antes da PEOPLE Mainnet Beta",
   "heroTitleFallback": "Esteja entre os primeiros fundadores antes da PEOPLE Mainnet Beta",
-  "heroSub": "Participantes verificados recebem número, bónus de entrada antecipada e pontos de atividade no testnet PEOPLE Blockchain.",
-  "demoAirdropTitle": "Testnet demo tokens",
+  "heroSub": "Participantes verificados recebem número, bónus de entrada antecipada e pontos de atividade na PEOPLE Mainnet Beta.",
+  "demoAirdropTitle": "Tokens demo",
   "demoAirdropReceived": "Recebido: 100 × 6 tokens",
   "demoAirdropPending": "Demo tokens are sent automatically after level 1 verification.",
   "demoAirdropClaiming": "Sending demo tokens…",
