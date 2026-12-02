@@ -49,9 +49,9 @@ jobs:
         env:
           SKIP_CONTRACTS_SMOKE: "1"
         run: bash scripts/ci-smoke.sh
-      - name: Mainnet ceremony rehearsal (node must refuse without the real treasury multisig)
+      - name: Mainnet ceremony rehearsal (committed allocation, chain runs as EVM 97400)
         run: bash scripts/mainnet/rehearse.sh
-      - name: Mainnet ceremony rehearsal (throwaway multisig built in, chain runs as EVM 97400)
+      - name: Mainnet ceremony rehearsal (binary without the treasury multisig must refuse)
         env:
-          REHEARSAL_BUILD: "1"
+          REHEARSAL_UNSET: "1"
         run: bash scripts/mainnet/rehearse.sh
