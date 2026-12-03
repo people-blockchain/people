@@ -52,7 +52,7 @@
       },
       {
         "id": "lines",
-        "label": "L1 70% → L2 30%",
+        "label": "Hai dòng: L1 70% → L2 30%",
         "sub": "Hai dòng Growth-referral được trả"
       }
     ]
@@ -75,7 +75,7 @@
         "id": "fees",
         "kicker": "KINH TẾ MẠNG",
         "title": "Phí không biến mất — chúng được định tuyến",
-        "body": "Phí mạng đủ điều kiện theo the fee split đã duyệt. Đây là định tuyến kinh tế mạng, không phải lời hứa mọi người tham gia đều được trả từ mọi khoản phí.",
+        "body": "Phí mạng đủ điều kiện theo phân chia phí giao thức đã duyệt. Đây là định tuyến kinh tế mạng, không phải lời hứa mọi người tham gia đều được trả từ mọi khoản phí.",
         "href": "#economics",
         "cta": "Định tuyến phí"
       },
@@ -83,7 +83,7 @@
         "id": "partner",
         "kicker": "GROWTH REFERRAL",
         "title": "L1 70% · L2 30% ngân sách thưởng Growth",
-        "body": "Growth Pool (15% phí đủ điều kiện) tài trợ hai tuyến referral trả phí: L1 70% và L2 30% ngân sách thưởng Growth. Tách biệt với nguồn cung Token Factory và phần chia phí the fee split.",
+        "body": "Growth Pool (15% phí đủ điều kiện) tài trợ hai tuyến referral trả phí: L1 70% và L2 30% ngân sách thưởng Growth. Tách biệt với nguồn cung Token Factory và phần chia phí phân chia phí giao thức.",
         "href": "#partner",
         "cta": "Growth-referral"
       }
@@ -93,9 +93,9 @@
     "id": "partner",
     "tag": "GROWTH REFERRAL",
     "title": "You → L1 → L2",
-    "subtitle": "Chi trả Growth Beta đang hoạt động: L1 70% · L2 30% ngân sách thưởng Growth. Growth Pool là 15% phí đủ điều kiện. Tách biệt với đích the fee split của phí mạng và với Lên đến 27% mỗi token mới đi vào pool cộng đồng.",
+    "subtitle": "Chi trả Growth Beta đang hoạt động: L1 70% · L2 30% ngân sách thưởng Growth. Growth Pool là 15% phí đủ điều kiện. Tách biệt với đích phân chia phí giao thức của phí mạng và với Lên đến 27% mỗi token mới đi vào pool cộng đồng.",
     "you": "Bạn",
-    "budgetNote": "Phần trăm là phần ngân sách thưởng Growth sau khi the fee split đưa 15% phí đủ điều kiện vào Growth Pool — không phải phần của mọi phí mạng.",
+    "budgetNote": "Phần trăm là phần ngân sách thưởng Growth sau khi phân chia phí giao thức đưa 15% phí đủ điều kiện vào Growth Pool — không phải phần của mọi phí mạng.",
     "detailsTitle": "Growth-referral hoạt động thế nào",
     "details": [
       {
@@ -104,7 +104,7 @@
       },
       {
         "title": "Tách khỏi phí và token",
-        "body": "Trọng số Growth L1/L2 không phải phần chia phí mạng the fee split và không phải Lên đến 27% mỗi token mới cho pool cộng đồng. Growth Pool là đích phí the fee split với quy tắc quyết toán riêng."
+        "body": "Trọng số Growth L1/L2 không phải phần chia phí mạng phân chia phí giao thức và không phải Lên đến 27% mỗi token mới cho pool cộng đồng. Growth Pool là đích phí phân chia phí giao thức với quy tắc quyết toán riêng."
       },
       {
         "title": "Site này",
@@ -164,7 +164,7 @@
       {
         "id": "economics",
         "title": "Kinh tế",
-        "summary": "Phí mạng đủ điều kiện theo the fee split đã duyệt. Thị trường token người dùng là một kênh riêng."
+        "summary": "Phí mạng đủ điều kiện theo phân chia phí giao thức đã duyệt. Thị trường token người dùng là một kênh riêng."
       },
       {
         "id": "participation",
@@ -207,7 +207,7 @@
       {
         "id": "grow",
         "title": "GROW",
-        "summary": "Growth Pool là đích phí the fee split — không phải thu nhập bảo đảm hay thụ động.",
+        "summary": "Growth Pool là đích phí phân chia phí giao thức — không phải thu nhập bảo đảm hay thụ động.",
         "href": "#economics"
       },
       {
@@ -258,7 +258,7 @@
         "id": "community",
         "title": "COMMUNITY",
         "summary": "Phí mạng và phần cộng đồng của mỗi token ở các kênh riêng.",
-        "detail": "Phí mạng bằng PPL theo the fee split. Token chuẩn do người dùng tạo gửi Lên đến 27% nguồn cung token đó vào pool cộng đồng riêng — đó không phải phí mạng."
+        "detail": "Phí mạng bằng PPL theo phân chia phí giao thức. Token chuẩn do người dùng tạo gửi Lên đến 27% nguồn cung token đó vào pool cộng đồng riêng — đó không phải phí mạng."
       }
     ],
     "storyCta": "Câu chuyện hình đầy đủ"
@@ -275,7 +275,7 @@
       },
       {
         "title": "NETWORK",
-        "body": "Định danh phí giao thức đủ điều kiện mà bộ chia phí đang chạy định tuyến theo the fee split."
+        "body": "Định danh phí giao thức đủ điều kiện mà bộ chia phí đang chạy định tuyến theo phân chia phí giao thức."
       },
       {
         "title": "FEES",
@@ -321,7 +321,7 @@
         "tone": "brand"
       },
       {
-        "label": "Community Pool",
+        "label": "Pool cộng đồng",
         "pct": 25,
         "tone": "value"
       },
@@ -473,7 +473,7 @@
       {
         "href": "#economics",
         "label": "Phí mạng",
-        "hint": "Định tuyến the fee split cho phí PPL đủ điều kiện"
+        "hint": "Định tuyến phân chia phí giao thức cho phí PPL đủ điều kiện"
       }
     ]
   }

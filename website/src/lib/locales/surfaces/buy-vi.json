@@ -294,7 +294,7 @@
     "bridgeClosed": "Thanh toán từ các mạng khác sẽ mở cùng lúc với đợt bán.",
     "bridgeStatus": "Đang hoán đổi. Theo dõi trên {link}.",
     "bridgeFailed": "Hoán đổi chưa hoàn tất. Kiểm tra trạng thái trên scan.li.fi hoặc thử lại.",
-    "bridgeFundsHint": "Nếu widget báo “not enough funds”, hãy nạp thêm vào ví trên mạng nguồn trước — nếu không, việc hoán đổi không thể thực hiện.",
+    "bridgeFundsHint": "Nếu widget báo «không đủ tiền», hãy nạp ví trên mạng nguồn trước — nếu không hoán đổi sẽ không thực hiện được.",
     "bridgeToAddressName": "Ví của bạn trên Base",
     "wrongNetwork": "Giao dịch mua diễn ra trên mạng Base. Ví của bạn đang ở mạng khác.",
     "switchToBase": "Chuyển sang Base",

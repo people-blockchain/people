@@ -136,16 +136,16 @@
       "summary": "Sau này: AI đàm phán cho nhóm người mua — chỉ roadmap, chưa triển khai."
     },
     "token-project-pages-lightpaper": {
-      "title": "Token project pages & lightpaper",
-      "summary": "Launch form captures goal, distribution, vesting, team and links; the site builds a project page with a tokenomics chart and short lightpaper (extendable to a white paper), PDF download and embed. Planning only."
+      "title": "Trang dự án token và lightpaper",
+      "summary": "Biểu mẫu launch thu thập mục tiêu, phân phối, vesting, nhóm và liên kết; trang web tạo trang dự án với biểu đồ tokenomics và lightpaper ngắn (có thể mở rộng thành white paper), tải PDF và nhúng. Chỉ lập kế hoạch."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Mainnet migration via testnet snapshot",
-      "summary": "Move projects to mainnet using a testnet balance snapshot; each project confirms its tokenomics before migration. Planning only."
+      "title": "Di chuyển mainnet qua snapshot testnet",
+      "summary": "Chuyển dự án lên mainnet bằng snapshot số dư testnet; mỗi dự án xác nhận tokenomics trước khi di chuyển. Chỉ lập kế hoạch."
     },
     "ambassador-promo-kit": {
-      "title": "Ambassador promo kit",
-      "summary": "Promo materials for ambassadors and active founders after the Million Founders launch. Planning only."
+      "title": "Bộ promo đại sứ",
+      "summary": "Tài liệu promo cho đại sứ và founder tích cực sau ra mắt Million Founders. Chỉ lập kế hoạch."
     },
     "app-builder-audited-templates": {
       "title": "App Builder: các mẫu ứng dụng đã được kiểm toán (câu lạc bộ NFT-gated, bỏ phiếu DAO, đăng ký, cửa hàng USDC, giveaway), không cần code",
@@ -153,7 +153,7 @@
     },
     "people-node-device": {
       "title": "PEOPLE Node",
-      "summary": "PEOPLE Node — một node phần mềm chỉ với một cú nhấp, sau đó là thiết bị plug-and-play sẵn sàng cho bất kỳ ai muốn hỗ trợ mạng lưới."
+      "summary": "PEOPLE Node — nút phần mềm một cú nhấp, sau đó thiết bị sẵn sàng cắm và dùng cho ai muốn hỗ trợ mạng."
     }
   }
 }

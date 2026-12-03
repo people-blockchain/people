@@ -5,6 +5,7 @@
   "searchHint": "Địa chỉ, id giao dịch hoặc chiều cao khối",
   "blocks": "Khối",
   "transactions": "Giao dịch",
+  "recentTransactionsEmpty": "Không có giao dịch trong 40 khối gần nhất.",
   "tokens": "Token",
   "nfts": "NFT",
   "contracts": "Hợp đồng",

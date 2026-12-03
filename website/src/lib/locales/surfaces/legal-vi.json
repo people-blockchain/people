@@ -20,7 +20,7 @@
       {
         "title": "Thông tin chúng tôi thu thập",
         "body": [
-          "Đăng nhập đối tác bằng Google: nếu bạn chọn \"Continue with Google\", Google OAuth sẽ chia sẻ với chúng tôi tên, địa chỉ email và ảnh hồ sơ của bạn để chúng tôi tạo hoặc nhận diện tài khoản của bạn.",
+          "Đăng nhập đối tác bằng Google: nếu chọn «Tiếp tục bằng Google», Google OAuth chia sẻ tên, e-mail và ảnh hồ sơ để chúng tôi tạo hoặc nhận diện tài khoản.",
           "Đăng nhập đối tác bằng email: nếu bạn yêu cầu liên kết đăng nhập (magic link), chúng tôi thu thập địa chỉ email bạn nhập, gửi liên kết đăng nhập dùng một lần thông qua Resend và lưu các mã xác minh cần thiết để hoàn tất đăng nhập.",
           "Hồ sơ tài khoản và đối tác trong cơ sở dữ liệu của chúng tôi (lưu trữ trên Neon Postgres): mã người dùng (user id), các trường tài khoản OAuth được liên kết (nhà cung cấp, mã tài khoản tại nhà cung cấp và các token do nhà cung cấp trả về, nếu có), bản ghi phiên, thời điểm xác minh email, mã giới thiệu đối tác, người đã giới thiệu bạn (nếu được ghi nhận khi đăng ký), địa chỉ ví công khai và khóa công khai sau khi bạn liên kết ví, cùng các mốc thời gian như thời điểm tạo hồ sơ đối tác hoặc thời điểm liên kết ví.",
           "Ghi nhận giới thiệu: nếu bạn truy cập bằng liên kết hoặc mã giới thiệu, chúng tôi có thể lưu một cookie giới thiệu (people_partner_ref) tối đa 30 ngày để gắn bạn với đối tác đã mời khi bạn đăng nhập lần đầu, theo nguyên tắc người đầu tiên được ghi nhận (first-wins).",

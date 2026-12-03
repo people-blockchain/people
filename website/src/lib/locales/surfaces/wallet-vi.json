@@ -50,7 +50,7 @@
   "signInGoogle": "Tiếp tục",
   "signInMagicCta": "Tiếp tục",
   "signInEmailLabel": "Email",
-  "signInEmailPlaceholder": "you@example.com",
+  "signInEmailPlaceholder": "ban@vi-du.com",
   "signInDivider": "Hoặc dùng mật khẩu trên thiết bị này",
   "signInOpening": "Đang mở PEOPLE Wallet của bạn…",
   "signInUnavailable": "Đăng nhập ví bằng tài khoản không khả dụng trên bản triển khai này.",
@@ -65,5 +65,5 @@
   "signInHeadingCloud": "Đăng nhập bằng email",
   "signInGoogleCloud": "Tiếp tục với email",
   "signInMagicCtaCloud": "Send login link",
-  "faucetExternalLink": "PEOPLE Blockchain testnet · PPL · 97401 ↗"
+  "faucetExternalLink": "Testnet PEOPLE Blockchain · PPL · 97401 ↗"
 }
