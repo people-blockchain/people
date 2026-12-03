@@ -48,7 +48,7 @@
     "eyebrow": "Qué es PPL",
     "title": "PPL en tres líneas",
     "lines": [
-      "PPL es el token de PEOPLE mainnet.",
+      "PPL es el token de la red principal PEOPLE.",
       "Su precio sigue una fórmula publicada de antemano: sube cuando se compra PPL y baja cuando se revende.",
       "PEOPLE no fija ni sube el precio. Nadie lo mueve a mano."
     ],
@@ -128,7 +128,7 @@
       "La reserva son los USDC guardados en el contrato de venta. De ella se pagan las recompras, y sus comisiones se quedan en ella. Cuanto menor es la reserva, menor es el límite diario de recompra. La recompra sigue funcionando después del cierre de la curva, hasta que la reserva pase a liquidez.",
       "La reserva sale del contrato solo como liquidez de PPL, al cerrarse la curva o al lanzarse la red PEOPLE, y solo tras un aviso público de {releaseDays} días. Durante el aviso se detienen las compras nuevas, pero la recompra sigue funcionando.",
       "Tesorería: una billetera multifirma ({signersM} de {signersN} firmas) que recibe el otro {treasuryPct} de cada compra.",
-      "El multisig puede pausar las compras y la recompra, y ajustar dentro de límites fijos, con 48 horas de retraso, la protección contra spam: cuántas compras y ventas al día y el importe mínimo. No puede retirar la reserva para sí: la reserva solo puede ir a un contrato de liquidez de PPL anunciado con 30 días de antelación. No puede cambiar la fórmula, los límites por dirección ni las comisiones, ni prolongar la venta.",
+      "La multifirma puede pausar las compras y la recompra, y ajustar dentro de límites fijos, con 48 horas de retraso, la protección contra spam: cuántas compras y ventas al día y el importe mínimo. No puede retirar la reserva para sí: la reserva solo puede ir a un contrato de liquidez de PPL anunciado con 30 días de antelación. No puede cambiar la fórmula, los límites por dirección ni las comisiones, ni prolongar la venta.",
       "La venta dura hasta recaudar {graduation} o {term} desde la apertura, lo que ocurra primero. El PPL no vendido va al Community Pool. Las compras son definitivas.",
       "Equipo: el {teamPct} de todo el PPL. Nada durante los primeros {cliff}; después, cada mes a lo largo de {linear}, a contar desde el lanzamiento completo de la red."
     ]
@@ -170,7 +170,7 @@
     "notes": [
       {
         "marker": "*",
-        "text": "PPL es el token de utilidad de PEOPLE mainnet. Durante la venta su precio sigue la fórmula publicada; después lo marca el mercado y puede bajar tanto como subir. PPL no es un valor, ni una participación en una empresa, ni un depósito ni un producto de inversión. No se promete ni garantiza ningún beneficio, rentabilidad ni retorno. Las cifras mostradas antes de comprar son estimaciones; los importes exactos se confirman en cadena antes de firmar. Nada en esta página es asesoramiento de inversión, legal o fiscal."
+        "text": "PPL es el token de utilidad de la red principal PEOPLE. Durante la venta su precio sigue la fórmula publicada; después lo marca el mercado y puede bajar tanto como subir. PPL no es un valor, ni una participación en una empresa, ni un depósito ni un producto de inversión. No se promete ni garantiza ningún beneficio, rentabilidad ni retorno. Las cifras mostradas antes de comprar son estimaciones; los importes exactos se confirman en cadena antes de firmar. Nada en esta página es asesoramiento de inversión, legal o fiscal."
       },
       {
         "marker": "**",
@@ -178,7 +178,7 @@
       },
       {
         "marker": "***",
-        "text": "Las revisiones con IA mencionadas arriba las realizó el equipo del proyecto. No son una auditoría de seguridad y todavía no se ha hecho ninguna auditoría externa. Un bug bounty reduce el riesgo, pero no lo elimina: ninguna revisión puede demostrar que un software no tenga fallos."
+        "text": "Las revisiones con IA mencionadas arriba las realizó el equipo del proyecto. No son una auditoría de seguridad y todavía no se ha hecho ninguna auditoría externa. Un programa de recompensas por errores reduce el riesgo, pero no lo elimina: ninguna revisión puede demostrar que un software no tenga fallos."
       }
     ]
   },
@@ -225,7 +225,7 @@
     "basePayHint": "La venta está en Base. Paga con USDC o con USDT: primero se convierte a USDC.",
     "bridgeHint": "Elige tu red y tu token en el widget de abajo. Se cambian automáticamente a USDC en Base (a través de LI.FI); después confirma la compra.",
     "stableUsdtOption": "USDT (se convierte a USDC)",
-    "usdtConvertHint": "Paga con USDT: primero se convierte a USDC y la compra se ejecuta en USDC. Se aplica una pequeña comisión de swap.",
+    "usdtConvertHint": "Paga con USDT: primero se convierte a USDC y la compra se ejecuta en USDC. Se aplica una pequeña comisión de intercambio.",
     "usdtSwapTitle": "Convertir USDT a USDC",
     "usdtSwapAwaiting": "Convierte tu USDT arriba para desbloquear el botón de compra.",
     "usdtSwapReady": "Convertido. Termina tu compra en USDC abajo.",
