@@ -136,16 +136,16 @@
       "summary": "Más adelante: la IA negocia por un grupo de compradores — solo roadmap, sin implementación."
     },
     "token-project-pages-lightpaper": {
-      "title": "Token project pages & lightpaper",
-      "summary": "Launch form captures goal, distribution, vesting, team and links; the site builds a project page with a tokenomics chart and short lightpaper (extendable to a white paper), PDF download and embed. Planning only."
+      "title": "Páginas de proyecto de token y litepaper",
+      "summary": "El formulario de lanzamiento captura objetivo, distribución, vesting, equipo y enlaces; el sitio construye una página de proyecto con gráfico de tokenomics y litepaper breve (ampliable a white paper), descarga PDF e incrustación. Solo planificación."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Mainnet migration via testnet snapshot",
-      "summary": "Move projects to mainnet using a testnet balance snapshot; each project confirms its tokenomics before migration. Planning only."
+      "title": "Migración a mainnet vía snapshot de testnet",
+      "summary": "Mover proyectos a mainnet usando un snapshot de saldos en testnet; cada proyecto confirma su tokenomics antes de migrar. Solo planificación."
     },
     "ambassador-promo-kit": {
-      "title": "Ambassador promo kit",
-      "summary": "Promo materials for ambassadors and active founders after the Million Founders launch. Planning only."
+      "title": "Kit promocional para embajadores",
+      "summary": "Material promocional para embajadores y fundadores activos tras el lanzamiento Million Founders. Solo planificación."
     },
     "app-builder-audited-templates": {
       "title": "App Builder: plantillas auditadas para apps (club con acceso NFT, votación DAO, suscripción, tienda USDC, sorteo), sin código",
