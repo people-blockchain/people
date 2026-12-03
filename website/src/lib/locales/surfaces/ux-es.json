@@ -77,5 +77,14 @@
     "contractCall": "Uso de contrato",
     "other": "Operación"
   },
-  "supplyMinError": "Indica al menos 1.000.000 tokens enteros."
+  "supplyMinError": "Indica al menos 1.000.000 tokens enteros.",
+  "errorEyebrow": "ERROR",
+  "errorPageTitle": "No se pudo cargar esta página",
+  "errorPageLead": "Algo falló al cargar la página. Puedes intentarlo de nuevo.",
+  "globalErrorTitle": "Error del servidor",
+  "globalErrorLead": "Algo falló de nuestro lado. Recarga para intentarlo de nuevo.",
+  "errorReload": "Recargar",
+  "notFoundTitle": "No se encontró esta página",
+  "notFoundLead": "El enlace puede estar desactualizado o puede que no tengas acceso.",
+  "notFoundHome": "Volver al inicio"
 }
