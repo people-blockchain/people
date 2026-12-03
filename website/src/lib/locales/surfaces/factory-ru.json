@@ -19,7 +19,7 @@
     "crowdfundLead": "Образец краудфандинга: цель и сбор в PPL или тестовом стейблкоине.",
     "lavkaLead": "Карты лояльности и эскроу для локальных точек.",
     "statusUnavailable": "Сеть временно недоступна",
-    "statusTestnet": "Testnet"
+    "statusTestnet": "Тестовая сеть"
   },
   "token": {
     "title": "Создать токен",

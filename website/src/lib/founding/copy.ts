@@ -1408,7 +1408,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       title: "Founding 1,000 验证进度",
       sealedNote: "名单与顺序在 1,000 个验证钱包锁定前保持密封。",
       step1Title: "第 1 步 · Telegram 验证（20秒，无需钱包）",
-      step1Status: "Founding 1,000 待定席位（Pending）",
+      step1Status: "创始千人计划待定席位",
       step1Detail: "即时获得 7% USDC 邀请链接（无最低交易量要求）+ 第 1 季积分。",
       step1Cta: "在 Telegram 中验证 (20秒)",
       step2Title: "第 2 步 · 创建或连接钱包（计入 1,000 名额及抽奖券所必需）",

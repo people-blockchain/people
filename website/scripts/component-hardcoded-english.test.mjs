@@ -25,12 +25,32 @@ const FORBIDDEN = [
   "PPL at month",
   ">Explorer<",
   "PEOPLE Blockchain testnet · PPL",
+  "Magic link",
+  "magic link",
+  "Кривая bonding",
+  "bonding-кривой",
+  "Bounty Draw",
+  "Million Founders",
+  "Founding 1,000",
+  "Founding 1.000",
+  '"changelogTitle":"Changelog"',
+  "Founding 1,000 待定席位",
+  "（Pending）",
+  "Cosmos chain id",
+  "EVM chain id",
+  "chain id `people",
+  "People Blockchain — Litepaper",
+  '">Testnet<',
+  'statusTestnet": "Testnet"',
+  "邮件 magic link",
+  "Magic link по почте",
+  "Тестнет PEOPLE",
+  " · TICKER",
 ];
 
 /** Files allowed to contain English fallbacks or internal-only strings. */
 const ALLOW_FILES = new Set([
   "src/components/founders/HumanPassportFlow.tsx",
-  "src/components/wallet/WalletApp.tsx",
   "src/components/founding/FoundingCaptureLayer.tsx",
 ]);
 

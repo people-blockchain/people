@@ -2,7 +2,7 @@
   "tag": "测试网 governance",
   "title": "治理",
   "lead": "浏览 PEOPLE Blockchain 测试网 (people_97401-1) 上的链上提案，并用 PEOPLE Wallet 投票。",
-  "networkBadge": "PEOPLE Blockchain testnet · chain 97401",
+  "networkBadge": "PEOPLE Blockchain 测试网 · 链 97401",
   "unreachable": "暂时无法连接 governance 模块。显示上次加载的数据。",
   "loadError": "无法加载提案。请稍后再试。",
   "connectPrompt": "连接 PEOPLE Wallet 以对提案投票。",

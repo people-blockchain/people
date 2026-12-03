@@ -39,9 +39,9 @@
   "error": "Не удалось выполнить",
   "testnet": "Тестовая сеть",
   "minPassword": "Не меньше 8 символов.",
-  "faucet": "Получить testnet PPL",
-  "faucetHint": "Только testnet-кран — без реальной стоимости. Есть лимит.",
-  "faucetOk": "Testnet PPL отправлены на этот адрес.",
+  "faucet": "Получить PPL тестовой сети",
+  "faucetHint": "Только кран тестовой сети — без реальной стоимости. Есть лимит.",
+  "faucetOk": "PPL тестовой сети отправлены на этот адрес.",
   "createdConnected": "Кошелёк создан и подключён к сети.",
   "registrationPending": "Подключаем к сети — повторим автоматически.",
   "networkChecking": "Подключение…",
@@ -64,5 +64,6 @@
   "signInGoogleSocial": "Продолжить с Google",
   "signInHeadingCloud": "Вход по email",
   "signInGoogleCloud": "Продолжить по email",
-  "signInMagicCtaCloud": "Продолжить через email"
+  "signInMagicCtaCloud": "Продолжить через email",
+  "faucetExternalLink": "Тестовая сеть PEOPLE Blockchain · PPL · 97401 ↗"
 }

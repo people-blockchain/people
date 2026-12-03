@@ -62,6 +62,7 @@ export type WalletCopyContent = {
   faucet: string;
   faucetHint: string;
   faucetOk: string;
+  faucetExternalLink: string;
   createdConnected: string;
   registrationPending: string;
   signInHeading: string;
@@ -128,6 +129,7 @@ const baseWalletCopy: Record<string, WalletCopyContent> = {
     faucet: "Get testnet PPL",
     faucetHint: "Testnet faucet only — no real value. Rate-limited.",
     faucetOk: "Testnet PPL sent to this address.",
+    faucetExternalLink: "PEOPLE Blockchain testnet · PPL · 97401 ↗",
     createdConnected: "Wallet created and connected to the network.",
     registrationPending: "Connecting to the network — we will retry automatically.",
     // Social (preserved): "Sign in with Google or email" / "Continue with Google"

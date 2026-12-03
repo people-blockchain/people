@@ -61,7 +61,7 @@
   "rewardsType": "Recompensas",
   "nftMintType": "Creación de NFT",
   "unknownType": "Operación",
-  "faucetSender": "Grifo de testnet",
+  "faucetSender": "Grifo de la red de prueba",
   "nftUpgrade": "Las transferencias de NFT requieren actualizar el nodo para admitir comisiones fraccionarias. Aún no están habilitadas.",
   "historyHint": "Solo está disponible el historial que conserva el nodo. Las operaciones antiguas eliminadas pueden no estar disponibles.",
   "cameraError": "Cámara no disponible. Permite el acceso o sube una imagen QR.",

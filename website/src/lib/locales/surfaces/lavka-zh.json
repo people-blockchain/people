@@ -47,7 +47,7 @@
   "disputeEscrow": "发起争议",
   "escrowLocked": "资金已锁定在 PEOPLE Blockchain 测试网。",
   "visitsLeft": "剩余次数：{{n}}",
-  "founderWelcome": "您已加入 Million Founders，编号 {{n}}。",
+  "founderWelcome": "您已加入 百万创始人，编号 {{n}}。",
   "founderAlready": "创始人 #{{n}}",
   "errorLoad": "无法加载数据。",
   "errorTx": "交易失败，请检查余额。",

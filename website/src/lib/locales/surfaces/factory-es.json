@@ -19,7 +19,7 @@
     "crowdfundLead": "Plantilla de crowdfunding de ejemplo: establece una meta y recauda en PPL o una stablecoin de prueba.",
     "lavkaLead": "Pases de fidelidad y escrow para comercios locales.",
     "statusUnavailable": "Red temporalmente no disponible",
-    "statusTestnet": "Testnet"
+    "statusTestnet": "Red de prueba"
   },
   "token": {
     "title": "Crear un token",
@@ -52,7 +52,7 @@
     "imageUrl": "O pega una URL de imagen",
     "name": "Nombre",
     "description": "Descripción",
-    "ticker": "Ticker",
+    "ticker": "Símbolo",
     "supply": "Suministro total",
     "decimals": "Decimales",
     "review": "Comprueba antes de pagar",

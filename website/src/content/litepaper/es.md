@@ -1,5 +1,5 @@
 ---
-title: "People Blockchain — Litepaper"
+title: "PEOPLE Blockchain — documento resumido"
 description: "La blockchain donde cada usuario es una persona verificada. Propiedad de las personas, no de capitales de riesgo."
 slug: /litepaper
 version: "1.0"
@@ -7,7 +7,7 @@ date: 2026-10
 status: public-draft
 ---
 
-# People Blockchain — Litepaper
+# PEOPLE Blockchain — documento resumido
 
 > **La blockchain donde cada usuario es una persona verificada.**
 > **Propiedad de las personas, no de capitales de riesgo.**
@@ -25,7 +25,7 @@ status: public-draft
 | Comisiones de red quemadas | **0%** — cada comisión se comparte |
 | Quién gana recompensas | **Humanos verificados** (teléfono de Telegram o Human Passport) |
 | Financiación | **Auto-financiado.** Sin capitales de riesgo. Sin asignación de inversores. |
-| Red hoy | Testnet público **Cosmos EVM**, chain id `people_97401-1` / EVM `97401` |
+| Red hoy | **Red de prueba** pública **Cosmos EVM**, id. de cadena `people_97401-1` / EVM `97401` |
 
 ---
 
@@ -53,11 +53,11 @@ Lo que puedes hacer sin código:
 
 | Herramienta | Qué hace | Estado |
 |---|---|---|
-| **Tokens sin código** | Nombre, símbolo, imagen, suministro. El token se activa en su propia curva de bonding; la primera transacción establece el precio. El 10% del suministro va al fondo comunitario del token en el lanzamiento (hasta ~17% más de sobrantes no vendidos en la curva si el creador lo elige); la participación del creador se devenga durante 180 días. | Activo en testnet |
-| **Tarjetas de club NFT** | Tarjetas de membresía para un club, una cafetería o una comunidad — una por miembro, con una imagen que cargas o generas. | Activo en testnet |
-| **Recaudación de fondos** | Recopila apoyo para un proyecto con plantillas de contrato revisadas: depósito en garantía, devengo, voto ponderado por token. Tu comunidad compra en la curva, por lo que la demanda establece el precio — no una ronda privada. | Activo en testnet |
-| **Contratos AI** | Describe un contrato inteligente en palabras simples. Se ensambla a partir de plantillas de OpenZeppelin y ves el resultado antes de implementar. | Activo en testnet |
-| **Agentes AI comunitarios** | Agentes que trabajan para un grupo: una cartera comunitaria basada en Safe con límites de gastos, listas blancas y congelación de emergencia. Los parámetros cambian solo por voto de token; cada acción es visible en el explorador. | Testnet: 1 agente comunitario activo |
+| **Tokens sin código** | Nombre, símbolo, imagen, suministro. El token se activa en su propia curva de vinculación; la primera transacción establece el precio. El 10% del suministro va al fondo comunitario del token en el lanzamiento (hasta ~17% más de sobrantes no vendidos en la curva si el creador lo elige); la participación del creador se devenga durante 180 días. | Activo en red de prueba |
+| **Tarjetas de club NFT** | Tarjetas de membresía para un club, una cafetería o una comunidad — una por miembro, con una imagen que cargas o generas. | Activo en red de prueba |
+| **Recaudación de fondos** | Recopila apoyo para un proyecto con plantillas de contrato revisadas: depósito en garantía, devengo, voto ponderado por token. Tu comunidad compra en la curva, por lo que la demanda establece el precio — no una ronda privada. | Activo en red de prueba |
+| **Contratos AI** | Describe un contrato inteligente en palabras simples. Se ensambla a partir de plantillas de OpenZeppelin y ves el resultado antes de implementar. | Activo en red de prueba |
+| **Agentes AI comunitarios** | Agentes que trabajan para un grupo: una cartera comunitaria basada en Safe con límites de gastos, listas blancas y congelación de emergencia. Los parámetros cambian solo por voto de token; cada acción es visible en el explorador. | Red de prueba: 1 agente comunitario activo |
 
 ---
 
@@ -67,13 +67,13 @@ Lo que puedes hacer sin código:
 
 | Parámetro | Valor |
 |---|---|
-| Cosmos chain id | `people_97401-1` |
-| EVM chain id | `97401` |
+| Id. de cadena Cosmos | `people_97401-1` |
+| Id. de cadena EVM | `97401` |
 | Moneda nativa | PPL (denominación base `appl`, 18 decimales) |
 | Prefijo de dirección | `people1…` (y la misma cuenta que `0x…` en EVM) |
-| Estado de la red | Testnet público activo; PEOPLE Mainnet Beta abre el 10 de diciembre de 2026 |
+| Estado de la red | Red de prueba pública activa; PEOPLE Mainnet Beta abre el 10 de diciembre de 2026 |
 
-**Validadores.** Los validadores ejecutan la red y se pagan desde el fondo de validadores preasignado más el 30% de cada comisión de red. Los validadores de testnet se ejecutan solo para pruebas; abrir validación y apuestas al público es una etapa posterior en el mapa de ruta.
+**Validadores.** Los validadores ejecutan la red y se pagan desde el fondo de validadores preasignado más el 30% de cada comisión de red. Los validadores de la red de prueba se ejecutan solo para pruebas; abrir validación y apuestas al público es una etapa posterior en el mapa de ruta.
 
 **Verificación — una verificación de que eres una persona.** Gratuita, se realiza una vez:
 
@@ -218,7 +218,7 @@ Solo hechos verificables públicos sobre otras redes. Fuentes a continuación.
 ### Qué cambió en la v1.0
 
 - Hasta **27%** del suministro puede llegar al fondo comunitario: **10%** en el lanzamiento garantizado, más hasta **~17%** de sobrantes de la curva si el creador elige fondo comunitario en lugar de quema al lanzar. Pagos vía timelock PEOPLE a personas verificadas en el tiempo — no al instante, sin promesa de rendimiento.
-- El vesting del equipo es **0% al lanzamiento, un cliff de 6 meses y luego 18 meses lineales** (24 meses en total).
+- El vesting del equipo es **0% al lanzamiento, un período de carencia de 6 meses y luego 18 meses lineales** (24 meses en total).
 
 - Comisiones de lanzamiento: el plan aprobado es un importe fijo de **5 USD por lanzamiento de token y 10 USD por mint de NFT**, pagadero en PPL, USDT o USDC, con un 20% de descuento al pagar en PPL a un precio TWAP; las fábricas desplegadas aún cobran una comisión fija en PPL.
 - La **venta comunitaria de PPL** usa la curva exponencial publicada en `/buy` (inicio **$0.005** por PPL; precios y límites públicos; la compra sigue desactivada hasta el hub). Para comprar se necesita una verificación humana gratuita y única (Telegram o Human Passport); no se piden documentos de identidad (KYC).

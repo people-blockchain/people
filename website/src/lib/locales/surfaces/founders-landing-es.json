@@ -1,14 +1,14 @@
 {
   "heroEyebrow": "Bóveda de los 1.000 · PEOPLE Mainnet Beta (10 dic.)",
   "heroTitle": "Bóveda de los 1.000 fundadores",
-  "heroSub": "Las primeras 1.000 carteras verificadas desbloquean transferencias y el sorteo Bounty Draw de los 1.000 fundadores. El registro y el orden permanecen sellados hasta que esas carteras queden bloqueadas. Verifícate en Telegram en 20 segundos para obtener un lugar pendiente — hace falta una cartera conectada para fijar tu plaza entre los 1.000 fundadores y tu boleto del Bounty Draw. El programa Million Founders continúa después de los primeros 1.000.",
+  "heroSub": "Las primeras 1.000 carteras verificadas desbloquean transferencias y el sorteo de recompensas de los 1.000 fundadores. El registro y el orden permanecen sellados hasta que esas carteras queden bloqueadas. Verifícate en Telegram en 20 segundos para obtener un lugar pendiente — hace falta una cartera conectada para fijar tu plaza entre los 1.000 fundadores y tu boleto del sorteo de recompensas. El programa del millón de fundadores continúa después de los primeros 1.000.",
   "heroCta": "Verificar y unirme",
   "heroCtaHow": "Cómo funcionan los números",
   "counterLabel": "personas verificadas",
   "counterGoal": "meta",
   "counterLive": "Conteo en vivo desde la verificación Human Passport en PEOPLE.",
   "counterStub": "El registro y el orden permanecen sellados hasta que 1.000 carteras verificadas queden bloqueadas.",
-  "vaultCalloutTitle": "Las primeras 1.000 carteras verificadas desbloquean transferencias y el Bounty Draw de los 1.000 fundadores",
+  "vaultCalloutTitle": "Las primeras 1.000 carteras verificadas desbloquean transferencias y el sorteo de recompensas de los 1.000 fundadores",
   "vaultCalloutBody": "El registro y el orden permanecen sellados hasta que 1.000 carteras verificadas queden bloqueadas. No se muestra un contador de altas en vivo mientras el registro está sellado.",
   "disclaimer": "Los detalles preliminares del programa pueden cambiar antes de PEOPLE Mainnet Beta. No es asesoramiento financiero. Sin promesa de ingresos ni de subida del precio del token.",
   "nftEyebrow": "Founder NFT",
@@ -97,7 +97,7 @@
     }
   ],
   "finalTitle": "Conviértete en fundador",
-  "finalSub": "Verifícate con Human Passport, reclama tu lugar entre los Million Founders y conserva tu número en el bloque génesis para siempre.",
+  "finalSub": "Verifícate con Human Passport, reclama tu lugar entre el millón de fundadores y conserva tu número en el bloque génesis para siempre.",
   "finalCta": "Empezar verificación",
   "specialPerks": [
     "Marco animado e insignia en tu Founder NFT",

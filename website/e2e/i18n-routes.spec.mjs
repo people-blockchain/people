@@ -107,6 +107,16 @@ async function installApiMocks(page) {
 }
 
 async function localizedChrome(page, lang, expect) {
+  await page.evaluate(() => {
+    for (const el of document.querySelectorAll("details")) el.open = true;
+    for (const el of document.querySelectorAll("dialog")) {
+      try {
+        if (!el.open) el.showModal();
+      } catch {
+        /* not supported or already open */
+      }
+    }
+  });
   const { title, description, ogTitle, body, labels, placeholders, options } = await page.evaluate(() => {
     const meta = (sel) => document.querySelector(sel)?.getAttribute("content") ?? "";
     const labels = [...document.querySelectorAll("[aria-label]")]

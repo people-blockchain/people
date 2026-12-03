@@ -34,7 +34,7 @@
     "card": {
       "badge": "Ejemplo",
       "tokenName": "El token de tu comunidad",
-      "ticker": "TICKER",
+      "ticker": "SÍMBOLO",
       "price": "$0.005"
     },
     "stages": [
@@ -46,7 +46,7 @@
       {
         "id": "token",
         "label": "Tu token en vivo",
-        "sub": "Nombre y ticker — la curva fija el precio."
+        "sub": "Nombre y símbolo — la curva fija el precio."
       },
       {
         "id": "share",
@@ -127,7 +127,7 @@
   },
   "foundersTeaser": {
     "eyebrow": "Millón de fundadores",
-    "title": "Las plazas Founding 1,000 están abiertas",
+    "title": "Las plazas del programa fundador 1.000 están abiertas",
     "titleWithNumber": "El fundador #{{n}} es el siguiente",
     "lead": "Reclama un asiento fundador ahora. La lista y el orden permanecen sellados hasta que se confirmen 1,000 monederos verificados.",
     "cta": "Conviértete en fundador",
@@ -153,7 +153,7 @@
     "note": "Bloques en vivo de la red PEOPLE."
   },
   "final": {
-    "title": "PEOPLE Mainnet Beta abre el 10 de diciembre. Asegura tu lugar en Founding 1,000.",
+    "title": "PEOPLE Mainnet Beta abre el 10 de diciembre. Asegura tu lugar en el programa fundador 1.000.",
     "body": "Cada reporte de error y cada pregunta confundida va directo a lo que construimos después.",
     "ctaFounder": "Obtener mi número de fundador — gratis",
     "ctaWallet": "Crear una wallet gratis",

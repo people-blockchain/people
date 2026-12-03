@@ -602,7 +602,7 @@ function WalletView({ wsUrl, chainId, nftTransfersEnabled }: { wsUrl: string; ch
         <summary className="cursor-pointer text-sm font-semibold text-warm">{t.faucet}</summary>
         <p className="mt-1 text-xs text-ink-3">{t.faucetHint}</p>
         <label className="mt-3 block text-sm">{t.amount} · PPL<input className="mt-2 w-full rounded-xl border border-line bg-bg px-3 py-2" inputMode="decimal" value={faucetAmount} onChange={e => setFaucetAmount(e.target.value)} disabled={busy} maxLength={50} /></label>
-        <a href="https://node.peopleblockchain.network/faucet" target="_blank" rel="noreferrer" className="mt-3 block text-sm text-brand">PEOPLE Blockchain testnet · PPL · 97401 ↗</a>
+        <a href="https://node.peopleblockchain.network/faucet" target="_blank" rel="noreferrer" className="mt-3 block text-sm text-brand">{t.faucetExternalLink}</a>
         <button type="button" disabled={busy} onClick={() => void doFaucet(faucetAmount)} className="mt-3 rounded-xl border border-warm px-4 py-2 text-sm font-semibold disabled:opacity-40">{t.faucet}</button>
       </details>
       <div className="flex flex-wrap gap-3">

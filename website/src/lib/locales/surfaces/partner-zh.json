@@ -94,7 +94,7 @@
   "magicLinkHeading": "合作伙伴门户登录",
   "magicLinkIgnore": "如果您未请求此邮件，请忽略。",
   "magicLinkSubject": "登录 PEOPLE 合作伙伴门户",
-  "magicOff": "邮件 magic link 尚未配置。",
+  "magicOff": "邮件登录链接尚未配置。",
   "metricBuyers": "已确认买家",
   "metricBuyersHint": "在 Base 上有已确认购买的独立买家钱包",
   "metricClicks": "链接点击",

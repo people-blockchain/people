@@ -47,7 +47,7 @@
   "disputeEscrow": "Abrir disputa",
   "escrowLocked": "Fondos bloqueados en el testnet de PEOPLE Blockchain.",
   "visitsLeft": "Visitas restantes: {{n}}",
-  "founderWelcome": "Te uniste a Million Founders como #{{n}}.",
+  "founderWelcome": "Te uniste a millón de fundadores como #{{n}}.",
   "founderAlready": "Fundador #{{n}}",
   "errorLoad": "No se pudieron cargar los datos.",
   "errorTx": "La transacción falló. Revisa el saldo.",

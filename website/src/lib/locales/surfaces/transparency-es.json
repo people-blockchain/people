@@ -39,7 +39,7 @@
     "splitLead": "Cuotas del suministro fijo de mil millones en el genesis de mainnet.",
     "bucketNote": "Los nombres de los cubos provienen de la página de tokenomics; aquí no se introducen cifras aparte.",
     "vestTitle": "Vesting del equipo",
-    "vestBody": "La parte del equipo hace vesting al 0% en el lanzamiento: cliff de 6 meses y luego 18 meses de desbloqueo lineal (24 meses en total).",
+    "vestBody": "La parte del equipo hace vesting al 0% en el lanzamiento: período de carencia de 6 meses y luego 18 meses de desbloqueo lineal (24 meses en total).",
     "vestSplit": {
       "genesis": "En el lanzamiento",
       "genesisPct": "0%",

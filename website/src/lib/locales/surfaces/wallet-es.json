@@ -39,9 +39,9 @@
   "error": "No se pudo completar",
   "testnet": "Red de prueba",
   "minPassword": "Usa al menos 8 caracteres.",
-  "faucet": "Obtener PPL de testnet",
-  "faucetHint": "Solo grifo de testnet — sin valor real. Con límite de ritmo.",
-  "faucetOk": "PPL de testnet enviados a esta dirección.",
+  "faucet": "Obtener PPL de la red de prueba",
+  "faucetHint": "Solo grifo de la red de prueba — sin valor real. Con límite de ritmo.",
+  "faucetOk": "PPL de la red de prueba enviados a esta dirección.",
   "createdConnected": "Cartera creada y conectada a la red.",
   "registrationPending": "Conectando a la red — reintentaremos automáticamente.",
   "networkChecking": "Conectando…",
@@ -64,5 +64,6 @@
   "signInGoogleSocial": "Continuar con Google",
   "signInHeadingCloud": "Iniciar sesión con email o correo",
   "signInGoogleCloud": "Continuar con email",
-  "signInMagicCtaCloud": "Send login link"
+  "signInMagicCtaCloud": "Send login link",
+  "faucetExternalLink": "Red de prueba PEOPLE Blockchain · PPL · 97401 ↗"
 }

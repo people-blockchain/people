@@ -58,7 +58,7 @@
     "chartEnd": "{price} al cerrarse la curva",
     "axisSold": "PPL vendido",
     "detailsToggle": "Detalles: la fórmula",
-    "details": "Es una curva de precio (bonding curve): precio = {start} × e^(k·x), donde x son los millones de PPL vendidos y k = ln(50)/100. Cada compra mueve el precio hacia arriba en la curva y cada reventa, hacia abajo. En la curva hay {supply} PPL. Se cierra cuando se han recaudado {graduation} (a unos {end} por PPL) o {term} después de la apertura, lo que ocurra primero."
+    "details": "Es una curva de precio (curva de vinculación): precio = {start} × e^(k·x), donde x son los millones de PPL vendidos y k = ln(50)/100. Cada compra mueve el precio hacia arriba en la curva y cada reventa, hacia abajo. En la curva hay {supply} PPL. Se cierra cuando se han recaudado {graduation} (a unos {end} por PPL) o {term} después de la apertura, lo que ocurra primero."
   },
   "how": {
     "eyebrow": "Cómo comprar",

@@ -1,5 +1,5 @@
 ---
-title: "People Blockchain — Litepaper"
+title: "PEOPLE Blockchain — 精简白皮书"
 description: "区块链，每个用户都是经过验证的真人。由人民拥有，而非风投。"
 slug: /litepaper
 version: "1.0"
@@ -7,7 +7,7 @@ date: 2026-10
 status: public-draft
 ---
 
-# People Blockchain — Litepaper
+# PEOPLE Blockchain — 精简白皮书
 
 > **区块链，每个用户都是经过验证的真人。**
 > **由人民拥有，而非风投。**
@@ -178,7 +178,7 @@ status: public-draft
 - **一切都是初步数据。** 数字、日程和规则在主网前可能会改变，受社区治理影响。
 - **技术风险。** 软件可能有漏洞。审计降低风险；但不能消除它。
 - **监管。** 规则因国家而异且可能改变。PPL 销售参数已公布于 `/buy`（曲线从每 PPL **$0.005** 起）；在销售 hub 合约部署前购买功能保持关闭。购买前需完成一次免费的真人验证（Telegram 或 Human Passport）；不收集身份证件（KYC）。
-- **自己研究。** 本 Litepaper 是信息，而非财务、法律或税务建议。
+- **自己研究。** 本精简白皮书是信息，而非财务、法律或税务建议。
 
 ---
 
