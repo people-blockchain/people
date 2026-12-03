@@ -65,7 +65,7 @@
     "cards": [
       {
         "id": "allocation",
-        "kicker": "TOKEN FACTORY",
+        "kicker": "TOKEN Werkstatt",
         "title": "27 % jedes neuen Tokens gehen in den Gemeinschaftspool",
         "body": "Beim Start kann der Ersteller den unverkauften Kurvenrest (bis ~17 %) statt Verbrennung in den Pool senden — insgesamt bis 27 %. 10 % jedes neuen Tokens gehen garantiert beim Start in seinen Community-Pool. Der restliche Kurvenrest (~17 %) geht in den Community-Pool oder wird verbrannt — der Ersteller wählt einmal beim Start.",
         "href": "/create/token",
@@ -81,9 +81,9 @@
       },
       {
         "id": "partner",
-        "kicker": "GROWTH EMPFEHLUNG",
+        "kicker": "GROWTH Empfehlung",
         "title": "L1 70 % · L2 30 % des Growth-Belohnungsbudgets",
-        "body": "Growth Pool (15 % der zulässigen Gebühren) finanziert zwei bezahlte Empfehlung-Linien: L1 mit 70 % und L2 mit 30 % des Growth-Belohnungsbudgets. Getrennt vom Angebot der Token Factory und vom Gebührensplit der Protokoll-Gebührenaufteilung.",
+        "body": "Growth Pool (15 % der zulässigen Gebühren) finanziert zwei bezahlte Empfehlung-Linien: L1 mit 70 % und L2 mit 30 % des Growth-Belohnungsbudgets. Getrennt vom Angebot der Token Werkstatt und vom Gebührensplit der Protokoll-Gebührenaufteilung.",
         "href": "#partner",
         "cta": "Growth-Empfehlung"
       }
@@ -91,7 +91,7 @@
   },
   "partner": {
     "id": "partner",
-    "tag": "GROWTH EMPFEHLUNG",
+    "tag": "GROWTH Empfehlung",
     "title": "You → L1 → L2",
     "subtitle": "Aktive Beta-Growth-Auszahlung: L1 70 % · L2 30 % des Growth-Belohnungsbudgets. Growth Pool sind 15 % der zulässigen Gebühren. Getrennt von den Model-A-Zielen der Netzgebühren und von den 27 % jedes neuen Tokens, die in den Community-Pool gehen.",
     "you": "Du",
@@ -134,15 +134,15 @@
       },
       {
         "num": "03",
-        "title": "Assets im Blockansicht ansehen",
+        "title": "Assets im Blockexplorer ansehen",
         "body": "Schlagen Sie Blöcke, Transaktionen, Adressen, Token und NFTs im öffentlichen Scanner nach.",
-        "href": "/explorer",
-        "cta": "Blockansicht öffnen"
+        "href": "/Blockexplorer",
+        "cta": "Blockexplorer öffnen"
       },
       {
         "num": "04",
         "title": "An der Wirtschaft teilnehmen",
-        "body": "Zahlen Sie Token-Factory- und NFT-Mint-Gebühren aus derselben Wallet. Der 10-%-Anteil am Community-Pool neuer Token, Netzgebühren und Growth-Empfehlung bleiben drei getrennte Mechanismen.",
+        "body": "Zahlen Sie Token-Werkstatt- und NFT-Mint-Gebühren aus derselben Wallet. Der 10-%-Anteil am Community-Pool neuer Token, Netzgebühren und Growth-Empfehlung bleiben drei getrennte Mechanismen.",
         "href": "/create",
         "cta": "Erstellen"
       }
@@ -214,7 +214,7 @@
         "id": "explore",
         "title": "EXPLORE",
         "summary": "Blöcke, Transaktionen, Token und NFTs nachschlagen.",
-        "href": "/explorer"
+        "href": "/Blockexplorer"
       }
     ]
   },
@@ -304,7 +304,7 @@
       },
       {
         "label": "Öffentliches Netz",
-        "value": "Das öffentliche Testnetzzz v2 läuft. Die PEOPLE Mainnetzz Beta startet am 10. Dezember 2026."
+        "value": "Das öffentliche Testnetz v2 läuft. Die PEOPLE Mainnet Beta startet am 10. Dezember 2026."
       }
     ],
     "caveat": ""
@@ -359,11 +359,11 @@
     "steps": [
       {
         "title": "Erstellen",
-        "body": "Nutzen Sie das Token-Factory-Formular: Bild, Name, Kürzel, Angebot, dann in PPL zahlen."
+        "body": "Nutzen Sie das Token-Werkstatt-Formular: Bild, Name, Kürzel, Angebot, dann in PPL zahlen."
       },
       {
         "title": "Starten",
-        "body": "Eine virtuelle Preiskurve liefert durchgehende Preise ab dem ersten Block."
+        "body": "Eine virtuelle Bindungskurve liefert durchgehende Preise ab dem ersten Block."
       },
       {
         "title": "Projekt-Feed",
@@ -374,16 +374,16 @@
         "body": "Kaufen und verkaufen Sie auf der Startkurve und tauschen Sie danach im live Token/PPL-AMM-Pool."
       }
     ],
-    "expandTitle": "Startkurve, Liquidität, Freigabe",
+    "expandTitle": "Startkurve, Liquidität, Freischaltung",
     "expandItems": [
       "Die Startpreisbildung nutzt eine Constant-Product-Kurve mit exakter Ganzzahlmathematik.",
       "Eine Protokoll-Handelsgebühr auf der Kurve wird über die Netzgebührenwirtschaft weitergeleitet.",
       "Der Standard-Start-Split enthält verpflichtend 27 % des Angebots dieses Tokens in den eigenen Community-Pool (keine PPL-Netzgebühr).",
-      "Creator-Freigabe hält den Großteil des Creator-Anteils über die Zeit frei, damit die Gemeinschaft nicht am ersten Tag gedumpt wird."
+      "Creator-Freischaltung hält den Großteil des Creator-Anteils über die Zeit frei, damit die Gemeinschaft nicht am ersten Tag gedumpt wird."
     ],
-    "createCta": "Token Factory öffnen",
+    "createCta": "Token Werkstatt öffnen",
     "nftCta": "NFT erstellen",
-    "TauschCta": "Tausch öffnen"
+    "swapCta": "Tausch öffnen"
   },
   "technology": {
     "id": "technology",
@@ -413,7 +413,7 @@
       },
       {
         "title": "Werkzeuge",
-        "summary": "HTTP-API und Blockansicht, damit Menschen das Netz lesen können."
+        "summary": "HTTP-API und Blockexplorer, damit Menschen das Netz lesen können."
       }
     ],
     "archTitle": "Interaktive Architektur",
@@ -436,10 +436,10 @@
       },
       {
         "id": "Testnetz",
-        "title": "TESTNETZ",
+        "title": "Testnetz",
         "items": [
-          "Ein öffentliches Testnetzzz läuft.",
-          "Die PEOPLE Mainnetzz Beta startet am 10. Dezember 2026; Test-Token haben keinen Wert."
+          "Ein öffentliches Testnetz läuft.",
+          "Die PEOPLE Mainnet Beta startet am 10. Dezember 2026; Test-Token haben keinen Wert."
         ]
       },
       {

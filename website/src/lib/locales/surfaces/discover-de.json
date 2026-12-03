@@ -101,8 +101,8 @@
     },
     "discover-seed-v1-tmark": {
       "title": "TMARK",
-      "summary": "In der Kette-Abzeichen für Meilensteine, die Sie als Gruppe gemeinsam erreichen.",
-      "idea": "Markieren Sie Meilensteine gemeinsam — Events, Launches und gemeinsame Ziele mit einem In der Kette-Abzeichen-Token.",
+      "summary": "in-der-Kette-Abzeichen für Meilensteine, die Sie als Gruppe gemeinsam erreichen.",
+      "idea": "Markieren Sie Meilensteine gemeinsam — Events, Launches und gemeinsame Ziele mit einem in-der-Kette-Abzeichen-Token.",
       "audience": "Clubs, Kohorten und Produktteams, die Fortschritt öffentlich feiern.",
       "whyToken": "Inhaber können Teilnahme ab Tag eins nachweisen, ohne private Daten offenzulegen.",
       "tags": [
@@ -111,11 +111,11 @@
         "Mitgliedschaft"
       ]
     },
-    "discover-seed-v1-Tausch": {
+    "discover-seed-v1-swap": {
       "title": "PEOPLE Tausch",
       "summary": "Tauschen Sie Test-Community-Tokens gegen PPL direkt im Browser.",
       "idea": "Tauschen Sie Demo-Community-Tokens gegen PPL im Browser — ohne separates Exchange-Konto.",
-      "audience": "Alle, die Testnetzzz-Assets ausprobieren, bevor sie sich für ein Projekt entscheiden.",
+      "audience": "Alle, die Testnetz-Assets ausprobieren, bevor sie sich für ein Projekt entscheiden.",
       "whyToken": "Liquiditätspaare zeigen echte Preisfindung für neue Launches im Netzwerk.",
       "tags": [
         "Tausch",
@@ -124,11 +124,11 @@
       ]
     },
     "discover-seed-v1-factory": {
-      "title": "Token Factory",
+      "title": "Token Werkstatt",
       "summary": "Starten Sie einen fairen Community-Token mit Name, Bild und festen Regeln.",
       "idea": "Starten Sie einen Projekt-Token mit Bild, Name und fairen Launch-Regeln — direkt von der Website.",
       "audience": "Gründer, die ein Community-Asset wollen, ohne Smart Contracts manuell zu schreiben.",
-      "whyToken": "Die Factory setzt Freigabe und Community-Pool-Anteile durch, damit alle dieselben Regeln sehen.",
+      "whyToken": "Die Werkstatt setzt Freischaltung und Community-Pool-Anteile durch, damit alle dieselben Regeln sehen.",
       "tags": [
         "Token-Start",
         "Creator",

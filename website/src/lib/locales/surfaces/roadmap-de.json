@@ -8,20 +8,20 @@
     "done": "Live",
     "in_progress": "In Arbeit",
     "planned_unapproved": "Geplant",
-    "live_on_Testnetz": "In der Testnetzzz",
+    "live_on_testnet": "In der Testnetz",
     "proposed_pending_vote": "Vorgeschlagen / Abstimmung ausstehend"
   },
   "sectionTitles": {
     "done": "Live",
     "in_progress": "In Arbeit",
     "planned_unapproved": "Geplant",
-    "live_on_Testnetz": "In der Testnetzzz",
+    "live_on_testnet": "In der Testnetz",
     "proposed_pending_vote": "Vorgeschlagen / Abstimmung ausstehend"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "PEOPLE Blockchain-Testnetzzz (EVM)",
-      "summary": "Ausbau des PEOPLE Blockchain-Testnetzzzs auf EVM. Stufe 1 (chain/) läuft; das öffentliche Testnetzzz nutzt noch den legacy people-node-Knoten mit Read-only-RPC."
+      "title": "PEOPLE-Blockchain-Testnetz (EVM)",
+      "summary": "Ausbau des PEOPLE-Blockchain-Testnetzs auf EVM. Stufe 1 (chain/) läuft; das öffentliche Testnetz nutzt noch den legacy people-node-Knoten mit Read-only-RPC."
     },
     "genesis-snapshot-0x": {
       "title": "Estado en genesis",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: fábrica, curva, AMM, NFT",
-      "summary": "Protokollmodule laufen bereits auf dem Testnetzzz-Knoten; Ziel ist auditiertes Solidity im PEOPLE Blockchain-Testnetzzz, inkl. UniTausch-V2-AMM."
+      "summary": "Protokollmodule laufen bereits im Testnetz-Knoten; Ziel ist auditiertes Solidity im PEOPLE-Blockchain-Testnetz, inkl. Uniswap-V2-AMM."
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
@@ -37,7 +37,7 @@
     },
     "tokenomics-1b-ppl": {
       "title": "1 mil millones de PPL",
-      "summary": "Festes 1B PPL: Jahre 1–4 0 % Inflation; Validator-Pool 200M mit 6/5/5/4 % + 30 % Gebühren; Start aus 35 %-Community-Topf; ab Jahr 5 max. 2 %/Jahr per Vote; PPL-Verkauf startet am 10. Dezember 2026 als PEOPLE Mainnetzz Beta (Überweisungen ab ~1.000 verifizierten Teilnehmern). Gebühren 30/25/20/10/15/0 auf /tokenomics und /how-it-works."
+      "summary": "Festes 1B PPL: Jahre 1–4 0 % Inflation; Validator-Pool 200M mit 6/5/5/4 % + 30 % Gebühren; Start aus 35 %-Community-Topf; ab Jahr 5 max. 2 %/Jahr per Vote; PPL-Verkauf startet am 10. Dezember 2026 als PEOPLE Mainnet Beta (Überweisungen ab ~1.000 verifizierten Teilnehmern). Gebühren 30/25/20/10/15/0 auf /tokenomics und /how-it-works."
     },
     "discover-feed": {
       "title": "Projekt-Feed",
@@ -53,7 +53,7 @@
     },
     "community-ai-agent-wallet": {
       "title": "Community-KI-Agenten",
-      "summary": "Multisignatur-Tresor mit Limits, Zulassungsliste und Änderungen nur per Token-Vote — im Blockansicht sichtbar."
+      "summary": "Mehrfachsignatur-Tresor mit Limits, Zulassungsliste und Änderungen nur per Token-Vote — im Blockexplorer sichtbar."
     },
     "oz-contract-builder": {
       "title": "Constructor de contratos",
@@ -63,7 +63,7 @@
       "title": "Escudo antifraude IA",
       "summary": "Avisos antes de transferencias y contratos arriesgados."
     },
-    "ai-Mitbestimmung-summaries": {
+    "ai-governance-summaries": {
       "title": "Resúmenes IA de votos",
       "summary": "Explicaciones breves y neutrales de votaciones in der Kette."
     },
@@ -75,8 +75,8 @@
       "title": "ERC-8004 y x402",
       "summary": "Registro de agentes y pagos compatibles con estándares emergentes."
     },
-    "no-agent-Meme-Tokens": {
-      "title": "Sin Meme-Münzen para agentes",
+    "no-agent-memecoins": {
+      "title": "Sin Meme-Token para agentes",
       "summary": "Los agentes sirven al trabajo comunitario, no a lanzar memes — política pendiente."
     },
     "site-wide-wallet-connect-modal": {
@@ -84,14 +84,14 @@
       "summary": "Wallet verbinden oder erstellen im Modal auf jeder Seite — ohne Umweg über einen separaten Bildschirm. Ausrollung siteweit."
     },
     "cosmos-evm-smart-accounts": {
-      "title": "Smart Accounts im Testnetzzz",
+      "title": "Smart Accounts im Testnetz",
       "summary": "ERC-4337 oder gleichwertig: Anmeldung mit Google, E-Mail oder Passkey; Wallet automatisch, ohne Seed-Phrase (optionaler Schlüssel-Export). Bei Registrierung: „Wallet mit Google/E-Mail erstellen“ oder „Eigenes verbinden“. Gasless: die ersten N Transaktionen für Neue zahlt ein Paymaster aus Community- oder Projektfonds."
     },
     "ai-monthly-community-report": {
       "title": "Monatlicher KI-Community-Bericht",
       "summary": "Automatische Monatszusammenfassung von Projekt- und Netzwerkaktivität — Kennzahlen und Highlights für Communities."
     },
-    "discover-Empfehlung-growth-pool": {
+    "discover-referral-growth-pool": {
       "title": "Empfehlungslinks im Feed (Growth Pool)",
       "summary": "Jede Projektkarte im Feed erhält einen eigenen Empfehlungslink, gekoppelt an Growth-Pool-Prämien (Model A)."
     },
@@ -101,14 +101,14 @@
     },
     "founders-stage2-points-antibot": {
       "title": "Eine Million Gründer — Stufe 2: Punkte & Anti-Bot",
-      "summary": "Tägliche Punkte für echte Aktionen im Testnetzzz (Tausch, Feed, Token, NFT, Pool, Vote) und Anti-Sybil-Scoring; Empfehlung-Punkte nur nach Verifizierung und Aktion des Eingeladenen."
+      "summary": "Tägliche Punkte für echte Aktionen im Testnetz (Tausch, Feed, Token, NFT, Pool, Vote) und Anti-Sybil-Scoring; Empfehlung-Punkte nur nach Verifizierung und Aktion des Eingeladenen."
     },
-    "founders-stage3-Empfehlung-growth-contracts": {
+    "founders-stage3-referral-growth-contracts": {
       "title": "Eine Million Gründer — Stufe 3: Registry & Growth-Anteil",
-      "summary": "In der Kette-Registry auf 97401; lebenslanger Growth-Pool-Anteil (Preliminary 10% / 3%) — neue Contracts, Freigabe vs. Beta 70/30."
+      "summary": "in-der-Kette-Registry auf 97401; lebenslanger Growth-Pool-Anteil (Preliminary 10% / 3%) — neue Contracts, Freigabe vs. Beta 70/30."
     },
     "founders-stage4-grants-mainnet-conversion": {
-      "title": "Eine Million Gründer — Stufe 4: Grants & Mainnetzz",
+      "title": "Eine Million Gründer — Stufe 4: Grants & Hauptnetz",
       "summary": "Community-Pool-Grants für Projekte mit echten Menschen; Meilensteine 10k/100k/1M; Punkte→PPL (Preliminary: 35%-Bucket, 20% sofort, 12 Monate aktiv, Delegation +25%)."
     },
     "founders-stage5-ambassadors-ai-bot": {
@@ -136,12 +136,12 @@
       "summary": "Später: KI verhandelt für eine Käufergruppe — nur Roadmap, keine Umsetzung."
     },
     "token-project-pages-lightpaper": {
-      "title": "Token-Projektseiten und Kurzpapier",
-      "summary": "Das Launch-Formular erfasst Ziel, Verteilung, Freigabe, Team und Links; die Website erstellt eine Projektseite mit Tokenomics-Diagramm und kurzem Kurzpapier (erweiterbar zum Technisches Dokument), PDF-Download und Einbettung. Nur Planung."
+      "title": "Token-Projektseiten und Litepaper",
+      "summary": "Das Launch-Formular erfasst Ziel, Verteilung, Freischaltung, Team und Links; die Website erstellt eine Projektseite mit Tokenomics-Diagramm und kurzem Litepaper (erweiterbar zum Whitepaper), PDF-Download und Einbettung. Nur Planung."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Mainnetzz-Migration per Testnetzzz-Snapshot",
-      "summary": "Projekte per Testnetzzz-Saldo-Snapshot auf die Mainnetzz verschieben; jedes Projekt bestätigt seine Tokenomics vor der Migration. Nur Planung."
+      "title": "Hauptnetz-Migration per Testnetz-Snapshot",
+      "summary": "Projekte per Testnetz-Saldo-Snapshot auf die Hauptnetz verschieben; jedes Projekt bestätigt seine Tokenomics vor der Migration. Nur Planung."
     },
     "ambassador-promo-kit": {
       "title": "Promo-Kit für Botschafter",
@@ -149,7 +149,7 @@
     },
     "app-builder-audited-templates": {
       "title": "App Builder: audited Vorlagen für Apps (NFT-gated Club, DAO-Abstimmung, Abonnement, USDC-Shop, Giveaway), kein Code",
-      "summary": "Nach Mainnetzz: ein App Builder mit audited No-Code-Vorlagen für gängige Apps — NFT-gated Club, DAO-Abstimmung, Abonnement, USDC-Shop und Giveaway. Nur Planung; nicht implementiert."
+      "summary": "Nach Hauptnetz: ein App Builder mit audited No-Code-Vorlagen für gängige Apps — NFT-gated Club, DAO-Abstimmung, Abonnement, USDC-Shop und Giveaway. Nur Planung; nicht implementiert."
     },
     "people-node-device": {
       "title": "PEOPLE Node",

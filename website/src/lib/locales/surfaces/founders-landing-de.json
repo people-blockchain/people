@@ -1,21 +1,21 @@
 {
-  "heroEyebrow": "Gründungs-Tresor 1.000 · PEOPLE Mainnetzz Beta (1. Dez.)",
+  "heroEyebrow": "Gründungs-Tresor 1.000 · PEOPLE Mainnet Beta (1. Dez.)",
   "heroTitle": "Gründungs-Tresor 1.000",
-  "heroSub": "Die ersten 1.000 verifizierten Wallets schalten Transfers und die Gründungs-1.000-Prämie-Verlosung frei. Liste und Reihenfolge bleiben versiegelt, bis diese Wallets verankert sind. Verifiziere in Telegram in 20 Sekunden für einen ausstehenden Platz — eine verbundene Wallet ist nötig, um deinen Gründungs-1.000-Platz und dein Prämie-Draw-Ticket zu sichern. Das Million-Gründer-Programm läuft nach den ersten 1.000 weiter.",
+  "heroSub": "Die ersten 1.000 verifizierten Wallets schalten Transfers und die Gründung-1.000-Belohnung-Verlosung frei. Liste und Reihenfolge bleiben versiegelt, bis diese Wallets verankert sind. Verifiziere in Telegram in 20 Sekunden für einen ausstehenden Platz — eine verbundene Wallet ist nötig, um deinen Gründung-1.000-Platz und dein Belohnung-Draw-Ticket zu sichern. Das Million-Founders-Programm läuft nach den ersten 1.000 weiter.",
   "heroCta": "Verifizieren und mitmachen",
   "heroCtaHow": "So funktionieren die Nummern",
   "counterLabel": "verifizierte Personen",
   "counterGoal": "Ziel",
   "counterLive": "Live-Zähler aus der Human-Passport-Verifizierung auf PEOPLE.",
   "counterStub": "Liste und Reihenfolge bleiben versiegelt, bis 1.000 verifizierte Wallets verankert sind.",
-  "vaultCalloutTitle": "Die ersten 1.000 verifizierten Wallets schalten Transfers und die Gründungs-1.000-Prämie-Verlosung frei",
+  "vaultCalloutTitle": "Die ersten 1.000 verifizierten Wallets schalten Transfers und die Gründung-1.000-Belohnung-Verlosung frei",
   "vaultCalloutBody": "Liste und Reihenfolge bleiben versiegelt, bis 1.000 verifizierte Wallets verankert sind. Während die Liste versiegelt ist, wird keine Live-Anmeldezahl angezeigt.",
-  "disclaimer": "Vorläufige Programmdetails können sich vor PEOPLE Mainnetzz Beta ändern. Keine Finanzberatung. Kein Versprechen von Einkommen oder Tokenpreiswachstum.",
+  "disclaimer": "Vorläufige Programmdetails können sich vor PEOPLE Mainnet Beta ändern. Keine Finanzberatung. Kein Versprechen von Einkommen oder Tokenpreiswachstum.",
   "nftEyebrow": "Founder NFT",
   "nftTitle": "Dein kostenloses nummeriertes Founder NFT",
-  "nftBody": "Jede verifizierte Person, die vor PEOPLE Mainnetzz Beta mitmacht, erhält ein Founder NFT mit ihrer öffentlichen Nummer. Es ist kostenlos. Der Eintrag wird in den Genesis-Block geschrieben und bleibt dort — es wird nie eine zweite Genesis geben.",
+  "nftBody": "Jede verifizierte Person, die vor PEOPLE Mainnet Beta mitmacht, erhält ein Founder NFT mit ihrer öffentlichen Nummer. Es ist kostenlos. Der Eintrag wird in den Genesis-Block geschrieben und bleibt dort — es wird nie eine zweite Genesis geben.",
   "nftBullets": [
-    "Kostenlos für verifizierte Gründer vor PEOPLE Mainnetzz Beta",
+    "Kostenlos für verifizierte Gründer vor PEOPLE Mainnet Beta",
     "Deine Nummer ist von Tag eins an Teil der Chain-Geschichte",
     "Gleiche Grundrechte für jeden Gründer — Sondernummern bringen nur kleine einmalige Extras"
   ],
@@ -77,7 +77,7 @@
   "faq": [
     {
       "q": "Ist es kostenlos?",
-      "a": "Ja. Die Verifizierung mit Human Passport auf PEOPLE ist kostenlos, und dein Founder NFT ist vor PEOPLE Mainnetzz Beta kostenlos."
+      "a": "Ja. Die Verifizierung mit Human Passport auf PEOPLE ist kostenlos, und dein Founder NFT ist vor PEOPLE Mainnet Beta kostenlos."
     },
     {
       "q": "Kann ich meine Gründernummer wählen?",
@@ -93,11 +93,11 @@
     },
     {
       "q": "Was ist PEOPLE?",
-      "a": "PEOPLE ist eine Community-Blockchain — von Menschen, für die Community. Gründer sind verifizierte Menschen, die vor PEOPLE Mainnetzz Beta beitreten."
+      "a": "PEOPLE ist eine Community-Blockchain — von Menschen, für die Community. Gründer sind verifizierte Menschen, die vor PEOPLE Mainnet Beta beitreten."
     }
   ],
   "finalTitle": "Gründer werden",
-  "finalSub": "Verifiziere dich mit Human Passport, sichere dir deinen Platz unter den Eine Million Gründer und behalte deine Nummer für immer im Genesis-Block.",
+  "finalSub": "Verifiziere dich mit Human Passport, sichere dir deinen Platz unter den Million Gründer und behalte deine Nummer für immer im Genesis-Block.",
   "finalCta": "Verifizierung starten",
   "specialPerks": [
     "Ein animierter Rahmen und Badge auf deinem Founder NFT",

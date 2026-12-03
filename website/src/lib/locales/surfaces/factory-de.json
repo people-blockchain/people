@@ -8,7 +8,7 @@
   "hub": {
     "tag": "NO-CODE BUILDER",
     "title": "No-Code-Builder",
-    "subtitle": "Token, NFT, Escrow, Crowdfunding, Klartext-Verträge und Lavka — Assistenten, die bereits im öffentlichen Testnetzzzz existieren.",
+    "subtitle": "Token, NFT, Escrow, Crowdfunding, Klartext-Verträge und Lavka — Assistenten, die bereits im öffentlichen Testnetz existieren.",
     "tokenCta": "Token starten",
     "nftCta": "NFT prägen",
     "contractCta": "Vertrag erstellen",
@@ -19,11 +19,11 @@
     "crowdfundLead": "Beispiel-Crowdfunding-Vorlage: Ziel festlegen und in PPL oder einem Test-Stablecoin sammeln.",
     "lavkaLead": "Treuepässe und Händler-Escrow für lokale Geschäfte.",
     "statusUnavailable": "Netzwerk vorübergehend nicht verfügbar",
-    "statusTestnetz": "Testnetzzzz"
+    "statusTestnet": "Testnetz"
   },
   "token": {
     "title": "Token erstellen",
-    "lead": "Standard-Token-Factory-Start: Name, Kürzel, Angebot, Bild, dann die PPL-Gebühr zahlen.",
+    "lead": "Standard-Token-Werkstatt-Start: Name, Kürzel, Angebot, Bild, dann die PPL-Gebühr zahlen.",
     "steps": [
       "Bild",
       "Angaben",
@@ -87,7 +87,7 @@
     "payingStableFee": "Gebühr wird bezahlt…",
     "creatingAfterStableFee": "Wird erstellt…",
     "leftoverTitle": "Kurvenrest & 180-Tage-unverkauft",
-    "leftoverHint": "Wähle, was mit Tokens passiert, die noch auf der Preiskurve sind, wenn sie zum AMM migriert, oder wenn die Kurve innerhalb von 180 Tagen nicht ausverkauft ist. Niemals an dich (den Ersteller) und niemals an die Protokoll-Schatzkammer.",
+    "leftoverHint": "Wähle, was mit Tokens passiert, die noch auf der Bindung-Kurve sind, wenn sie zum AMM migriert, oder wenn die Kurve innerhalb von 180 Tagen nicht ausverkauft ist. Niemals an dich (den Ersteller) und niemals an die Protokoll-Schatzkammer.",
     "leftoverBurnLabel": "Verbrennen (empfohlen)",
     "leftoverBurnHint": "Standard. Übrig gebliebene und unverkaufte Tokens werden dauerhaft verbrannt.",
     "leftoverPoolLabel": "Zum Community-Pool",
@@ -103,9 +103,9 @@
     "reviewNote": "Dies erstellt keinen Token und signiert nichts.",
     "priceTitle": "Geschätzter Startpreis der Kurve",
     "priceSpot": "≈ {{spot}} PPL pro ganzer Token",
-    "priceExplain": "Das Protokoll setzt den Startpreis aus virtuellen Reserven: {{virtual}} PPL ÷ {{curve}} Preiskurven-Token beim Start. Einen Dollarpreis können Sie nicht direkt wählen.",
+    "priceExplain": "Das Protokoll setzt den Startpreis aus virtuellen Reserven: {{virtual}} PPL ÷ {{curve}} Bindung-Curve-Token beim Start. Einen Dollarpreis können Sie nicht direkt wählen.",
     "warnFundraising": "Kein Fundraising-Betrag ist garantiert — nur Kurve und Nachfrage bestimmen das Ergebnis.",
-    "warnDollar": "Dollarpreis ist nicht einstellbar; wir haben das Angebot der In der Kette-Formel angepasst.",
+    "warnDollar": "Dollarpreis ist nicht einstellbar; wir haben das Angebot der in-der-Kette-Formel angepasst.",
     "errorGeneric": "Beschreibung konnte nicht gelesen werden. Erneut versuchen oder Felder manuell ausfüllen.",
     "errorRateLimited": "Zu viele Versuche. Eine Minute warten.",
     "errorTooShort": "Bitte etwas mehr Detail (mindestens ein Satz).",
@@ -113,7 +113,7 @@
     "nftLead": "Optional: Wir schlagen Name, Beschreibung und Sammlungsmodus vor. Sie prüfen und minten selbst.",
     "nftPlaceholder": "Ich möchte einen Mitglieds-NFT-Pass für meinen Kaffeeclub, ein Unikat namens Coffee Club Pass.",
     "contractLead": "Optional: Wir schlagen eine geprüfte Vorlage und Konstruktorwerte vor. Sie kompilieren, prüfen und deployen selbst.",
-    "contractPlaceholder": "Ich brauche lineares Freigabe meines Tokens an einen Partner über ein Jahr.",
+    "contractPlaceholder": "Ich brauche lineares Freischaltung meines Tokens an einen Partner über ein Jahr.",
     "contractTemplate": "Vorgeschlagene Vorlage: {{template}}",
     "discoverLead": "Optional: Wir schlagen Titel, Idee, Zielgruppe und Token-Begründung vor. Sie prüfen und senden selbst.",
     "discoverPlaceholder": "Ein Nachbarschafts-Belohnungsprojekt für lokale Läden mit einem Community-Token.",

@@ -13,7 +13,7 @@
       "garantiert, nicht an Wale."
     ],
     "sub": "PEOPLE Blockchain ist der Ort, an dem Creator Tokens mit fairer Preisfindung ab Block eins starten – und die Community einen festen Anteil an allem erhält, was sie mitwachsen lässt.",
-    "TestnetzBadge": "PEOPLE Mainnetzz Beta · Startet am 10. Dezember",
+    "testnetBadge": "PEOPLE Mainnet Beta · Startet am 10. Dezember",
     "ctaCreate": "Token erstellen",
     "ctaWallet": "Wallet öffnen",
     "flowAria": "Vier Schritte: vom Wallet zum Token-Handel",
@@ -48,7 +48,7 @@
     {
       "id": "creators",
       "title": "Für Creator",
-      "body": "Start in einer Minute: Name, Kürzel, Bild, fertig. Eine eingebaute Preiskurve bepreist ab dem ersten Trade – ohne Market Maker oder Presale. Ihr Anteil vestet über 180 Tage, damit die Community weiß, dass Sie nicht alles sofort verkaufen."
+      "body": "Start in einer Minute: Name, Kürzel, Bild, fertig. Eine eingebaute Bindungskurve bepreist ab dem ersten Trade – ohne Market Maker oder Presale. Ihr Anteil vestet über 180 Tage, damit die Community weiß, dass Sie nicht alles sofort verkaufen."
     },
     {
       "id": "community",
@@ -58,7 +58,7 @@
     {
       "id": "everyone",
       "title": "Für alle",
-      "body": "Sie brauchen nur Handy oder Browser. Keine Mining-Rigs, kein großer Delegation. Wallet in 30 Sekunden anlegen und im Testnetzzz ausprobieren."
+      "body": "Sie brauchen nur Handy oder Browser. Keine Mining-Rigs, kein großer Delegation. Wallet in 30 Sekunden anlegen und im Testnetz ausprobieren."
     },
     {
       "id": "contracts",
@@ -69,9 +69,9 @@
     }
   ],
   "footerCta": {
-    "title": "PEOPLE Mainnetzz Beta · Startet am 10. Dezember",
+    "title": "PEOPLE Mainnet Beta · Startet am 10. Dezember",
     "body": "Seien Sie früh dabei, brechen Sie Dinge, sagen Sie uns, was nervt.",
-    "cta": "Im Testnetzzz starten"
+    "cta": "im Testnetz starten"
   },
   "notInvestmentDisclaimer": "Das ist Teilnahme an einem Netzwerk, keine Anlage.",
   "visuals": {
@@ -109,7 +109,7 @@
         "body": "Limits, Allow-Lists und Einfrierungen ändern sich nur per Token-Abstimmung."
       },
       {
-        "title": "Sichtbar im Blockansicht",
+        "title": "Sichtbar im Blockexplorer",
         "body": "Jede Auszahlung ist in der Kette — dieselbe Transparenz wie bei jeder anderen Wallet."
       },
       {
@@ -121,10 +121,10 @@
   },
   "foundersTeaser": {
     "eyebrow": "Eine Million Gründer",
-    "lead": "Verifizierte Teilnehmer erhalten ihre Nummer, einen Früheinstiegsbonus und Aktivitätspunkte im PEOPLE Blockchain-Testnetzzz.",
+    "lead": "Verifizierte Teilnehmer erhalten ihre Nummer, einen Früheinstiegsbonus und Aktivitätspunkte im PEOPLE-Blockchain-Testnetz.",
     "cta": "Gründer werden",
     "href": "/founders",
-    "titleWithNumber": "Werde Gründer Nr. {{n}} vor der PEOPLE Mainnetzz Beta",
-    "titleFallback": "Gehöre zu den ersten Gründern vor der PEOPLE Mainnetzz Beta"
+    "titleWithNumber": "Werde Gründer Nr. {{n}} vor der PEOPLE Mainnet Beta",
+    "titleFallback": "Gehöre zu den ersten Gründern vor der PEOPLE Mainnet Beta"
   }
 }

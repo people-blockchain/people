@@ -2,8 +2,8 @@
   "eyebrow": "WISSENSBASIS / PEOPLE",
   "title": "Verstehen.\nAusprobieren.\nTeilnehmen.",
   "description": "Von Ihrer ersten Wallet bis zu Ihrem eigenen Knoten — eine praktische Anleitung zu PEOPLE Blockchain.",
-  "notice": "Testnetzzzz",
-  "noticeText": "Diese Dokumentation beschreibt das öffentliche Testnetzzzz. Am 10. Dezember 2026 startet die PEOPLE Mainnetzz Beta: Sie zahlen in USDC oder USDT auf Base, und PPL werden sofort in der PEOPLE Mainnetzz Beta gutgeschrieben. Verfügbare Vorgänge hängen von der Site-Verbindung und der Netzversion ab. Testmünzen sind kein Einkommensversprechen.",
+  "notice": "Testnetz",
+  "noticeText": "Diese Dokumentation beschreibt das öffentliche Testnetz. Am 10. Dezember 2026 startet die PEOPLE Mainnet Beta: Sie zahlen in USDC oder USDT auf Base, und PPL werden sofort in der PEOPLE Mainnet Beta gutgeschrieben. Verfügbare Vorgänge hängen von der Site-Verbindung und der Netzversion ab. Testmünzen sind kein Einkommensversprechen.",
   "contents": "In diesem Leitfaden",
   "search": "Dokumentation durchsuchen",
   "empty": "Keine Treffer. Versuchen Sie „Wallet“, „Belohnungen“ oder „Node“.",
@@ -43,7 +43,7 @@
         },
         {
           "title": "Wie das Netzwerk aufgebaut ist",
-          "text": "Jeder Node speichert den Kettenzustand auf seiner eigenen Festplatte. Validatoren erzeugen und bestätigen Blöcke; gewöhnliche Folge-Nodes prüfen alles und erzeugen nichts. Wallet, Blockansicht, Tausch und Fabriken auf dieser Seite lesen dieselbe Kette — den Live-Zustand zeigt /Ketten-Blockansicht. Fee-Anteile, Ausgaberegeln und Buchhaltung stehen im Protokollcode, daher kann eine Seite dieser Website sie nicht ändern."
+          "text": "Jeder Node speichert den Kettenzustand auf seiner eigenen Festplatte. Validatoren erzeugen und bestätigen Blöcke; gewöhnliche Folge-Nodes prüfen alles und erzeugen nichts. Wallet, Blockexplorer, Tausch und Fabriken auf dieser Seite lesen dieselbe Kette — den Live-Zustand zeigt /Blockexplorer. Fee-Anteile, Ausgaberegeln und Buchhaltung stehen im Protokollcode, daher kann eine Seite dieser Website sie nicht ändern."
         },
         {
           "title": "Wohin jede Gebühr fließt",
@@ -51,7 +51,7 @@
         },
         {
           "title": "Rückkäufe",
-          "text": "100% der Token- und NFT-Launch-Gebühren (USDC/USDT) fließen in öffentliche PPL-Rückkäufe — einschließlich Test-Stablecoin-Gebühren (tUSDC/tUSDT) über das StableFeeGateway. 30% der Netzwerkgebühren fließen in öffentliche PPL-Rückkäufe (Treasury 20% + Liquidität 10%). Die verbleibenden 70% der Netzwerkgebühren gehen an Validatoren (30%), den Community Pool (25%) und den Growth Pool (15%). Alles fließt letztendlich an die Teilnehmer zurück. Rückkäufe laufen nach einem veröffentlichten Rhythmus über den 2-von-3-Treasury-Multisignatur, und jeder Kauf ist im Blockansicht sichtbar. Zurückgekaufte PPL werden dann im Verhältnis 30/25/20/10/15 aufgeteilt. Die Zahlen sind vorläufig und unterliegen der Community-Steuerung."
+          "text": "100% der Token- und NFT-Launch-Gebühren (USDC/USDT) fließen in öffentliche PPL-Rückkäufe — einschließlich Test-Stablecoin-Gebühren (tUSDC/tUSDT) über das StableFeeGateway. 30% der Netzwerkgebühren fließen in öffentliche PPL-Rückkäufe (Treasury 20% + Liquidität 10%). Die verbleibenden 70% der Netzwerkgebühren gehen an Validatoren (30%), den Community Pool (25%) und den Growth Pool (15%). Alles fließt letztendlich an die Teilnehmer zurück. Rückkäufe laufen nach einem veröffentlichten Rhythmus über den 2-von-3-Treasury-Mehrfachsignatur, und jeder Kauf ist im Blockexplorer sichtbar. Zurückgekaufte PPL werden dann im Verhältnis 30/25/20/10/15 aufgeteilt. Die Zahlen sind vorläufig und unterliegen der Community-Protokollsteuerung."
         },
         {
           "title": "Einen Node betreiben",
@@ -59,13 +59,13 @@
         },
         {
           "title": "Von der Signatur zur Bestätigung",
-          "text": "Ein Vorgang besteht Prüfungen und kommt in eine Warteschlange. Annahme in die Warteschlange ist keine Blockaufnahme und keine Finalität. Prüfen Sie das Ergebnis im Blockansicht."
+          "text": "Ein Vorgang besteht Prüfungen und kommt in eine Warteschlange. Annahme in die Warteschlange ist keine Blockaufnahme und keine Finalität. Prüfen Sie das Ergebnis im Blockexplorer."
         }
       ],
       "links": [
         {
           "label": "Das Netz erkunden",
-          "href": "/explorer"
+          "href": "/Blockexplorer"
         },
         {
           "label": "Die visuelle Erklärung",
@@ -88,7 +88,7 @@
         },
         {
           "title": "02 · Verbindung prüfen",
-          "text": "Die Wallet sollte Testnetzzz anzeigen. Wenn das Netz nicht erreichbar ist, warten Sie kurz und laden Sie die Seite neu."
+          "text": "Die Wallet sollte Testnetz anzeigen. Wenn das Netz nicht erreichbar ist, warten Sie kurz und laden Sie die Seite neu."
         },
         {
           "title": "03 · Test-PPL holen",
@@ -96,7 +96,7 @@
         },
         {
           "title": "04 · Kleine Überweisung versuchen",
-          "text": "Prüfen Sie Empfänger, Betrag und Gebühr. Lassen Sie etwas PPL für spätere Vorgänge. Nach dem Senden finden Sie die Transaktions-ID im Blockansicht und prüfen die Blockaufnahme."
+          "text": "Prüfen Sie Empfänger, Betrag und Gebühr. Lassen Sie etwas PPL für spätere Vorgänge. Nach dem Senden finden Sie die Transaktions-ID im Blockexplorer und prüfen die Blockaufnahme."
         }
       ],
       "links": [
@@ -133,7 +133,7 @@
         },
         {
           "title": "Proof of Humanity",
-          "text": "Multisignaturnal-Prüfungen ohne Biometrie und ohne Roh-Personendaten in der Kette."
+          "text": "Multisignal-Prüfungen ohne Biometrie und ohne Roh-Personendaten in der Kette."
         },
         {
           "title": "Teilnahmepunkte",
@@ -149,8 +149,8 @@
     },
     {
       "id": "create",
-      "title": "Auf dem Testnetzzzz bauen",
-      "lead": "Wählen Sie ein Werkzeug und prüfen Sie das Ergebnis im Blockansicht.",
+      "title": "Auf dem Testnetz bauen",
+      "lead": "Wählen Sie ein Werkzeug und prüfen Sie das Ergebnis im Blockexplorer.",
       "items": [
         {
           "title": "Token",
@@ -216,7 +216,7 @@
         },
         {
           "title": "02 · Panel oben prüfen",
-          "text": "Nutzen Sie den Befehl im Kasten oben. Er ist an die aktuelle öffentliche Testnetzzz-Version gebunden. Keine anderen Images oder Netzwerk-URLs einsetzen."
+          "text": "Nutzen Sie den Befehl im Kasten oben. Er ist an die aktuelle öffentliche Testnetz-Version gebunden. Keine anderen Images oder Netzwerk-URLs einsetzen."
         },
         {
           "title": "03 · Befehl kopieren und ausführen",
@@ -249,7 +249,7 @@
       "items": [
         {
           "title": "Zustand prüfen",
-          "text": "Nach dem Start die Befehle lokal ausführen. /health sollte JSON mit ok:true liefern. /chain/head zeigt die lokale Höhe — mit dem Blockansicht vergleichen. /health allein beweist keine volle Synchronisation. Lokale API ohne Login; fremde 401-Fehler ignorieren."
+          "text": "Nach dem Start die Befehle lokal ausführen. /health sollte JSON mit ok:true liefern. /chain/head zeigt die lokale Höhe — mit dem Blockexplorer vergleichen. /health allein beweist keine volle Synchronisation. Lokale API ohne Login; fremde 401-Fehler ignorieren."
         },
         {
           "title": "Logs, Stopp und Neustart",
@@ -265,7 +265,7 @@
         }
       ],
       "links": [],
-      "code": "curl http://127.0.0.1:4001/health\n# {\"ok\":true,\"chainId\":\"people-public-Testnetzzzz-v2-2026-09-30\",...}\ncurl http://127.0.0.1:4001/chain/head"
+      "code": "curl http://127.0.0.1:4001/health\n# {\"ok\":true,\"chainId\":\"people-public-Testnetz-v2-2026-09-30\",...}\ncurl http://127.0.0.1:4001/chain/head"
     },
     {
       "id": "node-manual",
@@ -377,10 +377,10 @@
     {
       "id": "product-phases",
       "title": "Was Sie nutzen können",
-      "lead": "Was im Testnetzzzz schon funktioniert und was danach kommt. Die PEOPLE Mainnetzz Beta startet am 10. Dezember 2026.",
+      "lead": "Was im Testnetz schon funktioniert und was danach kommt. Die PEOPLE Mainnet Beta startet am 10. Dezember 2026.",
       "items": [
         {
-          "title": "Jetzt verfügbar · Testnetzzzz",
+          "title": "Jetzt verfügbar · Testnetz",
           "text": "Wallet, Token- und NFT-Fabrik, Tausch gegen Test-PPL, Verträge und Gebührenverteilung."
         },
         {
@@ -446,7 +446,7 @@
         },
         {
           "title": "Ich habe überwiesen, aber der Saldo hat sich nicht geändert",
-          "text": "Prüfen Sie Transaktions-ID, Blockaufnahme und Netzzustand im Blockansicht. Prüfen Sie Adresse und gewähltes Netz. Senden Sie keine doppelte Überweisung, bevor Sie wissen, was mit der ersten geschehen ist."
+          "text": "Prüfen Sie Transaktions-ID, Blockaufnahme und Netzzustand im Blockexplorer. Prüfen Sie Adresse und gewähltes Netz. Senden Sie keine doppelte Überweisung, bevor Sie wissen, was mit der ersten geschehen ist."
         },
         {
           "title": "Neue Blöcke erscheinen nicht mehr",
@@ -462,10 +462,10 @@
   ],
   "nodeQuickStart": {
     "title": "Ihr Node — ein Befehl",
-    "intro": "Installieren und starten Sie Docker. Der Befehl unten startet einen verifizierenden Follower-Node mit persistentem Speicher im öffentlichen Testnetzzzz. Kein Wallet, keine Kaution, keine privaten Schlüssel nötig.",
+    "intro": "Installieren und starten Sie Docker. Der Befehl unten startet einen verifizierenden Follower-Node mit persistentem Speicher im öffentlichen Testnetz. Kein Wallet, keine Kaution, keine privaten Schlüssel nötig.",
     "copy": "Kopieren",
     "copied": "Kopiert",
     "copyManual": "Befehl markieren und manuell kopieren.",
-    "hint": "Prüfen: curl http://127.0.0.1:4001/health sollte ok:true und chainId people-public-Testnetzzzz-v2-2026-09-30 liefern. Logs: docker logs people-node. Stopp: docker stop people-node. Neu starten: docker start people-node. Image aktualisieren: docker stop people-node && docker rm people-node, dann Befehl erneut (Volume people-node-data behalten)."
+    "hint": "Prüfen: curl http://127.0.0.1:4001/health sollte ok:true und chainId people-public-Testnetz-v2-2026-09-30 liefern. Logs: docker logs people-node. Stopp: docker stop people-node. Neu starten: docker start people-node. Image aktualisieren: docker stop people-node && docker rm people-node, dann Befehl erneut (Volume people-node-data behalten)."
   }
 }

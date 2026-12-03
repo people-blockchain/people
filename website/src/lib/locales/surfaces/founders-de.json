@@ -1,10 +1,10 @@
 {
   "tag": "GRÜNDER",
   "title": "Eine Million Gründer",
-  "lead": "Schließen Sie sich einer Million verifizierter Menschen an, die PEOPLE Blockchain vor der PEOPLE Mainnetzz Beta aufbauen. Ihre Gründernummer und Aktivitätspunkte werden heute im Testnetzzz erfasst.",
-  "preliminaryBanner": "Vorläufig — Punktgewichte, Multiplikatoren und Tageslimits können sich vor der PEOPLE Mainnetzz Beta ändern.",
+  "lead": "Schließen Sie sich einer Million verifizierter Menschen an, die PEOPLE Blockchain vor der PEOPLE Mainnet Beta aufbauen. Ihre Gründernummer und Aktivitätspunkte werden heute im Testnetz erfasst.",
+  "preliminaryBanner": "Vorläufig — Punktgewichte, Multiplikatoren und Tageslimits können sich vor der PEOPLE Mainnet Beta ändern.",
   "counterLabel": "Verifizierte Gründer",
-  "goalLabel": "Ziel vor der PEOPLE Mainnetzz Beta",
+  "goalLabel": "Ziel vor der PEOPLE Mainnet Beta",
   "yourNumber": "Gründer Nr. {{n}}",
   "multiplierLabel": "Früheinstiegs-Multiplikator",
   "multiplierValue": "×{{x}}",
@@ -56,13 +56,13 @@
     },
     {
       "id": "Tausch",
-      "label": "Tausch im PEOPLE Blockchain-Testnetzzz (97401), min. {{TauschMin}} PPL",
+      "label": "Tausch im PEOPLE-Blockchain-Testnetz (97401), min. {{swapMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
     {
       "id": "Delegation",
-      "label": "PPL auf dem PEOPLE-Blockchain-Testnetzzz Delegationn (neue Delegation), min. {{DelegationMin}} PPL",
+      "label": "PPL auf dem PEOPLE-Blockchain-Testnetz delegieren (neue Delegation), min. {{stakeMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
@@ -85,20 +85,20 @@
       "limit": "3/day"
     },
     {
-      "id": "Mitbestimmung_vote",
-      "label": "Steuerung-Abstimmung",
+      "id": "governance_vote",
+      "label": "Protokollsteuerung-Abstimmung",
       "base": "25",
       "limit": "10/day"
     },
     {
-      "id": "invite",
+      "id": "Einladung",
       "label": "Eingeladenen Freund (nach Verifizierung und Aktion)",
       "base": "300",
       "limit": "50/day"
     }
   ],
-  "TauschMinPpl": "10",
-  "DelegationMinPpl": "10",
+  "swapMinPpl": "10",
+  "stakeMinPpl": "10",
   "multipliersTitle": "Früheinstiegs-Multiplikatoren (vorläufig)",
   "multipliers": [
     {
@@ -134,37 +134,37 @@
   "visibilityError": "Speichern fehlgeschlagen.",
   "loading": "Laden…",
   "discoverCta": "Projekt-Feed",
-  "TauschCta": "Im Testnetzzz tauschen",
+  "swapCta": "im Testnetz tauschen",
   "createTokenCta": "Token starten",
   "refresh": "Aktualisieren",
   "live": "Live",
-  "mainnetRulesTitle": "Mainnetzz-Belohnungsregeln (vorläufig)",
-  "mainnetRulesPoh": "Ohne Proof of Humanity wird nichts angesammelt: keine Gründerpunkte im Testnetzzz und keine persönlichen PPL-Belohnungen auf dem Mainnetzz, bis Konto verifiziert und Wallet verknüpft ist.",
-  "mainnetRulesFreigabeTitle": "Freischaltung der persönlichen Belohnung",
-  "mainnetRulesFreigabeBullets": [
-    "Am ersten Mainnetzz-Tag werden 10 % Ihrer umgewandelten persönlichen Belohnung freigeschaltet (nur verifizierte Gründer).",
+  "mainnetRulesTitle": "Hauptnetz-Belohnungsregeln (vorläufig)",
+  "mainnetRulesPoh": "Ohne Proof of Humanity wird nichts angesammelt: keine Gründerpunkte im Testnetz und keine persönlichen PPL-Belohnungen im Hauptnetz, bis Konto verifiziert und Wallet verknüpft ist.",
+  "mainnetRulesVestingTitle": "Freischaltung der persönlichen Belohnung",
+  "mainnetRulesVestingBullets": [
+    "Am ersten Hauptnetz-Tag werden 10 % Ihrer umgewandelten persönlichen Belohnung freigeschaltet (nur verifizierte Gründer).",
     "Die restlichen 90 % werden in gleichen Wochenanteilen über genau 12 Monate freigeschaltet.",
-    "Pro Kalendermonat mindestens eine qualifizierende In der Kette- oder Projekt-Feed-Aktion. Ohne Aktivität pausiert die wöchentliche Freischaltung bis zur Rückkehr — verpasste Wochen springen nicht vor.",
-    "Testnetzzz-Punkte sind getrennt; diese Regeln gelten für PPL auf dem Mainnetzz."
+    "Pro Kalendermonat mindestens eine qualifizierende in der Kette- oder Projekt-Feed-Aktion. Ohne Aktivität pausiert die wöchentliche Freischaltung bis zur Rückkehr — verpasste Wochen springen nicht vor.",
+    "Testnetz-Punkte sind getrennt; diese Regeln gelten für PPL im Hauptnetz."
   ],
-  "mainnetRulesSaleFeeTitle": "Frühverkaufsgebühr (erste 30 Mainnetzz-Tage)",
+  "mainnetRulesSaleFeeTitle": "Frühverkaufsgebühr (erste 30 Hauptnetz-Tage)",
   "mainnetRulesSaleFeeBody": "Beim Verkauf freigeschalteter PPL in den ersten 30 Tagen nach Start wird eine Gebühr in PPL einbehalten: 10 % am ersten Tag, linear bis 0 % am Tag 30. Sie geht in den Community-Pool.",
-  "mainnetRulesDelegationTitle": "Gründer-Delegation-Bonus",
-  "mainnetRulesDelegationBullets": [
+  "mainnetRulesStakingTitle": "Gründer-Delegation-Bonus",
+  "mainnetRulesStakingBullets": [
     "Optionales Delegation erhöht die Validator-Belohnungsrate um +25 % — Bonus auf die Rate, nicht 25 % des Betrags, und kein Versprechen einer bestimmten Rendite.",
     "Delegation-Belohnungen kommen aus dem Community-Pool und werden wöchentlich wie die persönliche Belohnung freigeschaltet.",
-    "UnDelegation: 21 Tage Wartezeit bis PPL zurück in die Wallet."
+    "Unstaking: 21 Tage Wartezeit bis PPL zurück in die Wallet."
   ],
   "heroEyebrow": "STAND",
-  "heroTitleWithNumber": "Werde Gründer Nr. {{n}} vor der PEOPLE Mainnetzz Beta",
-  "heroTitleFallback": "Gehöre zu den ersten Gründern vor der PEOPLE Mainnetzz Beta",
-  "heroSub": "Verifizierte Teilnehmer erhalten ihre Nummer, einen Früheinstiegsbonus und Aktivitätspunkte im PEOPLE Blockchain-Testnetzzz.",
-  "demoVerteilungTitle": "Testnetzzz-Demotokens",
-  "demoVerteilungReceived": "Erhalten: 100 × 6 Token",
-  "demoVerteilungPending": "Demotokens werden nach der Verifizierung auf Stufe 1 automatisch gesendet.",
-  "demoVerteilungClaiming": "Demotokens werden gesendet…",
-  "demoVerteilungUnavailable": "Demo-Verteilung ist auf diesem Server noch nicht konfiguriert.",
-  "demoVerteilungCapReached": "Die ersten 10.000 Gründer-Demo-Pakete wurden bereits beansprucht.",
+  "heroTitleWithNumber": "Werde Gründer Nr. {{n}} vor der PEOPLE Mainnet Beta",
+  "heroTitleFallback": "Gehöre zu den ersten Gründern vor der PEOPLE Mainnet Beta",
+  "heroSub": "Verifizierte Teilnehmer erhalten ihre Nummer, einen Früheinstiegsbonus und Aktivitätspunkte im PEOPLE-Blockchain-Testnetz.",
+  "demoAirdropTitle": "Testnetz-Demotokens",
+  "demoAirdropReceived": "Erhalten: 100 × 6 Token",
+  "demoAirdropPending": "Demotokens werden nach der Verifizierung auf Stufe 1 automatisch gesendet.",
+  "demoAirdropClaiming": "Demotokens werden gesendet…",
+  "demoAirdropUnavailable": "Demo-Belohnungsgutschrift ist auf diesem Server noch nicht konfiguriert.",
+  "demoAirdropCapReached": "Die ersten 10.000 Gründer-Demo-Pakete wurden bereits beansprucht.",
   "verificationLeadSocial": "Stufe 1: Mit Google oder E-Mail anmelden, dann einmal die Telefonnummer in unserem Telegram-Bot teilen (50 % der Basispunkte; eine Nummer pro Gründer). Stufe 2: Human Passport (100 % der Basispunkte). Verifizierung ist kostenlos.",
   "verificationLeadCloud": "Stufe 1: Mit E-Mail anmelden, dann einmal die Telefonnummer in unserem Telegram-Bot teilen (50 % der Basispunkte; eine Nummer pro Gründer). Stufe 2: Human Passport (100 % der Basispunkte). Verifizierung ist kostenlos."
 }

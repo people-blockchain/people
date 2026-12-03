@@ -2,16 +2,16 @@
   "tag": "KURZPAPIER",
   "tocLabel": "Auf dieser Seite",
   "downloadTitle": "Herunterladen",
-  "downloadLead": "Lade das vollständige Kurzpapier als PDF herunter oder das Promo-Kit zum Teilen.",
-  "downloadPdfLabel": "Kurzpapier (PDF) herunterladen",
+  "downloadLead": "Lade das vollständige Litepaper als PDF herunter oder das Promo-Kit zum Teilen.",
+  "downloadPdfLabel": "Litepaper (PDF) herunterladen",
   "downloadZipLabel": "Promo-Kit herunterladen",
   "preliminaryNote": "Vorläufig · kein Versprechen auf Einkommen",
-  "downloadWhitepaperLabel": "Technisches Dokument (PDF) herunterladen",
-  "downloadWhitepaperLead": "Technisches Dokument — vollständiges technisches Dokument (EN, PDF, 31 Seiten)",
+  "downloadWhitepaperLabel": "Whitepaper (PDF) herunterladen",
+  "downloadWhitepaperLead": "Whitepaper — vollständiges technisches Dokument (EN, PDF, 31 Seiten)",
   "versionLabel": "Version",
   "changelogTitle": "Änderungsprotokoll",
   "changelogInitial": "Erstveröffentlichung",
-  "changelogAgentLive": "Community-Agent Nr. 1 ist im Testnetzzz live (CommunityAgentWallet v2 mit gleitenden Tages-/Wochenlimits und sofortigem Einfrieren durch den Guardian).",
+  "changelogAgentLive": "Community-Agent Nr. 1 ist im Testnetz live (CommunityAgentWallet v2 mit gleitenden Tages-/Wochenlimits und sofortigem Einfrieren durch den Guardian).",
   "heroStat": {
     "supplyLabel": "PPL, feste Versorgung",
     "communityLabel": "von jedem gestarteten Token für seine Community",
@@ -31,10 +31,10 @@
     "buybackTreasuryLabel": "Treasury",
     "buybackLiquidityLabel": "Liquidität",
     "buybackTargetLabel": "Öffentliche PPL-Rückkäufe",
-    "FreigabeTitle": "Team & Founder-Freigabe",
-    "FreigabeCliffLabel": "Sperrfrist",
-    "FreigabeMonthSuffix": "m",
-    "FreigabeCaption": "{{pct}}% der Versorgung. 0% beim Start, {{Sperrfrist}}-Monats-Sperrfrist, dann {{vest}} Monate linear — vollständig übertragen im Monat {{total}}.",
+    "vestingTitle": "Team & Founder-Freischaltung",
+    "vestingCliffLabel": "Sperrfrist",
+    "vestingMonthSuffix": "m",
+    "vestingCaption": "{{pct}}% der Versorgung. 0% beim Start, {{cliff}}-Monats-Sperrfrist, dann {{vest}} Monate linear — vollständig übertragen im Monat {{total}}.",
     "payoutTitle": "Founder-Auszahlung",
     "payoutAtOnceLabel": "Auf einmal",
     "payoutWeeklyLabel": "{{pct}}% in gleichen wöchentlichen Anteilen →",
@@ -45,19 +45,19 @@
     "roadmapNowBadge": "Jetzt",
     "roadmapStages": [
       {
-        "title": "Season 0 · Öffentliches Testnetzzz",
-        "body": "Wallets, Verifizierung, Token-Starts, NFT-Karten, Tauschs, Eine Million Gründer-Punkte.",
+        "title": "Season 0 · Öffentliches Testnetz",
+        "body": "Wallets, Verifizierung, Token-Starts, NFT-Karten, Tausch, Million Gründer-Punkte.",
         "gate": "Jetzt"
       },
       {
-        "title": "PEOPLE Mainnetzz Beta & PPL-Verkauf",
-        "body": "Die PEOPLE Mainnetzz Beta startet am 10. Dezember 2026. Sie zahlen in USDC oder USDT auf Base (PplCurveHub), und PPL werden sofort in der PEOPLE Mainnetzz Beta gutgeschrieben. Veröffentlichte Parameter (Exponentialkurve ab 0,005 $ pro PPL, bis 100M PPL auf der Kurve, Abschluss bei 4 M$) auf /buy. Überweisungen zwischen Menschen öffnen ab etwa 1.000 verifizierten Teilnehmern.",
-        "gate": "10. Dezember 2026 · Verkaufsvertrag (PplCurveHub auf Base) und empfangende Multisignatur veröffentlicht"
+        "title": "PEOPLE Mainnet Beta & PPL-Verkauf",
+        "body": "Die PEOPLE Mainnet Beta startet am 10. Dezember 2026. Sie zahlen in USDC oder USDT auf Base (PplCurveHub), und PPL werden sofort in der PEOPLE Mainnet Beta gutgeschrieben. Veröffentlichte Parameter (Exponentialkurve ab 0,005 $ pro PPL, bis 100M PPL auf der Kurve, Marktreife bei 4 M$) auf /buy. Überweisungen zwischen Menschen öffnen ab etwa 1.000 verifizierten Teilnehmern.",
+        "gate": "10. Dezember 2026 · Verkaufsvertrag (PplCurveHub auf Base) und empfangende Mehrfachsignatur veröffentlicht"
       },
       {
         "title": "Delegation & Validatoren",
         "body": "Delegation und Validator-Teilnahme öffnen sich über das Projekt hinaus.",
-        "gate": "Nach der PEOPLE Mainnetzz Beta"
+        "gate": "Nach der PEOPLE Mainnet Beta"
       }
     ],
     "verificationTitle": "Eine Überprüfung, dass du eine Person bist",

@@ -8,7 +8,7 @@
     "lead": "Ein Agent ist Software, die Transaktionen aus einer gemeinsamen Wallet senden kann — nur innerhalb der Regeln, die deine Community festlegt und genehmigt."
   },
   "liveAgent": {
-    "badge": "Live auf Testnetzzz",
+    "badge": "Live im Testnetz",
     "title": "Community-Agent Nr. 1",
     "lead": "Ein echtes CommunityAgentWallet v2 gibt bereits kleine Beträge in der Kette aus — innerhalb strikter Limits, die jeder prüfen kann.",
     "walletLabel": "Wallet",
@@ -24,12 +24,12 @@
     "amountLabel": "Betrag",
     "recipientLabel": "Empfänger",
     "timeLabel": "Zeit",
-    "viewTx": "Im Blockansicht ansehen"
+    "viewTx": "Im Blockexplorer ansehen"
   },
   "sections": {
     "how": {
       "title": "Wie es funktioniert",
-      "body": "Die Community finanziert eine gemeinsame Smart-Wallet. Ein KI-Agent schlägt Auszahlungen vor — für Grants, Tools oder Dienstleistungen. Jede Ausgabe muss in tägliche und wöchentliche Limits sowie eine Allow-List der Empfänger passen. Token-Halter können die Regeln per Abstimmung ändern. Nichts passiert heimlich: Jede Aktion hat einen Hash, den du im Blockansicht öffnen kannst."
+      "body": "Die Community finanziert eine gemeinsame Smart-Wallet. Ein KI-Agent schlägt Auszahlungen vor — für Grants, Tools oder Dienstleistungen. Jede Ausgabe muss in tägliche und wöchentliche Limits sowie eine Zulassungsliste der Empfänger passen. Token-Halter können die Regeln per Abstimmung ändern. Nichts passiert heimlich: Jede Aktion hat einen Hash, den du im Blockexplorer öffnen kannst."
     },
     "limits": {
       "title": "Limits und Abstimmung",
@@ -39,12 +39,12 @@
           "text": "Pro Transaktion, pro Tag und pro Woche — damit ein Bug oder Prompt die Kasse nicht leeren kann."
         },
         {
-          "title": "Allow-List",
+          "title": "Zulassungsliste",
           "text": "Geld geht nur an Adressen, die die Community bereits genehmigt hat."
         },
         {
           "title": "Governor-Abstimmung",
-          "text": "Limits, Allow-List oder der Agent selbst lassen sich nur per In der Kette-Token-Abstimmung ändern."
+          "text": "Limits, Zulassungsliste oder der Agent selbst lassen sich nur per in-der-Kette-Token-Abstimmung ändern."
         },
         {
           "title": "Notfall-Einfrierung",
@@ -78,12 +78,12 @@
           "body": "Warnungen vor riskanten Transfers und Verträgen — für den Alltag."
         },
         {
-          "title": "KI-Zusammenfassungen von Steuerung-Votes",
-          "body": "Kurze, neutrale Erklärungen in der Kette-Votes auf der Website."
+          "title": "KI-Zusammenfassungen von Protokoll-Abstimmungen",
+          "body": "Kurze, neutrale Erklärungen in-der-Kette-Votes auf der Website."
         },
         {
           "title": "ERC-8004-Agentenregister / x402-Zahlungen",
-          "body": "In der Kette-Register und Zahlungswege kompatibel mit neuen Agent-Standards."
+          "body": "in-der-Kette-Register und Zahlungswege kompatibel mit neuen Agent-Standards."
         }
       ]
     }
@@ -103,7 +103,7 @@
         "body": "Limits, Allow-Lists und Einfrierungen ändern sich nur per Token-Abstimmung."
       },
       {
-        "title": "Sichtbar im Blockansicht",
+        "title": "Sichtbar im Blockexplorer",
         "body": "Jede Auszahlung ist in der Kette — dieselbe Transparenz wie bei jeder anderen Wallet."
       },
       {
@@ -123,7 +123,7 @@
       {
         "id": "rules",
         "title": "Regeln",
-        "body": "Limits und Allow-List werden geprüft."
+        "body": "Limits und Zulassungsliste werden geprüft."
       },
       {
         "id": "sign",
