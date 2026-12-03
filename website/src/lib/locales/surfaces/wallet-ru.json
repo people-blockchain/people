@@ -37,7 +37,7 @@
   "factory": "Создать токен или NFT",
   "submitted": "Нода приняла транзакцию.",
   "error": "Не удалось выполнить",
-  "testnet": "Testnet",
+  "testnet": "Тестовая сеть",
   "minPassword": "Не меньше 8 символов.",
   "faucet": "Получить testnet PPL",
   "faucetHint": "Только testnet-кран — без реальной стоимости. Есть лимит.",
