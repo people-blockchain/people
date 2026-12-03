@@ -42,7 +42,7 @@ export type HelpEntryStatus = "published" | "needs-confirmation";
 export type HelpEntry = {
   id: string;
   topic: HelpTopicId;
-  q: Record<HelpLang, string>;
+  q: { en: string; ru: string } & Partial<Record<HelpLang, string>>;
   source: HelpSource;
   /** Site routes the answer points to; each must exist under `src/app`. */
   links: readonly string[];
@@ -315,7 +315,19 @@ export function resolveHelpFaq(lang: Language | string, options: { includePendin
     title: helpUi[l].topics[topic],
     entries: HELP_ENTRIES.filter((e) => e.topic === topic && (options.includePending || e.status === "published")).flatMap((e) => {
       const a = answerFor(e.source, lang);
-      return a ? [{ id: e.id, topic, q: e.q[l], a, links: e.links, status: e.status, verifiedAt: HELP_VERIFIED_AT }] : [];
+      return a
+        ? [
+            {
+              id: e.id,
+              topic,
+              q: e.q[l] ?? e.q.en,
+              a,
+              links: e.links,
+              status: e.status,
+              verifiedAt: HELP_VERIFIED_AT,
+            },
+          ]
+        : [];
     }),
   })).filter((t) => t.entries.length > 0);
 }
