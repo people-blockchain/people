@@ -52,7 +52,7 @@
       },
       {
         "id": "lines",
-        "label": "L1 70% → L2 30%",
+        "label": "Zwei Linien: L1 70 % → L2 30 %",
         "sub": "Zwei bezahlte Growth-Referral-Linien"
       }
     ]
@@ -75,7 +75,7 @@
         "id": "fees",
         "kicker": "NETZWIRTSCHAFT",
         "title": "Gebühren verschwinden nicht — sie werden weitergeleitet",
-        "body": "Zulässige Netzgebühren folgen der genehmigten the fee split. Das ist Weiterleitung in der Netzwirtschaft, kein Versprechen, dass jeder Teilnehmer aus jeder Gebühr bezahlt wird.",
+        "body": "Zulässige Netzgebühren folgen der genehmigten Protokoll-Gebührenaufteilung. Das ist Weiterleitung in der Netzwirtschaft, kein Versprechen, dass jeder Teilnehmer aus jeder Gebühr bezahlt wird.",
         "href": "#economics",
         "cta": "Gebührenweiterleitung"
       },
@@ -83,7 +83,7 @@
         "id": "partner",
         "kicker": "GROWTH REFERRAL",
         "title": "L1 70 % · L2 30 % des Growth-Belohnungsbudgets",
-        "body": "Growth Pool (15 % der zulässigen Gebühren) finanziert zwei bezahlte Referral-Linien: L1 mit 70 % und L2 mit 30 % des Growth-Belohnungsbudgets. Getrennt vom Angebot der Token Factory und vom Gebührensplit der the fee split.",
+        "body": "Growth Pool (15 % der zulässigen Gebühren) finanziert zwei bezahlte Referral-Linien: L1 mit 70 % und L2 mit 30 % des Growth-Belohnungsbudgets. Getrennt vom Angebot der Token Factory und vom Gebührensplit der Protokoll-Gebührenaufteilung.",
         "href": "#partner",
         "cta": "Growth-Referral"
       }
@@ -95,7 +95,7 @@
     "title": "You → L1 → L2",
     "subtitle": "Aktive Beta-Growth-Auszahlung: L1 70 % · L2 30 % des Growth-Belohnungsbudgets. Growth Pool sind 15 % der zulässigen Gebühren. Getrennt von den Model-A-Zielen der Netzgebühren und von den 27 % jedes neuen Tokens, die in den Community-Pool gehen.",
     "you": "Du",
-    "budgetNote": "Prozentsätze sind Anteile am Growth-Belohnungsbudget, nachdem the fee split 15 % der zulässigen Gebühren in den Growth Pool leitet — nicht Anteile an jeder Netzgebühr.",
+    "budgetNote": "Prozentsätze sind Anteile am Growth-Belohnungsbudget, nachdem Protokoll-Gebührenaufteilung 15 % der zulässigen Gebühren in den Growth Pool leitet — nicht Anteile an jeder Netzgebühr.",
     "detailsTitle": "So funktioniert Growth-Referral",
     "details": [
       {
@@ -164,7 +164,7 @@
       {
         "id": "economics",
         "title": "Wirtschaft",
-        "summary": "Zulässige Netzgebühren folgen der genehmigten the fee split. Märkte für Nutzertoken sind ein getrennter Kanal."
+        "summary": "Zulässige Netzgebühren folgen der genehmigten Protokoll-Gebührenaufteilung. Märkte für Nutzertoken sind ein getrennter Kanal."
       },
       {
         "id": "participation",
@@ -258,7 +258,7 @@
         "id": "community",
         "title": "COMMUNITY",
         "summary": "Netzgebühren und der Gemeinschaftsanteil jedes Tokens bleiben in getrennten Kanälen.",
-        "detail": "Netzgebühren in PPL folgen the fee split. Standardmäßig von Nutzern erstellte Token senden 27 % des Angebots dieses Tokens in den eigenen Community-Pool — das ist keine Netzgebühr."
+        "detail": "Netzgebühren in PPL folgen Protokoll-Gebührenaufteilung. Standardmäßig von Nutzern erstellte Token senden 27 % des Angebots dieses Tokens in den eigenen Community-Pool — das ist keine Netzgebühr."
       }
     ],
     "storyCta": "Vollständige visuelle Geschichte"
@@ -275,7 +275,7 @@
       },
       {
         "title": "NETWORK",
-        "body": "Benennt zulässige Protokollgebühren, die der live fee splitter gemäß the fee split weiterleitet."
+        "body": "Benennt zulässige Protokollgebühren, die der live fee splitter gemäß Protokoll-Gebührenaufteilung weiterleitet."
       },
       {
         "title": "FEES",
@@ -321,7 +321,7 @@
         "tone": "brand"
       },
       {
-        "label": "Community Pool",
+        "label": "Community-Pool",
         "pct": 25,
         "tone": "value"
       },

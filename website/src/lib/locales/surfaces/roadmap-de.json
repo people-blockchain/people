@@ -136,16 +136,16 @@
       "summary": "Später: KI verhandelt für eine Käufergruppe — nur Roadmap, keine Umsetzung."
     },
     "token-project-pages-lightpaper": {
-      "title": "Token project pages & lightpaper",
-      "summary": "Launch form captures goal, distribution, vesting, team and links; the site builds a project page with a tokenomics chart and short lightpaper (extendable to a white paper), PDF download and embed. Planning only."
+      "title": "Token-Projektseiten und Litepaper",
+      "summary": "Das Launch-Formular erfasst Ziel, Verteilung, Vesting, Team und Links; die Website erstellt eine Projektseite mit Tokenomics-Diagramm und kurzem Litepaper (erweiterbar zum Whitepaper), PDF-Download und Einbettung. Nur Planung."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Mainnet migration via testnet snapshot",
-      "summary": "Move projects to mainnet using a testnet balance snapshot; each project confirms its tokenomics before migration. Planning only."
+      "title": "Mainnet-Migration per Testnet-Snapshot",
+      "summary": "Projekte per Testnet-Saldo-Snapshot auf die Mainnet verschieben; jedes Projekt bestätigt seine Tokenomics vor der Migration. Nur Planung."
     },
     "ambassador-promo-kit": {
-      "title": "Ambassador promo kit",
-      "summary": "Promo materials for ambassadors and active founders after the Million Founders launch. Planning only."
+      "title": "Promo-Kit für Botschafter",
+      "summary": "Werbematerial für Botschafter und aktive Gründer nach dem Million-Gründer-Start. Nur Planung."
     },
     "app-builder-audited-templates": {
       "title": "App Builder: audited Vorlagen für Apps (NFT-gated Club, DAO-Abstimmung, Abonnement, USDC-Shop, Giveaway), kein Code",
@@ -153,7 +153,7 @@
     },
     "people-node-device": {
       "title": "PEOPLE Node",
-      "summary": "PEOPLE Node — ein Software-Node mit einem Klick, danach ein fertiges plug-and-play-Gerät für alle, die das Netzwerk unterstützen möchten."
+      "summary": "PEOPLE Node — Software-Node mit einem Klick, danach ein fertiges Gerät zum Anschließen und Nutzen für alle, die das Netzwerk unterstützen möchten."
     }
   }
 }

@@ -20,7 +20,7 @@
       {
         "title": "Welche Informationen wir erheben",
         "body": [
-          "Partner-Anmeldung mit Google: Wenn Sie „Continue with Google“ wählen, übermittelt Google OAuth uns Ihren Namen, Ihre E-Mail-Adresse und Ihr Profilbild, damit wir Ihr Konto anlegen oder erkennen können.",
+          "Partner-Anmeldung mit Google: Wenn Sie «Mit Google fortfahren» wählen, übermittelt Google OAuth uns Ihren Namen, Ihre E-Mail-Adresse und Ihr Profilbild, damit wir Ihr Konto anlegen oder erkennen können.",
           "Partner-Anmeldung per E-Mail: Wenn Sie einen Magic Link anfordern, erheben wir die von Ihnen eingegebene E-Mail-Adresse, senden über Resend einen einmaligen Anmeldelink und speichern die Verifizierungstokens, die zum Abschluss der Anmeldung erforderlich sind.",
           "Konto- und Partnerdaten in unserer Datenbank (gehostet bei Neon Postgres): Ihre Nutzer-ID, die Felder des verknüpften OAuth-Kontos (Anbieter, Konto-ID beim Anbieter und gegebenenfalls vom Anbieter zurückgegebene Tokens), Sitzungsdaten, Zeitstempel der E-Mail-Verifizierung, Ihr Partner-Empfehlungscode, wer Sie geworben hat (sofern bei der Registrierung erfasst), die öffentliche Wallet-Adresse und der öffentliche Schlüssel, nachdem Sie eine Wallet verknüpft haben, sowie Zeitstempel, etwa wann das Partnerprofil erstellt oder die Wallet verknüpft wurde.",
           "Zuordnung von Empfehlungen: Wenn Sie über einen Empfehlungslink oder -code kommen, speichern wir gegebenenfalls ein Empfehlungs-Cookie (people_partner_ref) für bis zu 30 Tage, um Sie bei Ihrer ersten Anmeldung dem einladenden Partner zuzuordnen, nach dem Prinzip „wer zuerst kommt“.",

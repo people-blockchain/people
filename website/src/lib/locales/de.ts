@@ -299,7 +299,7 @@ export const de: LocaleContent = {
       {
         "num": "03",
         "id": "participation-power",
-        "short": "Participation Power"
+        "short": "Teilnahme-Power"
       },
       {
         "num": "04",
@@ -624,7 +624,7 @@ export const de: LocaleContent = {
         },
         {
           "step": "03",
-          "name": "TOKENS / NFTs / PROJECTS",
+          "name": "TOKEN / NFTs / PROJEKTE",
           "desc": "Vielfältige digitale Assets bilden aktive lokale Mikroökonomien"
         },
         {
@@ -668,7 +668,7 @@ export const de: LocaleContent = {
         },
         {
           "step": "02",
-          "name": "10% TOKEN SUPPLY",
+          "name": "10 % TOKEN-ANGEBOT",
           "desc": "Obligatorische Allokation von 10% des gesamten Token-Angebots für die Community-Distribution"
         },
         {
@@ -695,12 +695,12 @@ export const de: LocaleContent = {
         },
         {
           "step": "03",
-          "name": "TOKENS / NFTs / PROJECTS",
+          "name": "TOKEN / NFTs / PROJEKTE",
           "desc": "Vielfältige digitale Assets bilden aktive lokale Mikroökonomien"
         },
         {
           "step": "04",
-          "name": "TRANSACTIONS & ACTIVITY",
+          "name": "TRANSAKTIONEN UND AKTIVITÄT",
           "desc": "On-Chain-Swaps, Transfers, Mints & Creator-Interaktionen"
         },
         {
