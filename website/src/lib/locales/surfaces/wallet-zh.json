@@ -37,7 +37,7 @@
   "factory": "创建代币或 NFT",
   "submitted": "节点已接受该交易。",
   "error": "无法完成",
-  "testnet": "Testnet",
+  "testnet": "测试网",
   "minPassword": "至少使用 8 个字符。",
   "faucet": "领取 testnet PPL",
   "faucetHint": "仅 testnet 水龙头 — 无真实价值。有速率限制。",
