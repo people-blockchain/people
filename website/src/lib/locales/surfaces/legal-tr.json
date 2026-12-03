@@ -1,1 +1,192 @@
-{"privacy":{"title":"Gizlilik Politikası","subtitle":"PEOPLE Blockchain web sitesinin, siz siteye göz attığınızda, oturum açtığınızda veya iş ortağı araçlarını kullandığınızda bilgileri nasıl işlediği.","effectiveLabel":"Yürürlük tarihi","effectiveDate":"23 Ekim 2026","backHome":"Ana sayfaya dön","relatedTerms":"Hizmet Şartları","relatedPrivacy":"Gizlilik Politikası","contactTitle":"İletişim","contactBody":"Gizlilikle ilgili sorular, erişim veya düzeltme talepleri ya da hesabın silinmesi için {email} adresine e-posta gönderin. Bu site için yanıtlarımızı bu adres üzerinden veriyoruz.","blocks":[{"title":"Bu politika kimler için geçerlidir","body":["Bu politika, PEOPLE Blockchain proje operatörleri (\"biz\") tarafından işletilen www.peopleblockchain.network web sitesini (\"site\") açıklar. Herkese açık sayfaları ziyaret ettiğinizde, tarayıcı içi cüzdanı kullandığınızda, test ağını incelediğinizde veya iş ortağı portalında oturum açtığınızda geçerlidir.","Bu politika, blokzincir verilerinin herkese açık doğasını değiştirmez. PEOPLE Blockchain test ağındaki zincir üstü etkinlik herkes tarafından görülebilir ve onaylandıktan sonra gizli hale getirilemez."]},{"title":"Topladığımız bilgiler","body":["Ortak Google girişi: «Google ile devam et» seçerseniz Google OAuth ad, e-posta ve profil fotoğrafını hesabı oluşturmak veya tanımak için paylaşır.","E-posta ile iş ortağı girişi: sihirli bağlantı (magic link) talep ederseniz, yazdığınız e-posta adresini toplar, Resend aracılığıyla tek kullanımlık bir oturum açma bağlantısı gönderir ve oturum açbelkiı tamamlamak için gereken doğrulama belirteçlerini saklarız.","Veri tabanımızdaki (Neon Postgres üzerinde barındırılır) hesap ve iş ortağı kayıtları: kullanıcı kimliğiniz (id), bağlı OAuth hesabı alanları (sağlayıcı, sağlayıcı hesap kimliği ve uygulanabildiği durumlarda sağlayıcının döndürdüğü belirteçler), oturum kayıtları, e-posta doğrulama zaman damgaları, iş ortağı referans kodu, sizi kimin davet ettiği (kayıt sırasında kaydedilmişse), bir cüzdanı bağladıktan sonra cüzdanın herkese açık adresi ve açık anahtarı ile iş ortağı profilinin oluşturulduğu veya cüzdanın bağlandığı zamana ilişkin zaman damgaları.","Referans ataması: bir referans bağlantısı veya kodu ile geldiyseniz, ilk oturum açışınızda sizi davet eden iş ortağına \"ilk gelen kazanır\" kuralıyla bağlayabilmek için en fazla 30 gün süreyle bir referans çerezi (people_partner_ref) saklayabiliriz.","Sunucu günlükleri ve güvenlik verileri: çoğu web sitesi gibi, barındırma sağlayıcımız (Vercel) sayfaları sunmak ve hizmeti korumak için gereken bağlantı meta verilerini işleyebilir. Bu sitede uygulama kodunda üçüncü taraf reklam veya analiz komut dosyaları çalıştırmayız."]},{"title":"Yalnızca tarayıcınızda saklanan bilgiler","body":["Emanetsiz (non-custodial) cüzdanlar: cüzdan anahtarları tarayıcınızda oluşturulur ve şifrelenir. Şifrelenmiş özel anahtarlar ve isteğe bağlı anımsatıcı sözcükler localStorage içinde ppl-web-wallets anahtarı altında kaydedilir. Dil (people_lang) ve renk teması (people_theme) tercihleriniz de localStorage içinde saklanır.","Cüzdan özel anahtarlarınızı, seed phrase ifadelerinizi veya cüzdan şifreleme parolanızı asla almayız. Bir cüzdanı iş ortağı profilinize bağlamayı seçtiğinizde sunucularımıza yalnızca herkese açık adresler ve açık anahtarlar gönderilir."]},{"title":"Çerezler ve benzeri teknolojiler","body":["Oturum açma oturumu: iş ortağı portalını kullandığınızda Auth.js / NextAuth, oturumunuzu açık tutmak ve giriş sürecini korumak için gerekli çerezleri (örneğin oturum ve CSRF ile ilgili çerezler) ayarlar. Bunlar kimlik doğrulama ve güvenlik amacıyla kullanılır, reklam için kullanılmaz.","Referans çerezi: people_partner_ref, henüz bir iş ortağına atanmadıysanız bir davet kodunu en fazla 30 gün boyunca hatırlar.","Oturum açmak için SMS kullanmayız. Telegram doğrulaması: bu yöntemi seçerseniz telefon numaranızı Telegram botumuzla yalnızca bir kez paylaşırsınız; kişi başına tek hesap kuralını uygulamak için bu numarayı saklarız."]},{"title":"Bilgileri nasıl kullanırız","body":["Yukarıdaki verileri siteyi işletmek, iş ortaklarının kimliğini doğrulamak, talep ettiğiniz sihirli bağlantı e-postalarını göndermek, iş ortağı panelinizi görüntülemek, kayıt sırasında referansları atamak, bir adresi bağladığınızda cüzdan sahipliğini doğrulamak ve görüntülemeyi seçtiğiniz bakiyeler için herkese açık test ağı verilerini okumak amacıyla kullanırız.","Kişisel bilgilerinizi satmayız."]},{"title":"Blokzincir ve test ağı","body":["PEOPLE Blockchain, herkese açık bir test ağı (beta) olarak sunulmaktadır. Zincirdeki işlemler, adresler ve bakiyeler herkese açıktır ve zincire dahil edildikten sonra kalıcıdır. Test PPL'nin parasal bir değeri yoktur ve gelecekteki bir değerin veya gelirin vaadi değildir. PPL satışındaki alımlar Base üzerinde herkese açık işlemlerdir.","Web sitesi hesabınızı silmek, zincir üstü geçmişi kaldırmaz veya değiştirmez."]},{"title":"Hizmet sağlayıcılar","body":["Verileri bizim adımıza işleyen hizmet sağlayıcılardan yararlanırız: Vercel (barındırma), Neon (veri tabanı), Google (isteğe bağlı OAuth ile giriş) ve Resend (sihirli bağlantılar için işlemsel e-posta). Bu sağlayıcılar verileri kendi şartlarına ve siteyi işletmeye yönelik talimatlarımıza uygun olarak işler. Ayrıca Human Passport ve Telegram (doğrulama), LI.FI (/buy sayfasındaki takas ve köprü aracı) ile WalletConnect (cüzdan bağlantısı) kullanılır."]},{"title":"Saklama süresi","body":["İş ortağı ve hesap verilerini, hesabınız var olduğu sürece veya hizmeti işletmek ve yasal yükümlülükleri yerine getirmek için gerektiği kadar saklarız. Sihirli bağlantı ve doğrulama belirteçlerinin süresi otomatik olarak dolar. Referans çerezlerinin süresi, daha önce silinmedikçe 30 gün sonra dolar."]},{"title":"Haklarınız","body":["Yaşadığınız yere bağlı olarak, hakkınızda tuttuğumuz kişisel verilere erişme, bunları düzeltme veya sildirme haklarına sahip olabilirsiniz.","{email} adresine e-posta göndererek sakladığımız hesap verilerinin bir kopyasını isteyebilir veya hatalı profil bilgilerinin düzeltilmesini talep edebilirsiniz.","Hesabınızın silinmesini talep edebilirsiniz. Kullanıcı kaydınızı veri tabanımızdan sildiğimizde, ilişkili satırlar (hesap bağlantıları, oturumlar, doğrulama belirteçleri ve iş ortağı profili) veri tabanındaki basamaklı silme (cascade) kuralları aracılığıyla kaldırılır. Cüzdan adreslerinize bağlı herkese açık blokzincir verilerini silemeyiz.","Cihazınızda saklanan cüzdanları ve tercihleri kaldırmak için tarayıcı localStorage'ını istediğiniz zaman temizleyebilirsiniz. Bu işlem, sunucu tarafındaki hesap verilerini silmez."]},{"title":"Çocuklar","body":["Site 16 yaşın altındaki çocuklara yönelik değildir ve çocuklardan bilerek kişisel veri toplamayız."]},{"title":"Değişiklikler","body":["Bu politikayı güncelleyebiliriz. Yeni sürümü bu sayfada yayımlar ve yukarıdaki yürürlük tarihini değiştiririz."]}],"englishPrevails":"Çelişki olması durumunda İngilizce sürüm geçerlidir.","englishLink":"İngilizce sürümü okuyun"},"terms":{"title":"Hizmet Şartları","subtitle":"Ağ test/beta aşamasındayken PEOPLE Blockchain web sitesinin ve iş ortağı araçlarının kullanımına ilişkin kurallar.","effectiveLabel":"Yürürlük tarihi","effectiveDate":"23 Ekim 2026","backHome":"Ana sayfaya dön","relatedTerms":"Hizmet Şartları","relatedPrivacy":"Gizlilik Politikası","contactTitle":"İletişim","contactBody":"Bu şartlarla ilgili sorularınız için {email} adresine e-posta gönderin.","blocks":[{"title":"Sözleşme","body":["www.peopleblockchain.network sitesini kullanarak bu Hizmet Şartları'nı ve Gizlilik Politikamızı kabul etmiş olursunuz. Kabul etmiyorsanız siteyi kullanmayın.","Site, PEOPLE Blockchain proje operatörleri tarafından işletilmektedir. Bu şartlarda tescilli bir şirket unvanı veya ofis adresi belirtmiyoruz."]},{"title":"Test ağı ve beta durumu","body":["PEOPLE Blockchain, bir test / beta ağı olarak sunulmaktadır. Özellikler önceden bildirilmeksizin değişebilir, bozulabilir veya kaldırılabilir. Site ve ağ \"olduğu gibi\" ve \"mevcut olduğu şekilde\" sunulmaktadır.","10 Aralık 2026 tarihinde PEOPLE ağı PEOPLE Mainnet Beta olarak açılır: bu, erken bir aşamadaki gerçek ana ağdır. Base üzerinde USDC veya USDT ile ödeme yaparsınız ve PPL anında PEOPLE Mainnet Beta üzerinde tanımlanır. \"Beta\", bu erken aşamayı ve kişiler arasındaki transferlerin yaklaşık 1.000 doğrulanmış katılımcıdan sonra açılması gibi beraberindeki sınırları ifade eder. Ürünü denemek için ayrı bir halka açık test ağı sunulmaya devam edebilir; oradaki test token'larının parasal değeri yoktur."]},{"title":"Herkese açık PPL satışı","body":["Satış parametreleri (eğri formülü, fiyat yolu, limitler ve satış süresi: tükenene kadar veya 24 ay, hangisi önce gerçekleşirse) /buy sayfasında yayımlanır. Satış sözleşmesi yayımlanana kadar alımlar devre dışı kalır; bir cüzdanı bağlamak sizi hiçbir şeye bağlamaz.","Satın almak için KYC gerekmez. Geri satış, KYC olmayan bir insan olduğunu kanıtlama (Human Passport veya Telegram) gerektirir.","Satış, tükenene kadar (eğri 4 milyon $ toplandığında kapanır) veya açılıştan itibaren 24 ay boyunca, hangisi önce gerçekleşirse o zamana kadar sürer. Uzatma yoktur. Satılmayan PPL, Community Pool'a gider. İade yoktur: her satın alma kesindir.","Satış süresi, fiyat formülü ve limitler satış açıldıktan sonra değişmez.","Geri satış bir iade değildir: rezerve geri satış — yalnızca doğrulanmış kullanıcılar için. Her lot, 30 günlük bekletme süresinin ardından, sattığınız andaki eğri fiyatından geri satılabilir. Toplam geri satışlar, herkes için herhangi bir kayan 24 saatte rezervin %2'si ve adres başına kayan 24 saatlik pencerede 2.000 $ ile sınırlıdır. Ücret: %1,5; %3 yalnızca o 24 saatteki geri satışların rezervin %1'ini aşan kısmına uygulanır. Graduation sonrasında kapanır. Ödemeler Base üzerinde USDC ile yapılır.","Bu sitedeki hiçbir şey, satışın kısıtlandığı yerlerde PPL satışı yönünde bir teklif veya vaat değildir ve katılım bulunduğunuz yargı bölgesinde mümkün olmayabilir."]},{"title":"Yatırım veya finansal tavsiye değildir","body":["Bu sitedeki hiçbir şey yatırım, vergi veya hukuki tavsiye değildir. Kâr, getiri, token fiyatı, borsa listelemesi veya herhangi bir türde gelir vaat etmeyiz.","Test PPL ve diğer test ağı varlıklarının parasal bir değeri yoktur. Test tokenlarına sahip olmak veya kazanmak, ayrı ve bağlayıcı bir program yayımlamadıkça sizi ana ağ tokenlarına, paraya veya gelecekteki tahsislere hak sahibi kılmaz; burada böyle bir program vaat edilmemektedir."]},{"title":"PPL satışı açıklamaları","body":["PPL, PEOPLE ağının yardımcı tokenidir. Eğri üzerinde fiyat yayınlanan formülü izler; satış bitince piyasa belirler ve düşebilir de yükselir de. PPL bir menkul kıymet, şirket payı, mevduat veya yatırım ürünü değildir; kâr, getiri veya geri ödeme vaat edilmez.","Katılım bulunduğunuz yerde kısıtlanmış veya kullanılamaz olabilir; geçerli kuralları kontrol etmek sizin sorumluluğunuzdadır. Yalnızca kaybetmeyi göze alabileceğiniz parayı kullanın.","Sitede adı geçen yapay zekâ destekli güvenlik incelemeleri proje ekibi tarafından yapıldı. Dış denetim değildir; mainnet öncesi üçüncü taraf güvenlik denetimi tamamlanır. Bug bounty riski azaltır ama ortadan kaldırmaz."]},{"title":"Cüzdanınız ve anahtarlarınız","body":["Bu sitedeki cüzdanlar emanetsizdir (non-custodial): anahtarları tarayıcınızda siz oluşturur ve siz kontrol edersiniz. Seed phrase ifadelerinin, özel anahtarların ve parolaların korunmasından yalnızca siz sorumlusunuz. Bunları kaybederseniz, sizin için fonları veya erişimi kurtaramayız.","Destek ekibi olduğunu iddia eden hiç kimseyle gizli bilgilerinizi vermeyin. Sizden asla seed phrase ifadenizi veya özel anahtarınızı istemeyiz."]},{"title":"Kabul edilebilir kullanım","body":["Siteyi veya ağı kötüye kullanmamayı kabul edersiniz: yasa dışı faaliyet, taciz, dolandırıcılık, güvenliği aşma girişimleri, hizmet reddi (denial-of-service) saldırıları, hizmetin erişilebilirliğine zarar veren veri kazıma (scraping) veya diğer kullanıcılara ya da doğrulayıcılara (validator) müdahale yasaktır.","Oturum açmış hesabınızla ve kontrol ettiğiniz cüzdanlarla gerçekleştirilen faaliyetlerden siz sorumlusunuz."]},{"title":"İş ortağı programı ve referanslar","body":["İş ortağı portalı; oturum açmanıza, bir referans kodu ve davet bağlantısı almanıza, veri tabanımızda sizin davet ettiğiniz doğrudan (L1) ve ikinci kademe (L2) iş ortaklarını görmenize ve herkese açık zincir üstü Growth ile ilgili rakamları görüntülemek için bir cüzdan adresi bağlamanıza olanak tanır.","Referans ilişkileri, birinin davet bağlantısıyla kaydolduğunuzda, derinlik sınırlarına tabi olarak (iş ortağı grafiğinde üçüncü kademe referans yoktur) web sitesi için zincir dışında saklanır. Zincir üstü Growth ücret paylaşımı protokol kurallarını izler (ağda uygulanabildiği durumlarda Growth ödül bütçesinin L1 %70 / L2 %30 oranı dahil). Gösterilen tahakkuklar canlı ağ verilerine bağlıdır ve bir düğüm bağlı değilse görüntülenemeyebilir.","Referans ve Growth mekanizmaları; referansları, ödemeleri, iş ortaklarını veya geliri garanti etmez. Sonuçlar, gerçek ağ etkinliğine, uygunluk kurallarına ve değişebilen protokol parametrelerine bağlıdır."]},{"title":"Üçüncü taraf hizmetler","body":["Oturum açma Google'ı veya Resend üzerinden e-posta teslimini kullanabilir. Diğer ağlardan ödeme yapmak LI.FI'yi (takas ve köprü) kullanır; cüzdan bağlantıları WalletConnect'i kullanabilir; doğrulama Human Passport veya Telegram'ı kullanır. Bu hizmetleri kullanmanız ayrıca onların şartlarına da tabidir."]},{"title":"Sorumluluk reddi","body":["Yasaların izin verdiği azami ölçüde; ticarete elverişlilik, belirli bir amaca uygunluk ve ihlal etmeme garantilerini reddederiz. Siteyi veya test ağını kullanmaktan kaynaklanan, token, anahtar veya veri kaybı dahil dolaylı, arızi ya da sonuç olarak ortaya çıkan zararlardan sorumlu değiliz.","Bazı yargı bölgeleri belirli sınırlamalara izin vermez; bu durumlarda sorumluluğumuz yasaların izin verdiği azami ölçüyle sınırlıdır."]},{"title":"Değişiklikler","body":["Bu şartları değiştirebiliriz. Bir güncellemenin yürürlük tarihinden sonra siteyi kullanmaya devam etmeniz, revize edilen şartları kabul ettiğiniz anlamına gelir. Esaslı değişiklikler bu sayfada yayımlanacaktır."]}],"englishPrevails":"Çelişki olması durumunda İngilizce sürüm geçerlidir.","englishLink":"İngilizce sürümü okuyun"}}
+{
+  "privacy": {
+    "title": "Gizlilik Politikası",
+    "subtitle": "PEOPLE Blockchain web sitesinin, siz siteye göz attığınızda, oturum açtığınızda veya iş ortağı araçlarını kullandığınızda bilgileri nasıl işlediği.",
+    "effectiveLabel": "Yürürlük tarihi",
+    "effectiveDate": "23 Ekim 2026",
+    "backHome": "Ana sayfaya dön",
+    "relatedTerms": "Hizmet Şartları",
+    "relatedPrivacy": "Gizlilik Politikası",
+    "contactTitle": "İletişim",
+    "contactBody": "Gizlilikle ilgili sorular, erişim veya düzeltme talepleri ya da hesabın silinmesi için {e-posta} adresine e-posta gönderin. Bu site için yanıtlarımızı bu adres üzerinden veriyoruz.",
+    "blocks": [
+      {
+        "title": "Bu politika kimler için geçerlidir",
+        "body": [
+          "Bu politika, PEOPLE Blockchain proje operatörleri (\"biz\") tarafından işletilen www.peopleblockchain.network web sitesini (\"site\") açıklar. Herkese açık sayfaları ziyaret ettiğinizde, tarayıcı içi cüzdanı kullandığınızda, test ağını incelediğinizde veya iş ortağı portalında oturum açtığınızda geçerlidir.",
+          "Bu politika, blokzincir verilerinin herkese açık doğasını değiştirmez. PEOPLE Blockchain test ağındaki zincir üstü etkinlik herkes tarafından görülebilir ve onaylandıktan sonra gizli hale getirilemez."
+        ]
+      },
+      {
+        "title": "Topladığımız bilgiler",
+        "body": [
+          "Ortak Google girişi: «Google ile devam et» seçerseniz Google OAuth ad, e-posta ve profil fotoğrafını hesabı oluşturmak veya tanımak için paylaşır.",
+          "E-posta ile iş ortağı girişi: sihirli bağlantı (tek kullanımlık giriş bağlantısı) talep ederseniz, yazdığınız e-posta adresini toplar, Resend aracılığıyla tek kullanımlık bir oturum açma bağlantısı gönderir ve oturum açbelkiı tamamlamak için gereken doğrulama belirteçlerini saklarız.",
+          "Veri tabanımızdaki (Neon Postgres üzerinde barındırılır) hesap ve iş ortağı kayıtları: kullanıcı kimliğiniz (id), bağlı OAuth hesabı alanları (sağlayıcı, sağlayıcı hesap kimliği ve uygulanabildiği durumlarda sağlayıcının döndürdüğü belirteçler), oturum kayıtları, e-posta doğrulama zaman damgaları, iş ortağı referans kodu, sizi kimin davet ettiği (kayıt sırasında kaydedilmişse), bir cüzdanı bağladıktan sonra cüzdanın herkese açık adresi ve açık anahtarı ile iş ortağı profilinin oluşturulduğu veya cüzdanın bağlandığı zamana ilişkin zaman damgaları.",
+          "Referans ataması: bir referans bağlantısı veya kodu ile geldiyseniz, ilk oturum açışınızda sizi davet eden iş ortağına \"ilk gelen kazanır\" kuralıyla bağlayabilmek için en fazla 30 gün süreyle bir referans çerezi (people_partner_ref) saklayabiliriz.",
+          "Sunucu günlükleri ve güvenlik verileri: çoğu web sitesi gibi, barındırma sağlayıcımız (Vercel) sayfaları sunmak ve hizmeti korumak için gereken bağlantı meta verilerini işleyebilir. Bu sitede uygulama kodunda üçüncü taraf reklam veya analiz komut dosyaları çalıştırmayız."
+        ]
+      },
+      {
+        "title": "Yalnızca tarayıcınızda saklanan bilgiler",
+        "body": [
+          "Emanetsiz (non-custodial) cüzdanlar: cüzdan anahtarları tarayıcınızda oluşturulur ve şifrelenir. Şifrelenmiş özel anahtarlar ve isteğe bağlı anımsatıcı sözcükler localStorage içinde ppl-web-wallets anahtarı altında kaydedilir. Dil (people_lang) ve renk teması (people_theme) tercihleriniz de localStorage içinde saklanır.",
+          "Cüzdan özel anahtarlarınızı, kurtarma phrase ifadelerinizi veya cüzdan şifreleme parolanızı asla almayız. Bir cüzdanı iş ortağı profilinize bağlamayı seçtiğinizde sunucularımıza yalnızca herkese açık adresler ve açık anahtarlar gönderilir."
+        ]
+      },
+      {
+        "title": "Çerezler ve benzeri teknolojiler",
+        "body": [
+          "Oturum açma oturumu: iş ortağı portalını kullandığınızda Auth.js / NextAuth, oturumunuzu açık tutmak ve giriş sürecini korumak için gerekli çerezleri (örneğin oturum ve CSRF ile ilgili çerezler) ayarlar. Bunlar kimlik doğrulama ve güvenlik amacıyla kullanılır, reklam için kullanılmaz.",
+          "Referans çerezi: people_partner_ref, henüz bir iş ortağına atanmadıysanız bir davet kodunu en fazla 30 gün boyunca hatırlar.",
+          "Oturum açmak için SMS kullanmayız. Telegram doğrulaması: bu yöntemi seçerseniz telefon numaranızı Telegram botumuzla yalnızca bir kez paylaşırsınız; kişi başına tek hesap kuralını uygulamak için bu numarayı saklarız."
+        ]
+      },
+      {
+        "title": "Bilgileri nasıl kullanırız",
+        "body": [
+          "Yukarıdaki verileri siteyi işletmek, iş ortaklarının kimliğini doğrulamak, talep ettiğiniz sihirli bağlantı e-postalarını göndermek, iş ortağı panelinizi görüntülemek, kayıt sırasında referansları atamak, bir adresi bağladığınızda cüzdan sahipliğini doğrulamak ve görüntülemeyi seçtiğiniz bakiyeler için herkese açık test ağı verilerini okumak amacıyla kullanırız.",
+          "Kişisel bilgilerinizi satmayız."
+        ]
+      },
+      {
+        "title": "Blokzincir ve test ağı",
+        "body": [
+          "PEOPLE Blockchain, herkese açık bir test ağı (beta) olarak sunulmaktadır. Zincirdeki işlemler, adresler ve bakiyeler herkese açıktır ve zincire dahil edildikten sonra kalıcıdır. Test PPL'nin parasal bir değeri yoktur ve gelecekteki bir değerin veya gelirin vaadi değildir. PPL satışındaki alımlar Base üzerinde herkese açık işlemlerdir.",
+          "Web sitesi hesabınızı silmek, zincir üstü geçmişi kaldırmaz veya değiştirmez."
+        ]
+      },
+      {
+        "title": "Hizmet sağlayıcılar",
+        "body": [
+          "Verileri bizim adımıza işleyen hizmet sağlayıcılardan yararlanırız: Vercel (barındırma), Neon (veri tabanı), Google (isteğe bağlı OAuth ile giriş) ve Resend (sihirli bağlantılar için işlemsel e-posta). Bu sağlayıcılar verileri kendi şartlarına ve siteyi işletmeye yönelik talimatlarımıza uygun olarak işler. Ayrıca Human Passport ve Telegram (doğrulama), LI.FI (/buy sayfasındaki takas ve köprü aracı) ile WalletConnect (cüzdan bağlantısı) kullanılır."
+        ]
+      },
+      {
+        "title": "Saklama süresi",
+        "body": [
+          "İş ortağı ve hesap verilerini, hesabınız var olduğu sürece veya hizmeti işletmek ve yasal yükümlülükleri yerine getirmek için gerektiği kadar saklarız. Sihirli bağlantı ve doğrulama belirteçlerinin süresi otomatik olarak dolar. Referans çerezlerinin süresi, daha önce silinmedikçe 30 gün sonra dolar."
+        ]
+      },
+      {
+        "title": "Haklarınız",
+        "body": [
+          "Yaşadığınız yere bağlı olarak, hakkınızda tuttuğumuz kişisel verilere erişme, bunları düzeltme veya sildirme haklarına sahip olabilirsiniz.",
+          "{e-posta} adresine e-posta göndererek sakladığımız hesap verilerinin bir kopyasını isteyebilir veya hatalı profil bilgilerinin düzeltilmesini talep edebilirsiniz.",
+          "Hesabınızın silinmesini talep edebilirsiniz. Kullanıcı kaydınızı veri tabanımızdan sildiğimizde, ilişkili satırlar (hesap bağlantıları, oturumlar, doğrulama belirteçleri ve iş ortağı profili) veri tabanındaki basamaklı silme (cascade) kuralları aracılığıyla kaldırılır. Cüzdan adreslerinize bağlı herkese açık blokzincir verilerini silemeyiz.",
+          "Cihazınızda saklanan cüzdanları ve tercihleri kaldırmak için tarayıcı localStorage'ını istediğiniz zaman temizleyebilirsiniz. Bu işlem, sunucu tarafındaki hesap verilerini silmez."
+        ]
+      },
+      {
+        "title": "Çocuklar",
+        "body": [
+          "Site 16 yaşın altındaki çocuklara yönelik değildir ve çocuklardan bilerek kişisel veri toplamayız."
+        ]
+      },
+      {
+        "title": "Değişiklikler",
+        "body": [
+          "Bu politikayı güncelleyebiliriz. Yeni sürümü bu sayfada yayımlar ve yukarıdaki yürürlük tarihini değiştiririz."
+        ]
+      }
+    ],
+    "englishPrevails": "Çelişki olması durumunda İngilizce sürüm geçerlidir.",
+    "englishLink": "İngilizce sürümü okuyun"
+  },
+  "terms": {
+    "title": "Hizmet Şartları",
+    "subtitle": "Ağ test/beta aşamasındayken PEOPLE Blockchain web sitesinin ve iş ortağı araçlarının kullanımına ilişkin kurallar.",
+    "effectiveLabel": "Yürürlük tarihi",
+    "effectiveDate": "23 Ekim 2026",
+    "backHome": "Ana sayfaya dön",
+    "relatedTerms": "Hizmet Şartları",
+    "relatedPrivacy": "Gizlilik Politikası",
+    "contactTitle": "İletişim",
+    "contactBody": "Bu şartlarla ilgili sorularınız için {e-posta} adresine e-posta gönderin.",
+    "blocks": [
+      {
+        "title": "Sözleşme",
+        "body": [
+          "www.peopleblockchain.network sitesini kullanarak bu Hizmet Şartları'nı ve Gizlilik Politikamızı kabul etmiş olursunuz. Kabul etmiyorsanız siteyi kullanmayın.",
+          "Site, PEOPLE Blockchain proje operatörleri tarafından işletilmektedir. Bu şartlarda tescilli bir şirket unvanı veya ofis adresi belirtmiyoruz."
+        ]
+      },
+      {
+        "title": "Test ağı ve beta durumu",
+        "body": [
+          "PEOPLE Blockchain, bir test / beta ağı olarak sunulmaktadır. Özellikler önceden bildirilmeksizin değişebilir, bozulabilir veya kaldırılabilir. Site ve ağ \"olduğu gibi\" ve \"mevcut olduğu şekilde\" sunulmaktadır.",
+          "10 Aralık 2026 tarihinde PEOPLE ağı PEOPLE ana ağ Beta olarak açılır: bu, erken bir aşamadaki gerçek ana ağdır. Base üzerinde USDC veya USDT ile ödeme yaparsınız ve PPL anında PEOPLE ana ağ Beta üzerinde tanımlanır. \"Beta\", bu erken aşamayı ve kişiler arasındaki transferlerin yaklaşık 1.000 doğrulanmış katılımcıdan sonra açılması gibi beraberindeki sınırları ifade eder. Ürünü denemek için ayrı bir halka açık test ağı sunulmaya devam edebilir; oradaki test jeton'larının parasal değeri yoktur."
+        ]
+      },
+      {
+        "title": "Herkese açık PPL satışı",
+        "body": [
+          "Satış parametreleri (eğri formülü, fiyat yolu, limitler ve satış süresi: tükenene kadar veya 24 ay, hangisi önce gerçekleşirse) /buy sayfasında yayımlanır. Satış sözleşmesi yayımlanana kadar alımlar devre dışı kalır; bir cüzdanı bağlamak sizi hiçbir şeye bağlamaz.",
+          "Satın almak için KYC gerekmez. Geri satış, KYC olmayan bir insan olduğunu kanıtlama (Human Passport veya Telegram) gerektirir.",
+          "Satış, tükenene kadar (eğri 4 milyon $ toplandığında kapanır) veya açılıştan itibaren 24 ay boyunca, hangisi önce gerçekleşirse o zamana kadar sürer. Uzatma yoktur. Satılmayan PPL, Community havuz'a gider. İade yoktur: her satın alma kesindir.",
+          "Satış süresi, fiyat formülü ve limitler satış açıldıktan sonra değişmez.",
+          "Geri satış bir iade değildir: rezerve geri satış — yalnızca doğrulanmış kullanıcılar için. Her lot, 30 günlük bekletme süresinin ardından, sattığınız andaki eğri fiyatından geri satılabilir. Toplam geri satışlar, herkes için herhangi bir kayan 24 saatte rezervin %2'si ve adres başına kayan 24 saatlik pencerede 2.000 $ ile sınırlıdır. Ücret: %1,5; %3 yalnızca o 24 saatteki geri satışların rezervin %1'ini aşan kısmına uygulanır. mezuniyet eşiği sonrasında kapanır. Ödemeler Base üzerinde USDC ile yapılır.",
+          "Bu sitedeki hiçbir şey, satışın kısıtlandığı yerlerde PPL satışı yönünde bir teklif veya vaat değildir ve katılım bulunduğunuz yargı bölgesinde mümkün olmayabilir."
+        ]
+      },
+      {
+        "title": "Yatırım veya finansal tavsiye değildir",
+        "body": [
+          "Bu sitedeki hiçbir şey yatırım, vergi veya hukuki tavsiye değildir. Kâr, getiri, jeton fiyatı, borsa listelemesi veya herhangi bir türde gelir vaat etmeyiz.",
+          "Test PPL ve diğer test ağı varlıklarının parasal bir değeri yoktur. Test tokenlarına sahip olmak veya kazanmak, ayrı ve bağlayıcı bir program yayımlamadıkça sizi ana ağ tokenlarına, paraya veya gelecekteki tahsislere hak sahibi kılmaz; burada böyle bir program vaat edilmemektedir."
+        ]
+      },
+      {
+        "title": "PPL satışı açıklamaları",
+        "body": [
+          "PPL, PEOPLE ağının yardımcı tokenidir. Eğri üzerinde fiyat yayınlanan formülü izler; satış bitince piyasa belirler ve düşebilir de yükselir de. PPL bir menkul kıymet, şirket payı, mevduat veya yatırım ürünü değildir; kâr, getiri veya geri ödeme vaat edilmez.",
+          "Katılım bulunduğunuz yerde kısıtlanmış veya kullanılamaz olabilir; geçerli kuralları kontrol etmek sizin sorumluluğunuzdadır. Yalnızca kaybetmeyi göze alabileceğiniz parayı kullanın.",
+          "Sitede adı geçen yapay zekâ destekli güvenlik incelemeleri proje ekibi tarafından yapıldı. Dış denetim değildir; ana ağ öncesi üçüncü taraf güvenlik denetimi tamamlanır. Bug ödül riski azaltır ama ortadan kaldırmaz."
+        ]
+      },
+      {
+        "title": "Cüzdanınız ve anahtarlarınız",
+        "body": [
+          "Bu sitedeki cüzdanlar emanetsizdir (non-custodial): anahtarları tarayıcınızda siz oluşturur ve siz kontrol edersiniz. kurtarma phrase ifadelerinin, özel anahtarların ve parolaların korunmasından yalnızca siz sorumlusunuz. Bunları kaybederseniz, sizin için fonları veya erişimi kurtaramayız.",
+          "Destek ekibi olduğunu iddia eden hiç kimseyle gizli bilgilerinizi vermeyin. Sizden asla kurtarma phrase ifadenizi veya özel anahtarınızı istemeyiz."
+        ]
+      },
+      {
+        "title": "Kabul edilebilir kullanım",
+        "body": [
+          "Siteyi veya ağı kötüye kullanmamayı kabul edersiniz: yasa dışı faaliyet, taciz, dolandırıcılık, güvenliği aşma girişimleri, hizmet reddi (denial-of-service) saldırıları, hizmetin erişilebilirliğine zarar veren veri kazıma (scraping) veya diğer kullanıcılara ya da doğrulayıcılara (validator) müdahale yasaktır.",
+          "Oturum açmış hesabınızla ve kontrol ettiğiniz cüzdanlarla gerçekleştirilen faaliyetlerden siz sorumlusunuz."
+        ]
+      },
+      {
+        "title": "İş ortağı programı ve referanslar",
+        "body": [
+          "İş ortağı portalı; oturum açmanıza, bir referans kodu ve davet bağlantısı almanıza, veri tabanımızda sizin davet ettiğiniz doğrudan (L1) ve ikinci kademe (L2) iş ortaklarını görmenize ve herkese açık zincir üstü Growth ile ilgili rakamları görüntülemek için bir cüzdan adresi bağlamanıza olanak tanır.",
+          "Referans ilişkileri, birinin davet bağlantısıyla kaydolduğunuzda, derinlik sınırlarına tabi olarak (iş ortağı grafiğinde üçüncü kademe referans yoktur) web sitesi için zincir dışında saklanır. Zincir üstü Growth ücret paylaşımı protokol kurallarını izler (ağda uygulanabildiği durumlarda Growth ödül bütçesinin L1 %70 / L2 %30 oranı dahil). Gösterilen tahakkuklar canlı ağ verilerine bağlıdır ve bir düğüm bağlı değilse görüntülenemeyebilir.",
+          "Referans ve Growth mekanizmaları; referansları, ödemeleri, iş ortaklarını veya geliri garanti etmez. Sonuçlar, gerçek ağ etkinliğine, uygunluk kurallarına ve değişebilen protokol parametrelerine bağlıdır."
+        ]
+      },
+      {
+        "title": "Üçüncü taraf hizmetler",
+        "body": [
+          "Oturum açma Google'ı veya Resend üzerinden e-posta teslimini kullanabilir. Diğer ağlardan ödeme yapmak LI.FI'yi (takas ve köprü) kullanır; cüzdan bağlantıları WalletConnect'i kullanabilir; doğrulama Human Passport veya Telegram'ı kullanır. Bu hizmetleri kullanmanız ayrıca onların şartlarına da tabidir."
+        ]
+      },
+      {
+        "title": "Sorumluluk reddi",
+        "body": [
+          "Yasaların izin verdiği azami ölçüde; ticarete elverişlilik, belirli bir amaca uygunluk ve ihlal etmeme garantilerini reddederiz. Siteyi veya test ağını kullanmaktan kaynaklanan, jeton, anahtar veya veri kaybı dahil dolaylı, arızi ya da sonuç olarak ortaya çıkan zararlardan sorumlu değiliz.",
+          "Bazı yargı bölgeleri belirli sınırlamalara izin vermez; bu durumlarda sorumluluğumuz yasaların izin verdiği azami ölçüyle sınırlıdır."
+        ]
+      },
+      {
+        "title": "Değişiklikler",
+        "body": [
+          "Bu şartları değiştirebiliriz. Bir güncellemenin yürürlük tarihinden sonra siteyi kullanmaya devam etmeniz, revize edilen şartları kabul ettiğiniz anlamına gelir. Esaslı değişiklikler bu sayfada yayımlanacaktır."
+        ]
+      }
+    ],
+    "englishPrevails": "Çelişki olması durumunda İngilizce sürüm geçerlidir.",
+    "englishLink": "İngilizce sürümü okuyun"
+  }
+}

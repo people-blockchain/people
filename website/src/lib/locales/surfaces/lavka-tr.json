@@ -47,7 +47,7 @@
   "disputeEscrow": "Anlaşmazlık aç",
   "escrowLocked": "Fonlar PEOPLE Blockchain testnetinde kilitli.",
   "visitsLeft": "Kalan ziyaret: {{n}}",
-  "founderWelcome": "Million Founders'a #{{n}} olarak katıldınız.",
+  "founderWelcome": "Milyon Kurucu'a #{{n}} olarak katıldınız.",
   "founderAlready": "Kurucu #{{n}}",
   "errorLoad": "Veriler yüklenemedi.",
   "errorTx": "İşlem başarısız. Bakiyeyi kontrol edin.",
@@ -58,7 +58,7 @@
   "successPay": "Ödeme gönderildi.",
   "successEscrow": "Ön ödeme kilitlendi.",
   "connectWallet": "Cüzdan bağla",
-  "preliminaryBanner": "Ön çalışma — pilot parametreleri PEOPLE Mainnet Beta öncesi değişebilir.",
+  "preliminaryBanner": "Ön çalışma — pilot parametreleri PEOPLE ana ağ Beta öncesi değişebilir.",
   "pohRequiredSocial": "Google veya e-posta ile giriş yapın ve dükkanı yönetmek veya ziyaret kullanmak için cüzdan bağlayın.",
   "pohRequiredCloud": "e-posta ile giriş yapın ve dükkanı yönetmek veya ziyaret kullanmak için cüzdan bağlayın."
 }

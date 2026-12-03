@@ -1,10 +1,10 @@
 {
   "hero": {
     "brandLine": "PEOPLE — topluluklar için blokzincir",
-    "headlineMain": "Topluluğunuz için bir token başlatın.",
+    "headlineMain": "Topluluğunuz için bir jeton başlatın.",
     "headlineMainLines": [
       "Topluluğunuz için",
-      "bir token",
+      "bir jeton",
       "başlatın."
     ],
     "headlineAccent": "10% sizin insanlarınıza gider, balinalara değil.",
@@ -12,11 +12,11 @@
       "10% sizin insanlarınıza gider,",
       "balinalara değil."
     ],
-    "sub": "PEOPLE Blockchain, yaratıcıların token'ları ilk bloktan adil fiyatla çıkardığı ve topluluğun büyütmeye yardım ettiği her şeyden pay aldığı yerdir.",
-    "testnetBadge": "PEOPLE Mainnet Beta · 10 Aralık'ta açılıyor",
-    "ctaCreate": "Token oluştur",
+    "sub": "PEOPLE Blockchain, yaratıcıların jeton'ları ilk bloktan adil fiyatla çıkardığı ve topluluğun büyütmeye yardım ettiği her şeyden pay aldığı yerdir.",
+    "testnetBadge": "PEOPLE ana ağ Beta · 10 Aralık'ta açılıyor",
+    "ctaCreate": "jeton oluştur",
     "ctaWallet": "Cüzdanı aç",
-    "flowAria": "Dört adım: cüzdandan token alım satımına",
+    "flowAria": "Dört adım: cüzdandan jeton alım satımına",
     "flowPause": "Duraklat",
     "flowPlay": "Oynat",
     "flowSteps": [
@@ -27,7 +27,7 @@
       },
       {
         "id": "launch",
-        "label": "Token'ınızı başlatın",
+        "label": "jeton'ınızı başlatın",
         "sub": "Başlatma ücretini PPL ile ödeyin"
       },
       {
@@ -37,7 +37,7 @@
       },
       {
         "id": "trade",
-        "label": "Token/PPL havuzunda işlem yapın",
+        "label": "jeton/PPL havuzunda işlem yapın",
         "sub": "İlk takastan adil fiyat"
       }
     ],
@@ -48,7 +48,7 @@
     {
       "id": "creators",
       "title": "Yaratıcılar için",
-      "body": "Bir dakikada: ad, ticker, görsel, tamam. Yerleşik eğri ilk işlemden fiyatlar; market maker veya ön satış gerekmez. Payınız 180 günde açılır; topluluk aniden satmayacağınızı bilir."
+      "body": "Bir dakikada: ad, sembol, görsel, tamam. Yerleşik eğri ilk işlemden fiyatlar; market maker veya ön satış gerekmez. Payınız 180 günde açılır; topluluk aniden satmayacağınızı bilir."
     },
     {
       "id": "community",
@@ -58,7 +58,7 @@
     {
       "id": "everyone",
       "title": "Herkes için",
-      "body": "Telefon veya tarayıcı yeter. Madencilik rig'i veya büyük stake yok. 30 saniyede cüzdan açın, testnette deneyin."
+      "body": "Telefon veya tarayıcı yeter. Madencilik rig'i veya büyük kilitle yok. 30 saniyede cüzdan açın, testnette deneyin."
     },
     {
       "id": "contracts",
@@ -69,19 +69,19 @@
     }
   ],
   "footerCta": {
-    "title": "PEOPLE Mainnet Beta · 10 Aralık'ta açılıyor",
+    "title": "PEOPLE ana ağ Beta · 10 Aralık'ta açılıyor",
     "body": "Erken gelin, bir şeyleri kırın, neyin kötü olduğunu söyleyin.",
     "cta": "Testnette başla"
   },
   "notInvestmentDisclaimer": "Bu bir ağa katılım, yatırım değil.",
   "visuals": {
-    "supply": "Token arzı",
+    "supply": "jeton arzı",
     "share": "%10",
     "toPool": "topluluk havuzuna gider (garanti)",
     "pool": "Topluluk havuzu",
     "poolNote": "katılanlar arasında paylaşılır",
     "aria": "Her yeni tokenin %10'u lansmanda topluluk havuzuna gider — garanti. İsteğe bağlı eğri artığı ile toplamda %27'ye kadar kendi topluluk havuzuna gider ve katılanlar arasında paylaşılır.",
-    "prompt": "Sahiplerinin hazinenin nasıl harcanacağına oy verdiği bir token",
+    "prompt": "Sahiplerinin hazinenin nasıl harcanacağına oy verdiği bir jeton",
     "step1": "Siz yazarsınız",
     "step2": "Biz kurarız",
     "step3": "Siz başlatırsınız",
@@ -106,10 +106,10 @@
       },
       {
         "title": "Oylayabileceğiniz kurallar",
-        "body": "Limitler, izin listeleri ve dondurmalar yalnızca token oyuyla değişir."
+        "body": "Limitler, izin listeleri ve dondurmalar yalnızca jeton oyuyla değişir."
       },
       {
-        "title": "Explorer'da görünür",
+        "title": "gezgin'da görünür",
         "body": "Her ödeme zincir üstündedir — diğer her cüzdan kadar şeffaf."
       },
       {
@@ -121,10 +121,10 @@
   },
   "foundersTeaser": {
     "eyebrow": "Bir milyon kurucu",
-    "lead": "Doğrulanmış katılımcılar numara, erken giriş bonusu ve PEOPLE Blockchain testnet aktivite puanları alır.",
+    "lead": "Doğrulanmış katılımcılar numara, erken giriş bonusu ve PEOPLE Blockchain test ağı aktivite puanları alır.",
     "cta": "Kuruculara katıl",
     "href": "/founders",
-    "titleWithNumber": "PEOPLE Mainnet Beta öncesi {{n}}. kurucu olun",
-    "titleFallback": "PEOPLE Mainnet Beta başlamadan ilk kuruculardan biri olun"
+    "titleWithNumber": "PEOPLE ana ağ Beta öncesi {{n}}. kurucu olun",
+    "titleFallback": "PEOPLE ana ağ Beta başlamadan ilk kuruculardan biri olun"
   }
 }

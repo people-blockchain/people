@@ -36,7 +36,7 @@
     "people-wallet": {
       "summary": "Tarayıcıda saklamasız bir PPL cüzdanı.",
       "summarySocial": "Tarayıcıda isteğe bağlı Google girişi olan, saklamasız bir PPL cüzdanı.",
-      "summaryCloud": "Tarayıcıda isteğe bağlı email girişi olan, saklamasız bir PPL cüzdanı."
+      "summaryCloud": "Tarayıcıda isteğe bağlı e-posta girişi olan, saklamasız bir PPL cüzdanı."
     },
     "people-explorer": {
       "summary": "Herkese açık test ağında bloklar, işlemler, adresler, tokenlar ve NFT'ler."

@@ -7,9 +7,9 @@
       "blokzincir.",
       "Sonunda."
     ],
-    "headlineMain": "Topluluğunuz için bir token başlatın.",
+    "headlineMain": "Topluluğunuz için bir jeton başlatın.",
     "headlineMainLines": [
-      "Topluluğunuz için bir token başlatın."
+      "Topluluğunuz için bir jeton başlatın."
     ],
     "headlineAccent": "10% sizin insanlarınıza gider, balinalara değil.",
     "headlineAccentLines": [
@@ -22,7 +22,7 @@
     "card": {
       "badge": "Örnek",
       "tokenName": "Topluluğunuzun tokeni",
-      "ticker": "TICKER",
+      "ticker": "sembol",
       "price": "$0.005"
     },
     "stages": [
@@ -32,9 +32,9 @@
         "sub": "Anahtarlar telefonda veya tarayıcıda."
       },
       {
-        "id": "token",
+        "id": "jeton",
         "label": "Tokeniniz yayında",
-        "sub": "Ad ve ticker — eğri fiyatı belirler."
+        "sub": "Ad ve sembol — eğri fiyatı belirler."
       },
       {
         "id": "share",
@@ -44,9 +44,9 @@
     ],
     "shareBadge": "10% topluluk payı",
     "peopleLine": "Sizin insanlarınız, balinalar değil",
-    "saleNote": "PEOPLE Mainnet Beta 10 Aralık 2026'da açılıyor: Base üzerinde USDC veya USDT ile ödeyin; PPL PEOPLE Mainnet Beta'ya tanımlanır.",
-    "subheadline": "Topluluğunuz için bir dakikada token başlatın — kod yok. Her tokenin %10'u insanlarınıza gider, garanti.",
-    "betaBadge": "PEOPLE Mainnet Beta · 1 Ara'da başlıyor",
+    "saleNote": "PEOPLE ana ağ Beta 10 Aralık 2026'da açılıyor: Base üzerinde USDC veya USDT ile ödeyin; PPL PEOPLE ana ağ Beta'ya tanımlanır.",
+    "subheadline": "Topluluğunuz için bir dakikada jeton başlatın — kod yok. Her tokenin %10'u insanlarınıza gider, garanti.",
+    "betaBadge": "PEOPLE ana ağ Beta · 1 Ara'da başlıyor",
     "trustLine": "Yalnızca doğrulanmış kişiler · bir kişi, bir adres · Base üzerinde",
     "ctaWallet": "Ücretsiz cüzdan oluştur",
     "countdown": {
@@ -55,7 +55,7 @@
       "minutes": "dk",
       "seconds": "sn",
       "dateLabel": "Açılış",
-      "open": "Mainnet Beta yayında."
+      "open": "ana ağ Beta yayında."
     }
   },
   "community": {
@@ -63,7 +63,7 @@
     "title": "Her yeni tokenin %10'u insanlarınıza gider — garanti",
     "lead": "Lansmanda kurucu, satılmayan eğri artığını (~17%'ye kadar) yakmak yerine havuza gönderebilir — toplamda %27'ye kadar.",
     "statLabel": "her yeni tokenin arzının topluluk havuzuna gider",
-    "statNote": "Havuz PEOPLE timelock ile yönetilir; doğrulanmış kişilere zamanla ödenir, anında değil — getiri vaadi değildir.",
+    "statNote": "Havuz PEOPLE zaman kilidi ile yönetilir; doğrulanmış kişilere zamanla ödenir, anında değil — getiri vaadi değildir.",
     "footnote": "Ağ ücretleri ayrı paylaştırılır: %{{community}} topluluk havuzuna, %{{validators}} doğrulayıcılara.",
     "cta": "Ücretler nereye gidiyor",
     "href": "/how-it-works#hiw-fees"
@@ -75,10 +75,10 @@
     "cta": "Oluşturmaya başla",
     "cards": [
       {
-        "id": "token",
+        "id": "jeton",
         "title": "Bir dakikada kulüp veya topluluk tokeni başlatın",
-        "body": "Bir ad, ticker, görsel ve arz seçin. Lansman ücretini PPL ile ödeyin, token kendi bonding curve'ünde yayında olsun.",
-        "href": "/create/token"
+        "body": "Bir ad, sembol, görsel ve arz seçin. Lansman ücretini PPL ile ödeyin, jeton kendi fiyat eğrisi'ünde yayında olsun.",
+        "href": "/create/jeton"
       },
       {
         "id": "nft",
@@ -108,11 +108,11 @@
       {
         "id": "community-share",
         "stat": "10%",
-        "title": "her yeni token o tokenin topluluk havuzuna gider",
+        "title": "her yeni jeton o tokenin topluluk havuzuna gider",
         "body": "Lansmanda kurucu, satılmayan eğri artığını (~17%'ye kadar) yakmak yerine havuza gönderebilir — toplamda %27'ye kadar. Ağa değil, oluşturana değil. Tokenin kendi havuzu, katılan insanlarla paylaşılır."
       },
       {
-        "id": "vesting",
+        "id": "kademeli açılım",
         "stat": "180 gün",
         "title": "oluşturanın payı tamamen açılana kadar",
         "body": "Oluşturanın payı 180 gün boyunca doğrusal olarak açılır, böylece ilk günde satış baskısı olmaz."
@@ -147,16 +147,16 @@
     "title": "PEOPLE ağı, canlı",
     "blockHeight": "Blok yüksekliği",
     "chainLabel": "Zincir",
-    "explorer": "Explorer'ı aç",
+    "explorer": "gezgin'ı aç",
     "unavailable": "Blok yüksekliği şu anda kullanılamıyor.",
     "collecting": "Ağ okunuyor…",
     "note": "PEOPLE ağından canlı bloklar."
   },
   "final": {
-    "title": "PEOPLE Mainnet Beta 10 Aralık'ta açılıyor. Founding 1,000 koltuğunuzu erkenden kilitleyin.",
+    "title": "PEOPLE ana ağ Beta 10 Aralık'ta açılıyor. Founding 1,000 koltuğunuzu erkenden kilitleyin.",
     "body": "Her hata bildirimi ve her kafa karıştıran soru doğrudan sıradaki yapacağımız şeye gidiyor.",
     "ctaWallet": "Ücretsiz cüzdan oluştur",
-    "ctaExplore": "Explorer'a bakın",
+    "ctaExplore": "gezgin'a bakın",
     "socialLabel": "Bizi takip edin",
     "ctaFounder": "Kurucu numaramı al — ücretsiz"
   }

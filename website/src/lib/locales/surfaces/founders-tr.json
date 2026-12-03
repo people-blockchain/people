@@ -1,10 +1,10 @@
 {
   "tag": "KURUCULAR",
   "title": "Bir milyon kurucu",
-  "lead": "PEOPLE Mainnet Beta öncesi PEOPLE Blockchain'i inşa eden bir milyon doğrulanmış insana katılın. Kurucu numaranız ve aktivite puanlarınız bugün testnette kaydedilir.",
-  "preliminaryBanner": "Ön çalışma — puan ağırlıkları, çarpanlar ve günlük limitler PEOPLE Mainnet Beta öncesi değişebilir.",
+  "lead": "PEOPLE ana ağ Beta öncesi PEOPLE Blockchain'i inşa eden bir milyon doğrulanmış insana katılın. Kurucu numaranız ve aktivite puanlarınız bugün testnette kaydedilir.",
+  "preliminaryBanner": "Ön çalışma — puan ağırlıkları, çarpanlar ve günlük limitler PEOPLE ana ağ Beta öncesi değişebilir.",
   "counterLabel": "Doğrulanmış kurucular",
-  "goalLabel": "PEOPLE Mainnet Beta öncesi hedef",
+  "goalLabel": "PEOPLE ana ağ Beta öncesi hedef",
   "yourNumber": "Kurucu #{{n}}",
   "multiplierLabel": "Erken katılım çarpanı",
   "multiplierValue": "×{{x}}",
@@ -55,26 +55,26 @@
       "limit": "20/day"
     },
     {
-      "id": "swap",
-      "label": "PEOPLE Blockchain testnet (97401), min {{swapMin}} PPL takası",
+      "id": "takas",
+      "label": "PEOPLE Blockchain test ağı (97401), min {{swapMin}} PPL takası",
       "base": "50",
       "limit": "3/day"
     },
     {
-      "id": "stake",
-      "label": "PEOPLE Blockchain test ağında PPL stake et (yeni delegasyon), min. {{stakeMin}} PPL",
+      "id": "kilitle",
+      "label": "PEOPLE Blockchain test ağında PPL kilitle et (yeni delegasyon), min. {{stakeMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
     {
       "id": "token_launch",
-      "label": "Token başlat (10+ doğrulanmış holder sonrası)",
+      "label": "jeton başlat (10+ doğrulanmış sahip sonrası)",
       "base": "200",
       "limit": "2/day"
     },
     {
       "id": "nft_mint",
-      "label": "NFT mint",
+      "label": "NFT basım",
       "base": "100",
       "limit": "5/day"
     },
@@ -135,35 +135,35 @@
   "loading": "Yükleniyor…",
   "discoverCta": "Proje akışı",
   "swapCta": "Testnette takas",
-  "createTokenCta": "Token başlat",
+  "createTokenCta": "jeton başlat",
   "refresh": "Yenile",
   "live": "Canlı",
-  "mainnetRulesTitle": "Mainnet ödül kuralları (ön çalışma)",
+  "mainnetRulesTitle": "ana ağ ödül kuralları (ön çalışma)",
   "mainnetRulesPoh": "İnsan kanıtı olmadan hiçbir şey birikmez: hesap doğrulanıp cüzdan bağlanana kadar testnette kurucu puanı ve mainnette kişisel PPL ödülü yok.",
   "mainnetRulesVestingTitle": "Kişisel ödülün açılması",
   "mainnetRulesVestingBullets": [
-    "Mainnet'in ilk gününde dönüştürülen kişisel ödülün %10'u açılır (yalnızca doğrulanmış kurucular).",
+    "ana ağ'in ilk gününde dönüştürülen kişisel ödülün %10'u açılır (yalnızca doğrulanmış kurucular).",
     "Kalan %90 tam 12 ay boyunca eşit haftalık dilimlerle açılır.",
     "Her takvim ayında en az bir nitelikli zincir üstü veya Proje akışı eylemi gerekir. Aktivite olmayan ayda haftalık açılım durur; kaçırılan haftalar ileri atlanmaz.",
-    "Testnet puanları ayrıdır; bu kurallar mainnette PPL için geçerlidir."
+    "Test ağı puanları ayrıdır; bu kurallar mainnette PPL için geçerlidir."
   ],
-  "mainnetRulesSaleFeeTitle": "Erken satış ücreti (mainnet'in ilk 30 günü)",
+  "mainnetRulesSaleFeeTitle": "Erken satış ücreti (ana ağ'in ilk 30 günü)",
   "mainnetRulesSaleFeeBody": "Ağın açılışından sonraki ilk 30 günde açılmış PPL satışında PPL cinsinden ücret kesilir: birinci gün %10, 30. güne kadar doğrusal olarak %0. Topluluk havuzuna gider.",
-  "mainnetRulesStakingTitle": "Kurucu staking bonusu",
+  "mainnetRulesStakingTitle": "Kurucu kilitleme bonusu",
   "mainnetRulesStakingBullets": [
-    "İsteğe bağlı stake, doğrulayıcı ödül oranına +%25 ekler — orana bonus, miktarın %25'i değil ve belirli bir getiri vaadi değildir.",
-    "Staking ödülleri topluluk havuzundan ödenir ve kişisel ödülle aynı haftalık takvimde açılır.",
-    "Stake'ten çıkış: PPL cüzdana dönmeden önce 21 gün bekleme."
+    "İsteğe bağlı kilitle, doğrulayıcı ödül oranına +%25 ekler — orana bonus, miktarın %25'i değil ve belirli bir getiri vaadi değildir.",
+    "kilitleme ödülleri topluluk havuzundan ödenir ve kişisel ödülle aynı haftalık takvimde açılır.",
+    "kilitle'ten çıkış: PPL cüzdana dönmeden önce 21 gün bekleme."
   ],
   "heroEyebrow": "STAND",
-  "heroTitleWithNumber": "PEOPLE Mainnet Beta öncesi {{n}}. kurucu olun",
-  "heroTitleFallback": "PEOPLE Mainnet Beta başlamadan ilk kuruculardan biri olun",
-  "heroSub": "Doğrulanmış katılımcılar numara, erken giriş bonusu ve PEOPLE Blockchain testnet aktivite puanları alır.",
-  "demoAirdropTitle": "Testnet demo tokenları",
-  "demoAirdropReceived": "Alındı: 100 × 6 token",
+  "heroTitleWithNumber": "PEOPLE ana ağ Beta öncesi {{n}}. kurucu olun",
+  "heroTitleFallback": "PEOPLE ana ağ Beta başlamadan ilk kuruculardan biri olun",
+  "heroSub": "Doğrulanmış katılımcılar numara, erken giriş bonusu ve PEOPLE Blockchain test ağı aktivite puanları alır.",
+  "demoAirdropTitle": "Test ağı demo tokenları",
+  "demoAirdropReceived": "Alındı: 100 × 6 jeton",
   "demoAirdropPending": "Demo tokenlar seviye 1 doğrulamasından sonra otomatik gönderilir.",
   "demoAirdropClaiming": "Demo tokenlar gönderiliyor…",
-  "demoAirdropUnavailable": "Demo airdrop bu sunucuda henüz yapılandırılmadı.",
+  "demoAirdropUnavailable": "Demo dağıtım bu sunucuda henüz yapılandırılmadı.",
   "demoAirdropCapReached": "İlk 10.000 kurucu demo paketi zaten alındı.",
   "verificationLeadSocial": "Seviye 1: Google veya e-posta ile girin, Telegram botumuzda telefonu bir kez paylaşın (%50 temel puan; kurucu başına bir numara). Seviye 2: Human Passport (%100 temel puan). Doğrulama ücretsizdir.",
   "verificationLeadCloud": "Seviye 1: e-posta ile girin, Telegram botumuzda telefonu bir kez paylaşın (%50 temel puan; kurucu başına bir numara). Seviye 2: Human Passport (%100 temel puan). Doğrulama ücretsizdir."

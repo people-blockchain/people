@@ -1,21 +1,21 @@
 {
-  "heroEyebrow": "Kurucu 1.000 Kasası · PEOPLE Mainnet Beta (1 Ara)",
+  "heroEyebrow": "Kurucu 1.000 Kasası · PEOPLE ana ağ Beta (1 Ara)",
   "heroTitle": "Kurucu 1.000 Kasası",
-  "heroSub": "İlk 1.000 doğrulanmış cüzdan transferleri ve Kurucu 1.000 Bounty Çekilişini açar. Liste ve sıra, bu cüzdanlar kilitlenene kadar mühürlü kalır. Bekleyen bir koltuk için Telegram'da 20 saniyede doğrula — Kurucu 1.000 koltuğunu ve Bounty Draw biletini kilitlemek için bağlı bir cüzdan gerekir. Million Founders programı ilk 1.000'den sonra devam eder.",
+  "heroSub": "İlk 1.000 doğrulanmış cüzdan transferleri ve Kurucu 1.000 ödül Çekilişini açar. Liste ve sıra, bu cüzdanlar kilitlenene kadar mühürlü kalır. Bekleyen bir koltuk için Telegram'da 20 saniyede doğrula — Kurucu 1.000 koltuğunu ve Ödül Çekilişi biletini kilitlemek için bağlı bir cüzdan gerekir. Milyon Kurucu programı ilk 1.000'den sonra devam eder.",
   "heroCta": "Doğrula ve katıl",
   "heroCtaHow": "Numaralar nasıl işler",
   "counterLabel": "doğrulanmış kişi",
   "counterGoal": "hedef",
   "counterLive": "PEOPLE üzerinde Human Passport doğrulamasından canlı sayım.",
   "counterStub": "1.000 doğrulanmış cüzdan kilitlenene kadar liste ve sıra mühürlü kalır.",
-  "vaultCalloutTitle": "İlk 1.000 doğrulanmış cüzdan transferleri ve Kurucu 1.000 Bounty Çekilişini açar",
+  "vaultCalloutTitle": "İlk 1.000 doğrulanmış cüzdan transferleri ve Kurucu 1.000 ödül Çekilişini açar",
   "vaultCalloutBody": "1.000 doğrulanmış cüzdan kilitlenene kadar liste ve sıra mühürlü kalır. Liste mühürlüyken canlı kayıt sayısı gösterilmez.",
-  "disclaimer": "Ön program ayrıntıları PEOPLE Mainnet Beta öncesi değişebilir. Finansal tavsiye değildir. Gelir veya token fiyat artışı vaadi yoktur.",
+  "disclaimer": "Ön program ayrıntıları PEOPLE ana ağ Beta öncesi değişebilir. Finansal tavsiye değildir. Gelir veya jeton fiyat artışı vaadi yoktur.",
   "nftEyebrow": "Founder NFT",
   "nftTitle": "Ücretsiz numaralı Founder NFT'iniz",
-  "nftBody": "PEOPLE Mainnet Beta öncesi katılan her doğrulanmış kişi, kamu numarasıyla bir Founder NFT alır. Ücretsizdir. Kayıt genesis bloğuna yazılır ve orada kalır — ikinci bir genesis olmayacak.",
+  "nftBody": "PEOPLE ana ağ Beta öncesi katılan her doğrulanmış kişi, kamu numarasıyla bir Founder NFT alır. Ücretsizdir. Kayıt genesis bloğuna yazılır ve orada kalır — ikinci bir genesis olmayacak.",
   "nftBullets": [
-    "PEOPLE Mainnet Beta öncesi doğrulanmış kurucular için ücretsiz",
+    "PEOPLE ana ağ Beta öncesi doğrulanmış kurucular için ücretsiz",
     "Numaranız ilk günden zincir tarihinin parçası",
     "Her kurucu için aynı temel haklar — özel numaralar yalnızca küçük tek seferlik avantajlar ekler"
   ],
@@ -77,7 +77,7 @@
   "faq": [
     {
       "q": "Ücretsiz mi?",
-      "a": "Evet. PEOPLE üzerinde Human Passport ile doğrulama ücretsizdir ve Founder NFT'iniz PEOPLE Mainnet Beta öncesi ücretsizdir."
+      "a": "Evet. PEOPLE üzerinde Human Passport ile doğrulama ücretsizdir ve Founder NFT'iniz PEOPLE ana ağ Beta öncesi ücretsizdir."
     },
     {
       "q": "Kurucu numaramı seçebilir miyim?",
@@ -93,11 +93,11 @@
     },
     {
       "q": "PEOPLE nedir?",
-      "a": "PEOPLE topluluk blockhain'idir — insanlar tarafından, topluluk için. Kurucular PEOPLE Mainnet Beta öncesi katılan doğrulanmış insanlardır."
+      "a": "PEOPLE topluluk blockhain'idir — insanlar tarafından, topluluk için. Kurucular PEOPLE ana ağ Beta öncesi katılan doğrulanmış insanlardır."
     }
   ],
   "finalTitle": "Kurucu ol",
-  "finalSub": "Human Passport ile doğrula, Million Founders arasında yerini al ve numaranı genesis bloğunda sonsuza kadar sakla.",
+  "finalSub": "Human Passport ile doğrula, Milyon Kurucu arasında yerini al ve numaranı genesis bloğunda sonsuza kadar sakla.",
   "finalCta": "Doğrulamayı başlat",
   "specialPerks": [
     "Founder NFT'inizde animasyonlu çerçeve ve rozet",

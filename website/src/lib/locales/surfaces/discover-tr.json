@@ -2,7 +2,7 @@
   "navLabel": "Proje akışı",
   "tagline": "Yeni projeler bulun. İyi fikirlerin insanlara ulaşmasına yardım edin. En başından katılın.",
   "title": "Proje akışı",
-  "lead": "Her kart metniniz, token simgesi ve ekran görüntülerinden oluşur. Kısa video isteğe bağlıdır ve kartı akışta yükseltir.",
+  "lead": "Her kart metniniz, jeton simgesi ve ekran görüntülerinden oluşur. Kısa video isteğe bağlıdır ve kartı akışta yükseltir.",
   "createCta": "Projeni paylaş",
   "empty": "Henüz bir şey yok. İlk fikri paylaşan sen ol.",
   "signInHint": "Tepki vermek veya soru sormak için giriş yap ve cüzdanı bağla.",
@@ -37,14 +37,14 @@
     "videoTemplateTitle": "Videoda bu üç soruyu yanıtla:",
     "videoQ1": "Ne yapıyorsun?",
     "videoQ2": "Kimin için?",
-    "videoQ3": "Neden token?",
+    "videoQ3": "Neden jeton?",
     "video": "Video dosyası",
     "videoHint": "MP4 veya WebM, 30–60 saniye. Ya da bağlantı yapıştır.",
     "videoUrl": "Video bağlantısı",
     "idea": "Ne yapıyorsun",
     "audience": "Kimin için",
-    "whyToken": "Neden token",
-    "token": "Ağdaki token",
+    "whyToken": "Neden jeton",
+    "token": "Ağdaki jeton",
     "productUrl": "Ürün bağlantısı (isteğe bağlı)",
     "submit": "İlk çembere yayınla",
     "durationError": "Video 30–60 saniye arasında olmalı.",
@@ -57,7 +57,7 @@
     "back": "Akışa dön",
     "idea": "Ne yapıyorsun",
     "audience": "Kimin için",
-    "whyToken": "Neden token",
+    "whyToken": "Neden jeton",
     "feedback": "Bu sürümdeki tepkiler",
     "questions": "Sorular"
   },
@@ -90,7 +90,7 @@
     "discover-seed-v1-tpitp": {
       "title": "PEOPLE Tips",
       "summary": "PEOPLE ağında içerik üreticilerine ve ekiplere küçük teşekkür bahşişleri gönderin.",
-      "idea": "Mikro destek için yapılmış bir token ile teşekkür edin — konserler, yayınlar ve açık kaynak maintainer’ları.",
+      "idea": "Mikro destek için yapılmış bir jeton ile teşekkür edin — konserler, yayınlar ve açık kaynak maintainer’ları.",
       "audience": "Küçük teşekkürleri toplayan hayranlar, destekçiler ve ekipler.",
       "whyToken": "Bahşişler kapalı bir uygulama bakiyesi yerine topluluğun kendi defterinde kalır.",
       "tags": [
@@ -102,7 +102,7 @@
     "discover-seed-v1-tmark": {
       "title": "TMARK",
       "summary": "Grup olarak birlikte ulaştığınız kilometre taşları için zincir üstü rozet.",
-      "idea": "Kilometre taşlarını birlikte işaretleyin — etkinlikler, lansmanlar ve paylaşılan hedefler için zincir üstü rozet token.",
+      "idea": "Kilometre taşlarını birlikte işaretleyin — etkinlikler, lansmanlar ve paylaşılan hedefler için zincir üstü rozet jeton.",
       "audience": "İlerlemeyi kamuya açık kutlayan kulüpler, kohortlar ve ürün ekipleri.",
       "whyToken": "Sahipler özel veri açmadan ilk günden katılımı kanıtlayabilir.",
       "tags": [
@@ -112,10 +112,10 @@
       ]
     },
     "discover-seed-v1-swap": {
-      "title": "PEOPLE Swap",
+      "title": "PEOPLE takas",
       "summary": "Test topluluk tokenlerini tarayıcıda PPL ile takas edin.",
       "idea": "Demo topluluk tokenlerini tarayıcıda PPL ile değiştirin — ayrı bir borsa hesabı gerekmez.",
-      "audience": "Bir projeye bağlanmadan önce testnet varlıklarını deneyenler.",
+      "audience": "Bir projeye bağlanmadan önce test ağı varlıklarını deneyenler.",
       "whyToken": "Likidite çiftleri, ağdaki yeni lansmanlar için gerçek fiyat keşfini gösterir.",
       "tags": [
         "Takas",
@@ -124,13 +124,13 @@
       ]
     },
     "discover-seed-v1-factory": {
-      "title": "Token Factory",
+      "title": "jeton fabrika",
       "summary": "Ad, görsel ve yerleşik kurallarla adil bir topluluk tokeni başlatın.",
       "idea": "Görsel, ad ve adil lansman kurallarıyla proje tokeni başlatın — doğrudan siteden.",
       "audience": "Elle akıllı sözleşme yazmadan topluluk varlığı isteyen kurucular.",
-      "whyToken": "Fabrika, vesting ve topluluk havuzu paylarını uygular; destekçiler sizinle aynı kuralları görür.",
+      "whyToken": "Fabrika, kademeli açılım ve topluluk havuzu paylarını uygular; destekçiler sizinle aynı kuralları görür.",
       "tags": [
-        "Token lansmanı",
+        "jeton lansmanı",
         "Üreticiler",
         "Adil kurallar"
       ]

@@ -2,7 +2,7 @@ import type { LocaleContent } from "./types";
 
 export const tr: LocaleContent = {
   "nav": {
-    "statusBadge": "PEOPLE Mainnet Beta · 10 Aralık'ta açılıyor",
+    "statusBadge": "PEOPLE ana ağ Beta · 10 Aralık'ta açılıyor",
     "links": [
       {
         "label": "Nasıl Çalışır",
@@ -59,23 +59,23 @@ export const tr: LocaleContent = {
       },
       {
         "label": "Gezgin",
-        "href": "/explorer"
+        "href": "/gezgin"
       },
       {
         "label": "Takas",
-        "href": "/swap"
+        "href": "/takas"
       },
       {
-        "label": "Staking",
-        "href": "/staking"
+        "label": "kilitleme",
+        "href": "/kilitleme"
       },
       {
         "label": "Yönetişim",
-        "href": "/governance"
+        "href": "/yönetişim"
       },
       {
-        "label": "Token oluştur",
-        "href": "/create/token"
+        "label": "jeton oluştur",
+        "href": "/create/jeton"
       },
       {
         "label": "NFT oluştur",
@@ -94,8 +94,8 @@ export const tr: LocaleContent = {
         "href": "/transparency"
       },
       {
-        "label": "Litepaper",
-        "href": "/litepaper"
+        "label": "özet belge",
+        "href": "/özet belge"
       },
       {
         "label": "Belgeler",
@@ -104,7 +104,7 @@ export const tr: LocaleContent = {
     ],
     "moreLabel": "Daha Fazla",
     "ctaJoin": "Katıl",
-    "login": "Ortak girişi",
+    "giriş": "Ortak girişi",
     "signIn": "Giriş yap",
     "becomePartner": "Ortak olun",
     "logoAlt": "Topluluk için blokzincir",
@@ -113,7 +113,7 @@ export const tr: LocaleContent = {
   },
   "explainerVideo": {
     "eyebrow": "İzle",
-    "title": "60 saniyede token başlatın",
+    "title": "60 saniyede jeton başlatın",
     "playLabel": "Tanıtım videosunu oynat",
     "videoAria": "Topluluk için blokzincir tanıtım videosu, yaklaşık bir dakika"
   },
@@ -144,21 +144,21 @@ export const tr: LocaleContent = {
       {
         "id": "creators",
         "title": "Üreticiler",
-        "desc": "Standartlaştırılmış kurallar ve hakediş ile özel token ekonomileri başlatın",
+        "desc": "Standartlaştırılmış kurallar ve hakediş ile özel jeton ekonomileri başlatın",
         "status": "Uygulandı",
         "badgeColor": "emerald"
       },
       {
-        "id": "token-economy",
-        "title": "Token Ekonomisi",
+        "id": "jeton-economy",
+        "title": "jeton Ekonomisi",
         "desc": "Sanal bağlanma eğrisi anında likidite ve sürekli fiyatlandırma sağlar",
         "status": "Uygulandı",
         "badgeColor": "emerald"
       },
       {
-        "id": "community-pool",
+        "id": "community-havuz",
         "title": "Topluluk Havuzu",
-        "desc": "Protokol ücretlerinin %25'i (geçici) ve kullanıcı yapımı token arzlarının %10'u topluluk rezervlerine yönlendirilir",
+        "desc": "Protokol ücretlerinin %25'i (geçici) ve kullanıcı yapımı jeton arzlarının %10'u topluluk rezervlerine yönlendirilir",
         "status": "Uygulandı",
         "badgeColor": "emerald"
       },
@@ -193,12 +193,12 @@ export const tr: LocaleContent = {
       },
       {
         "title": "Topluluk Ekonomisi",
-        "desc": "Standart testnet şablonu altında oluşturulan her token, ilk arzının %10'unu ve işlem ücretlerinin bir payını deterministik olarak Topluluk Havuzuna yönlendirir (geçici parametre).",
+        "desc": "Standart test ağı şablonu altında oluşturulan her jeton, ilk arzının %10'unu ve işlem ücretlerinin bir payını deterministik olarak Topluluk Havuzuna yönlendirir (geçici parametre).",
         "tag": "Değer Geri Kazanımı"
       },
       {
         "title": "Üretici Ekonomileri",
-        "desc": "İçerik üreticileri, pahalı üçüncü taraf piyasa yapıcılara veya spekülatif ön satışlara ihtiyaç duymadan yerleşik algoritmik bağlanma eğrileriyle token ekonomileri başlatır.",
+        "desc": "İçerik üreticileri, pahalı üçüncü taraf piyasa yapıcılara veya spekülatif ön satışlara ihtiyaç duymadan yerleşik algoritmik bağlanma eğrileriyle jeton ekonomileri başlatır.",
         "tag": "Algoritmik Likidite"
       },
       {
@@ -208,7 +208,7 @@ export const tr: LocaleContent = {
       },
       {
         "title": "Rol Ayrımı",
-        "desc": "Katılımcılar doğrulayıcı değildir. Ağ konsensüs güvenliği, Hisse İspatı (Proof-of-Stake) doğrulayıcı düğümleri tarafından sürdürülür ve mobil etkinliğin blokzincir kesinliğini asla tehlikeye atmaması sağlanır.",
+        "desc": "Katılımcılar doğrulayıcı değildir. Ağ konsensüs güvenliği, Hisse İspatı (Proof-of-kilitle) doğrulayıcı düğümleri tarafından sürdürülür ve mobil etkinliğin blokzincir kesinliğini asla tehlikeye atmaması sağlanır.",
         "tag": "Güvenlik Mimarisi"
       },
       {
@@ -227,7 +227,7 @@ export const tr: LocaleContent = {
       {
         "num": "01",
         "name": "İnsanlar",
-        "desc": "Doğrulanmış insan katılımcılar, özel donanıma veya hisse (staking) gereksinimine ihtiyaç duymadan günlük cihazlardan ağa katılır.",
+        "desc": "Doğrulanmış insan katılımcılar, özel donanıma veya hisse (kilitleme) gereksinimine ihtiyaç duymadan günlük cihazlardan ağa katılır.",
         "highlight": "İnsan Ağı"
       },
       {
@@ -239,7 +239,7 @@ export const tr: LocaleContent = {
       {
         "num": "03",
         "name": "Topluluk Havuzu",
-        "desc": "Protokol ücretlerinin %25'ini (PPL cinsinden, geçici) ve yeni oluşturulan token arzlarının %10'unu özel rezervlere aktarır.",
+        "desc": "Protokol ücretlerinin %25'ini (PPL cinsinden, geçici) ve yeni oluşturulan jeton arzlarının %10'unu özel rezervlere aktarır.",
         "highlight": "Ortak Rezervler"
       },
       {
@@ -252,7 +252,7 @@ export const tr: LocaleContent = {
     "cta": "Nasıl Çalıştığını Keşfedin",
     "ctaSubtext": "Katılım Gücü, ikili ödül kanalları, farm korumaları ve ekonomik volanı kapsayan 10 bölümlük eksiksiz görsel açıklamayı okuyun.",
     "sourcesBadge": "İKİLİ ÖDÜL KANALLARI",
-    "sourcesText": "PPL ağ ücretleri (%25 pay) ve kullanıcı token rezervleri (%10 arz) için kesinlikle ayrı muhasebe tutulur.",
+    "sourcesText": "PPL ağ ücretleri (%25 pay) ve kullanıcı jeton rezervleri (%10 arz) için kesinlikle ayrı muhasebe tutulur.",
     "noFaucet": "Enflasyon musluğu yok"
   },
   "howItWorks": {
@@ -313,7 +313,7 @@ export const tr: LocaleContent = {
       },
       {
         "num": "06",
-        "id": "community-pool",
+        "id": "community-havuz",
         "short": "Topluluk Havuzu nasıl çalışır"
       },
       {
@@ -375,7 +375,7 @@ export const tr: LocaleContent = {
           "sub": "ağ işlevleri"
         },
         {
-          "id": "pool",
+          "id": "havuz",
           "label": "Topluluk Havuzu",
           "sub": "ortak rezerv"
         },
@@ -391,7 +391,7 @@ export const tr: LocaleContent = {
           "label": "Doğrulayıcılar"
         },
         {
-          "id": "pool",
+          "id": "havuz",
           "label": "Topluluk Havuzu"
         },
         {
@@ -436,7 +436,7 @@ export const tr: LocaleContent = {
         {
           "num": "05",
           "stations": [
-            "pool"
+            "havuz"
           ],
           "statement": "Ağ değerinin bir kısmı Topluluk Havuzuna akar."
         },
@@ -458,9 +458,9 @@ export const tr: LocaleContent = {
       "coreMessage": "Topluluk için blokzincir, insanların ekosisteme katıldığı, ekonomik aktivite yarattığı ve ağ tarafından üretilen ödüllerden pay alabildiği bir ağdır.",
       "notPowBadge": "İŞ KANITI (POW) DEĞİLDİR",
       "notPowTitle": "Mobil Madencilik, Proof-of-Work madenciliği değildir.",
-      "notPowExplanation": "Telefonunuz veya hafif istemciniz blokları doğrulamak için pahalı, pil tüketen hesaplama işlemleri yapmaz. Blokzincir konsensüs güvenliği, özel Proof-of-Stake doğrulayıcı düğümleri tarafından ayrı olarak sürdürülür.",
+      "notPowExplanation": "Telefonunuz veya hafif istemciniz blokları doğrulamak için pahalı, pil tüketen hesaplama işlemleri yapmaz. Blokzincir konsensüs güvenliği, özel Proof-of-kilitle doğrulayıcı düğümleri tarafından ayrı olarak sürdürülür.",
       "participationTitle": "Katılımın gerçekte anlamı nedir:",
-      "participationExplanation": "Katılım, doğrulanmış insan varlığını ve gerçek ağ aktivitesini temsil eder — projeleri incelemek, token topluluklarına katılmak ve insan grafiğini güçlendirmek."
+      "participationExplanation": "Katılım, doğrulanmış insan varlığını ve gerçek ağ aktivitesini temsil eder — projeleri incelemek, jeton topluluklarına katılmak ve insan grafiğini güçlendirmek."
     },
     "section2": {
       "id": "how-to-participate",
@@ -501,7 +501,7 @@ export const tr: LocaleContent = {
       "tag": "03 // MUHASEBE METRİĞİ",
       "title": "Katılım Gücü",
       "subtitle": "Gerçek kullanıcı etkileşimini yansıtan finansallaştırılmamış bir muhasebe ölçüsü.",
-      "coreDefinition": "Katılım Gücü bir token değildir ve devredilemez.",
+      "coreDefinition": "Katılım Gücü bir jeton değildir ve devredilemez.",
       "roleExplanation": "Protokol tarafından, bir katılımcının geçerli topluluk ödüllerindeki göreceli uygunluğunu ve orantılı payını belirlemek için kullanılan dahili bir muhasebe ölçüsüdür.",
       "conceptFormula": {
         "label": "Kavramsal Mimari: Power ∝ Taban × Etkinlik × İtibar × Katkı (PowerCap, TBD)",
@@ -556,12 +556,12 @@ export const tr: LocaleContent = {
         },
         {
           "title": "Uygunluk ve Limit Katmanı Olarak İnsanlık",
-          "desc": "İnsanlık kesinlikle bir uygunluk kapısı, güven kademesi ve PowerCap tavanı olarak işlev görür — asla sınırsız bir skaler token çarpanı değildir."
+          "desc": "İnsanlık kesinlikle bir uygunluk kapısı, güven kademesi ve PowerCap tavanı olarak işlev görür — asla sınırsız bir skaler jeton çarpanı değildir."
         }
       ],
       "techDetailsTitle": "Teknik Uygulama Notu",
       "techDetailsText": "Kavramsal model, azalan getiriler ve katı bir PowerCap ile Power ∝ Base × Activity × Reputation × Contribution şeklindedir. Simülasyonda, Power = min(Base × sqrt(Activity) × sqrt(Contribution) × Reputation, PowerCap) temsili modeli test edilmektedir. Tüm kesin üsler, tavanlar ve azalma takvimleri geçici olarak (TBD) kalmaktadır.",
-      "notToken": "Token değildir, satılamaz",
+      "notToken": "jeton değildir, satılamaz",
       "notTokenDesc": "Devredilemez dahili muhasebe metriği",
       "internalMetric": "DAHİLİ MUHASEBE METRİĞİ",
       "participationPowerBadge": "KATILIM GÜCÜ",
@@ -573,7 +573,7 @@ export const tr: LocaleContent = {
       "tag": "04 // DEĞER KANALI",
       "title": "Ödüller Nereden Gelir?",
       "subtitle": "Topluluk için blokzincirin görsel odak noktası: ödüller, varlığa özel katı bir muhasebe ile doğrudan gerçek, üretken ekonomik aktiviteye bağlıdır.",
-      "coreMessage": "Ödüller gerçek ağ aktivitesine bağlıdır. Protokol yapay getirileri finanse etmek için asla karşılıksız token basmaz.",
+      "coreMessage": "Ödüller gerçek ağ aktivitesine bağlıdır. Protokol yapay getirileri finanse etmek için asla karşılıksız jeton basmaz.",
       "dualPipelineTitle": "Varlığa Özel İki Ayrı Ödül Kanalı",
       "networkPipelineHeading": "1. Ağ Ekonomisi Kanalı (PPL Protokol Değeri)",
       "networkPipelineSubtitle": "İşlemler, takaslar ve operasyonlardan PPL protokol ücretleri",
@@ -601,7 +601,7 @@ export const tr: LocaleContent = {
           "tone": "warm"
         },
         {
-          "label": "Growth Pool",
+          "label": "Growth havuz",
           "share": "15%",
           "tone": "brand"
         },
@@ -624,7 +624,7 @@ export const tr: LocaleContent = {
         },
         {
           "step": "03",
-          "name": "TOKEN / NFT / PROJE",
+          "name": "jeton / NFT / PROJE",
           "desc": "Farklı dijital varlıklar aktif yerel mikro ekonomiler oluşturur"
         },
         {
@@ -635,7 +635,7 @@ export const tr: LocaleContent = {
         {
           "step": "05",
           "name": "AĞ ÜCRETLERİ",
-          "desc": "PPL cinsinden protokol ücretleri: %30 Doğrulayıcılar, %25 Topluluk Havuzu, %20 Hazine, %10 Likidite, %15 Growth Pool, %0 Yakım"
+          "desc": "PPL cinsinden protokol ücretleri: %30 Doğrulayıcılar, %25 Topluluk Havuzu, %20 Hazine, %10 Likidite, %15 Growth havuz, %0 Yakım"
         },
         {
           "step": "06",
@@ -658,23 +658,23 @@ export const tr: LocaleContent = {
           "desc": "Ağ ücretlerinden PPL cinsinden deterministik, orantılı dağıtım"
         }
       ],
-      "tokenPipelineHeading": "2. Token Ekonomisi Kanalı (Kullanıcı Tarafından Oluşturulan Token Dağıtımı)",
+      "tokenPipelineHeading": "2. jeton Ekonomisi Kanalı (Kullanıcı Tarafından Oluşturulan jeton Dağıtımı)",
       "tokenPipelineSubtitle": "Kullanıcı yapımı tokenlardan zorunlu standart çıkarma tahsisatı (varlığa özel)",
       "tokenFlow": [
         {
           "step": "01",
           "name": "KULLANICI TOKENI",
-          "desc": "Üretici, Token Fabrikası aracılığıyla standart bir özel token çıkarır"
+          "desc": "Üretici, jeton Fabrikası aracılığıyla standart bir özel jeton çıkarır"
         },
         {
           "step": "02",
-          "name": "%10 TOKEN ARZI",
-          "desc": "Topluluk dağıtımı için zorunlu %10 toplam token arzı tahsisatı"
+          "name": "%10 jeton ARZI",
+          "desc": "Topluluk dağıtımı için zorunlu %10 toplam jeton arzı tahsisatı"
         },
         {
           "step": "03",
-          "name": "TOKEN TOPLULUK HAVUZU",
-          "desc": "Bu tokenı tutan varlığa özel havuz (asla küresel bir havuzda birleştirilmez)"
+          "name": "jeton TOPLULUK HAVUZU",
+          "desc": "Bu jetonı tutan varlığa özel havuz (asla küresel bir havuzda birleştirilmez)"
         },
         {
           "step": "04",
@@ -695,7 +695,7 @@ export const tr: LocaleContent = {
         },
         {
           "step": "03",
-          "name": "TOKEN / NFT / PROJE",
+          "name": "jeton / NFT / PROJE",
           "desc": "Farklı dijital varlıklar aktif yerel mikro ekonomiler oluşturur"
         },
         {
@@ -706,7 +706,7 @@ export const tr: LocaleContent = {
         {
           "step": "05",
           "name": "AĞ ÜCRETLERİ",
-          "desc": "PPL cinsinden protokol ücretleri: %30 Doğrulayıcılar, %25 Topluluk Havuzu, %20 Hazine, %10 Likidite, %15 Growth Pool, %0 Yakım"
+          "desc": "PPL cinsinden protokol ücretleri: %30 Doğrulayıcılar, %25 Topluluk Havuzu, %20 Hazine, %10 Likidite, %15 Growth havuz, %0 Yakım"
         },
         {
           "step": "06",
@@ -730,8 +730,8 @@ export const tr: LocaleContent = {
         }
       ],
       "assetSpecificBadge": "VARLIĞA ÖZEL MUHASEBE",
-      "assetSpecificNotice": "PPL ağ ücretleri ve kullanıcı token ödülleri kesinlikle varlığa özel tutulur. %10 token tahsisatı bir proje arz tahsisatıdır, ağ ücreti DEĞİLDİR. Token Topluluk Havuzları asla tek bir küresel havuzda birleştirilmez, takas edilmez veya dönüştürülmez.",
-      "nftRuleBadge": "TOKEN VE NFT KURALI",
+      "assetSpecificNotice": "PPL ağ ücretleri ve kullanıcı jeton ödülleri kesinlikle varlığa özel tutulur. %10 jeton tahsisatı bir proje arz tahsisatıdır, ağ ücreti DEĞİLDİR. jeton Topluluk Havuzları asla tek bir küresel havuzda birleştirilmez, takas edilmez veya dönüştürülmez.",
+      "nftRuleBadge": "jeton VE NFT KURALI",
       "nftRuleNotice": "Yalnızca standart kullanıcı yapımı tokenlar zorunlu %10 Topluluk Havuzu arz rezervine sahiptir. NFT'ler arzlarının %10'unu otomatik olarak bir Topluluk Havuzuna tahsis etmez.",
       "zeroPoolBadge": "SIFIR HAVUZ DEĞİŞMEZİ",
       "zeroPoolText": "Bir dönemdeki ağ aktivitesi sıfırsa, yeni katılımcı havuzu girişi de sıfırdır. Ödüller keyfi enflasyonu değil, gerçek ekonomik ciroyu yansıtır.",
@@ -752,7 +752,7 @@ export const tr: LocaleContent = {
       "subtitle": "Protokol düzeyindeki temel yapı taşları, karmaşık akıllı sözleşme dağıtımları olmadan herkesin gerçek mikro ekonomiler inşa etmesini sağlar.",
       "cards": [
         {
-          "type": "TOKENS",
+          "type": "jetonlar",
           "title": "Kullanıcı Tanımlı Tokenlar",
           "desc": "Deterministik bağlanma eğrileri, sıfırıncı blok likiditesi, zorunlu %10 Topluluk Havuzu arz tahsisatı ve uygulanan üretici hakedişi ile özel topluluk veya proje tokenları başlatın.",
           "badge": "Otomatik Likidite ve %10 Havuz"
@@ -779,7 +779,7 @@ export const tr: LocaleContent = {
       ]
     },
     "section6": {
-      "id": "community-pool",
+      "id": "community-havuz",
       "tag": "06 // ORTAK HAZİNE",
       "title": "Topluluk Havuzu Nasıl Çalışır?",
       "subtitle": "Üretici büyümesini, işlem ücretlerini ve günlük katılımcıları birbirine bağlayan protokol düzeyindeki köprü.",
@@ -788,12 +788,12 @@ export const tr: LocaleContent = {
         {
           "source": "Ağ Ücretleri (PPL)",
           "share": "Protokol ücretlerinin %25'i",
-          "desc": "PPL cinsinden protokol ücretleri: %30 Doğrulayıcılar, %25 Topluluk Havuzu, %20 Hazine, %10 Likidite, %15 Growth Pool, %0 Yakım"
+          "desc": "PPL cinsinden protokol ücretleri: %30 Doğrulayıcılar, %25 Topluluk Havuzu, %20 Hazine, %10 Likidite, %15 Growth havuz, %0 Yakım"
         },
         {
-          "source": "Token Lansman Tahsisi",
-          "share": "Toplam token arzının %10'u",
-          "desc": "Standart kullanıcı yapımı tokenlar, ilk arzın %10'unu otomatik olarak kendi özel token havuzlarına tahsis eder. Bu bir ağ ücreti değil, proje token rezervidir ve varlık kimliği başına muhasebeleştirilir."
+          "source": "jeton Lansman Tahsisi",
+          "share": "Toplam jeton arzının %10'u",
+          "desc": "Standart kullanıcı yapımı tokenlar, ilk arzın %10'unu otomatik olarak kendi özel jeton havuzlarına tahsis eder. Bu bir ağ ücreti değil, proje jeton rezervidir ve varlık kimliği başına muhasebeleştirilir."
         }
       ],
       "outflowsTitle": "Topluluk Havuzu Tahsisatları",
@@ -822,7 +822,7 @@ export const tr: LocaleContent = {
       "simulationNotice": {
         "badge": "SİMÜLASYON DURUMU — NİHAİ KURAL DEĞİLDİR",
         "headline": "Tahsisat Oranları Simülasyonda Değerlendirilmektedir",
-        "body": "Protokol simülasyonunda (v0.1), Topluluk Havuzundan Dinamik Katılımcı Havuzuna yapılan tahsisatlar %50, %60 ve %70 oranlarında test edilmektedir (merkezi aday olarak %60 ile). %60 rakamı kesinleşmiş bir protokol kuralı DEĞİLDİR. Nihai değerler canlı testnet stres testine ve protokol yönetişimine tabidir."
+        "body": "Protokol simülasyonunda (v0.1), Topluluk Havuzundan Dinamik Katılımcı Havuzuna yapılan tahsisatlar %50, %60 ve %70 oranlarında test edilmektedir (merkezi aday olarak %60 ile). %60 rakamı kesinleşmiş bir protokol kuralı DEĞİLDİR. Nihai değerler canlı test ağı stres testine ve protokol yönetişimine tabidir."
       }
     },
     "section7": {
@@ -831,10 +831,10 @@ export const tr: LocaleContent = {
       "title": "Ödüller Nasıl Hesaplanır?",
       "subtitle": "Her katılımcının toplam aktif Güçteki göreceli payına dayalı basit, orantılı bir dağıtım.",
       "exampleTitle": "Basitleştirilmiş Orantılı Örnek",
-      "exampleSubtitle": "Dinamik Katılımcı Havuzunun bir dönemde 600 tokenı olduğunu ve üç aktif katılımcı bulunduğunu varsayalım:",
+      "exampleSubtitle": "Dinamik Katılımcı Havuzunun bir dönemde 600 jetonı olduğunu ve üç aktif katılımcı bulunduğunu varsayalım:",
       "poolLabel": "Dinamik Katılımcı Havuzu",
       "poolAmount": "600",
-      "poolUnit": "token",
+      "poolUnit": "jeton",
       "powerLabel": "Güç",
       "shareLabel": "Havuz payı",
       "rewardLabel": "Dönem ödülü",
@@ -844,21 +844,21 @@ export const tr: LocaleContent = {
           "power": 1,
           "pct": 16.7,
           "share": "1/6 (%16.7)",
-          "reward": "100 token"
+          "reward": "100 jeton"
         },
         {
           "name": "Katılımcı B",
           "power": 2,
           "pct": 33.3,
           "share": "2/6 (%33.3)",
-          "reward": "200 token"
+          "reward": "200 jeton"
         },
         {
           "name": "Katılımcı C",
           "power": 3,
           "pct": 50,
           "share": "3/6 (%50.0)",
-          "reward": "300 token"
+          "reward": "300 jeton"
         }
       ],
       "totalLabel": "Toplam Uygun Güç",
@@ -867,7 +867,7 @@ export const tr: LocaleContent = {
       "techDetailsTitle": "Teknik Uygulama Detayları",
       "techDetails": [
         "Dönem Anlık Görüntüleri: Güç, flaş kredi veya zamanlama saldırılarını önlemek için ayrık, doğrulanabilir dönem blok sınırlarında değerlendirilir.",
-        "Kesin Varlık Özelliği: PPL ödülleri yalnızca PPL ücretlerinden elde edilir; kullanıcı token ödülleri yalnızca o belirli tokenın havuzundan elde edilir.",
+        "Kesin Varlık Özelliği: PPL ödülleri yalnızca PPL ücretlerinden elde edilir; kullanıcı jeton ödülleri yalnızca o belirli jetonın havuzundan elde edilir.",
         "Tam Sayı Taban Aritmetiği: Tüm ödül muhasebesi, kesirli yuvarlama sızıntılarını önlemek için 64 bit tam sayı taban matematiği kullanır.",
         "Ödül Yoğunlaşma Koruması: Katı tavanlar, yüksek güçlü hesapların bir dönemin havuzunun protokolle tanımlanmış bir kısmından fazlasını tüketmesini engeller."
       ]
@@ -964,8 +964,8 @@ export const tr: LocaleContent = {
         },
         {
           "num": "6",
-          "title": "Ağ Ücretleri ve Token Tahsisatları",
-          "desc": "PPL cinsinden protokol ücretleri ve %10 token çıkarma rezervleri özel topluluk havuzlarında toplanır"
+          "title": "Ağ Ücretleri ve jeton Tahsisatları",
+          "desc": "PPL cinsinden protokol ücretleri ve %10 jeton çıkarma rezervleri özel topluluk havuzlarında toplanır"
         },
         {
           "num": "7",
@@ -1000,11 +1000,11 @@ export const tr: LocaleContent = {
         },
         {
           "title": "Piyasa Oynaklığı",
-          "desc": "Token fiyatları dalgalanabilir ve kullanıcı yapımı varlıklar değer kaybedebilir veya likit olmayabilir. Topluluk tokenlarındaki katılım ödülleri, dijital varlıklara özgü piyasa risklerini taşır."
+          "desc": "jeton fiyatları dalgalanabilir ve kullanıcı yapımı varlıklar değer kaybedebilir veya likit olmayabilir. Topluluk tokenlarındaki katılım ödülleri, dijital varlıklara özgü piyasa risklerini taşır."
         },
         {
           "title": "Sıfır Havuz Davranışı",
-          "desc": "Bir dönemdeki ağ etkinliği sıfır ücret veya çıkarma tahsisatı üretirse, Dinamik Katılımcı Havuzuna sıfır varlık girişi olur. Ağ yapay getirileri simüle etmek için asla sahte token oluşturmaz."
+          "desc": "Bir dönemdeki ağ etkinliği sıfır ücret veya çıkarma tahsisatı üretirse, Dinamik Katılımcı Havuzuna sıfır varlık girişi olur. Ağ yapay getirileri simüle etmek için asla sahte jeton oluşturmaz."
         }
       ],
       "summary": "Katılım, yaşayan merkeziyetsiz bir ekonomide aktif, topluluk odaklı bir roldür — pasif, yüksek getirili bir yatırım planı değildir."
@@ -1026,12 +1026,12 @@ export const tr: LocaleContent = {
     "cards": [
       {
         "role": "Üreticiler",
-        "headline": "Token Ekonomileri Başlatın ve Yönetin",
+        "headline": "jeton Ekonomileri Başlatın ve Yönetin",
         "desc": "Karmaşık akıllı sözleşmeler, yırtıcı likidite sağlayıcıları veya adaletsiz lansmanlar olmadan topluluk tokenları çıkarmak isteyen dijital üreticiler, geliştiriciler, projeler ve kurucular için.",
         "features": [
-          "Tek tıkla protokol düzeyinde token oluşturma",
+          "Tek tıkla protokol düzeyinde jeton oluşturma",
           "Sıfırıncı bloktan itibaren algoritmik bağlanma eğrileri",
-          "Kriptografik olarak uygulanan 180 günlük hakediş (vesting)",
+          "Kriptografik olarak uygulanan 180 günlük hakediş (kademeli açılım)",
           "Kilitli AMM havuzlarına otomatik geçiş"
         ],
         "cta": "Aşama 2 Ekonomik Katmanını İnceleyin",
@@ -1043,7 +1043,7 @@ export const tr: LocaleContent = {
         "headline": "Ortak Ekonomik Katılım İnşa Edin",
         "desc": "Proje büyümesinin ortak topluluk havuzunu doğrudan zenginleştirdiği uyumlu bir finansal yapı arayan merkeziyetsiz topluluklar, sosyal gruplar ve kuruluşlar için.",
         "features": [
-          "%10 Topluluk Havuzu tahsisatı — Testnet taban çizgisi (geçici)",
+          "%10 Topluluk Havuzu tahsisatı — Test ağı taban çizgisi (geçici)",
           "%1.00 protokol işlem ücretinden sürekli girişler",
           "Tüm tokenlar genelinde çok varlıklı hazine takibi",
           "Şeffaf zincir üstü tahsisat muhasebesi"
@@ -1083,7 +1083,7 @@ export const tr: LocaleContent = {
     "phase1Title": "Aşama 1 — Temel Altyapı",
     "phase1Subtitle": "Kayıt Defteri, Varlık Kaydı ve Ücret Dağıtımı",
     "phase2Title": "Aşama 2 — Ekonomik Katman",
-    "phase2Subtitle": "Token İhracı, Bağlanma Eğrileri ve Hakediş",
+    "phase2Subtitle": "jeton İhracı, Bağlanma Eğrileri ve Hakediş",
     "phase3Title": "Aşama 3 — İnsan Ağı",
     "phase3Subtitle": "Mobil Katılım, İnsanlık Kanıtı ve Sybil Koruması",
     "inspectorHeading": "Teknik Özellikler",
@@ -1099,16 +1099,16 @@ export const tr: LocaleContent = {
     "hints": {
       "multi-asset-ledger": "Çift okuma bakiyeleri",
       "feesplitter": "Sıfır yuvarlama korunumu",
-      "community-pool": "Çok varlıklı muhasebe",
-      "token-factory": "5 yönlü standart dağılım",
-      "bonding-curve": "K = X · Y (tam sayı)",
-      "creator-vesting": "180 günlük doğrusal kilit açılımı",
+      "community-havuz": "Çok varlıklı muhasebe",
+      "jeton-fabrika": "5 yönlü standart dağılım",
+      "fiyat-eğri": "K = X · Y (tam sayı)",
+      "creator-kademeli açılım": "180 günlük doğrusal kilit açılımı",
       "liquidity-migration": "Kilitli mezuniyet",
       "mobile-mining": "İnsan aktivitesi döngüsü",
       "proof-of-humanity": "Çok sinyalli doğrulama",
       "anti-sybil": "Bot kümesi savunması",
       "participation-power": "Devredilemez metrik",
-      "nft-factory": "Resim + meta veri basımı"
+      "nft-fabrika": "Resim + meta veri basımı"
     },
     "targetNameSecondary": ""
   },
@@ -1148,9 +1148,9 @@ export const tr: LocaleContent = {
       "tag": "02 // YÖNLENDİRİCİ",
       "title": "FeeSplitter Motoru",
       "desc": "İşlem ve takas ücretlerini doğrulayıcılar, topluluk havuzları, hazine ve deflasyonist yakım arasında dağıtan deterministik yönlendirme motoru.",
-      "f1": "Sıfır Token Oluşturma/Yok Etme: Kesin matematiksel yuvarlama korunumu garanti edilir.",
+      "f1": "Sıfır jeton Oluşturma/Yok Etme: Kesin matematiksel yuvarlama korunumu garanti edilir.",
       "f2": "Tam Sayı Taban Tahsisi: Kalan, deterministik olarak doğrulayıcı havuzuna atanır.",
-      "f3": "Onaylı dağılım: %30 Doğrulayıcı, %25 Topluluk, %20 Hazine, %10 Likidite ve Ekosistem, %15 Growth Pool, %0 Yakım.",
+      "f3": "Onaylı dağılım: %30 Doğrulayıcı, %25 Topluluk, %20 Hazine, %10 Likidite ve Ekosistem, %15 Growth havuz, %0 Yakım.",
       "code": "∑(shares) ≡ totalFee (kesin tam sayı eşitliği)"
     },
     "card3": {
@@ -1158,7 +1158,7 @@ export const tr: LocaleContent = {
       "title": "Topluluk Havuzu",
       "desc": "Ücret girişlerini ve lansman tahsisatlarını izlemek için tüm varlıklar genelinde topluluk paylarını saklayan protokol düzeyinde muhasebe modülü (Katılımcı dağıtımları Aşama 3 için design specification).",
       "f1": "UYGULANDI: Tahsis edilen, dağıtılan ve kalan bakiyeleri izleyen çok varlıklı ömür boyu defter.",
-      "f2": "UYGULANDI: İşlem ücreti bölmelerinden ve token çıkarma tahsisatlarından otomatik girişler.",
+      "f2": "UYGULANDI: İşlem ücreti bölmelerinden ve jeton çıkarma tahsisatlarından otomatik girişler.",
       "f3": "DESIGN (Aşama 3): Katılımcı uygunluk puanlaması ve dönem ödül dağıtım mekanizmaları.",
       "code": "totalAllocated = totalDistributed + remaining"
     }
@@ -1166,12 +1166,12 @@ export const tr: LocaleContent = {
   "phase2": {
     "tag": "AŞAMA 2 // EKONOMİK ÖZELLİKLER",
     "title": "Ekonomik Katman",
-    "subtitle": "Aşama 1 kayıt defteri ilkeleri üzerine doğrudan inşa edilen, izinsiz token ihracı, algoritmik likidite ve hile önleyici (anti-rug) üretici hakedişi sağlayan otonom merkeziyetsiz bir ekonomik motor.",
+    "subtitle": "Aşama 1 kayıt defteri ilkeleri üzerine doğrudan inşa edilen, izinsiz jeton ihracı, algoritmik likidite ve hile önleyici (anti-rug) üretici hakedişi sağlayan otonom merkeziyetsiz bir ekonomik motor.",
     "status": "DURUM: UYGULANDI VE DOĞRULANDI",
     "card1": {
       "tag": "01 // FABRİKA",
-      "title": "Token Fabrikası",
-      "desc": "Manipülasyon önleyici arz tahsisatlarıyla token oluşturmayı standartlaştıran protokol düzeyinde işlem.",
+      "title": "jeton Fabrikası",
+      "desc": "Manipülasyon önleyici arz tahsisatlarıyla jeton oluşturmayı standartlaştıran protokol düzeyinde işlem.",
       "f1": "5 Yönlü Dağılım: %60 Eğri, %10 Topluluk, %15 Üretici, %10 Likidite, %5 Ekosistem.",
       "f2": "Çıkarma Ücreti: Doğrudan protokol ücret havuzlarına yönlendirilen 1 PPL minimum ücret.",
       "f3": "Arz Değişmezi: Kesin toplam korunumunu sağlamak için eğriye tahsis edilen kalan.",
@@ -1188,7 +1188,7 @@ export const tr: LocaleContent = {
     },
     "card3": {
       "tag": "03 // HAKEDİŞ",
-      "title": "Üretici Hakedişi (Vesting)",
+      "title": "Üretici Hakedişi (kademeli açılım)",
       "desc": "Üretici teşviklerini uzun vadeli ekosistem büyümesiyle uyumlu hale getirmek için tasarlanmış kriptografik olarak uygulanan doğrusal kilit açma takvimi.",
       "f1": "%10 Ön Kilit Açılımı: Dağıtım masrafları için anında likidite.",
       "f2": "180 Gün Doğrusal Kilit Açma: 3 sn/blok kıstasıyla 5.184.000 blok.",
@@ -1199,9 +1199,9 @@ export const tr: LocaleContent = {
       "tag": "04 // GEÇİŞ",
       "title": "Likidite Geçişi",
       "desc": "Olgunlaşan bağlanma eğrilerini kalıcı kilitli likidite havuzlarına geçiren otomatik protokol tetikleyicisi Sabit çarpım AMM takasları canlıdır.",
-      "f1": "UYGULANDI: Eğri token stoku ≤ ilk tahsisatın 1/3'ü olduğunda tetikleme eşiği etkinleşir.",
+      "f1": "UYGULANDI: Eğri jeton stoku ≤ ilk tahsisatın 1/3'ü olduğunda tetikleme eşiği etkinleşir.",
       "f2": "UYGULANDI: Yerel rezervi ayrılmış tokenlarla eşleştiren kilitli LiquidityPoolState oluşturulur.",
-      "f3": "UYGULANDI: Başlangıç spot fiyat sürekliliği ($P_{\\text{AMM}} \\approx P_{\\text{final}}$); sabit çarpım AMM takasları, LP payları ve token/PPL havuzları canlıdır.",
+      "f3": "UYGULANDI: Başlangıç spot fiyat sürekliliği ($P_{\\text{AMM}} \\approx P_{\\text{final}}$); sabit çarpım AMM takasları, LP payları ve jeton/PPL havuzları canlıdır.",
       "code": "Tetikleyici: rezerv ≤ 1/3 tahsisat"
     }
   },
@@ -1286,10 +1286,10 @@ export const tr: LocaleContent = {
   },
   "networkMode": {
     "label": "Ağ modu",
-    "mainnet": "Ana ağ",
-    "mainnetTitle": "PEOPLE Mainnet Beta: Base üzerinde USDC veya USDT ile ödeyin; PPL, PEOPLE ağında tanımlanır.",
-    "testnet": "Test ağı",
-    "testnetTitle": "Test ağı: token ve NFT oluşturmak için PEOPLE test ağı"
+    "ana ağ": "Ana ağ",
+    "mainnetTitle": "PEOPLE ana ağ Beta: Base üzerinde USDC veya USDT ile ödeyin; PPL, PEOPLE ağında tanımlanır.",
+    "test ağı": "Test ağı",
+    "testnetTitle": "Test ağı: jeton ve NFT oluşturmak için PEOPLE test ağı"
   },
   "a11y": {
     "skipToContent": "İçeriğe geç",
