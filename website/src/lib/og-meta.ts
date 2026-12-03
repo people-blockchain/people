@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { DOCUMENT_TITLES, NETWORK_NAME_BY_LANG, SITE_NAME, SITE_OG_DESCRIPTION, SITE_OG_DESCRIPTION_RU, SITE_URL } from "@/lib/site";
 import { bountyCopy } from "./bounty-content";
+import { content } from "./content";
 import type { Language } from "./preferences";
 
-const OG_LOCALE: Record<Language, string> = {
+export const OG_LOCALE: Record<Language, string> = {
   en: "en_US", ru: "ru_RU", es: "es_ES", pt: "pt_BR", fr: "fr_FR", de: "de_DE",
   it: "it_IT", tr: "tr_TR", vi: "vi_VN", id: "id_ID", zh: "zh_CN", ar: "ar_AR",
 };
@@ -17,6 +18,8 @@ export const OG_IMAGE_BY_LANG: Partial<Record<Language, string>> = {
 const FOUNDERS_DESCRIPTION: Partial<Record<Language, string>> = {
   en: "Join the Founding 1,000 Vault. Seats are open now; roster and order stay sealed until 1,000 verified wallets lock in.",
   ru: "Станьте одним из первых миллиона людей, строящих блокчейн для всех. Получите номер основателя, приглашайте друзей и зарабатывайте баллы в тестовой сети PEOPLE.",
+  es: "Únete al programa de fundadores: número de fundador, invitaciones y puntos en la red de prueba PEOPLE.",
+  zh: "加入创始人计划：获得创始人编号、邀请好友并在 PEOPLE 测试网上赚取积分。",
 };
 
 export function absoluteUrl(path: string): string {
@@ -26,6 +29,8 @@ export function absoluteUrl(path: string): string {
 const TRANSPARENCY_DESCRIPTION: Partial<Record<Language, string>> = {
   en: "How PEOPLE Blockchain is funded: no venture capital, a small core team, a fixed 1B PPL supply, a treasury multisig and a security audit before mainnet.",
   ru: "Как финансируется PEOPLE Blockchain: без венчурного капитала, небольшая команда, фиксированный выпуск 1 млрд PPL, мультисиг казны и аудит безопасности до mainnet.",
+  es: "Cómo se financia PEOPLE Blockchain: sin capital riesgo, equipo pequeño, suministro fijo de 1.000 millones de PPL, multisig de tesorería y auditoría antes del mainnet.",
+  zh: "PEOPLE Blockchain 的资金来源：无风投、小团队、固定 10 亿 PPL 供应、国库多签与主网上线前的安全审计。",
 };
 
 const LITEPAPER_DESCRIPTION: Partial<Record<Language, string>> = {
@@ -42,8 +47,7 @@ type PageKey = "home" | "founders" | "bounty" | "transparency" | "litepaper";
  * renders the identical preview.
  */
 export function buildPageMetadata(page: PageKey, lang: Language): Metadata {
-  // Public /founders metadata is English even when Accept-Language is Russian.
-  const metaLang: Language = page === "founders" && lang === "ru" ? "en" : lang;
+  const metaLang: Language = lang;
   const titles = DOCUMENT_TITLES[metaLang];
   const bounty = page === "bounty" ? bountyCopy(lang) : null;
   const title =
@@ -60,7 +64,11 @@ export function buildPageMetadata(page: PageKey, lang: Language): Metadata {
     bounty
       ? bounty.hero.lead
       : page === "home"
-        ? lang === "ru" ? SITE_OG_DESCRIPTION_RU : SITE_OG_DESCRIPTION
+        ? lang === "ru"
+          ? SITE_OG_DESCRIPTION_RU
+          : lang === "es" || lang === "zh"
+            ? content[lang].hero.lead
+            : SITE_OG_DESCRIPTION
         : page === "founders"
           ? FOUNDERS_DESCRIPTION[metaLang] ?? FOUNDERS_DESCRIPTION.en!
           : page === "litepaper"
