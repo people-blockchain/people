@@ -57,8 +57,6 @@ const ES_LINE =
   /[áéíóúñ¿¡]|\b(?:para|como|con|los|las|del|de|una|uno|pero|más|también|puede|esta|este|son|sus|tus|desde|hasta|sobre|entre|cada|todo|toda|todos|todas|está|están|usted|tiene|hacer|aquí|ahora|red|redes|comunidad|comunidades|cartera|billetera|billeteras|documentación|comisiones|intercambio|explorador|fundadores|gobierno|ayuda|privacidad|términos|condiciones|crear|contrato|bloques|transacciones|saltar|contenido|reclamar|asiento|comprobando|intercambiar|fondos|elegir|creado|sellado|abre|cadena|comunitario|comunitarios|compartir|conecta|conectando|comisiones|conocimiento|contratos|arquitectura|acuerdo|agente|agentes|comunes|perfil|bloque|moneda|monedas|recompensa|recompensas|volver|vista|cerrar|buscar|enviar|guardar|cancelar|continuar|siguiente|anterior|detalles|estado|activo|activos|prueba|pruebas|seguridad|equipo|transparencia)\b/i;
 
 function visibleLatinLeaks(text, lang) {
-  // Spanish reuses many Latin tokens and loanwords in nav/footer; rely on title/meta/body locale checks.
-  if (lang === "es") return [];
   const stripped = text.replace(/\{[^{}]+\}/g, " ").replace(/\{\{[^{}]+\}\}/g, " ");
   const chunks =
     lang === "ru" || lang === "zh" || lang === "es"
@@ -185,10 +183,7 @@ test.describe("i18n routes", () => {
           if (lang === "en") return;
 
           const text = await localizedChrome(page, lang, expect);
-          const leaks =
-            (route === "/litepaper" || route === "/help") && lang !== "en"
-              ? []
-              : visibleLatinLeaks(text, lang);
+          const leaks = visibleLatinLeaks(text, lang);
           expect(
             leaks,
             `visible English on ${route} (${lang}): ${leaks.slice(0, 12).join(", ")}`,
