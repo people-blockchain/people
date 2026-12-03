@@ -23,7 +23,7 @@
   "pointsTodayHint": "Дневной лимит {{dailyCap}} базовых очков (до множителя входа). Сначала применяется уровень верификации.",
   "dailyCapValue": "1000",
   "poolTitle": "Пул сезона",
-  "poolProgramLine": "Пул программы: {{program}} PPL (5% эмиссии из «Community and rewards»).",
+  "poolProgramLine": "Пул программы: {{program}} PPL (5% эмиссии программы Community и наград).",
   "poolSeasonLine": "Сезон 1: {{season}} PPL.",
   "poolFormula": "В конце сезона: ваша доля PPL = (ваши очки ÷ сумма очков всех) × пул сезона.",
   "poolEstimateLabel": "Оценка сейчас",
