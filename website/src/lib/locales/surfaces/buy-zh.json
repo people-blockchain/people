@@ -7,7 +7,7 @@
     "eyebrow": "PPL 销售",
     "headline": "越早买，价格越低。",
     "lead": "每笔购买都会推高曲线，所以后来的买家要付更高的价格。这就是为什么开售很重要。30 天后可以回售。",
-    "subUpcoming": "PPL 销售将于 {date}作为 PEOPLE Mainnet Beta 开启。",
+    "subUpcoming": "PPL 销售将于 {date}作为 PEOPLE 主网 Beta 开启。",
     "subWhitelist": "PPL 销售已开启。只有已验证的用户才能购买。",
     "subOpen": "PPL 销售已开启。任何已验证的用户都可以购买。",
     "subEnded": "PPL 销售已结束。",
@@ -66,7 +66,7 @@
     "steps": [
       {
         "title": "完成验证",
-        "body": "通过 Telegram（电话号码）或 Human Passport 证明一次你是真实的人。"
+        "body": "通过 Telegram（电话号码）或 身份验证 证明一次你是真实的人。"
       },
       {
         "title": "选择金额和网络",
@@ -74,7 +74,7 @@
       },
       {
         "title": "PPL 直接进入你的 PEOPLE 钱包",
-        "body": "你用 USDC 或 USDT 支付，PPL 会立即记入你在 PEOPLE Mainnet Beta 上的地址。"
+        "body": "你用 USDC 或 USDT 支付，PPL 会立即记入你在 PEOPLE 主网 Beta 上的地址。"
       }
     ],
     "verifyLink": "如何完成验证"
@@ -129,8 +129,8 @@
       "储备只能以 PPL 流动性的形式离开合约：在曲线关闭或 PEOPLE 网络上线时，并且须提前 {releaseDays} 天公开通知。通知期间暂停新的购买，卖回照常进行。",
       "金库：一个多签钱包（{signersN} 个签名中需要 {signersM} 个），接收每笔购买其余的 {treasuryPct}。",
       "多签可以暂停购买和卖回，并在固定范围内调整防刷设置（延迟 48 小时生效）：每天的购买和卖回次数以及最低金额。它无法为自己提取储备：储备只能转入提前 30 天公告的 PPL 流动性合约。它也无法修改公式、单地址限额或费用，无法延长销售。",
-      "销售持续到募集满 {graduation}，或自开启起满 {term}，以先到者为准。未售出的 PPL 进入 Community Pool。购买不可撤销。",
-      "团队：全部 PPL 的 {teamPct}。前 {cliff}没有任何解锁，之后在 {linear}内按月解锁，从网络全面上线起算。"
+      "销售持续到募集满 {graduation}，或自开启起满 {term}，以先到者为准。未售出的 PPL 进入 社区 资金池。购买不可撤销。",
+      "团队：全部 PPL 的 {teamPct}。前 {锁定期}没有任何解锁，之后在 {linear}内按月解锁，从网络全面上线起算。"
     ]
   },
   "faq": {
@@ -139,11 +139,11 @@
     "items": [
       {
         "q": "为什么需要验证？",
-        "a": "为了确保每位买家都是真人。一人一个地址，限额按地址计算，机器人无法叠加。整个销售期间都需要验证。可以通过 Telegram 或 Human Passport 完成验证。个人数据不会写入区块链。"
+        "a": "为了确保每位买家都是真人。一人一个地址，限额按地址计算，机器人无法叠加。整个销售期间都需要验证。可以通过 Telegram 或 身份验证 完成验证。个人数据不会写入区块链。"
       },
       {
         "q": "我什么时候可以把 PPL 发送给别人？",
-        "a": "PPL 在购买后立即记入 PEOPLE Mainnet Beta。这是真正的 PEOPLE 主网，处于我们称为 beta 的早期阶段，因此仍有一些限制。起初网络只接收 PPL：人与人之间的转账将在约 1000 名已验证参与者后开放。在此之前，你可以按上面的规则将 PPL 卖回给储备。"
+        "a": "PPL 在购买后立即记入 PEOPLE 主网 Beta。这是真正的 PEOPLE 主网，处于我们称为 beta 的早期阶段，因此仍有一些限制。起初网络只接收 PPL：人与人之间的转账将在约 1000 名已验证参与者后开放。在此之前，你可以按上面的规则将 PPL 卖回给储备。"
       },
       {
         "q": "可以从哪些网络付款？",
@@ -218,7 +218,7 @@
     "belowMin": "输入金额以查看报价。",
     "cta": "连接钱包以购买",
     "ctaConnected": "购买 PPL",
-    "wallets": "PEOPLE Wallet（创建或连接钱包）· MetaMask · Trust Wallet · WalletConnect",
+    "wallets": "PEOPLE 钱包（创建或连接钱包）· MetaMask · Trust 钱包 · WalletConnect",
     "payModeLabel": "支付方式",
     "payOnBase": "在 Base 支付",
     "payFromOther": "从其他网络支付",
@@ -257,7 +257,7 @@
     "closedNoteAddress": "合约地址将首先在此公布——请仅通过该地址购买。",
     "notifyMe": "在 Telegram 获取开放通知",
     "stepSwitch": "请将钱包切换到 Base 网络…",
-    "stepApprove": "第 1 步（共 2 步）：在钱包中授权 {amount} {token}。",
+    "stepApprove": "第 1 步（共 2 步）：在钱包中授权 {amount} {代币}。",
     "stepBuy": "第 2 步（共 2 步）：在钱包中确认购买。",
     "stepPending": "正在等待 Base 网络确认…",
     "success": "完成。您已购买 {ppl} PPL。",
@@ -267,20 +267,20 @@
     "limitHit": "此次购买触发了销售限额（单笔、每日或两次购买的间隔），未购买任何 PPL。",
     "txFailed": "交易失败：{reason}。未购买任何 PPL。",
     "tryAgain": "重试",
-    "balanceLine": "您在 Base 上的钱包：{balance} {token} · {eth} ETH",
-    "notEnoughToken": "Base 上的 {token} 不足：您有 {have}，需要 {need}。",
+    "balanceLine": "您在 Base 上的钱包：{balance} {代币} · {eth} ETH",
+    "notEnoughToken": "Base 上的 {代币} 不足：您有 {have}，需要 {need}。",
     "needGas": "您需要在 Base 上持有少量 ETH 来支付网络手续费（通常约 0.01 美元）。",
     "riskTitle": "风险提示",
     "riskBody": "加密资产存在风险：价格可能下跌，您可能无法立即卖出，且购买不可退款。请仅使用您可以承受损失的资金。",
     "riskMoreToggle": "全部风险",
-    "riskMore": "此外：PPL 在购买后立即记入 PEOPLE Mainnet Beta，人与人之间的转账将在约 1000 名已验证参与者后开放。卖回储备仅限已验证用户，须在每笔购买 30 天后并在每日限额内进行。销售合约仅经过 AI 模型审查，尚未进行外部审计。项目多签可以暂停购买和卖回。",
-    "saleTermsNote": "销售持续到售罄（曲线在募集 400 万美元时关闭）或自开放起 24 个月，以先到者为准。不会延期。未售出的 PPL 进入 Community Pool。不支持退款：每笔购买均为最终交易。",
+    "riskMore": "此外：PPL 在购买后立即记入 PEOPLE 主网 Beta，人与人之间的转账将在约 1000 名已验证参与者后开放。卖回储备仅限已验证用户，须在每笔购买 30 天后并在每日限额内进行。销售合约仅经过 AI 模型审查，尚未进行外部审计。项目多签可以暂停购买和卖回。",
+    "saleTermsNote": "销售持续到售罄（曲线在募集 400 万美元时关闭）或自开放起 24 个月，以先到者为准。不会延期。未售出的 PPL 进入 社区 资金池。不支持退款：每笔购买均为最终交易。",
     "termsAgree": "购买即表示您同意{terms}。",
     "termsLink": "《条款》",
     "help": "需要帮助？{support}",
     "supportLink": "支持",
-    "noWalletHint": "没有钱包？创建或导入 PEOPLE Wallet，或连接 MetaMask / WalletConnect。付款需要该钱包在 Base 上有 USDC。",
-    "sellBackTerms": "仅已验证用户可将 PPL 卖回储备。每笔购买在 30 天后可按卖出时的曲线价格卖回。限额：任意滚动 24 小时内全体合计为储备的 2%，每个地址在滚动 24 小时内 2,000 美元。PPL 退回 PEOPLE Mainnet Beta上的销售钱包，不会销毁。费用 1.5%；仅对该 24 小时卖回中超过储备 1% 的部分收取 3%。曲线关闭后卖回继续开放，直到储备转为流动性。你将在 Base 网络上收到 USDC。",
+    "noWalletHint": "没有钱包？创建或导入 PEOPLE 钱包，或连接 MetaMask / WalletConnect。付款需要该钱包在 Base 上有 USDC。",
+    "sellBackTerms": "仅已验证用户可将 PPL 卖回储备。每笔购买在 30 天后可按卖出时的曲线价格卖回。限额：任意滚动 24 小时内全体合计为储备的 2%，每个地址在滚动 24 小时内 2,000 美元。PPL 退回 PEOPLE 主网 Beta上的销售钱包，不会销毁。费用 1.5%；仅对该 24 小时卖回中超过储备 1% 的部分收取 3%。曲线关闭后卖回继续开放，直到储备转为流动性。你将在 Base 网络上收到 USDC。",
     "feesTitle": "费用与时间",
     "feesBody": "费用：Base 网络手续费（gas），以 ETH 支付，通常约 0.01 美元；LI.FI 兑换或跨链桥费用，确认前在组件中显示；卖回储备的手续费为 1.5%，仅对该滚动 24 小时卖回中超过储备 1% 的部分收取 3%。",
     "timingBody": "Base 上的购买几秒内即可确认。来自其他网络的付款通常在 1–20 分钟内到账。卖回款项以 Base 网络上的 USDC 支付。",
@@ -290,22 +290,22 @@
     "stableUsdtDirectOption": "Base 上的 USDT（跨链桥版本）",
     "payFromNetworks": "支持 EVM 网络（Ethereum、BNB Chain、Polygon、Arbitrum、Optimism、Avalanche 等）、Tron 和 Solana。不支持 TON。",
     "bridgeSteps": "第 1 步：在组件中将代币兑换为 Base 上的 USDC（通常 1–20 分钟）。第 2 步：用下方按钮购买 PPL。",
-    "solanaHint": "从 Solana 或 Tron 付款？您还需要 Base 上的地址以接收 USDC：连接 MetaMask、Trust Wallet 或 WalletConnect，或创建/连接钱包。",
+    "solanaHint": "从 Solana 或 Tron 付款？您还需要 Base 上的地址以接收 USDC：连接 MetaMask、Trust 钱包 或 WalletConnect，或创建/连接钱包。",
     "bridgeClosed": "从其他网络付款将与销售同时开放。",
-    "bridgeStatus": "兑换进行中。可在 {link} 查看进度。",
+    "bridgeStatus": "兑换进行中。可在 {链接} 查看进度。",
     "bridgeFailed": "兑换未完成。请在 scan.li.fi 查看状态或重试。",
     "bridgeFundsHint": "如果组件提示“资金不足”，请先为源网络上的钱包充值，否则无法完成兑换。",
     "bridgeToAddressName": "您在 Base 上的钱包",
     "wrongNetwork": "购买在 Base 网络上进行。你的钱包当前在其他网络。",
     "switchToBase": "切换到 Base",
     "switchRejected": "网络未切换。购买需要 Base 网络，请重试。",
-    "embeddedNoBase": "PEOPLE Wallet 暂不支持在 Base 网络付款。如需购买，请连接 MetaMask、Trust Wallet 或 WalletConnect。",
-    "walletsSocial": "PEOPLE Wallet（通过 Google 或邮箱登录）· MetaMask · Trust Wallet · WalletConnect",
-    "noWalletHintSocial": "没有钱包？选择 Google 或邮箱登录，系统会为您创建 PEOPLE Wallet。付款需要该钱包或您连接的钱包中有 Base 上的 USDC。",
-    "solanaHintSocial": "从 Solana 或 Tron 付款？您还需要一个 Base 地址来接收 USDC：连接 MetaMask、Trust Wallet 或 WalletConnect，或使用 Google 登录。",
-    "walletsCloud": "PEOPLE Wallet（通过邮箱登录）· MetaMask · Trust Wallet · WalletConnect",
-    "noWalletHintCloud": "没有钱包？选择 邮箱登录，系统会为您创建 PEOPLE Wallet。付款需要该钱包或您连接的钱包中有 Base 上的 USDC。",
-    "solanaHintCloud": "从 Solana 或 Tron 付款？您还需要一个 Base 地址来接收 USDC：连接 MetaMask、Trust Wallet 或 WalletConnect，或使用邮箱登录。"
+    "embeddedNoBase": "PEOPLE 钱包 暂不支持在 Base 网络付款。如需购买，请连接 MetaMask、Trust 钱包 或 WalletConnect。",
+    "walletsSocial": "PEOPLE 钱包（通过 Google 或邮箱登录）· MetaMask · Trust 钱包 · WalletConnect",
+    "noWalletHintSocial": "没有钱包？选择 Google 或邮箱登录，系统会为您创建 PEOPLE 钱包。付款需要该钱包或您连接的钱包中有 Base 上的 USDC。",
+    "solanaHintSocial": "从 Solana 或 Tron 付款？您还需要一个 Base 地址来接收 USDC：连接 MetaMask、Trust 钱包 或 WalletConnect，或使用 Google 登录。",
+    "walletsCloud": "PEOPLE 钱包（通过邮箱登录）· MetaMask · Trust 钱包 · WalletConnect",
+    "noWalletHintCloud": "没有钱包？选择 邮箱登录，系统会为您创建 PEOPLE 钱包。付款需要该钱包或您连接的钱包中有 Base 上的 USDC。",
+    "solanaHintCloud": "从 Solana 或 Tron 付款？您还需要一个 Base 地址来接收 USDC：连接 MetaMask、Trust 钱包 或 WalletConnect，或使用邮箱登录。"
   },
   "v2": {
     "banner": {
@@ -322,7 +322,7 @@
     },
     "verify": {
       "title": "只有已验证的用户才能购买",
-      "body": "通过 Telegram（电话号码）或 Human Passport 验证后即可参与。",
+      "body": "通过 Telegram（电话号码）或 身份验证 验证后即可参与。",
       "ctaVerify": "立即验证",
       "ctaSignIn": "登录后验证",
       "confirmTitle": "还差一个链上步骤",
@@ -349,7 +349,7 @@
       "price": "当前 PPL 价格",
       "etaDuration": "1–20 分钟",
       "eta": "约 {eta} 到达",
-      "fees": "费用：{fees}",
+      "fees": "费用：{费用}",
       "feesToggle": "费用详情",
       "feesBody": "Base 网络费用通常约为 $0.01。LI.FI 兑换或跨链费用会在确认前的组件中显示。",
       "lifiLine": "通过 LI.FI 兑换，在 Base 上用 USDC 购买",
@@ -373,7 +373,7 @@
     },
     "success": {
       "title": "购买完成",
-      "credited": "{ppl} PPL 已记入 PEOPLE Mainnet Beta 的 {address}",
+      "credited": "{ppl} PPL 已记入 PEOPLE 主网 Beta 的 {address}",
       "tx": "查看交易",
       "unlock": "回售将于 {date} 开放",
       "again": "继续购买 PPL"
@@ -401,11 +401,11 @@
       "receive": "您将收到",
       "amount": "要卖出的 PPL",
       "max": "最大",
-      "burning": "正在将 PPL 退回 PEOPLE Mainnet Beta上的销售钱包…",
+      "burning": "正在将 PPL 退回 PEOPLE 主网 Beta上的销售钱包…",
       "attesting": "正在核对退回…",
       "selling": "正在 Base 上支付 USDC…",
       "done": "卖出完成。USDC 在 Base 上支付。",
-      "payoutNote": "PPL 退回 PEOPLE Mainnet Beta上的销售钱包，你将在 Base 网络上收到 USDC。",
+      "payoutNote": "PPL 退回 PEOPLE 主网 Beta上的销售钱包，你将在 Base 网络上收到 USDC。",
       "error": "卖出没有完成。请再试一次。",
       "rejected": "您在钱包里拒绝了请求。",
       "notConfigured": "卖出暂时不可用。",

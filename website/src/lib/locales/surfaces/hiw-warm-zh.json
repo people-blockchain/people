@@ -3,8 +3,8 @@
     "eyebrow": "PEOPLE Blockchain",
     "title": "一分钟了解 People 如何运作。",
     "lead": "一个钱包、一次真人验证，然后即可发行、铸造、兑换或投票。无需编程，也无需加密背景。",
-    "betaBadge": "PEOPLE Mainnet Beta 将于 2026 年 12 月 10 日上线。",
-    "saleNote": "PEOPLE Mainnet Beta 将于 2026 年 12 月 10 日上线 — 早期阶段的真实主网，在更多人完成验证前有限制。在 Base 上用 USDC 或 USDT 支付；PPL 记入 PEOPLE Mainnet Beta。"
+    "betaBadge": "PEOPLE 主网 Beta 将于 2026 年 12 月 10 日上线。",
+    "saleNote": "PEOPLE 主网 Beta 将于 2026 年 12 月 10 日上线 — 早期阶段的真实主网，在更多人完成验证前有限制。在 Base 上用 USDC 或 USDT 支付；PPL 记入 PEOPLE 主网 Beta。"
   },
   "steps": {
     "eyebrow": "三步",
@@ -20,12 +20,12 @@
       },
       {
         "title": "证明你是真人",
-        "body": "用 Telegram 手机号或 Human Passport 验证一次。一人一户 — 这能防止机器人刷社区池。",
+        "body": "用 Telegram 手机号或 身份验证 验证一次。一人一户 — 这能防止机器人刷社区池。",
         "note": "无需生物识别。"
       },
       {
         "title": "发行、铸造、兑换或投票",
-        "body": "为社区发行代币、铸造俱乐部卡、在 token/PPL 池中交易，或投票决定社区池去向。",
+        "body": "为社区发行代币、铸造俱乐部卡、在 代币/PPL 池中交易，或投票决定社区池去向。",
         "note": "每个操作都是普通按钮，不是命令行。"
       }
     ]
@@ -111,7 +111,7 @@
       "奖励 vest：10% 立即可流动，其余 52 周内按周切片。"
     ],
     "cta": "成为创始人",
-    "href": "/founders"
+    "href": "/创始人"
   },
   "faq": {
     "eyebrow": "FAQ",
@@ -119,7 +119,7 @@
     "items": [
       {
         "q": "这是主网吗？",
-        "a": "PEOPLE Mainnet Beta 于 2026 年 12 月 10 日上线。这是早期阶段的真实 PEOPLE 主网，在更多人完成验证前有限制。你在 Base 上用 USDC 或 USDT 支付，PPL 记入 PEOPLE Mainnet Beta。"
+        "a": "PEOPLE 主网 Beta 于 2026 年 12 月 10 日上线。这是早期阶段的真实 PEOPLE 主网，在更多人完成验证前有限制。你在 Base 上用 USDC 或 USDT 支付，PPL 记入 PEOPLE 主网 Beta。"
       },
       {
         "q": "我需要会编程吗？",
@@ -127,7 +127,7 @@
       },
       {
         "q": "费用去向？",
-        "a": "30% 给验证者，25% 给社区池，20% 给金库，10% 给流动性，15% 给 Growth Pool，0% 销毁。"
+        "a": "30% 给验证者，25% 给社区池，20% 给金库，10% 给流动性，15% 给 增长 资金池，0% 销毁。"
       },
       {
         "q": "会增发新币吗？",

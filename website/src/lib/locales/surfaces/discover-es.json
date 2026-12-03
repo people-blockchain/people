@@ -5,8 +5,8 @@
   "lead": "Cada tarjeta se arma con tu texto, el icono del token y capturas. Un video corto es opcional y sube la tarjeta en el feed.",
   "createCta": "Compartir tu proyecto",
   "empty": "Aún no hay nada. Sé el primero en compartir una idea.",
-  "signInHint": "Inicia sesión y vincula tu wallet para reaccionar o preguntar.",
-  "walletHint": "Vincula tu wallet en el panel de socio para participar.",
+  "signInHint": "Inicia sesión y vincula tu cartera para reaccionar o preguntar.",
+  "walletHint": "Vincula tu cartera en el panel de socio para participar.",
   "walletLink": "Abrir cuenta",
   "loginLink": "Iniciar sesión",
   "stageLabel": "Círculo",
@@ -112,10 +112,10 @@
       ]
     },
     "discover-seed-v1-swap": {
-      "title": "PEOPLE Swap",
+      "title": "PEOPLE intercambio",
       "summary": "Cambia tokens de prueba de la comunidad por PPL en el navegador.",
       "idea": "Intercambia tokens demo de la comunidad por PPL en el navegador, sin cuenta de exchange aparte.",
-      "audience": "Quienes prueban activos de testnet antes de comprometerse con un proyecto.",
+      "audience": "Quienes prueban activos de red de prueba antes de comprometerse con un proyecto.",
       "whyToken": "Los pares de liquidez muestran descubrimiento de precio real para nuevos lanzamientos en la red.",
       "tags": [
         "Intercambio",
@@ -124,11 +124,11 @@
       ]
     },
     "discover-seed-v1-factory": {
-      "title": "Token Factory",
+      "title": "Token Fábrica",
       "summary": "Lanza un token comunitario justo con nombre, imagen y reglas integradas.",
       "idea": "Lanza un token de proyecto con imagen, nombre y reglas de lanzamiento justo, directo desde el sitio.",
       "audience": "Fundadores que quieren un activo comunitario sin escribir contratos inteligentes a mano.",
-      "whyToken": "La fábrica aplica vesting y reparto al pool comunitario para que todos vean las mismas reglas.",
+      "whyToken": "La fábrica aplica devengo y reparto al pool comunitario para que todos vean las mismas reglas.",
       "tags": [
         "Lanzamiento de token",
         "Creadores",

@@ -1,7 +1,7 @@
 {
   "title": "邀请他人 — 推荐赏金",
   "lead": "你直接邀请的人：100。你邀请的人再带来的人：30。从 百万创始人 奖池支付，不增发新币。",
-  "preliminary": "初步：积分数值、每点 PPL 汇率和赛季预算可能在 PEOPLE Mainnet Beta 前调整。不构成收益承诺。",
+  "preliminary": "初步：积分数值、每点 PPL 汇率和赛季预算可能在 PEOPLE 主网 Beta 前调整。不构成收益承诺。",
   "linkLabel": "你的推荐链接",
   "copy": "复制链接",
   "copied": "已复制",
@@ -16,9 +16,9 @@
   ],
   "activeTitle": "谁算活跃",
   "activeRules": [
-    "通过 Telegram 电话机器人或 Human Passport 验证。",
+    "通过 Telegram 电话机器人或 身份验证 验证。",
     "已创建钱包。",
-    "至少在测试网完成一项真实操作：swap、stake、pool、NFT、发币或 governance 投票。",
+    "至少在测试网完成一项真实操作：兑换、质押、资金池、NFT、发币或 治理 投票。",
     "仅注册得 0 分。"
   ],
   "extraTitle": "受邀人活动额外积分",
@@ -47,13 +47,13 @@
   "statusInactive": "未活跃",
   "statusBot": "已排除",
   "needsVerification": "需要验证",
-  "vestingTitle": "Vesting",
-  "vestingBody": "推荐 PPL：10% 立即可流动，90% 在 12 个月（52 周）内每周解锁。每笔入账自入账日起 vesting。",
+  "vestingTitle": "归属",
+  "vestingBody": "推荐 PPL：10% 立即可流动，90% 在 12 个月（52 周）内每周解锁。每笔入账自入账日起 归属。",
   "vestingTotal": "已入账",
   "vestingVested": "目前已解锁",
   "vestingClaimed": "已领取",
   "vestingClaimable": "可领取",
-  "vestingNote": "领取记录在计划账本中。mainnet 分配上线后支付 PPL。",
+  "vestingNote": "领取记录在计划账本中。主网 分配上线后支付 PPL。",
   "claimButton": "领取已解锁部分",
   "claiming": "领取中…",
   "claimedOk": "领取已记录。",
@@ -63,7 +63,7 @@
   "loadError": "无法加载推荐数据。",
   "launchTitle": "发行方推荐计划（可选）",
   "launchLabel": "为我的推荐计划增加供应量 +{{pct}}%",
-  "launchHint": "默认关闭。在代币强制性社区份额之上。按受邀人购买该代币向邀请人支付，同样两级（L2 = L1 的 30%），同样 vesting。本测试网链下记账；预留份额来自你自己的分配。",
+  "launchHint": "默认关闭。在代币强制性社区份额之上。按受邀人购买该代币向邀请人支付，同样两级（L2 = L1 的 30%），同样 归属。本测试网链下记账；预留份额来自你自己的分配。",
   "launchRegistered": "已为此代币注册推荐计划。",
   "launchFailed": "代币已创建，但推荐计划未能注册。"
 }

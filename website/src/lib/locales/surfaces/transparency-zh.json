@@ -67,7 +67,7 @@
   },
   "launch": {
     "eyebrow": "上线计划",
-    "title": "百万创始人、测试网、PEOPLE Mainnet Beta",
+    "title": "百万创始人、测试网、PEOPLE 主网 Beta",
     "lead": "顺序固定，每一步仅在上一步完成后开放。",
     "steps": [
       {
@@ -76,15 +76,15 @@
       },
       {
         "title": "1,000 名已验证用户",
-        "body": "在约 1,000 名已验证参与者之后，PEOPLE Mainnet Beta 上的人员间转账开放。"
+        "body": "在约 1,000 名已验证参与者之后，PEOPLE 主网 Beta 上的人员间转账开放。"
       },
       {
         "title": "国库多签",
         "body": "网络手续费国库为 2/3 多签，支出在浏览器中可见。"
       },
       {
-        "title": "PEOPLE Mainnet Beta 与 PPL 销售",
-        "body": "PPL 销售将于 2026 年 12 月 10 日以 PEOPLE Mainnet Beta 形式开启：在 Base 上用 USDC 或 USDT（PplCurveHub）支付，PPL 立即计入 PEOPLE Mainnet Beta。约 1,000 名已验证参与者后开放人员间转账。"
+        "title": "PEOPLE 主网 Beta 与 PPL 销售",
+        "body": "PPL 销售将于 2026 年 12 月 10 日以 PEOPLE 主网 Beta 形式开启：在 Base 上用 USDC 或 USDT（PplCurveHub）支付，PPL 立即计入 PEOPLE 主网 Beta。约 1,000 名已验证参与者后开放人员间转账。"
       }
     ]
   },

@@ -1,10 +1,10 @@
 {
   "eyebrow": "Un millón de fundadores · Temporada 1",
   "heroTitle": "Sé una de las primeras millones de personas que construyen una blockchain para todos.",
-  "heroSub": "Sin código ni conocimientos de cripto. Consigue tu número de fundador, invita amigos y gana puntos cuando lancen tokens, NFT y tarjetas de club en el testnet de PEOPLE.",
+  "heroSub": "Sin código ni conocimientos de cripto. Consigue tu número de fundador, invita amigos y gana puntos cuando lancen tokens, NFT y tarjetas de club en el red de prueba de PEOPLE.",
   "ctaClaim": "Reclamar mi número de fundador",
   "ctaHow": "Cómo funciona",
-  "disclaimer": "Preliminar. Puntos, tasas y presupuesto de temporada pueden cambiar antes de PEOPLE Mainnet Beta. No es promesa de ingresos.",
+  "disclaimer": "Preliminar. Puntos, tasas y presupuesto de temporada pueden cambiar antes de PEOPLE red principal Beta. No es promesa de ingresos.",
   "stripVerified": "fundadores verificados",
   "stripGoal": "objetivo",
   "cardFounder": "Fundador",
@@ -42,17 +42,17 @@
   "steps": [
     {
       "title": "Verificar",
-      "body": "Comparte tu teléfono una vez en nuestro bot de Telegram, o verifica con Human Passport. Gratis."
+      "body": "Comparte tu teléfono una vez en nuestro bot de Telegram, o verifica con verificación de identidad. Gratis."
     },
     {
-      "title": "Crear una wallet",
-      "body": "Crea o conecta una wallet y vincula tu wallet PEOPLE en unos toques.",
-      "bodySocial": "Inicia sesión con Google o email y vincula tu wallet PEOPLE en unos toques.",
-      "bodyCloud": "Inicia sesión con email y vincula tu wallet PEOPLE en unos toques."
+      "title": "Crear una cartera",
+      "body": "Crea o conecta una cartera y vincula tu cartera PEOPLE en unos toques.",
+      "bodySocial": "Inicia sesión con Google o correo y vincula tu cartera PEOPLE en unos toques.",
+      "bodyCloud": "Inicia sesión con correo y vincula tu cartera PEOPLE en unos toques."
     },
     {
-      "title": "Haz una acción en testnet",
-      "body": "Un swap, un mint de NFT o un lanzamiento de token en el testnet de PEOPLE."
+      "title": "Haz una acción en red de prueba",
+      "body": "Un intercambio, un mint de NFT o un lanzamiento de token en el red de prueba de PEOPLE."
     }
   ],
   "inviteLine": "Invita amigos: ganas cuando ELLOS hacen el paso 3.",
@@ -64,35 +64,35 @@
   "levelL1": "{{pts}} puntos por cada amigo activo",
   "levelL2": "+{{pct}}% del L1 de tu amigo — no se le quita",
   "levelsTagline": "Solo 2 niveles. Solo personas reales y activas.",
-  "gpplEyebrow": "Governance",
-  "gpplTitle": "gPPL — votos de governance",
+  "gpplEyebrow": "gobernanza",
+  "gpplTitle": "gPPL — votos de gobernanza",
   "gppl": [
     {
-      "title": "Token de governance PEOPLE",
-      "body": "gPPL es el token de governance de PEOPLE. Los holders votan propuestas del DAO."
+      "title": "Token de gobernanza PEOPLE",
+      "body": "gPPL es el token de gobernanza de PEOPLE. Los holders votan propuestas del DAO."
     },
     {
       "title": "1,000,000 gPPL, en manos del DAO",
-      "body": "Todo el suministro está en el timelock del DAO — un contrato on-chain, no una persona."
+      "body": "Todo el suministro está en el bloqueo temporal del DAO — un contrato en cadena, no una persona."
     },
     {
       "title": "Parte igual por fundador verificado",
-      "body": "Cada fundador verificado recibe una parte igual de gPPL. La distribución se hace por lotes desde el tesoro con multisig 2-de-3."
+      "body": "Cada fundador verificado recibe una parte igual de gPPL. La distribución se hace por lotes desde el tesoro con multifirma 2-de-3."
     },
     {
-      "title": "Multisig ahora, votación DAO después",
-      "body": "Hasta que haya suficientes fundadores verificados, el multisig 2-de-3 decide lotes y plazos. Después, las decisiones pasan a votación del DAO por holders de gPPL."
+      "title": "multifirma ahora, votación DAO después",
+      "body": "Hasta que haya suficientes fundadores verificados, el multifirma 2-de-3 decide lotes y plazos. Después, las decisiones pasan a votación del DAO por holders de gPPL."
     }
   ],
-  "gpplNote": "Testnet: gPPL no tiene precio ni es ingreso. La cantidad por fundador se anuncia por lote.",
+  "gpplNote": "red de prueba: gPPL no tiene precio ni es ingreso. La cantidad por fundador se anuncia por lote.",
   "activeEyebrow": "Quién cuenta como activo",
   "activeTitle": "Los tres, o no cuenta",
   "activeChecklist": [
-    "Verificado (teléfono en Telegram o Human Passport)",
-    "Wallet creada",
-    "Al menos 1 acción real en testnet"
+    "Verificado (teléfono en Telegram o verificación de identidad)",
+    "Cartera creada",
+    "Al menos 1 acción real en red de prueba"
   ],
-  "activeActionsHint": "Acciones reales: swap, stake, pool de liquidez, mint de NFT, lanzamiento de token, voto de governance. Likes y follows no cuentan.",
+  "activeActionsHint": "Acciones reales: intercambio, participación, pool de liquidez, mint de NFT, lanzamiento de token, voto de gobernanza. Likes y follows no cuentan.",
   "signupZero": "Solo registro = 0",
   "bonusTitle": "Puntos bonus de tus amigos activos",
   "bonusStay": "+{{pts}} · sigue activo tras {{days}} días",
@@ -101,7 +101,7 @@
   "build": [
     {
       "title": "Lanzar un token",
-      "body": "Nombre, ticker, suministro — un formulario corto, sin código. Sale en vivo en el testnet.",
+      "body": "Nombre, símbolo, suministro — un formulario corto, sin código. Sale en vivo en el red de prueba.",
       "href": "/create/token",
       "cta": "Lanzar un token"
     },
@@ -113,12 +113,12 @@
     },
     {
       "title": "Recaudar fondos",
-      "body": "Recoge apoyo para un proyecto con plantillas de contrato revisadas — escrow, vesting, voto ponderado por token.",
+      "body": "Recoge apoyo para un proyecto con plantillas de contrato revisadas — escrow, devengo, voto ponderado por token.",
       "href": "/create/contract",
       "cta": "Abrir plantillas"
     }
   ],
-  "buildTestnet": "Abrir el testnet de PEOPLE",
+  "buildTestnet": "Abrir el red de prueba de PEOPLE",
   "ranksEyebrow": "Entrada temprana",
   "ranksTitle": "Los fundadores más tempranos obtienen un multiplicador mayor",
   "ranksHint": "Aplica a puntos de actividad del titular del número de fundador. Preliminar.",
@@ -154,7 +154,7 @@
   "faq": [
     {
       "q": "¿Es promesa de ingresos?",
-      "a": "No. Todo aquí es preliminar: puntos, la tasa PPL por punto y el presupuesto de temporada pueden cambiar antes de PEOPLE Mainnet Beta. Los puntos son registro de actividad real en testnet, no garantía de pago."
+      "a": "No. Todo aquí es preliminar: puntos, la tasa PPL por punto y el presupuesto de temporada pueden cambiar antes de PEOPLE red principal Beta. Los puntos son registro de actividad real en red de prueba, no garantía de pago."
     },
     {
       "q": "¿Por qué solo 2 niveles?",
@@ -162,11 +162,11 @@
     },
     {
       "q": "¿Quién cuenta como activo?",
-      "a": "Quien verificó (teléfono en Telegram o Human Passport), tiene wallet e hizo al menos una acción real en testnet: swap, stake, pool, NFT, lanzamiento de token o voto de governance. Solo registrarse no da nada."
+      "a": "Quien verificó (teléfono en Telegram o verificación de identidad), tiene cartera e hizo al menos una acción real en red de prueba: intercambio, participación, pool, NFT, lanzamiento de token o voto de gobernanza. Solo registrarse no da nada."
     },
     {
       "q": "¿Cuándo puedo vender?",
-      "a": "No en el testnet. Tras el reparto en mainnet, 10% del PPL acreditado es líquido al instante y 90% se desbloquea semanalmente en 52 semanas. En los primeros 30 días de mainnet aplica comisión de venta temprana, de 10% a 0%."
+      "a": "No en el red de prueba. Tras el reparto en red principal, 10% del PPL acreditado es líquido al instante y 90% se desbloquea semanalmente en 52 semanas. En los primeros 30 días de red principal aplica comisión de venta temprana, de 10% a 0%."
     },
     {
       "q": "¿Y si se agota el pool?",
@@ -174,7 +174,7 @@
     },
     {
       "q": "¿Necesito conocimientos de cripto?",
-      "a": "No. Entras, vinculas una wallet y verificas una vez. Lanzar un token o mint de NFT es un formulario, no código."
+      "a": "No. Entras, vinculas una cartera y verificas una vez. Lanzar un token o mint de NFT es un formulario, no código."
     }
   ],
   "rulesDetails": "Reglas completas del programa (preliminar)",
@@ -190,7 +190,7 @@
   "shareX": "X",
   "claimEyebrow": "Reclamar",
   "claimTitle": "Obtén tu número de fundador",
-  "claimSignInLead": "Crea o conecta una wallet, vincúlala, elige tu país — y el siguiente número es tuyo.",
+  "claimSignInLead": "Crea o conecta una cartera, vincúlala, elige tu país — y el siguiente número es tuyo.",
   "personalEyebrow": "Tu espacio de fundador",
   "personalTitle": "Bienvenido, Fundador #{{n}}",
   "downloadCard": "Descargar tarjeta (PNG)",
@@ -202,18 +202,18 @@
   "pointsBonus": "Bonus",
   "pointsTotal": "Total",
   "tickVerified": "Verificado",
-  "tickWallet": "Wallet",
+  "tickWallet": "Cartera",
   "tickAction": "Acción",
   "vestingTimeline": "Cronograma de desbloqueo",
   "vestingWeek": "semana {{w}}",
   "vestingNow": "ahora",
   "verifyTitle": "Tu verificación",
-  "verifyHumanPassport": "Verificar con Human Passport",
-  "verifyHumanPassportBusy": "Comprobando Human Passport…",
-  "verifyHumanPassportOk": "Human Passport verificado.",
-  "verifyHumanPassportLow": "Tu puntuación Human Passport está por debajo del umbral requerido.",
-  "verifyHumanPassportError": "Falló la verificación Human Passport. Inténtalo más tarde.",
-  "verifyHumanPassportOff": "Human Passport aún no está configurado en este entorno.",
-  "claimSignInLeadSocial": "Inicia sesión con Google o email, vincula una wallet, elige tu país — y el siguiente número es tuyo.",
-  "claimSignInLeadCloud": "Inicia sesión con email, vincula una wallet, elige tu país — y el siguiente número es tuyo."
+  "verifyHumanPassport": "Verificar con verificación de identidad",
+  "verifyHumanPassportBusy": "Comprobando verificación de identidad…",
+  "verifyHumanPassportOk": "verificación de identidad verificado.",
+  "verifyHumanPassportLow": "Tu puntuación verificación de identidad está por debajo del umbral requerido.",
+  "verifyHumanPassportError": "Falló la verificación verificación de identidad. Inténtalo más tarde.",
+  "verifyHumanPassportOff": "verificación de identidad aún no está configurado en este entorno.",
+  "claimSignInLeadSocial": "Inicia sesión con Google o correo, vincula una cartera, elige tu país — y el siguiente número es tuyo.",
+  "claimSignInLeadCloud": "Inicia sesión con correo, vincula una cartera, elige tu país — y el siguiente número es tuyo."
 }

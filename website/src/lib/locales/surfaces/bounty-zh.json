@@ -7,12 +7,12 @@
     "lead": "一个页面集中展示你的创始人编号、积分、个人推荐链接、赏金和社区奖励池。",
     "ctaEarn": "开始赚取",
     "ctaSale": "前往 PPL 销售",
-    "disclaimer": "PEOPLE Mainnet Beta。积分和奖励均为初步安排，需要完成真人验证，且不构成收益承诺。"
+    "disclaimer": "PEOPLE 主网 Beta。积分和奖励均为初步安排，需要完成真人验证，且不构成收益承诺。"
   },
   "countdown": {
     "eyebrow": "PPL 销售 · 2026 年 12 月 10 日",
     "title": "PPL 销售倒计时",
-    "lead": "公开 PPL 销售将于 2026 年 12 月 10 日作为 PEOPLE Mainnet Beta 开启。你可在 Base 上用 USDC 或 USDT 支付，PPL 会立即记入你在 PEOPLE Mainnet Beta 上的地址。",
+    "lead": "公开 PPL 销售将于 2026 年 12 月 10 日作为 PEOPLE 主网 Beta 开启。你可在 Base 上用 USDC 或 USDT 支付，PPL 会立即记入你在 PEOPLE 主网 Beta 上的地址。",
     "days": "天",
     "hours": "小时",
     "minutes": "分钟",
@@ -57,19 +57,19 @@
   },
   "taskItems": [
     {
-      "id": "swap",
+      "id": "兑换",
       "label": "兑换 PPL",
-      "href": "/swap"
+      "href": "/兑换"
     },
     {
-      "id": "stake",
+      "id": "质押",
       "label": "质押 PPL",
-      "href": "/staking"
+      "href": "/质押"
     },
     {
       "id": "token_launch",
       "label": "发行代币",
-      "href": "/create/token"
+      "href": "/create/代币"
     },
     {
       "id": "nft_mint",
@@ -79,7 +79,7 @@
     {
       "id": "governance_vote",
       "label": "参与治理投票",
-      "href": "/governance"
+      "href": "/治理"
     },
     {
       "id": "discover_reaction",
@@ -92,14 +92,14 @@
       "href": "/discover"
     },
     {
-      "id": "invite",
+      "id": "邀请",
       "label": "邀请已验证的人",
-      "href": "#referral"
+      "href": "#推荐"
     }
   ],
   "referral": {
     "eyebrow": "推荐",
-    "title": "邀请他人，从 Growth Pool 获得奖励",
+    "title": "邀请他人，从 增长 资金池 获得奖励",
     "lead": "两个层级：L1 为直接邀请，L2 为他们邀请的人。只有完成真实操作的已验证邀请才计入积分。",
     "l1": "L1 · 直接邀请",
     "points": "积分",
@@ -112,7 +112,7 @@
     "yourLink": "你的个人推荐链接",
     "signIn": "登录并领取创始人编号，获取你的个人链接。",
     "cabinet": "打开合作伙伴面板",
-    "growthNote": "Growth 推荐奖励来自 Growth Pool：符合条件的网络手续费的 15%。L1 和 L2 权重为该预算的 70/30。"
+    "growthNote": "增长 推荐奖励来自 增长 资金池：符合条件的网络手续费的 15%。L1 和 L2 权重为该预算的 70/30。"
   },
   "bounties": {
     "eyebrow": "赏金",
@@ -138,7 +138,7 @@
     "seasonValue": "3 个月内 2000 万 PPL",
     "vestingLabel": "归属",
     "vestingValue": "立即释放 10%，其余在 12 个月内释放，并取决于活跃度。",
-    "growthLabel": "Growth Pool",
+    "growthLabel": "增长 资金池",
     "growthValue": "符合条件的网络手续费的 15%",
     "sourceCta": "阅读代币经济"
   },

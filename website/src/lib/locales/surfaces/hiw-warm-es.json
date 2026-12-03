@@ -2,9 +2,9 @@
   "hero": {
     "eyebrow": "PEOPLE Blockchain",
     "title": "Cómo funciona People, en 1 minuto.",
-    "lead": "Una wallet, una comprobación de que eres una persona, y luego puedes lanzar, mintear, intercambiar o votar. Sin código ni trasfondo en cripto.",
-    "betaBadge": "PEOPLE Mainnet Beta se lanza el 1 de diciembre de 2026.",
-    "saleNote": "PEOPLE Mainnet Beta se lanza el 1 de diciembre de 2026 — una mainnet real en etapa temprana, con límites hasta que más personas estén verificadas. Paga en USDC o USDT en Base; el PPL se acredita en PEOPLE Mainnet Beta."
+    "lead": "Una cartera, una comprobación de que eres una persona, y luego puedes lanzar, mintear, intercambiar o votar. Sin código ni trasfondo en cripto.",
+    "betaBadge": "PEOPLE red principal Beta se lanza el 1 de diciembre de 2026.",
+    "saleNote": "PEOPLE red principal Beta se lanza el 1 de diciembre de 2026 — una red principal real en etapa temprana, con límites hasta que más personas estén verificadas. Paga en USDC o USDT en Base; el PPL se acredita en PEOPLE red principal Beta."
   },
   "steps": {
     "eyebrow": "Tres pasos",
@@ -12,15 +12,15 @@
     "lead": "Esto es todo el onboarding. El resto de esta página es detalle para los curiosos.",
     "items": [
       {
-        "title": "Obtén una wallet en 30 segundos",
-        "body": "Abre el sitio en el móvil o en el navegador y crea una wallet — frase de 12 palabras sin custodia (las claves se quedan en tu dispositivo).",
+        "title": "Obtén una cartera en 30 segundos",
+        "body": "Abre el sitio en el móvil o en el navegador y crea una cartera — frase de 12 palabras sin custodia (las claves se quedan en tu dispositivo).",
         "note": "Sin app store, sin deberes de frase semilla.",
-        "bodySocial": "Abre el sitio en el móvil o en el navegador y crea una wallet — frase de 12 palabras sin custodia (las claves se quedan en tu dispositivo), o un inicio de sesión más rápido con Google con clave cifrada sincronizada en la nube.",
-        "bodyCloud": "Abre el sitio en el móvil o en el navegador y crea una wallet — frase de 12 palabras sin custodia (las claves se quedan en tu dispositivo), o un inicio de sesión más rápido con email con clave cifrada sincronizada en la nube."
+        "bodySocial": "Abre el sitio en el móvil o en el navegador y crea una cartera — frase de 12 palabras sin custodia (las claves se quedan en tu dispositivo), o un inicio de sesión más rápido con Google con clave cifrada sincronizada en la nube.",
+        "bodyCloud": "Abre el sitio en el móvil o en el navegador y crea una cartera — frase de 12 palabras sin custodia (las claves se quedan en tu dispositivo), o un inicio de sesión más rápido con correo con clave cifrada sincronizada en la nube."
       },
       {
         "title": "Demuestra que eres humano",
-        "body": "Verifica una vez con un número de Telegram o Human Passport. Una persona, una cuenta — eso evita que bots farmeen el pool comunitario.",
+        "body": "Verifica una vez con un número de Telegram o verificación de identidad. Una persona, una cuenta — eso evita que bots farmeen el pool comunitario.",
         "note": "No se requieren biométricos."
       },
       {
@@ -93,7 +93,7 @@
       },
       {
         "title": "Participación de referidos opcional",
-        "body": "Al lanzar, el creador puede optar por un programa de referidos del emisor: por defecto hasta el 5% de la oferta (máximo 10%) para recompensas por invitación, con bounty por defecto del 5% de la compra del invitado. Desactivado hasta que el creador opte."
+        "body": "Al lanzar, el creador puede optar por un programa de referidos del emisor: por defecto hasta el 5% de la oferta (máximo 10%) para recompensas por invitación, con recompensa por defecto del 5% de la compra del invitado. Desactivado hasta que el creador opte."
       }
     ],
     "curveCaption": "Precio a lo largo de la curva de vinculación",
@@ -118,16 +118,16 @@
     "title": "Respuestas directas",
     "items": [
       {
-        "q": "¿Esto es mainnet?",
-        "a": "PEOPLE Mainnet Beta se lanza el 1 de diciembre de 2026. Es la mainnet real de PEOPLE en etapa temprana, con límites hasta que más personas estén verificadas. Pagas en USDC o USDT en Base y el PPL se acredita en PEOPLE Mainnet Beta."
+        "q": "¿Esto es red principal?",
+        "a": "PEOPLE red principal Beta se lanza el 1 de diciembre de 2026. Es la red principal real de PEOPLE en etapa temprana, con límites hasta que más personas estén verificadas. Pagas en USDC o USDT en Base y el PPL se acredita en PEOPLE red principal Beta."
       },
       {
         "q": "¿Necesito saber programar?",
-        "a": "No. Crear wallet, lanzar token, mintear tarjetas de club y votar son botones en la interfaz. Los contratos vienen de plantillas OpenZeppelin auditadas."
+        "a": "No. Crear cartera, lanzar token, mintear tarjetas de club y votar son botones en la interfaz. Los contratos vienen de plantillas OpenZeppelin auditadas."
       },
       {
         "q": "¿A dónde van las comisiones?",
-        "a": "30% a validadores, 25% al pool comunitario, 20% a tesorería, 10% a liquidez, 15% al Growth Pool y 0% quemado."
+        "a": "30% a validadores, 25% al pool comunitario, 20% a tesorería, 10% a liquidez, 15% al Crecimiento Pool y 0% quemado."
       },
       {
         "q": "¿Se imprimirán monedas nuevas?",
@@ -141,8 +141,8 @@
   },
   "cta": {
     "title": "Esa es toda la idea",
-    "body": "Crea una wallet gratis y pruébalo, o lee los detalles en la documentación primero.",
-    "ctaWallet": "Crear wallet gratis",
+    "body": "Crea una cartera gratis y pruébalo, o lee los detalles en la documentación primero.",
+    "ctaWallet": "Crear cartera gratis",
     "ctaCreate": "Lanzar un token",
     "ctaDocs": "Leer la documentación"
   }
