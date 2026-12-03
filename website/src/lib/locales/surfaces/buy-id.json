@@ -294,7 +294,7 @@
     "bridgeClosed": "Pembayaran dari jaringan lain dibuka bersamaan dengan penjualan.",
     "bridgeStatus": "Penukaran sedang berlangsung. Pantau di {link}.",
     "bridgeFailed": "Penukaran tidak selesai. Periksa statusnya di scan.li.fi atau coba lagi.",
-    "bridgeFundsHint": "Jika widget menampilkan “not enough funds”, isi dulu dompet Anda di jaringan asal — tanpa itu penukaran tidak dapat berjalan.",
+    "bridgeFundsHint": "Jika widget menampilkan «dana tidak cukup», isi dompet di jaringan sumber dulu — jika tidak, swap tidak dapat dilanjutkan.",
     "bridgeToAddressName": "Dompet Anda di Base",
     "wrongNetwork": "Pembelian berlangsung di jaringan Base. Dompet Anda ada di jaringan lain.",
     "switchToBase": "Beralih ke Base",

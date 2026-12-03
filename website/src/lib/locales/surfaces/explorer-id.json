@@ -5,6 +5,7 @@
   "searchHint": "Alamat, id transaksi, atau tinggi blok",
   "blocks": "Blok",
   "transactions": "Transaksi",
+  "recentTransactionsEmpty": "Tidak ada transaksi dalam 40 blok terakhir.",
   "tokens": "Token",
   "nfts": "NFT",
   "contracts": "Kontrak",

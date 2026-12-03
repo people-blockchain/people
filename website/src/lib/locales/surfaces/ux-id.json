@@ -79,12 +79,12 @@
   },
   "supplyMinError": "Masukkan minimal 1.000.000 token utuh.",
   "errorEyebrow": "ERROR",
-  "errorPageTitle": "This page couldn't load",
-  "errorPageLead": "Something went wrong while loading this page. You can try again.",
-  "globalErrorTitle": "A server error occurred",
-  "globalErrorLead": "Something went wrong on our side. Reload to try again.",
-  "errorReload": "Reload",
-  "notFoundTitle": "This page could not be found",
-  "notFoundLead": "The link may be outdated or you may not have access to this page.",
-  "notFoundHome": "Back to home"
+  "errorPageTitle": "Halaman ini tidak dapat dimuat",
+  "errorPageLead": "Terjadi kesalahan saat memuat halaman. Anda dapat mencoba lagi.",
+  "globalErrorTitle": "Kesalahan server",
+  "globalErrorLead": "Terjadi kesalahan di sisi kami. Muat ulang untuk mencoba lagi.",
+  "errorReload": "Muat ulang",
+  "notFoundTitle": "Halaman tidak ditemukan",
+  "notFoundLead": "Tautan mungkin kedaluwarsa atau Anda tidak memiliki akses.",
+  "notFoundHome": "Kembali ke beranda"
 }

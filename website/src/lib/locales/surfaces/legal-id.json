@@ -20,7 +20,7 @@
       {
         "title": "Informasi yang kami kumpulkan",
         "body": [
-          "Masuk mitra dengan Google: jika Anda memilih \"Continue with Google\", Google OAuth membagikan nama, alamat email, dan foto profil Anda kepada kami agar kami dapat membuat atau mengenali akun Anda.",
+          "Login mitra dengan Google: jika memilih «Lanjutkan dengan Google», Google OAuth membagikan nama, e-mail, dan foto profil agar kami dapat membuat atau mengenali akun.",
           "Masuk mitra dengan email: jika Anda meminta tautan ajaib (magic link), kami mengumpulkan alamat email yang Anda ketik, mengirim tautan masuk sekali pakai melalui Resend, dan menyimpan token verifikasi yang diperlukan untuk menyelesaikan proses masuk.",
           "Data akun dan mitra di basis data kami (dihosting di Neon Postgres): id pengguna Anda, kolom akun OAuth yang tertaut (penyedia, id akun penyedia, dan token yang dikembalikan oleh penyedia bila berlaku), catatan sesi, waktu verifikasi email, kode referral mitra, siapa yang mereferensikan Anda (jika dicatat saat pendaftaran), alamat publik dan kunci publik dompet setelah Anda menautkan dompet, serta stempel waktu seperti saat profil mitra dibuat atau dompet ditautkan.",
           "Atribusi referral: jika Anda datang melalui tautan atau kode referral, kami dapat menyimpan cookie referral (people_partner_ref) hingga 30 hari agar kami dapat mengaitkan Anda dengan mitra pengundang saat Anda pertama kali masuk, dengan aturan pemenang pertama (first-wins).",

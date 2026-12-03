@@ -136,16 +136,16 @@
       "summary": "Nanti: AI menegosiasikan untuk grup pembeli — hanya roadmap, belum diimplementasi."
     },
     "token-project-pages-lightpaper": {
-      "title": "Token project pages & lightpaper",
-      "summary": "Launch form captures goal, distribution, vesting, team and links; the site builds a project page with a tokenomics chart and short lightpaper (extendable to a white paper), PDF download and embed. Planning only."
+      "title": "Halaman proyek token & lightpaper",
+      "summary": "Formulir peluncuran menangkap tujuan, distribusi, vesting, tim, dan tautan; situs membuat halaman proyek dengan grafik tokenomics dan lightpaper singkat (dapat diperluas ke white paper), unduhan PDF, dan sematan. Hanya perencanaan."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Mainnet migration via testnet snapshot",
-      "summary": "Move projects to mainnet using a testnet balance snapshot; each project confirms its tokenomics before migration. Planning only."
+      "title": "Migrasi mainnet via snapshot testnet",
+      "summary": "Pindahkan proyek ke mainnet memakai snapshot saldo testnet; setiap proyek mengonfirmasi tokenomics sebelum migrasi. Hanya perencanaan."
     },
     "ambassador-promo-kit": {
-      "title": "Ambassador promo kit",
-      "summary": "Promo materials for ambassadors and active founders after the Million Founders launch. Planning only."
+      "title": "Kit promo duta",
+      "summary": "Materi promo untuk duta dan founder aktif setelah peluncuran Million Founders. Hanya perencanaan."
     },
     "app-builder-audited-templates": {
       "title": "App Builder: templat teraudit untuk aplikasi (klub dengan akses NFT, voting DAO, langganan, toko USDC, giveaway), tanpa kode",
@@ -153,7 +153,7 @@
     },
     "people-node-device": {
       "title": "PEOPLE Node",
-      "summary": "PEOPLE Node — node perangkat lunak sekali klik, lalu perangkat plug-and-play siap pakai bagi siapa saja yang ingin mendukung jaringan."
+      "summary": "PEOPLE Node — node perangkat lunak satu klik, lalu perangkat siap sambung dan pakai bagi siapa pun yang ingin mendukung jaringan."
     }
   }
 }
