@@ -53,7 +53,7 @@ Quello che puoi fare senza codice:
 
 | Strumento | Cosa fa | Stato |
 |---|---|---|
-| **Token senza codice** | Nome, simbolo, immagine, fornitura. Il token entra in live sulla sua curva di collegamento; il primo scambio fissa il prezzo. Il 10% della fornitura va al fondo comunitario del token al lancio (fino a ~17% in più dal resto invenduto sulla curva se il creatore lo sceglie); la quota del creatore si accumula in 180 giorni. | Live on rete di test |
+| **Token senza codice** | Nome, simbolo, immagine, fornitura. Il token entra in live sulla sua curva di prezzo; il primo scambio fissa il prezzo. Il 10% della fornitura va al fondo comunitario del token al lancio (fino a ~17% in più dal resto invenduto sulla curva se il creatore lo sceglie); la quota del creatore si accumula in 180 giorni. | Live on rete di test |
 | **Carte club NFT** | Carte di iscrizione per un club, un caffè o una comunità — una per membro, con un'immagine che carichi o generi. | Live on rete di test |
 | **Raccolta fondi** | Raccogli supporto per un progetto con modelli di contratti revisionati: escrow, sblocco graduale, voto ponderato per token. La tua comunità acquista sulla curva, quindi la domanda fissa il prezzo — non un round privato. | Live on rete di test |
 | **Contratti AI** | Descrivi un contratto intelligente a parole. Viene assemblato da modelli OpenZeppelin e vedi il risultato prima di distribuirlo. | Live on rete di test |

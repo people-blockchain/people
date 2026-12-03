@@ -80,10 +80,11 @@ function bracePlaceholders(value) {
   return [...out].sort();
 }
 
-test("buy gate locales: {placeholder} token names match buy-en.json", () => {
+test("buy locales: {placeholder} token names match buy-en.json (12 langs)", () => {
   const en = surface("buy", "en");
   const expected = bracePlaceholders(en);
-  for (const lang of ["pt", "fr", "de", "it", "tr", "vi", "id"]) {
+  for (const lang of LANGS) {
+    if (lang === "en") continue;
     const actual = bracePlaceholders(surface("buy", lang));
     assert.deepEqual(actual, expected, `buy-${lang}.json placeholders`);
   }

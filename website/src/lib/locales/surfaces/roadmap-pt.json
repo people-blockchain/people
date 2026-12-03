@@ -137,7 +137,7 @@
     },
     "token-project-pages-lightpaper": {
       "title": "Páginas de projeto de token e lightpaper",
-      "summary": "O formulário de lançamento recolhe objetivo, distribuição, desbloqueio gradual, equipa e ligações; o site constrói uma página de projeto com gráfico de tokenomics e lightpaper curto (extensível a white paper), descarga PDF e incorporação. Apenas planeamento."
+      "summary": "O formulário de lançamento recolhe objetivo, distribuição, desbloqueio gradual, equipe e ligações; o site constrói uma página de projeto com gráfico de tokenomics e lightpaper curto (extensível a white paper), descarga PDF e incorporação. Apenas planeamento."
     },
     "mainnet-migration-snapshot-tokenomics": {
       "title": "Migração para rede principal via snapshot do rede de testes",

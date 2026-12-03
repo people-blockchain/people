@@ -169,7 +169,7 @@ test("/buy non-EN locales use plain language (no raw sale jargon)", () => {
     const blob = JSON.stringify(doc);
     assert.doesNotMatch(doc.ppl.lines.join(" "), /price = |bonding curve/i, `${lang}: no formula or jargon in the three lines`);
     assert.doesNotMatch(blob, /sell-back/i, lang);
-    assert.match(doc.ppl.details, /bonding curve/i, `${lang}: bonding curve gloss, inside details only`);
+    assert.match(doc.ppl.details, /e\^\(k·x\)|e\^\(k\*x\)/i, `${lang}: price formula in details`);
   }
   const ru = JSON.parse(readFileSync(join(surfaces, "buy-ru.json"), "utf8"));
   assert.match(ru.form.sellBackTerms, /Продажа обратно в резерв/);

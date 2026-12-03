@@ -51,7 +51,19 @@ const REGRESSION = [
   "ana ağ Beta",
   "jaringan utama Beta",
   "mạng chính Beta",
+  "Growth havuz",
+  "Growth quỹ",
+  "Growth kolam",
+  "Bindungskurve",
+  "courbe de liaison",
+  "curva de ligação",
+  "curva de vinculação",
+  "đường cong liên kết",
+  "kurva ikatan",
+  "curva di collegamento",
 ];
+
+const PT_EU_BAN = ["telemóvel", "utilizador", "utilizadores", " equipa", "Factores", "registo", "registar", "registos"];
 
 function stripIgnored(raw) {
   return raw
@@ -85,6 +97,19 @@ test("ru/zh/es: regression English leftovers", () => {
     const text = stripIgnored(readFileSync(md, "utf8"));
     for (const needle of REGRESSION) {
       if (text.includes(needle)) problems.push(`${rel}: ${needle}`);
+    }
+  }
+  assert.deepEqual(problems, [], problems.join("\n"));
+});
+
+test("pt surfaces: Brazilian Portuguese wording", () => {
+  const problems = [];
+  for (const f of readdirSync(surfaces)) {
+    if (!f.endsWith("-pt.json")) continue;
+    const rel = `src/lib/locales/surfaces/${f}`;
+    const text = readFileSync(join(surfaces, f), "utf8");
+    for (const needle of PT_EU_BAN) {
+      if (text.includes(needle)) problems.push(`${rel}: ${needle.trim()}`);
     }
   }
   assert.deepEqual(problems, [], problems.join("\n"));

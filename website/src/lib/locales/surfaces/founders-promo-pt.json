@@ -35,7 +35,7 @@
   "poolNoNewCoins": "Pago a partir do pool Um milhão de fundadores. Sem moedas novas.",
   "poolSpent": "Gasto",
   "poolRemaining": "Restante",
-  "poolLiveHint": "O saldo gasto/restante em tempo real é mostrado aos fundadores registados.",
+  "poolLiveHint": "O saldo gasto/restante em tempo real é mostrado aos fundadores registrados.",
   "poolEmpty": "O pool de referências da Temporada 1 está vazio. Novos pontos de referência não são creditados.",
   "howEyebrow": "Como funciona",
   "howTitle": "Três passos para se tornar um fundador ativo",
@@ -93,7 +93,7 @@
     "Pelo menos 1 ação real na rede de testes"
   ],
   "activeActionsHint": "Ações reais: troca, delegação, pool de liquidez, mint de NFT, lançamento de token, voto de governação. Gostos e follows não contam.",
-  "signupZero": "Só registo = 0",
+  "signupZero": "Só cadastro = 0",
   "bonusTitle": "Pontos bónus dos seus amigos ativos",
   "bonusStay": "+{{pts}} · ainda ativo após {{days}} dias",
   "buildEyebrow": "Sem código",
@@ -145,7 +145,7 @@
   ],
   "countriesEyebrow": "Em todo o mundo",
   "countriesTitle": "Fundadores por país",
-  "countriesHint": "País autodeclarado no registo.",
+  "countriesHint": "País autodeclarado no cadastro.",
   "countriesEmpty": "Seja o primeiro fundador do seu país",
   "countriesEmptyHint": "Reivindique o seu número e coloque o seu país no mapa.",
   "countriesCount": "{{count}} fundadores",
@@ -154,7 +154,7 @@
   "faq": [
     {
       "q": "Isto é promessa de rendimento?",
-      "a": "Não. Tudo aqui é preliminar: pontos, a taxa PPL por ponto e o orçamento da temporada podem mudar antes do PEOPLE Mainnet Beta. Os pontos são registo de atividade real na rede de testes, não garantia de pagamento."
+      "a": "Não. Tudo aqui é preliminar: pontos, a taxa PPL por ponto e o orçamento da temporada podem mudar antes do PEOPLE Mainnet Beta. Os pontos são cadastro de atividade real na rede de testes, não garantia de pagamento."
     },
     {
       "q": "Por que só 2 níveis?",
@@ -162,7 +162,7 @@
     },
     {
       "q": "Quem conta como ativo?",
-      "a": "Quem verificou (telefone no Telegram ou Human Passport), tem carteira e fez pelo menos uma ação real na rede de testes: troca, delegação, pool, NFT, lançamento de token ou voto de governação. Só registo não rende nada."
+      "a": "Quem verificou (telefone no Telegram ou Human Passport), tem carteira e fez pelo menos uma ação real na rede de testes: troca, delegação, pool, NFT, lançamento de token ou voto de governação. Só cadastro não rende nada."
     },
     {
       "q": "Quando posso vender?",
