@@ -36,6 +36,8 @@ const ALLOWED_PHRASES = [
   "Growth Pool",
   "PEOPLE Wallet",
   "Trust Wallet",
+  "Cookie",
+  "airdrops",
   "CoinDesk",
   "YouTube",
   "Argon",
@@ -50,7 +52,7 @@ const ALLOWED_PHRASES = [
 
 /** English UI/crypto roots — grep gate for all locales. */
 const EN_DENY =
-  /\b(?:testnets?|mainnets?|chain\s*id|cliff|tickers?|bonding|magic\s*links?|founding|bount(?:y|ies)|million\s+founders?|changelogs?|(?:un)?bonding|whitelists?|blacklists?|memecoins?|leaderboards?|whitepapers?|litepapers?|airdrops?|timelocks?|off[\s-]chains?|on[\s-]chains?|magic|dashboards?|referrals?|invites?|governances?|swaps?|stakings?|stake|vestings?|multisigs?|explorers?|factories?|human\s+passports?)\b/gi;
+  /\b(?:testnets?|mainnets?|chain\s*id|cliff|tickers?|bonding|magic\s*links?|founding|bount(?:y|ies)|million\s+founders?|changelogs?|(?:un)?bonding|whitelists?|blacklists?|memecoins?|leaderboards?|whitepapers?|litepapers?|airdrops?|timelocks?|off[\s-]chains?|on[\s-]chains?|magic|dashboards?|referrals?|invites?|governances?|swaps?|stakings?|stake|vestings?|multisigs?|explorers?|factories?|human\s+passports?|onboardings?|finaliz(?:e|es|ed|ing)|verified|claims?)\b/gi;
 
 const EN_WORD_DENY = new Set(
   [
@@ -104,8 +106,28 @@ const EN_WORD_DENY = new Set(
     "curve",
     "human",
     "passport",
+    "onboarding",
+    "claim",
+    "claims",
+    "finalize",
+    "verified",
+    "seed",
+    "vest",
+    "email",
+    "wallet",
   ].map((w) => w.toLowerCase()),
 );
+
+/** Calques and mixed-language phrases in gate locales (all langs). */
+const CALQUE_PATTERNS = [
+  { re: /绑定曲线/g, tag: "绑定曲线" },
+  { re: /curva de vinculación/gi, tag: "curva de vinculación" },
+  { re: /кривая привязки/gi, tag: "кривая привязки" },
+  { re: /\bthe fee split\b/gi, tag: "the fee split" },
+  { re: /\bverified-/gi, tag: "verified-" },
+  { re: /\bGrowth claim\b/gi, tag: "Growth claim" },
+  { re: /\bGrowth claims\b/gi, tag: "Growth claims" },
+];
 
 export function flattenStrings(value, prefix = "", out = new Map()) {
   if (typeof value === "string") out.set(prefix, value);
@@ -141,13 +163,22 @@ function denyListHits(stripped) {
   return [...new Set(hits)];
 }
 
+function calqueHits(value) {
+  const hits = [];
+  for (const { re, tag } of CALQUE_PATTERNS) {
+    if (re.test(value)) hits.push(tag);
+    re.lastIndex = 0;
+  }
+  return [...new Set(hits)];
+}
+
 /** ru/zh/es: banned English roots (grep) plus en-deny Latin tokens in ru/zh. */
 export function latinViolationsInValue(value, lang) {
   const stripped = stripForScan(value);
   if (!stripped.trim()) return [];
 
-  const hits = denyListHits(stripped);
-  if (lang === "es") return hits;
+  const hits = [...calqueHits(value), ...denyListHits(stripped)];
+  if (lang === "es") return [...new Set(hits)];
 
   const words = stripped.match(LATIN) ?? [];
   for (const w of words) {
