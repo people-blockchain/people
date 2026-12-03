@@ -2,13 +2,13 @@
 /**
  * CLI: remaining mixed strings per locale across COMPLETE_SURFACES.
  */
-import { COMPLETE_SURFACES, NON_EN, findMixedStrings } from "./surface-i18n-audit.mjs";
+import { COMPLETE_SURFACES, STRICT_GATE_LANGS, findMixedStrings } from "./surface-i18n-audit.mjs";
 
-const byLang = Object.fromEntries(NON_EN.map((l) => [l, 0]));
+const byLang = Object.fromEntries(STRICT_GATE_LANGS.map((l) => [l, 0]));
 const detail = {};
 
 for (const surface of COMPLETE_SURFACES) {
-  for (const lang of NON_EN) {
+  for (const lang of STRICT_GATE_LANGS) {
     const { mixed, missing } = findMixedStrings(surface, lang);
     if (missing) {
       detail[`${surface}-${lang}`] = ["(missing file)"];
