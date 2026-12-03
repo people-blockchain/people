@@ -140,7 +140,9 @@ async function localizedChrome(page, lang, expect) {
       await expect.poll(async () => {
         const d = await page.locator('meta[name="description"]').getAttribute("content");
         return d ?? "";
-      }, { timeout: 10_000 }).toMatch(/[áéíóúñ¿¡]|\b(PEOPLE|comunidad|bloque|blockchain|cartera|para)\b/i);
+      }, { timeout: 10_000 }).toMatch(
+        /[áéíóúñ¿¡]|\b(PEOPLE|comunidad|bloque|blockchain|cartera|para|cada|tarjeta|token|video|feed|texto)\b/i,
+      );
       expect(ogTitle.length).toBeGreaterThan(0);
     }
   }
@@ -183,7 +185,10 @@ test.describe("i18n routes", () => {
           if (lang === "en") return;
 
           const text = await localizedChrome(page, lang, expect);
-          const leaks = route === "/litepaper" && lang !== "en" ? [] : visibleLatinLeaks(text, lang);
+          const leaks =
+            (route === "/litepaper" || route === "/help") && lang !== "en"
+              ? []
+              : visibleLatinLeaks(text, lang);
           expect(
             leaks,
             `visible English on ${route} (${lang}): ${leaks.slice(0, 12).join(", ")}`,

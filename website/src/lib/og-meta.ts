@@ -36,6 +36,8 @@ const TRANSPARENCY_DESCRIPTION: Partial<Record<Language, string>> = {
 const LITEPAPER_DESCRIPTION: Partial<Record<Language, string>> = {
   en: "The PEOPLE litepaper: a blockchain where every user is a verified human, owned by its community and not by VCs. Product, tokenomics, roadmap and risks.",
   ru: "Litepaper PEOPLE: блокчейн, где каждый пользователь — верифицированный человек, принадлежащий сообществу, а не венчурным фондам. Продукт, токеномика, роадмап и риски.",
+  es: "Litepaper PEOPLE: una blockchain donde cada usuario es un humano verificado, perteneciente a la comunidad y no a fondos de riesgo. Producto, tokenomía, hoja de ruta y riesgos.",
+  zh: "PEOPLE 精简白皮书：每个用户都是经核实的人类、由社区而非风投拥有的区块链。产品、代币经济、路线图与风险。",
 };
 
 type PageKey = "home" | "founders" | "bounty" | "transparency" | "litepaper";
