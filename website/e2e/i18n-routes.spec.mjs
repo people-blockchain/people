@@ -69,7 +69,11 @@ function visibleLatinLeaks(text, lang) {
           .map((line) => line.trim())
           .filter((line) => {
             if (!line) return false;
-            if (/\bcurl\b|git clone|npm run|docker build|\/dist\/|index\.html\b|Proof of Humanity|\bghcr\.io\b/i.test(line))
+            if (
+              /\bcurl\b|git clone|npm run|docker build|\/dist\/|index\.html\b|Proof of Humanity|\bghcr\.io\b|https?:\/\//i.test(
+                line,
+              )
+            )
               return false;
             if (lang === "ru" && /[Ѐ-ӿ]/.test(line)) return false;
             if (lang === "zh" && /[\u4e00-\u9fff]/.test(line)) return false;
