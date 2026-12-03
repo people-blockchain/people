@@ -1,7 +1,7 @@
 {
   "tag": "المؤسسون",
   "title": "مليون مؤسس",
-  "lead": "انضم إلى مليون شخص موثَّق يبني PEOPLE Blockchain قبل PEOPLE Mainnet Beta. يُسجَّل رقم المؤسس ونقاط النشاط على testnet اليوم.",
+  "lead": "انضم إلى مليون شخص موثَّق يبني PEOPLE Blockchain قبل PEOPLE Mainnet Beta. يُسجَّل رقم المؤسس ونقاط النشاط على الشبكة التجريبية اليوم.",
   "preliminaryBanner": "أرقام مبدئية — أوزان النقاط والمضاعفات والحدود اليومية قد تتغير قبل PEOPLE Mainnet Beta.",
   "counterLabel": "المؤسسون الموثَّقون",
   "goalLabel": "الهدف قبل PEOPLE Mainnet Beta",
@@ -56,7 +56,7 @@
     },
     {
       "id": "swap",
-      "label": "تبادل على testnet PEOPLE Blockchain (97401), min {{swapMin}} PPL",
+      "label": "مبادلة على الشبكة التجريبية PEOPLE Blockchain (97401)، بحد أدنى {{swapMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
@@ -134,20 +134,20 @@
   "visibilityError": "تعذّر الحفظ.",
   "loading": "جارٍ التحميل…",
   "discoverCta": "خلاصة المشاريع",
-  "swapCta": "تبادل على testnet",
+  "swapCta": "مبادلة على الشبكة التجريبية",
   "createTokenCta": "إطلاق رمز",
   "refresh": "تحديث",
   "live": "مباشر",
-  "mainnetRulesTitle": "قواعد مكافآت mainnet (مبدئية)",
-  "mainnetRulesPoh": "بدون إثبات الإنسان لا يُتراكم شيء: لا نقاط مؤسس على testnet ولا مكافآت PPL شخصية على mainnet حتى يُوثَّق الحساب ويُربط المحفظة.",
+  "mainnetRulesTitle": "قواعد مكافآت الشبكة الرئيسية (مبدئية)",
+  "mainnetRulesPoh": "بدون إثبات الإنسان لا يُتراكم شيء: لا نقاط مؤسس على الشبكة التجريبية ولا مكافآت PPL شخصية على الشبكة الرئيسية حتى يُوثَّق الحساب ويُربط المحفظة.",
   "mainnetRulesVestingTitle": "فتح المكافأة الشخصية",
   "mainnetRulesVestingBullets": [
-    "في اليوم الأول من mainnet يُفتح 10% من مكافأتك الشخصية المحوّلة (للمؤسسين الموثَّقين فقط).",
+    "في اليوم الأول من الشبكة الرئيسية يُفتح 10% من مكافأتك الشخصية المحوّلة (للمؤسسين الموثَّقين فقط).",
     "الـ 90% المتبقية تُفتح بشرائح أسبوعية متساوية على مدى 12 شهرًا بالضبط.",
     "كل شهر ميلادي يتطلب إجراءً مؤهَّلًا واحدًا على الأقل على السلسلة أو في خلاصة المشاريع. إن مر شهر بلا نشاط يتوقف الفتح الأسبوعي حتى العودة؛ الأسابيع الفائتة لا تُتخطى.",
-    "نقاط testnet منفصلة؛ هذه القواعد تنطبق على PPL على mainnet."
+    "نقاط الشبكة التجريبية منفصلة؛ هذه القواعد تنطبق على PPL على الشبكة الرئيسية."
   ],
-  "mainnetRulesSaleFeeTitle": "رسوم البيع المبكر (أول 30 يومًا من mainnet)",
+  "mainnetRulesSaleFeeTitle": "رسوم البيع المبكر (أول 30 يومًا من الشبكة الرئيسية)",
   "mainnetRulesSaleFeeBody": "عند بيع PPL المفتوح خلال أول 30 يومًا بعد الإطلاق، تُخصم رسوم بالـ PPL: 10% في اليوم الأول، تنخفض خطيًا إلى 0% في اليوم 30. تذهب إلى مجمع المجتمع.",
   "mainnetRulesStakingTitle": "مكافأة تخزين المؤسسين",
   "mainnetRulesStakingBullets": [
@@ -158,8 +158,8 @@
   "heroEyebrow": "STAND",
   "heroTitleWithNumber": "كن مؤسسًا رقم {{n}} قبل PEOPLE Mainnet Beta",
   "heroTitleFallback": "كن من أوائل المؤسسين قبل إطلاق PEOPLE Mainnet Beta",
-  "heroSub": "يحصل المشاركون الموثَّقون على رقمهم ومكافأة الدخول المبكر ونقاط النشاط على testnet PEOPLE Blockchain.",
-  "demoAirdropTitle": "رموز تجريبية على testnet",
+  "heroSub": "يحصل المشاركون الموثَّقون على رقمهم ومكافأة الدخول المبكر ونقاط النشاط على الشبكة التجريبية PEOPLE Blockchain.",
+  "demoAirdropTitle": "رموز تجريبية على الشبكة التجريبية",
   "demoAirdropReceived": "تم الاستلام: 100 × 6 رموز",
   "demoAirdropPending": "تُرسل الرموز التجريبية تلقائيًا بعد التحقق من المستوى 1.",
   "demoAirdropClaiming": "جارٍ إرسال الرموز التجريبية…",
