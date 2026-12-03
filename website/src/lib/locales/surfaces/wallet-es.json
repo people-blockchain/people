@@ -50,7 +50,7 @@
   "signInGoogle": "Continuar",
   "signInMagicCta": "Continuar",
   "signInEmailLabel": "Correo electrónico",
-  "signInEmailPlaceholder": "you@example.com",
+  "signInEmailPlaceholder": "tu@example.com",
   "signInDivider": "O usa una contraseña en este dispositivo",
   "signInOpening": "Abriendo tu PEOPLE Wallet…",
   "signInUnavailable": "El inicio de sesión en la billetera por cuenta no está disponible en este despliegue.",
