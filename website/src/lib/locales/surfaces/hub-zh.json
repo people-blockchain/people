@@ -52,7 +52,7 @@
       },
       {
         "id": "lines",
-        "label": "L1 70% → L2 30%",
+        "label": "两条线：L1 70% → L2 30%",
         "sub": "两条付费 Growth 推荐线"
       }
     ]
@@ -67,7 +67,7 @@
         "id": "allocation",
         "kicker": "TOKEN FACTORY",
         "title": "每个新代币的 10% 进入社区池",
-        "body": "发布时，创建者也可将曲线上未售出部分（最多约 17%）送入社区池而非销毁 — 合计最高 27%。 每个新代币发行时有 10% 保证进入其社区池。曲线剩余（约 17%）进入社区池或被销毁——创建者在发行时选择一次。 池由 PEOPLE timelock 治理，向已验证参与者随时间支付，非即时到账；这不是收益承诺。 Not a personal payout, and not 10% of every fee..",
+        "body": "发布时，创建者也可将曲线上未售出部分（最多约 17%）送入社区池而非销毁 — 合计最高 27%。每个新代币发行时有 10% 保证进入其社区池。曲线剩余（约 17%）进入社区池或被销毁——创建者在发行时选择一次。池由 PEOPLE timelock 治理，向已验证参与者随时间支付，非即时到账；这不是收益承诺，也不是个人付款，更不是每笔手续费的 10%。",
         "href": "/create/token",
         "cta": "创建代币"
       },
@@ -75,7 +75,7 @@
         "id": "fees",
         "kicker": "网络经济",
         "title": "手续费不会消失——会被路由",
-        "body": "符合条件的网络手续费遵循已批准的 the fee split。这是网络经济路由，不是承诺每位参与者都能从每笔手续费中获得支付。",
+        "body": "符合条件的网络手续费遵循已批准的手续费拆分。这是网络经济路由，不是承诺每位参与者都能从每笔手续费中获得支付。",
         "href": "#economics",
         "cta": "手续费路由"
       },
@@ -83,7 +83,7 @@
         "id": "partner",
         "kicker": "GROWTH REFERRAL",
         "title": "Growth 奖励预算的 L1 70% · L2 30%",
-        "body": "Growth Pool（符合条件手续费的 15%）资助两条付费推荐线：Growth 奖励预算的 L1 70% 与 L2 30%。有别于 Token Factory 供给和 the fee split 手续费拆分。",
+        "body": "Growth Pool（符合条件手续费的 15%）资助两条付费推荐线：Growth 奖励预算的 L1 70% 与 L2 30%。有别于 Token Factory 供给和网络手续费拆分。",
         "href": "#partner",
         "cta": "Growth 推荐"
       }
@@ -93,9 +93,9 @@
     "id": "partner",
     "tag": "GROWTH REFERRAL",
     "title": "You → L1 → L2",
-    "subtitle": "现行 Beta Growth 兑付：Growth 奖励预算的 L1 70% · L2 30%。Growth Pool 为符合条件手续费的 15%。有别于网络手续费的 the fee split 去向，也有别于每个新代币进入社区池的 最高27%。",
+    "subtitle": "现行 Beta Growth 兑付：Growth 奖励预算的 L1 70% · L2 30%。Growth Pool 为符合条件手续费的 15%。有别于网络手续费去向，也有别于每个新代币进入社区池的最高 27%。",
     "you": "你",
-    "budgetNote": "百分比是 the fee split 把符合条件手续费的 15% 路由进 Growth Pool 之后，Growth 奖励预算的份额——不是每笔网络手续费的份额。",
+    "budgetNote": "百分比是手续费拆分把符合条件手续费的 15% 路由进 Growth Pool 之后，Growth 奖励预算的份额——不是每笔网络手续费的份额。",
     "detailsTitle": "Growth 推荐如何运作",
     "details": [
       {
@@ -104,7 +104,7 @@
       },
       {
         "title": "与手续费和代币分开",
-        "body": "L1/L2 的 Growth 权重不是 the fee split 网络手续费拆分，也不是每个新代币进入社区池的 最高27%。Growth Pool 是带有自身结算规则的 the fee split 手续费去向。"
+        "body": "L1/L2 的 Growth 权重不是网络手续费拆分，也不是每个新代币进入社区池的最高 27%。Growth Pool 是带有自身结算规则的手续费去向。"
       },
       {
         "title": "本站",
@@ -164,7 +164,7 @@
       {
         "id": "economics",
         "title": "经济",
-        "summary": "符合条件的网络手续费遵循已批准的 the fee split。用户代币市场是另一条通道。"
+        "summary": "符合条件的网络手续费遵循已批准的 手续费拆分。用户代币市场是另一条通道。"
       },
       {
         "id": "participation",
@@ -207,7 +207,7 @@
       {
         "id": "grow",
         "title": "GROW",
-        "summary": "Growth Pool 是 the fee split 手续费去向 — 不是保证或被动收入。",
+        "summary": "Growth Pool 是 手续费拆分 手续费去向 — 不是保证或被动收入。",
         "href": "#economics"
       },
       {
@@ -258,7 +258,7 @@
         "id": "community",
         "title": "COMMUNITY",
         "summary": "网络手续费与每个代币的社区份额留在独立通道中。",
-        "detail": "以 PPL 计价的网络手续费遵循 the fee split。标准用户创建代币将该代币供给的 最高27% 送入其自身社区池 — 那不是网络手续费。"
+        "detail": "以 PPL 计价的网络手续费遵循 手续费拆分。标准用户创建代币将该代币供给的 最高27% 送入其自身社区池 — 那不是网络手续费。"
       }
     ],
     "storyCta": "完整可视化故事"
@@ -275,7 +275,7 @@
       },
       {
         "title": "NETWORK",
-        "body": "计量实时手续费拆分器按 the fee split 路由的符合条件协议手续费。"
+        "body": "计量实时手续费拆分器按 手续费拆分 路由的符合条件协议手续费。"
       },
       {
         "title": "FEES",
@@ -321,7 +321,7 @@
         "tone": "brand"
       },
       {
-        "label": "Community Pool",
+        "label": "社区池",
         "pct": 25,
         "tone": "value"
       },
@@ -473,7 +473,7 @@
       {
         "href": "#economics",
         "label": "网络手续费",
-        "hint": "符合条件的 PPL 手续费的 the fee split 路由"
+        "hint": "符合条件的 PPL 手续费的 手续费拆分 路由"
       }
     ]
   }
