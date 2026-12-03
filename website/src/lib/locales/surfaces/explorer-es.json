@@ -5,6 +5,7 @@
   "searchHint": "Dirección, id de transacción o altura de bloque",
   "blocks": "Bloques",
   "transactions": "Transacciones",
+  "recentTransactionsEmpty": "No hay transacciones en los últimos 40 bloques.",
   "tokens": "Tokens",
   "nfts": "NFTs",
   "contracts": "Contratos",
