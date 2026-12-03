@@ -32,6 +32,8 @@ export type TokenomicsCopy = {
   circulatingTitle: string;
   circulatingLead: string;
   monthAxis: string;
+  circulatingEndCaption: string;
+  circulatingMonthsShort: string;
   saleTitle: string;
   saleLead: string;
   salePayTitle: string;
@@ -111,6 +113,8 @@ const en: TokenomicsCopy = {
   circulatingLead:
     "Estimated liquid PPL in circulation by month (0–120). DAO treasury stays off-chart until voted; LP allocation counts after the 2-year lock.",
   monthAxis: "Months after genesis",
+  circulatingEndCaption: "~{amount} PPL at month {months}",
+  circulatingMonthsShort: "mo",
   saleTitle: "Community sale",
   saleLead:
     "Up to 100M PPL are on the curve (10% of the fixed supply). The curve closes at $4M raised — about 88.83M PPL sold, at about $0.1615 per PPL. Table rows after $4M are not reachable.",
@@ -223,6 +227,8 @@ const ru: TokenomicsCopy = {
   circulatingLead:
     "Оценка ликвидных PPL по месяцам (0–120). Казна DAO не учитывается до голосования; ликвидность — после 2-летнего лока.",
   monthAxis: "Месяцы после genesis",
+  circulatingEndCaption: "~{amount} PPL на {months}-й месяц",
+  circulatingMonthsShort: "мес.",
   saleTitle: "Продажа сообществу",
   saleLead:
     "На кривой до 100M PPL (10% фиксированной эмиссии). Кривая закрывается при сборе $4M — около 88,83M проданных PPL, по цене около $0,1615 за PPL. Строки таблицы после $4M недостижимы.",
@@ -232,7 +238,7 @@ const ru: TokenomicsCopy = {
   saleDeliveryTitle: "Как получить PPL",
   saleDeliveryBody:
     "PPL зачисляются на ваш адрес в PEOPLE Mainnet Beta сразу, но отправить их другим людям можно после примерно 1 000 подтверждённых участников. Продать обратно могут только верифицированные пользователи, через 30 дней после каждой покупки.",
-  curveTitle: "Bonding curve",
+  curveTitle: "Кривая bonding",
   curveLead:
     "Экспоненциальная кривая: цена стартует с $0.005 за PPL и растёт с каждой покупкой, до потолка $0.25, пока кривая открыта. Выпуск закрывается при сборе $4M.",
   unsoldTitle: "Непроданные токены",

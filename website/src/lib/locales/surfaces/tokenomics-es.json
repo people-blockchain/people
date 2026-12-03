@@ -31,6 +31,8 @@
   "circulatingTitle": "Oferta en circulación",
   "circulatingLead": "PPL líquidos estimados por mes (0–120). La tesorería DAO no cuenta hasta votarse; liquidez tras el lock de 2 años.",
   "monthAxis": "Meses tras genesis",
+  "circulatingEndCaption": "~{amount} PPL en el mes {months}",
+  "circulatingMonthsShort": "mes",
   "saleTitle": "Venta comunitaria",
   "saleLead": "En la curva hay hasta 100M PPL (el 10 % de la oferta fija). La curva se cierra al reunir US$ 4M: unos 88,83M PPL vendidos, a unos US$ 0,1615 por PPL. Las filas de la tabla posteriores a US$ 4M son inalcanzables.",
   "salePayTitle": "Cómo pagarías",

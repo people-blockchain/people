@@ -65,7 +65,11 @@ export function TokenomicsPage() {
         <h2 className="text-h3 font-bold text-ink">{t.circulatingTitle}</h2>
         <p className="mt-3 text-sm leading-relaxed text-ink-2">{t.circulatingLead}</p>
         <div className="mt-6">
-          <CirculatingSupplyChart axisLabel={t.monthAxis} />
+          <CirculatingSupplyChart
+            axisLabel={t.monthAxis}
+            endCaptionTemplate={t.circulatingEndCaption}
+            monthsShort={t.circulatingMonthsShort}
+          />
         </div>
       </section>
 

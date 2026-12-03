@@ -31,6 +31,8 @@
   "circulatingTitle": "流通供应",
   "circulatingLead": "按月估算流通 PPL（0–120）。DAO 金库投票前不计入；流动性在 2 年锁定期后计入。",
   "monthAxis": "创世后月数",
+  "circulatingEndCaption": "约 {amount} PPL（第 {months} 个月）",
+  "circulatingMonthsShort": "月",
   "saleTitle": "社区销售",
   "saleLead": "曲线上最多有 1 亿 PPL（固定供应量的 10%）。曲线在募集 400 万美元时关闭——约售出 8883 万 PPL，价格约每 PPL 0.1615 美元。表中 400 万美元之后的行无法达到。",
   "salePayTitle": "你将如何支付",
@@ -88,7 +90,7 @@
     "第 5 年起，新发行每年最多 2%，且须社区治理投票。"
   ],
   "launchOrderTitle": "启动顺序",
-  "launchOrderBody": "PPL 销售将于 2026 年 12 月 1 日作为 PEOPLE Mainnet Beta 开启。人与人之间的转账将在约 1,000 名已验证参与者后启用。",
+  "launchOrderBody": "PPL 销售将于 2026 年 12 月 10 日作为 PEOPLE Mainnet Beta 开启。人与人之间的转账将在约 1,000 名已验证参与者后启用。",
   "pplFeeTariffsLink": "PPL 费率",
   "explorerLink": "浏览器",
   "backToDocsLink": "返回文档",
