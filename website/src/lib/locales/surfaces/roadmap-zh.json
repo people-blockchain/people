@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "路线图",
-    "description": "PEOPLE Blockchain 已上线、进行中及待批准的计划。"
+    "description": "PEOPLE Blockchain 今日已上线、正在建设及计划但尚未批准的内容。"
   },
-  "intro": "状态与 docs/ROADMAP.md 一致。",
+  "intro": "状态与 docs/ROADMAP.md 同源。数字与经济仍须社区治理决定。",
   "statusLabels": {
     "done": "已上线",
     "in_progress": "进行中",
@@ -24,16 +24,16 @@
       "summary": "在 EVM 上扩展 PEOPLE Blockchain 测试网。阶段 1（chain/）进行中；当前公开测试网仍在 legacy people-node 节点上，RPC 只读。"
     },
     "genesis-snapshot-0x": {
-      "title": "Estado en genesis",
-      "summary": "Exportar saldos al genesis de la nueva red conservando las mismas direcciones 0x."
+      "title": "状态快照写入创世块",
+      "summary": "将余额与账户导出至新链创世块，同时保留用户已使用的相同 0x 地址。"
     },
     "solidity-protocol-modules": {
-      "title": "Solidity: fábrica, curva, AMM, NFT",
+      "title": "Solidity：工厂、曲线、AMM、NFT",
       "summary": "协议模块已在测试网节点运行；目标是在 PEOPLE Blockchain 测试网上部署经审计的 Solidity，包括 Uniswap V2 风格 AMM。"
     },
     "fee-split-model-a": {
-      "title": "Reparto de comisiones (Model A)",
-      "summary": "Validadores 30%, pool comunitario 25%, tesoro 20%, liquidez 10%, Growth Pool 15%, quema 0%."
+      "title": "网络手续费分配（Model A）",
+      "summary": "验证者 30%、社区池 25%、国库 20%、流动性与生态 10%、Growth Pool 15%、销毁 0%。"
     },
     "tokenomics-1b-ppl": {
       "title": "1 mil millones de PPL",
@@ -44,40 +44,40 @@
       "summary": "项目卡片、反应、提问与统计。"
     },
     "ai-token-icons": {
-      "title": "Iconos IA para tokens",
+      "title": "AI 代币图标",
       "summary": "上线时生成代币图标。"
     },
     "evm-wallet-site-package": {
-      "title": "Carteras EVM en el sitio",
-      "summary": "JSON-RPC solo lectura (97401) activo; paquete MetaMask/Trust/WalletConnect próximo."
+      "title": "网站 EVM 钱包接入",
+      "summary": "只读 JSON-RPC（chain id 97401）已上线；MetaMask / Trust / WalletConnect 专用包即将推出。"
     },
     "community-ai-agent-wallet": {
       "title": "社区 AI 代理",
       "summary": "带限额与白名单的 多签金库，变更仅能通过代币投票 — 在浏览器公开可见。"
     },
     "oz-contract-builder": {
-      "title": "Constructor de contratos",
-      "summary": "Descríbelo en palabras sencillas; plantillas OpenZeppelin auditadas."
+      "title": "通俗语言合约构建器",
+      "summary": "用简单语言描述需求；我们组装经审计的 OpenZeppelin 模板并协助部署。"
     },
     "ai-anti-scam-guard": {
-      "title": "Escudo antifraude IA",
-      "summary": "Avisos antes de transferencias y contratos arriesgados."
+      "title": "AI 反诈骗防护",
+      "summary": "在向普通用户展示高风险转账与合约前发出警告。"
     },
     "ai-governance-summaries": {
-      "title": "Resúmenes IA de votos",
-      "summary": "Explicaciones breves y neutrales de votaciones on-chain."
+      "title": "AI 治理摘要",
+      "summary": "在网站上对链上投票提供简短、中性的说明。"
     },
     "rewards-proof-of-humanity": {
-      "title": "Recompensas con prueba de humanidad",
-      "summary": "Pagar aportes reales, no bots — registro de participante y humano verificado."
+      "title": "带人性证明的奖励",
+      "summary": "奖励真实贡献者而非机器人——基于参与者注册与已验证真人检查。"
     },
     "erc8004-x402-agents": {
-      "title": "ERC-8004 y x402",
-      "summary": "Registro de agentes y pagos compatibles con estándares emergentes."
+      "title": "ERC-8004 代理与 x402 支付",
+      "summary": "链上代理注册与支付通道，兼容新兴代理标准。"
     },
     "no-agent-memecoins": {
-      "title": "Sin memecoins para agentes",
-      "summary": "Los agentes sirven al trabajo comunitario, no a lanzar memes — política pendiente."
+      "title": "代理不发行模因币",
+      "summary": "社区 AI 代理用于实用自动化，而非模因代币发行——正式政策待批准。"
     },
     "site-wide-wallet-connect-modal": {
       "title": "全站页内钱包连接弹窗",

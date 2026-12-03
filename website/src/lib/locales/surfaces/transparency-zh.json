@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "title": "团队与透明度 | PEOPLE Blockchain",
+    "description": "PEOPLE Blockchain 的资金来源：无风险投资、小核心团队、固定 10 亿 PPL 供应、2/3 多签国库、AI 辅助安全审查（Claude Opus 5.5、GPT Astra、Fable 5.1、Gemini Argon）；尚无外部审计。"
+  },
+  "hero": {
+    "eyebrow": "透明度",
+    "title": "团队与透明度",
+    "lead": "谁在为 PEOPLE 工作、项目如何融资，以及任何人可在链上核实的内容。不公开团队成员姓名与面孔——以可核实的事实为准。",
+    "secondaryCta": "查看浏览器"
+  },
+  "investors": {
+    "eyebrow": "资金",
+    "title": "无投资者",
+    "body": "PEOPLE Blockchain 没有风险投资或私人投资者。开发由团队自筹，且没有早期投资者分配：无人因上线前投入的资金而持有代币。",
+    "points": [
+      "无 VC 轮次，也未向基金私募出售。",
+      "开发费用由团队自行承担。",
+      "创世分配中没有早期投资者份额。"
+    ]
+  },
+  "team": {
+    "eyebrow": "团队",
+    "title": "小核心团队",
+    "body": "一支小核心团队以项目名义工作，而非以个人名义。这既保护实际工作的人，也让项目凭交付成果而非照片上的面孔被评价。",
+    "points": [
+      "团队成员为自身安全保持隐私。",
+      "此处的信任不取决于是否认得面孔。",
+      "本页每条陈述都指向你可自行核对的数据。"
+    ]
+  },
+  "tokenomics": {
+    "eyebrow": "代币经济学",
+    "title": "固定供应、固定分配",
+    "lead": "总供应固定为 10 亿 PPL。创世六桶分配与代币经济学页面公布的一致：",
+    "supplyLabel": "总供应",
+    "supplyValue": "1,000,000,000 PPL",
+    "splitTitle": "创世分配",
+    "splitLead": "主网创世时固定 10 亿供应中的各桶份额。",
+    "bucketNote": "桶名称取自代币经济学页面——此处不另引入数字。",
+    "vestTitle": "团队归属",
+    "vestBody": "团队份额在上线时归属 0%：6 个月悬崖期，随后 18 个月线性解锁（共 24 个月）。",
+    "vestSplit": {
+      "genesis": "上线时",
+      "genesisPct": "0%",
+      "remainder": "6 个月悬崖期，随后 18 个月线性释放",
+      "remainderPct": "100%"
+    },
+    "linkCta": "完整代币经济学"
+  },
+  "treasury": {
+    "eyebrow": "国库",
+    "title": "国库与支出",
+    "body": "网络手续费国库为 PEOPLE 网络上的 2/3 多签；每笔支出在浏览器中可见。销售所得进入 Base 上的项目多签，地址在销售开放前公布。",
+    "points": [
+      "多签签名者地址在销售开放前公布。",
+      "每笔国库转出均为浏览器中的公开记录。",
+      "没有暗箱操作：任何人都可读取国库支出。"
+    ]
+  },
+  "audit": {
+    "eyebrow": "安全审查",
+    "title": "安全审查",
+    "body": "经 AI 模型审查：Claude Opus 5.5、GPT Astra、Fable 5.1、Gemini Argon（由项目团队运行）。这不是安全审计。尚无外部审计。漏洞赏金：在任意页面通过漏洞按钮报告问题。",
+    "placeholderTitle": "第三方审计报告",
+    "placeholderBody": "第三方安全审计报告一经可用将发布于此。在此之前，本站任何地方均不宣称已完成外部机构审计。"
+  },
+  "launch": {
+    "eyebrow": "上线计划",
+    "title": "百万创始人、测试网、PEOPLE Mainnet Beta",
+    "lead": "顺序固定，每一步仅在上一步完成后开放。",
+    "steps": [
+      {
+        "title": "带积分的公开测试网",
+        "body": "网络今日已向所有人开放。创始人获得编号、邀请他人，并在测试网上因真实操作赚取积分。"
+      },
+      {
+        "title": "1,000 名已验证用户",
+        "body": "在约 1,000 名已验证参与者之后，PEOPLE Mainnet Beta 上的人员间转账开放。"
+      },
+      {
+        "title": "国库多签",
+        "body": "网络手续费国库为 2/3 多签，支出在浏览器中可见。"
+      },
+      {
+        "title": "PEOPLE Mainnet Beta 与 PPL 销售",
+        "body": "PPL 销售将于 2026 年 12 月 10 日以 PEOPLE Mainnet Beta 形式开启：在 Base 上用 USDC 或 USDT（PplCurveHub）支付，PPL 立即计入 PEOPLE Mainnet Beta。约 1,000 名已验证参与者后开放人员间转账。"
+      }
+    ]
+  },
+  "community": {
+    "eyebrow": "社区",
+    "title": "社区计数器",
+    "lead": "从网络与创始人数据库读取的实时数字。数据源不可用时计数器会隐藏——本页无任何模拟数据。",
+    "verified": "已验证用户",
+    "countries": "国家/地区",
+    "tokens": "已创建代币",
+    "nfts": "已创建 NFT",
+    "hidden": "暂时不可用"
+  },
+  "ambassadors": {
+    "eyebrow": "大使",
+    "title": "顶级大使",
+    "lead": "按所邀请已验证用户数量排名的创始人。仅对选择公开展示的创始人显示姓名与头像。",
+    "empty": "尚无已验证邀请记录——有数据后列表即显示。",
+    "rank": "排名",
+    "founder": "创始人",
+    "wallet": "钱包",
+    "invites": "已验证邀请",
+    "ambassadorBadge": "大使"
+  },
+  "search": {
+    "eyebrow": "创始人查询",
+    "title": "查找创始人",
+    "lead": "按编号或钱包地址查询创始人。",
+    "placeholder": "创始人编号或 0x 钱包地址",
+    "button": "搜索",
+    "notFound": "没有与该编号或钱包地址匹配的创始人。",
+    "error": "查询服务暂时不可用。",
+    "founderLabel": "创始人编号",
+    "walletLabel": "钱包",
+    "countryLabel": "国家/地区",
+    "registeredLabel": "注册时间",
+    "privateNote": "该创始人未选择公开展示姓名或头像。"
+  },
+  "report": {
+    "eyebrow": "月度报告",
+    "title": "社区月度报告",
+    "lead": "根据所选月份从网络自身数据生成。",
+    "monthLabel": "月份",
+    "growthLabel": "增长",
+    "countriesLabel": "热门国家/地区",
+    "launchedLabel": "本月上线",
+    "newPeople": "名新已验证用户",
+    "launches": "次上线记录",
+    "nothing": "本月尚无记录。",
+    "error": "报告暂时不可用。"
+  }
+}

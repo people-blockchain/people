@@ -1,4 +1,6 @@
 import type { Language } from "./preferences";
+import transparencyEs from "./locales/surfaces/transparency-es.json" with { type: "json" };
+import transparencyZh from "./locales/surfaces/transparency-zh.json" with { type: "json" };
 import { resolveLocaleCopy } from "./locale-strict";
 
 /**
@@ -7,7 +9,7 @@ import { resolveLocaleCopy } from "./locale-strict";
  * Deliberately contains no team names, faces or invented partners: the page is
  * built on facts a visitor can verify (fixed supply, genesis split, onboarding
  * sequence). Only EN and RU are authored; every other locale falls back to EN
- * through the proxy below, the same way the referral surfaces do.
+ * through the proxy below. Spanish and Chinese are fully authored in locale JSON.
  */
 export type TransparencyCopy = {
   meta: { title: string; description: string };
@@ -380,7 +382,12 @@ const ru: TransparencyCopy = {
   },
 };
 
-const base: Record<string, TransparencyCopy> = { en, ru };
+const base: Record<string, TransparencyCopy> = {
+  en,
+  ru,
+  es: transparencyEs as TransparencyCopy,
+  zh: transparencyZh as TransparencyCopy,
+};
 
 /** Other locales read the English page rather than a half-translated one. */
 export const transparencyCopy: Record<Language, TransparencyCopy> = new Proxy(
