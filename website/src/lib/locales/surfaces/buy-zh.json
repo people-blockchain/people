@@ -294,7 +294,7 @@
     "bridgeClosed": "从其他网络付款将与销售同时开放。",
     "bridgeStatus": "兑换进行中。可在 {link} 查看进度。",
     "bridgeFailed": "兑换未完成。请在 scan.li.fi 查看状态或重试。",
-    "bridgeFundsHint": "如果组件提示“not enough funds”，请先为源网络上的钱包充值，否则无法完成兑换。",
+    "bridgeFundsHint": "如果组件提示“资金不足”，请先为源网络上的钱包充值，否则无法完成兑换。",
     "bridgeToAddressName": "您在 Base 上的钱包",
     "wrongNetwork": "购买在 Base 网络上进行。你的钱包当前在其他网络。",
     "switchToBase": "切换到 Base",
