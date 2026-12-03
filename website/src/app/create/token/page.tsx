@@ -2,20 +2,15 @@ import type { Metadata } from "next";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { FactoryWizard } from "@/components/factory/FactoryWizard";
-import { SITE_NAME } from "@/lib/site";
+import { factoryCopy } from "@/lib/factory-content";
+import { resolveRequestLang } from "@/lib/request-lang";
+import { buildDocumentTitleMetadata } from "@/lib/route-metadata";
 
-export const metadata: Metadata = {
-  title: "Create a token | PEOPLE Blockchain",
-  description: "No-code Token Factory: image, name, ticker, supply, pay in PPL.",
-  alternates: { canonical: "/create/token" },
-  openGraph: {
-    title: "Create a token",
-    description: "Launch a standard user token with the Token Factory form.",
-    type: "website",
-    siteName: SITE_NAME,
-    url: "/create/token",
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const lang = await resolveRequestLang();
+  const copy = factoryCopy[lang];
+  return buildDocumentTitleMetadata(lang, "createToken", "/create/token", copy.token.lead);
+}
 
 export default function CreateTokenPage() {
   return (

@@ -14,9 +14,8 @@ import {
 import { HomeWarmFoundersTeaser } from "@/components/home/HomeWarmFoundersTeaser";
 import { Footer } from "@/components/Footer";
 import { HomeJsonLd } from "@/components/home/HomeJsonLd";
-import { headers } from "next/headers";
-import { languageFromAcceptLanguage } from "@/lib/locale-detect";
 import { buildPageMetadata } from "@/lib/og-meta";
+import { resolveRequestLang } from "@/lib/request-lang";
 
 /**
  * Server-rendered per request so crawlers (WhatsApp, Telegram, Facebook, Twitter) get complete
@@ -24,7 +23,7 @@ import { buildPageMetadata } from "@/lib/og-meta";
  * object, so the full set (including image and url) is built here, localized from Accept-Language.
  */
 export async function generateMetadata(): Promise<Metadata> {
-  const lang = languageFromAcceptLanguage((await headers()).get("accept-language"));
+  const lang = await resolveRequestLang();
   return buildPageMetadata("home", lang);
 }
 

@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
-import { cookies, headers } from "next/headers";
-import { languageFromRequest } from "@/lib/locale-detect";
-import { languageCookieFromStore } from "@/lib/preferences";
 import { buildPageMetadata } from "@/lib/og-meta";
+import { resolveRequestLang } from "@/lib/request-lang";
 import { loadLitepaperMarkdown } from "@/lib/litepaper/content";
 import type { InlineNode, MdBlock } from "@/lib/litepaper/markdown";
 import { Navbar } from "@/components/Navbar";
@@ -11,16 +9,8 @@ import { LitepaperApp } from "@/components/litepaper/LitepaperApp";
 import { existsSync } from "node:fs";
 import path from "node:path";
 
-async function resolveLang(): Promise<ReturnType<typeof languageFromRequest>> {
-  const [cookieStore, headerStore] = await Promise.all([cookies(), headers()]);
-  return languageFromRequest(
-    languageCookieFromStore(cookieStore),
-    headerStore.get("accept-language"),
-  );
-}
-
 export async function generateMetadata(): Promise<Metadata> {
-  const lang = await resolveLang();
+  const lang = await resolveRequestLang();
   return buildPageMetadata("litepaper", lang);
 }
 
@@ -55,7 +45,7 @@ function splitHero(blocks: MdBlock[]) {
 }
 
 export default async function LitepaperPage() {
-  const lang = await resolveLang();
+  const lang = await resolveRequestLang();
   const { blocks } = loadLitepaperMarkdown(lang);
   const { heroTitle, heroTagline, mission, caption, bodyBlocks } = splitHero(blocks);
   const whitepaperAvailable = existsSync(
