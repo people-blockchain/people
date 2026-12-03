@@ -132,8 +132,19 @@ export function WalletTurnkeySignIn({
     }
   }, [c.turnkeyCreateFailed, c.upgradeWalletFailed, finish]);
 
+  // Match WalletCloudSignIn / WalletWeb3AuthSignIn: autoConnect only resumes for an
+  // existing Auth.js session. Guests on /login must not see turnkeyCreateFailed.
   useEffect(() => {
-    if (autoConnect) void start();
+    if (!autoConnect) return;
+    let cancelled = false;
+    void (async () => {
+      const user = await fetchAuthSessionUser();
+      if (!user?.id || cancelled) return;
+      await start();
+    })();
+    return () => {
+      cancelled = true;
+    };
   }, [autoConnect, start]);
 
   const verifyOtp = useCallback(async () => {
