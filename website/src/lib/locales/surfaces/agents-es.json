@@ -8,9 +8,9 @@
     "lead": "Un agente es software que puede enviar transacciones desde una billetera compartida — solo dentro de las reglas que tu comunidad define y aprueba."
   },
   "liveAgent": {
-    "badge": "Activo en red de prueba",
+    "badge": "Activo en testnet",
     "title": "Agente comunitario n.º 1",
-    "lead": "Un CommunityAgentWallet v2 real ya está gastando pequeñas cantidades en cadena, dentro de límites estrictos que cualquiera puede comprobar.",
+    "lead": "Un CommunityAgentWallet v2 real ya está gastando pequeñas cantidades on-chain, dentro de límites estrictos que cualquiera puede comprobar.",
     "walletLabel": "Cartera",
     "executorLabel": "Ejecutor",
     "guardianLabel": "Guardián (congelación instantánea)",
@@ -29,7 +29,7 @@
   "sections": {
     "how": {
       "title": "Cómo funciona",
-      "body": "La comunidad financia una billetera inteligente compartida. Un agente de IA propone pagos — para subvenciones, herramientas o servicios. Cada gasto debe respetar límites diarios y semanales y una lista de direcciones permitidas. Los titulares del token pueden cambiar las reglas por votación. Nada ocurre en secreto: cada acción tiene un hash que puedes abrir en el explorador."
+      "body": "La comunidad financia una billetera inteligente compartida. Un agente de IA propone pagos — para subvenciones, herramientas o servicios. Cada gasto debe respetar límites diarios y semanales y una lista de direcciones permitidas. Los titulares del token pueden cambiar las reglas por votación. Nada ocurre en secreto: cada acción tiene un hash que puedes abrir en el explorer."
     },
     "limits": {
       "title": "Límites y votación",
@@ -44,7 +44,7 @@
         },
         {
           "title": "Voto del Governor",
-          "text": "Cambiar los topes, la lista permitida o el propio agente requiere una votación en cadena del token."
+          "text": "Cambiar los topes, la lista permitida o el propio agente requiere una votación on-chain del token."
         },
         {
           "title": "Congelación de emergencia",
@@ -64,7 +64,7 @@
           "text": "Planeamos publicar cómo contamos un «agente activo» (por ejemplo, una billetera con al menos una transacción saliente al día) para que cualquiera pueda reproducir las cifras."
         },
         {
-          "title": "No es un lanzador de monedas meme",
+          "title": "No es un lanzador de memecoins",
           "text": "Los agentes son para trabajo real de la comunidad, no para lanzar tokens de broma."
         }
       ]
@@ -78,12 +78,12 @@
           "body": "Avisos antes de transferencias y contratos de riesgo, pensados para el día a día."
         },
         {
-          "title": "Resúmenes IA de votos de gobernanza",
-          "body": "Explicaciones breves y neutrales de votos en cadena en el sitio."
+          "title": "Resúmenes IA de votos de governance",
+          "body": "Explicaciones breves y neutrales de votos on-chain en el sitio."
         },
         {
           "title": "Registro de agentes ERC-8004 / pagos x402",
-          "body": "Registro en cadena de agentes y pagos compatibles con estándares emergentes."
+          "body": "Registro on-chain de agentes y pagos compatibles con estándares emergentes."
         }
       ]
     }
@@ -103,8 +103,8 @@
         "body": "Los topes, las listas permitidas y las congelaciones solo cambian por votación del token."
       },
       {
-        "title": "Visible en el explorador",
-        "body": "Cada pago es en cadena — la misma transparencia que cualquier otra billetera."
+        "title": "Visible en el explorer",
+        "body": "Cada pago es on-chain — la misma transparencia que cualquier otra billetera."
       },
       {
         "title": "Pensado para grupos",
@@ -133,7 +133,7 @@
       {
         "id": "confirm",
         "title": "Red",
-        "body": "La red confirma en cadena."
+        "body": "La red confirma on-chain."
       },
       {
         "id": "result",

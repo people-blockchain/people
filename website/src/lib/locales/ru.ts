@@ -1289,7 +1289,7 @@ export const ru: LocaleContent = {
     "mainnet": "Основная сеть",
     "mainnetTitle": "PEOPLE Mainnet Beta: оплата в USDC или USDT в сети Base; PPL зачисляются в сети PEOPLE.",
     "testnet": "Тестовая сеть",
-    "testnetTitle": "Тестовая сеть: тестовая сеть PEOPLE для создания токенов и NFT"
+    "testnetTitle": "Тестовая сеть PEOPLE: создание токенов и NFT"
   },
   "a11y": {
     "skipToContent": "К содержимому",

@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "Equipo y transparencia | PEOPLE Blockchain",
-    "description": "Cómo se financia PEOPLE Blockchain: sin capital riesgo, un equipo núcleo pequeño, suministro fijo de 1B PPL, multifirma de tesorería 2-de-3, revisiones de seguridad con IA (Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon); aún no hay auditoría externa."
+    "description": "Cómo se financia PEOPLE Blockchain: sin capital riesgo, un equipo núcleo pequeño, suministro fijo de 1B PPL, multisig de tesorería 2-de-3, revisiones de seguridad con IA (Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon); aún no hay auditoría externa."
   },
   "hero": {
     "eyebrow": "TRANSPARENCIA",
     "title": "Equipo y transparencia",
-    "lead": "Quién está detrás de PEOPLE, cómo se financia el proyecto y qué cualquiera puede verificar en cadena. Sin nombres del equipo ni caras — solo hechos verificables.",
+    "lead": "Quién está detrás de PEOPLE, cómo se financia el proyecto y qué cualquiera puede verificar on-chain. Sin nombres del equipo ni caras — solo hechos verificables.",
     "secondaryCta": "Revisar el explorador"
   },
   "investors": {
@@ -36,14 +36,14 @@
     "supplyLabel": "Suministro total",
     "supplyValue": "1,000,000,000 PPL",
     "splitTitle": "Reparto genesis",
-    "splitLead": "Cuotas del suministro fijo de mil millones en el genesis de red principal.",
+    "splitLead": "Cuotas del suministro fijo de mil millones en el genesis de mainnet.",
     "bucketNote": "Los nombres de los cubos provienen de la página de tokenomics; aquí no se introducen cifras aparte.",
-    "vestTitle": "devengo del equipo",
-    "vestBody": "La parte del equipo hace devengo al 0% en el lanzamiento: período de carencia de 6 meses y luego 18 meses de desbloqueo lineal (24 meses en total).",
+    "vestTitle": "Vesting del equipo",
+    "vestBody": "La parte del equipo hace vesting al 0% en el lanzamiento: período de carencia de 6 meses y luego 18 meses de desbloqueo lineal (24 meses en total).",
     "vestSplit": {
       "genesis": "En el lanzamiento",
       "genesisPct": "0%",
-      "remainder": "período de carencia de 6 meses, luego lineal durante 18 meses",
+      "remainder": "Cliff de 6 meses, luego lineal durante 18 meses",
       "remainderPct": "100%"
     },
     "linkCta": "Tokenomics completa"
@@ -51,9 +51,9 @@
   "treasury": {
     "eyebrow": "TESORERÍA",
     "title": "Tesorería y gastos",
-    "body": "La tesorería de comisiones de red es un multifirma 2-de-3 en la red PEOPLE; cada gasto es visible en el explorador. Los ingresos de la venta van al multifirma del proyecto en Base, publicado antes de abrir la venta.",
+    "body": "La tesorería de comisiones de red es un multisig 2-de-3 en la red PEOPLE; cada gasto es visible en el explorador. Los ingresos de la venta van al multisig del proyecto en Base, publicado antes de abrir la venta.",
     "points": [
-      "Las direcciones firmantes de los multifirmas se publican antes de abrir la venta.",
+      "Las direcciones firmantes de los multisigs se publican antes de abrir la venta.",
       "Cada transacción saliente de la tesorería es una entrada pública en el explorador.",
       "Nada se mueve en silencio: cualquiera puede leer los gastos de la tesorería."
     ]
@@ -61,30 +61,30 @@
   "audit": {
     "eyebrow": "REVISIONES DE SEGURIDAD",
     "title": "Revisiones de seguridad",
-    "body": "Revisado por modelos de IA: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (ejecutado por el equipo del proyecto). Esto no es una auditoría de seguridad. Aún no se ha hecho una auditoría externa. programa de recompensas por errores: informa de una vulnerabilidad con el botón de bug en cualquier página.",
+    "body": "Revisado por modelos de IA: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (ejecutado por el equipo del proyecto). Esto no es una auditoría de seguridad. Aún no se ha hecho una auditoría externa. Bug bounty: informa de una vulnerabilidad con el botón de bug en cualquier página.",
     "placeholderTitle": "Informe de auditoría externa",
     "placeholderBody": "Un informe de auditoría de seguridad de terceros se publicará aquí en cuanto esté disponible. Hasta entonces, en ningún lugar del sitio se afirma un resultado de auditoría externa."
   },
   "launch": {
     "eyebrow": "PLAN DE LANZAMIENTO",
-    "title": "Un millón de fundadores, red de prueba, PEOPLE red principal Beta",
+    "title": "Un millón de fundadores, red de prueba, PEOPLE Mainnet Beta",
     "lead": "El orden es fijo y cada paso se abre solo cuando el anterior está hecho.",
     "steps": [
       {
-        "title": "red de prueba pública con puntos",
-        "body": "La red ya está abierta para todos. Los fundadores obtienen su número, invitan gente y ganan puntos por acciones reales en la red de prueba."
+        "title": "Testnet pública con puntos",
+        "body": "La red ya está abierta para todos. Los fundadores obtienen su número, invitan gente y ganan puntos por acciones reales en la testnet."
       },
       {
         "title": "1.000 personas verificadas",
-        "body": "Las transferencias entre personas en PEOPLE red principal Beta se abren tras unas 1.000 participantes verificados."
+        "body": "Las transferencias entre personas en PEOPLE Mainnet Beta se abren tras unas 1.000 participantes verificados."
       },
       {
-        "title": "multifirma de tesorería",
-        "body": "La tesorería de comisiones de red es un multifirma 2-de-3, de modo que los gastos son visibles en el explorador."
+        "title": "Multisig de tesorería",
+        "body": "La tesorería de comisiones de red es un multisig 2-de-3, de modo que los gastos son visibles en el explorador."
       },
       {
-        "title": "PEOPLE red principal Beta y la venta de PPL",
-        "body": "La venta de PPL abre el 10 de diciembre de 2026 como PEOPLE red principal Beta: pagas en USDC o USDT en Base (PplCurveHub) y los PPL se acreditan al instante en PEOPLE red principal Beta. Las transferencias entre personas se abren tras unas 1.000 participantes verificados."
+        "title": "PEOPLE Mainnet Beta y la venta de PPL",
+        "body": "La venta de PPL abre el 10 de diciembre de 2026 como PEOPLE Mainnet Beta: pagas en USDC o USDT en Base (PplCurveHub) y los PPL se acreditan al instante en PEOPLE Mainnet Beta. Las transferencias entre personas se abren tras unas 1.000 participantes verificados."
       }
     ]
   },

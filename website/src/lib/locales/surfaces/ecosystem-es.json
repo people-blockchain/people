@@ -36,7 +36,7 @@
     "people-wallet": {
       "summary": "Una billetera PPL no custodial en el navegador.",
       "summarySocial": "Una cartera PPL no custodial en el navegador, con inicio de sesión opcional con Google.",
-      "summaryCloud": "Una cartera PPL no custodial en el navegador, con inicio de sesión opcional con correo."
+      "summaryCloud": "Una cartera PPL no custodial en el navegador, con inicio de sesión opcional con email."
     },
     "people-explorer": {
       "summary": "Bloques, transacciones, direcciones, tokens y NFT en la red de prueba pública."

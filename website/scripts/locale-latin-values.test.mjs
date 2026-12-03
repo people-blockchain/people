@@ -9,7 +9,7 @@ import assert from "node:assert/strict";
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { flattenStrings, latinViolationsInValue } from "./locale-latin-scan.mjs";
+import { flattenStrings, latinViolationsInValue, skipValuePath } from "./locale-latin-scan.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const surfaces = join(root, "src/lib/locales/surfaces");
@@ -24,17 +24,6 @@ function collectSurfaceFiles() {
     }
   }
   return out.sort();
-}
-
-/** Internal routing ids — not shown as UI copy. */
-function skipValuePath(path) {
-  return (
-    /\.id$/.test(path) ||
-    /\.id\[\d+\]$/.test(path) ||
-    path.endsWith(".code") ||
-    /\.stations\[\d+\]$/.test(path) ||
-    /\.hello\[\d+\]$/.test(path)
-  );
 }
 
 function scanFile(relPath, lang, getValues) {

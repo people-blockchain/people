@@ -1,10 +1,10 @@
 {
   "tag": "创始人",
   "title": "百万创始人",
-  "lead": "在 PEOPLE 主网 Beta 之前，与一百万已验证的人一起建设 PEOPLE Blockchain。您的创始人编号和活动积分今天起在 测试网 上记录。",
-  "preliminaryBanner": "初步数值 — 积分权重、倍数和每日上限可能在 PEOPLE 主网 Beta 前调整。",
+  "lead": "在 PEOPLE Mainnet Beta 之前，与一百万已验证的人一起建设 PEOPLE Blockchain。您的创始人编号和活动积分今天起在 testnet 上记录。",
+  "preliminaryBanner": "初步数值 — 积分权重、倍数和每日上限可能在 PEOPLE Mainnet Beta 前调整。",
   "counterLabel": "已验证创始人",
-  "goalLabel": "PEOPLE 主网 Beta 前目标",
+  "goalLabel": "PEOPLE Mainnet Beta 前目标",
   "yourNumber": "创始人 #{{n}}",
   "multiplierLabel": "早期加入倍数",
   "multiplierValue": "×{{x}}",
@@ -23,22 +23,22 @@
   "pointsTodayHint": "每项操作及总计均有每日上限（UTC）。",
   "dailyCapValue": "1000",
   "poolTitle": "赛季奖励池",
-  "poolProgramLine": "项目池：{{program}} PPL（社区 与奖励排放的 5%）。",
+  "poolProgramLine": "项目池：{{program}} PPL（Community 与奖励排放的 5%）。",
   "poolSeasonLine": "第 1 赛季池：{{season}} PPL。",
   "poolFormula": "赛季结束时：你的 PPL 份额 =（你的积分 ÷ 所有创始人积分总和）× 赛季池。",
   "poolEstimateLabel": "实时估算",
   "poolEstimateValue": "当前 1 积分 ≈ {{ppl}} PPL",
   "poolEstimatePending": "创始人获得积分后将显示估算。",
   "verificationTitle": "验证等级（免费）",
-  "verificationLead": "1 级：创建或连接钱包，然后在我们的 Telegram 机器人中分享一次手机号（基础积分的 50%；每位创始人一个号码）。2 级：身份验证（基础积分的 100%）。验证免费。",
+  "verificationLead": "1 级：创建或连接钱包，然后在我们的 Telegram 机器人中分享一次手机号（基础积分的 50%；每位创始人一个号码）。2 级：Human Passport（基础积分的 100%）。验证免费。",
   "verificationLevelLabel": "你的等级",
   "verificationLevel0": "0 级 — 完成 1 级才能赚取积分",
   "verificationLevel1": "1 级 — 基础积分的 50%",
-  "verificationLevel2": "2 级 — 身份验证，基础积分的 100%",
+  "verificationLevel2": "2 级 — Human Passport，基础积分的 100%",
   "verificationTelegramCta": "通过 Telegram 验证",
   "verificationTelegramLoading": "正在准备链接…",
   "verificationTelegramStatusVerified": "Telegram：手机号已验证（1 级 — 基础积分的 50%）",
-  "verificationHumanPassportCta": "通过 身份验证 验证",
+  "verificationHumanPassportCta": "通过 Human Passport 验证",
   "verificationConfiguredOff": "此环境尚未配置。",
   "actionsTitle": "可获得积分的操作",
   "actions": [
@@ -55,13 +55,13 @@
       "limit": "20/day"
     },
     {
-      "id": "兑换",
+      "id": "swap",
       "label": "在 PEOPLE Blockchain 测试网 (97401) 兑换，最少 {{swapMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
     {
-      "id": "质押",
+      "id": "stake",
       "label": "在 PEOPLE Blockchain 测试网质押 PPL（新增委托），最低 {{stakeMin}} PPL",
       "base": "50",
       "limit": "3/day"
@@ -91,7 +91,7 @@
       "limit": "10/day"
     },
     {
-      "id": "邀请",
+      "id": "invite",
       "label": "邀请已验证好友（对方验证并行动后）",
       "base": "300",
       "limit": "50/day"
@@ -134,7 +134,7 @@
   "visibilityError": "保存失败。",
   "loading": "加载中…",
   "discoverCta": "项目动态",
-  "swapCta": "在 测试网 兑换",
+  "swapCta": "在 testnet 兑换",
   "createTokenCta": "发行代币",
   "refresh": "刷新",
   "live": "实时",
@@ -156,8 +156,8 @@
     "解除质押：PPL 回到钱包前需等待 21 天。"
   ],
   "heroEyebrow": "STAND",
-  "heroTitleWithNumber": "在 PEOPLE 主网 Beta 前成为第 {{n}} 号创始人",
-  "heroTitleFallback": "在 PEOPLE 主网 Beta 启动前成为最早的一批创始人",
+  "heroTitleWithNumber": "在 PEOPLE Mainnet Beta 前成为第 {{n}} 号创始人",
+  "heroTitleFallback": "在 PEOPLE Mainnet Beta 启动前成为最早的一批创始人",
   "heroSub": "已验证参与者获得编号、早期入场奖励，以及在 PEOPLE Blockchain 测试网上的活动积分。",
   "demoAirdropTitle": "测试网演示代币",
   "demoAirdropReceived": "已领取：100 × 6 种代币",
@@ -165,6 +165,6 @@
   "demoAirdropClaiming": "正在发送演示代币…",
   "demoAirdropUnavailable": "此服务器尚未配置演示空投。",
   "demoAirdropCapReached": "前 10,000 份创始人演示包已全部领取。",
-  "verificationLeadSocial": "1 级：使用 Google 或邮箱登录，然后在我们的 Telegram 机器人中分享一次手机号（基础积分的 50%；每位创始人一个号码）。2 级：身份验证（基础积分的 100%）。验证免费。",
-  "verificationLeadCloud": "1 级：使用邮箱登录，然后在我们的 Telegram 机器人中分享一次手机号（基础积分的 50%；每位创始人一个号码）。2 级：身份验证（基础积分的 100%）。验证免费。"
+  "verificationLeadSocial": "1 级：使用 Google 或邮箱登录，然后在我们的 Telegram 机器人中分享一次手机号（基础积分的 50%；每位创始人一个号码）。2 级：Human Passport（基础积分的 100%）。验证免费。",
+  "verificationLeadCloud": "1 级：使用邮箱登录，然后在我们的 Telegram 机器人中分享一次手机号（基础积分的 50%；每位创始人一个号码）。2 级：Human Passport（基础积分的 100%）。验证免费。"
 }

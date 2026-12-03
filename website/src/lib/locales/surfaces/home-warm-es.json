@@ -18,19 +18,19 @@
     ],
     "sub": "Sin código, sin saber de cripto. Basta un teléfono o un navegador: crea una cartera en 30 segundos.",
     "pitchLine": "Un blockchain para gente normal: tu propio token, tarjetas NFT de club y recaudar dinero para una idea — sin código.",
-    "betaBadge": "PEOPLE red principal Beta · lanzamiento 10 dic",
+    "betaBadge": "PEOPLE Mainnet Beta · lanzamiento 10 dic",
     "countdown": {
       "days": "días",
       "hours": "h",
       "minutes": "min",
       "seconds": "seg",
       "dateLabel": "Abre",
-      "open": "red principal Beta está activa."
+      "open": "Mainnet Beta está activa."
     },
     "trustLine": "Solo personas verificadas · una persona, una dirección · Construido en Base",
     "ctaTestnet": "Empezar a crear",
     "ctaFounder": "Reclama tu asiento",
-    "ctaWallet": "Crear una cartera gratis",
+    "ctaWallet": "Crear una wallet gratis",
     "card": {
       "badge": "Ejemplo",
       "tokenName": "El token de tu comunidad",
@@ -39,8 +39,8 @@
     },
     "stages": [
       {
-        "id": "cartera",
-        "label": "Cartera en 30 segundos",
+        "id": "wallet",
+        "label": "Wallet en 30 segundos",
         "sub": "Las claves en tu móvil o navegador."
       },
       {
@@ -56,15 +56,15 @@
     ],
     "shareBadge": "Hasta un 10% para la comunidad",
     "peopleLine": "Tu gente, no las ballenas",
-    "saleNote": "PEOPLE red principal Beta abre el 10 de diciembre de 2026: paga en USDC o USDT en Base; los PPL se acreditan en PEOPLE red principal Beta."
+    "saleNote": "PEOPLE Mainnet Beta abre el 10 de diciembre de 2026: paga en USDC o USDT en Base; los PPL se acreditan en PEOPLE Mainnet Beta."
   },
   "community": {
     "eyebrow": "10 % garantizado para la comunidad",
     "title": "El 10 % de cada token nuevo va a tu gente — garantizado",
     "lead": "Al lanzar, el creador puede enviar el resto no vendido de la curva (hasta ~17 %) al pool en lugar de quemarlo — hasta 27 % en total.",
     "statLabel": "del suministro de cada token nuevo va a su pool de la comunidad",
-    "statNote": "El pool lo gobierna el bloqueo temporal de PEOPLE y se paga a personas verificadas con el tiempo, no al instante; no es una promesa de rendimiento.",
-    "footnote": "Las comisiones de la red se reparten por separado: {{comunidad}}% al pool de la comunidad, {{validators}}% a los validadores.",
+    "statNote": "El pool lo gobierna el timelock de PEOPLE y se paga a personas verificadas con el tiempo, no al instante; no es una promesa de rendimiento.",
+    "footnote": "Las comisiones de la red se reparten por separado: {{community}}% al pool de la comunidad, {{validators}}% a los validadores.",
     "cta": "A dónde van las comisiones",
     "href": "/how-it-works#hiw-fees"
   },
@@ -77,7 +77,7 @@
       {
         "id": "token",
         "title": "Lanza el token de tu club o comunidad en un minuto",
-        "body": "Elige un nombre, un símbolo, una imagen y un suministro. Paga la comisión de lanzamiento en PPL y el token queda activo en su propia curva de vinculación.",
+        "body": "Elige un nombre, un ticker, una imagen y un suministro. Paga la comisión de lanzamiento en PPL y el token queda activo en su propia curva de vinculación.",
         "href": "/create/token"
       },
       {
@@ -106,13 +106,13 @@
     "lead": "Tres reglas están integradas en el protocolo, no prometidas en una publicación.",
     "tiles": [
       {
-        "id": "comunidad-share",
+        "id": "community-share",
         "stat": "10%",
         "title": "de cada token nuevo va al pool de la comunidad de ese token",
         "body": "Al lanzar, el creador puede enviar el resto no vendido de la curva (hasta ~17 %) al pool en lugar de quemarlo — hasta 27 % en total. No a la red, no al creador. El pool propio del token, compartido con las personas que participan."
       },
       {
-        "id": "devengo",
+        "id": "vesting",
         "stat": "180 días",
         "title": "hasta que la parte del creador se desbloquea por completo",
         "body": "La asignación del creador se desbloquea de forma lineal en 180 días, así que no hay volcado el primer día."
@@ -121,7 +121,7 @@
         "id": "fees",
         "stat": "0%",
         "title": "de las comisiones de la red se quema — la gente las recibe en su lugar",
-        "body": "Cada comisión se reparte entre validadores, el pool de la comunidad, la tesorería, la liquidez y Crecimiento. Nada se destruye para fingir escasez."
+        "body": "Cada comisión se reparte entre validadores, el pool de la comunidad, la tesorería, la liquidez y Growth. Nada se destruye para fingir escasez."
       }
     ]
   },
@@ -153,10 +153,10 @@
     "note": "Bloques en vivo de la red PEOPLE."
   },
   "final": {
-    "title": "PEOPLE red principal Beta abre el 10 de diciembre. Asegura tu lugar en el programa fundador 1.000.",
+    "title": "PEOPLE Mainnet Beta abre el 10 de diciembre. Asegura tu lugar en el programa fundador 1.000.",
     "body": "Cada reporte de error y cada pregunta confundida va directo a lo que construimos después.",
     "ctaFounder": "Obtener mi número de fundador — gratis",
-    "ctaWallet": "Crear una cartera gratis",
+    "ctaWallet": "Crear una wallet gratis",
     "ctaExplore": "Mira el explorador",
     "socialLabel": "Síguenos"
   }

@@ -7,7 +7,7 @@
     "eyebrow": "Venta de PPL",
     "headline": "Cuanto antes compres, más bajo será el precio.",
     "lead": "Cada compra sube la curva, así que quienes llegan después pagan más. Por eso importa la apertura. Puedes vender de vuelta a los 30 días.",
-    "subUpcoming": "La venta de PPL abre el {date} como PEOPLE red principal Beta.",
+    "subUpcoming": "La venta de PPL abre el {date} como PEOPLE Mainnet Beta.",
     "subWhitelist": "La venta de PPL está abierta. Solo pueden comprar personas verificadas.",
     "subOpen": "La venta de PPL está abierta. Cualquier persona verificada puede comprar.",
     "subEnded": "La venta de PPL ha terminado.",
@@ -48,7 +48,7 @@
     "eyebrow": "Qué es PPL",
     "title": "PPL en tres líneas",
     "lines": [
-      "PPL es el token de PEOPLE red principal.",
+      "PPL es el token de PEOPLE mainnet.",
       "Su precio sigue una fórmula publicada de antemano: sube cuando se compra PPL y baja cuando se revende.",
       "PEOPLE no fija ni sube el precio. Nadie lo mueve a mano."
     ],
@@ -66,7 +66,7 @@
     "steps": [
       {
         "title": "Verifícate",
-        "body": "Demuestra una sola vez que eres una persona real: con Telegram (número de teléfono) o verificación de identidad."
+        "body": "Demuestra una sola vez que eres una persona real: con Telegram (número de teléfono) o Human Passport."
       },
       {
         "title": "Elige el importe y la red",
@@ -74,7 +74,7 @@
       },
       {
         "title": "PPL directo a tu billetera de PEOPLE",
-        "body": "Pagas en USDC o USDT, y el PPL se acredita al instante en tu dirección de PEOPLE red principal Beta."
+        "body": "Pagas en USDC o USDT, y el PPL se acredita al instante en tu dirección de PEOPLE Mainnet Beta."
       }
     ],
     "verifyLink": "Cómo verificarte"
@@ -128,9 +128,9 @@
       "La reserva son los USDC guardados en el contrato de venta. De ella se pagan las recompras, y sus comisiones se quedan en ella. Cuanto menor es la reserva, menor es el límite diario de recompra. La recompra sigue funcionando después del cierre de la curva, hasta que la reserva pase a liquidez.",
       "La reserva sale del contrato solo como liquidez de PPL, al cerrarse la curva o al lanzarse la red PEOPLE, y solo tras un aviso público de {releaseDays} días. Durante el aviso se detienen las compras nuevas, pero la recompra sigue funcionando.",
       "Tesorería: una billetera multifirma ({signersM} de {signersN} firmas) que recibe el otro {treasuryPct} de cada compra.",
-      "El multifirma puede pausar las compras y la recompra, y ajustar dentro de límites fijos, con 48 horas de retraso, la protección contra spam: cuántas compras y ventas al día y el importe mínimo. No puede retirar la reserva para sí: la reserva solo puede ir a un contrato de liquidez de PPL anunciado con 30 días de antelación. No puede cambiar la fórmula, los límites por dirección ni las comisiones, ni prolongar la venta.",
-      "La venta dura hasta recaudar {graduation} o {term} desde la apertura, lo que ocurra primero. El PPL no vendido va al Comunidad Pool. Las compras son definitivas.",
-      "Equipo: el {teamPct} de todo el PPL. Nada durante los primeros {período de carencia}; después, cada mes a lo largo de {linear}, a contar desde el lanzamiento completo de la red."
+      "El multisig puede pausar las compras y la recompra, y ajustar dentro de límites fijos, con 48 horas de retraso, la protección contra spam: cuántas compras y ventas al día y el importe mínimo. No puede retirar la reserva para sí: la reserva solo puede ir a un contrato de liquidez de PPL anunciado con 30 días de antelación. No puede cambiar la fórmula, los límites por dirección ni las comisiones, ni prolongar la venta.",
+      "La venta dura hasta recaudar {graduation} o {term} desde la apertura, lo que ocurra primero. El PPL no vendido va al Community Pool. Las compras son definitivas.",
+      "Equipo: el {teamPct} de todo el PPL. Nada durante los primeros {cliff}; después, cada mes a lo largo de {linear}, a contar desde el lanzamiento completo de la red."
     ]
   },
   "faq": {
@@ -139,11 +139,11 @@
     "items": [
       {
         "q": "¿Por qué hace falta verificarse?",
-        "a": "Para que cada comprador sea una persona real. Cada persona tiene una dirección y los límites se aplican a esa dirección, así que los bots no pueden multiplicarlos. La verificación es obligatoria durante toda la venta. Puedes verificarte con Telegram o verificación de identidad. No se escriben datos personales en la blockchain."
+        "a": "Para que cada comprador sea una persona real. Cada persona tiene una dirección y los límites se aplican a esa dirección, así que los bots no pueden multiplicarlos. La verificación es obligatoria durante toda la venta. Puedes verificarte con Telegram o Human Passport. No se escriben datos personales en la blockchain."
       },
       {
         "q": "¿Cuándo puedo enviar PPL a otras personas?",
-        "a": "El PPL se acredita en PEOPLE red principal Beta justo después de tu compra. Es la red principal real de PEOPLE, en una etapa inicial que llamamos beta, por lo que aún se aplican algunos límites. Al principio la red solo recibe PPL: las transferencias entre personas se abren después de unos 1000 participantes verificados. Hasta entonces puedes revender el PPL a la reserva con las reglas de arriba."
+        "a": "El PPL se acredita en PEOPLE Mainnet Beta justo después de tu compra. Es la red principal real de PEOPLE, en una etapa inicial que llamamos beta, por lo que aún se aplican algunos límites. Al principio la red solo recibe PPL: las transferencias entre personas se abren después de unos 1000 participantes verificados. Hasta entonces puedes revender el PPL a la reserva con las reglas de arriba."
       },
       {
         "q": "¿Desde qué redes puedo pagar?",
@@ -170,7 +170,7 @@
     "notes": [
       {
         "marker": "*",
-        "text": "PPL es el token de utilidad de PEOPLE red principal. Durante la venta su precio sigue la fórmula publicada; después lo marca el mercado y puede bajar tanto como subir. PPL no es un valor, ni una participación en una empresa, ni un depósito ni un producto de inversión. No se promete ni garantiza ningún beneficio, rentabilidad ni retorno. Las cifras mostradas antes de comprar son estimaciones; los importes exactos se confirman en cadena antes de firmar. Nada en esta página es asesoramiento de inversión, legal o fiscal."
+        "text": "PPL es el token de utilidad de PEOPLE mainnet. Durante la venta su precio sigue la fórmula publicada; después lo marca el mercado y puede bajar tanto como subir. PPL no es un valor, ni una participación en una empresa, ni un depósito ni un producto de inversión. No se promete ni garantiza ningún beneficio, rentabilidad ni retorno. Las cifras mostradas antes de comprar son estimaciones; los importes exactos se confirman en cadena antes de firmar. Nada en esta página es asesoramiento de inversión, legal o fiscal."
       },
       {
         "marker": "**",
@@ -178,7 +178,7 @@
       },
       {
         "marker": "***",
-        "text": "Las revisiones con IA mencionadas arriba las realizó el equipo del proyecto. No son una auditoría de seguridad y todavía no se ha hecho ninguna auditoría externa. Un programa de recompensas por errores reduce el riesgo, pero no lo elimina: ninguna revisión puede demostrar que un software no tenga fallos."
+        "text": "Las revisiones con IA mencionadas arriba las realizó el equipo del proyecto. No son una auditoría de seguridad y todavía no se ha hecho ninguna auditoría externa. Un bug bounty reduce el riesgo, pero no lo elimina: ninguna revisión puede demostrar que un software no tenga fallos."
       }
     ]
   },
@@ -218,14 +218,14 @@
     "belowMin": "Introduce un importe para ver tu cotización.",
     "cta": "Conecta una cartera para comprar",
     "ctaConnected": "Comprar PPL",
-    "wallets": "PEOPLE Cartera (crear o conectar una billetera) · MetaMask · Trust Cartera · WalletConnect",
+    "wallets": "PEOPLE Wallet (crear o conectar una billetera) · MetaMask · Trust Wallet · WalletConnect",
     "payModeLabel": "Cómo pagas",
     "payOnBase": "Pagar en Base",
     "payFromOther": "Pagar desde otra red",
     "basePayHint": "La venta está en Base. Paga con USDC o con USDT: primero se convierte a USDC.",
     "bridgeHint": "Elige tu red y tu token en el widget de abajo. Se cambian automáticamente a USDC en Base (a través de LI.FI); después confirma la compra.",
     "stableUsdtOption": "USDT (se convierte a USDC)",
-    "usdtConvertHint": "Paga con USDT: primero se convierte a USDC y la compra se ejecuta en USDC. Se aplica una pequeña comisión de intercambio.",
+    "usdtConvertHint": "Paga con USDT: primero se convierte a USDC y la compra se ejecuta en USDC. Se aplica una pequeña comisión de swap.",
     "usdtSwapTitle": "Convertir USDT a USDC",
     "usdtSwapAwaiting": "Convierte tu USDT arriba para desbloquear el botón de compra.",
     "usdtSwapReady": "Convertido. Termina tu compra en USDC abajo.",
@@ -273,14 +273,14 @@
     "riskTitle": "Aviso de riesgo",
     "riskBody": "Las criptomonedas conllevan riesgo: el precio puede bajar, quizá no puedas vender de inmediato y las compras no se reembolsan. Usa solo dinero que puedas permitirte perder.",
     "riskMoreToggle": "Todos los riesgos",
-    "riskMore": "Además: los PPL se acreditan en PEOPLE red principal Beta justo después de la compra, y las transferencias entre personas se abren después de unos 1000 participantes verificados. La venta de vuelta a la reserva es solo para usuarios verificados, 30 días después de cada compra y dentro de los límites diarios. El contrato de venta solo ha sido revisado por modelos de IA; todavía no hay auditoría externa. La multifirma del proyecto puede pausar las compras y la venta de vuelta.",
-    "saleTermsNote": "La venta dura hasta agotarse (la curva se cierra al reunir $4M) o 24 meses desde su apertura, lo que ocurra primero. No hay prórrogas. Los PPL no vendidos pasan al Comunidad Pool. No hay reembolsos: cada compra es definitiva.",
+    "riskMore": "Además: los PPL se acreditan en PEOPLE Mainnet Beta justo después de la compra, y las transferencias entre personas se abren después de unos 1000 participantes verificados. La venta de vuelta a la reserva es solo para usuarios verificados, 30 días después de cada compra y dentro de los límites diarios. El contrato de venta solo ha sido revisado por modelos de IA; todavía no hay auditoría externa. La multifirma del proyecto puede pausar las compras y la venta de vuelta.",
+    "saleTermsNote": "La venta dura hasta agotarse (la curva se cierra al reunir $4M) o 24 meses desde su apertura, lo que ocurra primero. No hay prórrogas. Los PPL no vendidos pasan al Community Pool. No hay reembolsos: cada compra es definitiva.",
     "termsAgree": "Al comprar aceptas los {terms}.",
     "termsLink": "Términos",
     "help": "¿Necesitas ayuda? {support}",
     "supportLink": "Soporte",
-    "noWalletHint": "¿Sin billetera? Crea o importa un PEOPLE Cartera, o conecta MetaMask / WalletConnect. Para pagar necesitas USDC en Base en esa billetera.",
-    "sellBackTerms": "Venta de vuelta a la reserva solo para usuarios verificados. Cada compra puede venderse 30 días después de hacerla, al precio de la curva en el momento de la venta. Límites: 2 % de la reserva en cualquier ventana móvil de 24 horas entre todos, y $2.000 por dirección en una ventana móvil de 24 horas. Los PPL vuelven a la billetera de venta en PEOPLE red principal Beta; no se queman. Comisión del 1,5 %; 3 % solo sobre la parte de las ventas de esas 24 horas que supere el 1 % de la reserva. Sigue abierta después del cierre de la curva, hasta que la reserva pase a liquidez. Recibes el dinero en USDC en la red Base.",
+    "noWalletHint": "¿Sin billetera? Crea o importa un PEOPLE Wallet, o conecta MetaMask / WalletConnect. Para pagar necesitas USDC en Base en esa billetera.",
+    "sellBackTerms": "Venta de vuelta a la reserva solo para usuarios verificados. Cada compra puede venderse 30 días después de hacerla, al precio de la curva en el momento de la venta. Límites: 2 % de la reserva en cualquier ventana móvil de 24 horas entre todos, y $2.000 por dirección en una ventana móvil de 24 horas. Los PPL vuelven a la billetera de venta en PEOPLE Mainnet Beta; no se queman. Comisión del 1,5 %; 3 % solo sobre la parte de las ventas de esas 24 horas que supere el 1 % de la reserva. Sigue abierta después del cierre de la curva, hasta que la reserva pase a liquidez. Recibes el dinero en USDC en la red Base.",
     "feesTitle": "Comisiones y plazos",
     "feesBody": "Comisiones: la de la red Base (gas), que se paga en ETH, normalmente unos US$ 0,01; la de intercambio o puente de LI.FI, que el widget muestra antes de confirmar; y la de venta de vuelta a la reserva: 1,5 %, y 3 % solo sobre la parte de las ventas en 24 horas móviles que supere el 1 % de la reserva.",
     "timingBody": "Una compra en Base se confirma en segundos. Los pagos desde otras redes suelen llegar en 1–20 minutos. Los pagos por venta de vuelta se reciben en USDC en la red Base.",
@@ -290,7 +290,7 @@
     "stableUsdtDirectOption": "USDT en Base (puenteado)",
     "payFromNetworks": "Funciona desde redes EVM (Ethereum, BNB Chain, Polygon, Arbitrum, Optimism, Avalanche y otras), Tron y Solana. TON no es compatible.",
     "bridgeSteps": "Paso 1. Cambia tus tokens a USDC en Base en el widget (normalmente 1–20 minutos). Paso 2. Compra PPL con el botón de abajo.",
-    "solanaHint": "¿Pagas desde Solana o Tron? También necesitas una dirección en Base para recibir USDC: conecta MetaMask, Trust Cartera o WalletConnect, o crea o conecta una billetera.",
+    "solanaHint": "¿Pagas desde Solana o Tron? También necesitas una dirección en Base para recibir USDC: conecta MetaMask, Trust Wallet o WalletConnect, o crea o conecta una billetera.",
     "bridgeClosed": "El pago desde otras redes se abrirá junto con la venta.",
     "bridgeStatus": "Intercambio en curso. Síguelo en {link}.",
     "bridgeFailed": "El intercambio no se completó. Revisa su estado en scan.li.fi o vuelve a intentarlo.",
@@ -299,13 +299,13 @@
     "wrongNetwork": "La compra se realiza en la red Base. Tu billetera está en otra red.",
     "switchToBase": "Cambiar a Base",
     "switchRejected": "No se cambió la red. La compra requiere Base: inténtalo de nuevo.",
-    "embeddedNoBase": "PEOPLE Cartera todavía no puede pagar en la red Base. Para comprar, conecta MetaMask, Trust Cartera o WalletConnect.",
-    "walletsSocial": "PEOPLE Cartera (acceso con Google o correo) · MetaMask · Trust Cartera · WalletConnect",
-    "noWalletHintSocial": "¿No tienes cartera? Elige Google o correo y se creará una PEOPLE Cartera para ti. Para pagar necesitas USDC en Base en esa cartera o en una que conectes.",
-    "solanaHintSocial": "¿Pagas desde Solana o Tron? También necesitas una dirección en Base para recibir los USDC: conecta MetaMask, Trust Cartera o WalletConnect, o entra con Google.",
-    "walletsCloud": "PEOPLE Cartera (acceso con correo) · MetaMask · Trust Cartera · WalletConnect",
-    "solanaHintCloud": "¿Pagas desde Solana o Tron? También necesitas una dirección en Base para recibir los USDC: conecta MetaMask, Trust Cartera o WalletConnect, o entra con correo.",
-    "noWalletHintCloud": "¿No tienes cartera? Elige correo o correo y se creará una PEOPLE Cartera para ti. Para pagar necesitas USDC en Base en esa cartera o en una que conectes."
+    "embeddedNoBase": "PEOPLE Wallet todavía no puede pagar en la red Base. Para comprar, conecta MetaMask, Trust Wallet o WalletConnect.",
+    "walletsSocial": "PEOPLE Wallet (acceso con Google o email) · MetaMask · Trust Wallet · WalletConnect",
+    "noWalletHintSocial": "¿No tienes cartera? Elige Google o email y se creará una PEOPLE Wallet para ti. Para pagar necesitas USDC en Base en esa cartera o en una que conectes.",
+    "solanaHintSocial": "¿Pagas desde Solana o Tron? También necesitas una dirección en Base para recibir los USDC: conecta MetaMask, Trust Wallet o WalletConnect, o entra con Google.",
+    "walletsCloud": "PEOPLE Wallet (acceso con email) · MetaMask · Trust Wallet · WalletConnect",
+    "solanaHintCloud": "¿Pagas desde Solana o Tron? También necesitas una dirección en Base para recibir los USDC: conecta MetaMask, Trust Wallet o WalletConnect, o entra con email.",
+    "noWalletHintCloud": "¿No tienes cartera? Elige email o email y se creará una PEOPLE Wallet para ti. Para pagar necesitas USDC en Base en esa cartera o en una que conectes."
   },
   "v2": {
     "banner": {
@@ -322,7 +322,7 @@
     },
     "verify": {
       "title": "Solo pueden comprar personas verificadas",
-      "body": "Verifícate con Telegram (número de teléfono) o verificación de identidad para participar.",
+      "body": "Verifícate con Telegram (número de teléfono) o Human Passport para participar.",
       "ctaVerify": "Verificarme",
       "ctaSignIn": "Inicia sesión para verificarte",
       "confirmTitle": "Falta un paso en la red",
@@ -373,7 +373,7 @@
     },
     "success": {
       "title": "Compra completada",
-      "credited": "{ppl} PPL acreditados en PEOPLE red principal Beta en {address}",
+      "credited": "{ppl} PPL acreditados en PEOPLE Mainnet Beta en {address}",
       "tx": "Ver transacción",
       "unlock": "La venta de vuelta se abre el {date}",
       "again": "Comprar más PPL"
@@ -401,11 +401,11 @@
       "receive": "Recibes",
       "amount": "PPL a vender",
       "max": "Máximo",
-      "burning": "Devolviendo los PPL a la billetera de venta en PEOPLE red principal Beta…",
+      "burning": "Devolviendo los PPL a la billetera de venta en PEOPLE Mainnet Beta…",
       "attesting": "Comprobando la devolución…",
       "selling": "Pagando USDC en Base…",
       "done": "Venta completada. El USDC se paga en Base.",
-      "payoutNote": "Los PPL vuelven a la billetera de venta en PEOPLE red principal Beta y recibes USDC en la red Base.",
+      "payoutNote": "Los PPL vuelven a la billetera de venta en PEOPLE Mainnet Beta y recibes USDC en la red Base.",
       "error": "La venta no se completó. Inténtalo de nuevo.",
       "rejected": "Rechazaste la solicitud en tu cartera.",
       "notConfigured": "La venta aún no está disponible.",

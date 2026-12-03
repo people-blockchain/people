@@ -33,6 +33,9 @@ const ALLOWED_PHRASES = [
   "Privacy Policy",
   "Continue with Google",
   "Community Pool",
+  "Growth Pool",
+  "PEOPLE Wallet",
+  "Trust Wallet",
   "CoinDesk",
   "YouTube",
   "Argon",
@@ -163,6 +166,20 @@ export function strictLatinViolationsInValue(value, lang) {
   return [...new Set(words.filter((w) => !BRAND_WORDS.has(w.toLowerCase())))];
 }
 
+/** Paths whose string values are not user-facing copy (routes, ids, shell snippets). */
+export function skipValuePath(path) {
+  return (
+    /\.id$/.test(path) ||
+    /\.id\[\d+\]$/.test(path) ||
+    path.endsWith(".code") ||
+    path.endsWith(".href") ||
+    path.endsWith("Href") ||
+    path.includes(".href") ||
+    /\.stations\[\d+\]$/.test(path) ||
+    /\.hello\[\d+\]$/.test(path)
+  );
+}
+
 export function scanAll() {
   const problems = [];
   for (const f of readdirSync(surfaces)) {
@@ -171,6 +188,7 @@ export function scanAll() {
       const rel = `src/lib/locales/surfaces/${f}`;
       const data = JSON.parse(readFileSync(join(surfaces, f), "utf8"));
       for (const [path, value] of flattenStrings(data)) {
+        if (skipValuePath(path)) continue;
         for (const w of latinViolationsInValue(value, lg)) {
           problems.push({ rel, path, word: w, sample: value.slice(0, 72) });
         }

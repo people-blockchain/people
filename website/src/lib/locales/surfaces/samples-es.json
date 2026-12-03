@@ -1,14 +1,14 @@
 {
   "title": "Plantillas de contratos de ejemplo",
-  "lead": "Contratos de ejemplo listos para leer y desplegar. Revisa el código y despliégalo directamente desde tu cartera conectada.",
+  "lead": "Contratos de ejemplo listos para leer y desplegar. Revisa el código y despliégalo directamente desde tu wallet conectada.",
   "notDeployed": "Aún no desplegado",
-  "testnetAddress": "Dirección en red de prueba",
+  "testnetAddress": "Dirección en testnet",
   "viewSource": "Ver código",
   "hideSource": "Ocultar código",
   "copy": "Copiar",
   "copied": "Copiado",
-  "deployCta": "Desplegar con mi cartera",
-  "connectFirst": "Primero conecta tu cartera.",
+  "deployCta": "Desplegar con mi wallet",
+  "connectFirst": "Primero conecta tu wallet.",
   "constructorArgs": "Parámetros del constructor",
   "deployButton": "Desplegar",
   "deploying": "Desplegando…",
@@ -17,7 +17,7 @@
   "contractAddress": "Dirección del contrato",
   "transaction": "Transacción",
   "error": "Algo salió mal.",
-  "invalidAddress": "Introduce una dirección de cartera que empiece por 0x.",
+  "invalidAddress": "Introduce una dirección de wallet que empiece por 0x.",
   "invalidNumber": "Introduce un número mayor que cero.",
   "invalidText": "Este campo no puede estar vacío.",
   "templates": {
@@ -26,7 +26,7 @@
       "description": "Un comprador deposita PPL para un vendedor. Un árbitro neutral puede liberar los fondos al vendedor o reembolsar al comprador; el comprador también puede liberarlos antes. Admite PPL nativo o un stablecoin de prueba (tUSDC/tUSDT)."
     },
     "vesting": {
-      "title": "Bloqueo temporal con devengo",
+      "title": "Bloqueo temporal con vesting",
       "description": "Bloquea PPL para un único beneficiario y los libera de forma lineal entre un momento de inicio y uno de fin."
     },
     "crowdfund": {
@@ -60,7 +60,7 @@
   "faucetBalance": "Saldo: {amount} {symbol}",
   "faucetLimitHint": "Límite: hasta 1000 tokens cada 24 horas.",
   "faucetCooldown": "Has alcanzado el límite del grifo de 24 horas. Vuelve a intentarlo más tarde.",
-  "approveDepositLead": "Dos transacciones de cartera: primero aprueba el token, luego deposita.",
+  "approveDepositLead": "Dos transacciones de wallet: primero aprueba el token, luego deposita.",
   "approveAndDeposit": "Aprobar y depositar",
   "approving": "Aprobando…",
   "depositing": "Depositando…",

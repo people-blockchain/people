@@ -1,7 +1,7 @@
 ---
 title: "PEOPLE Blockchain — 精简白皮书"
 description: "区块链，每个用户都是经过验证的真人。由人民拥有，而非风投。"
-slug: /精简白皮书
+slug: /litepaper
 version: "1.0"
 date: 2026-10
 status: public-draft
@@ -23,7 +23,7 @@ status: public-draft
 | 总供应量 | **1,000,000,000 PPL**，固定 |
 | 每个已发行代币 | 发行时**10%保证**（含曲线剩余合计最高**27%**）的供应量进入该代币自己的社区资金池 |
 | 网络费用销毁 | **0%** — 每笔费用都被分享 |
-| 谁获得奖励 | **已验证的真人**（Telegram 手机号或 身份验证） |
+| 谁获得奖励 | **已验证的真人**（Telegram 手机号或 Human Passport） |
 | 融资 | **自筹资金。**无风投。无投资者分配。 |
 | 当前网络 | 公开**测试网** — Cosmos EVM，链 ID `people_97401-1` / EVM `97401` |
 
@@ -43,7 +43,7 @@ status: public-draft
 
 **验证的真人，而非机器人。** 奖励进入通过免费人类检查的账户。一个人，一个账户。仅注册不能获得任何东西。
 
-**每个新代币有10%保证进入其社区资金池。** 发行时，创建者也可将曲线上未售出部分（最多约17%）送入社区资金池而非销毁 — 合计最高27%。写入协议，而非帖子承诺。由 PEOPLE 时间锁 治理，向已验证参与者随时间支付，非即时；这不是收益承诺。不与网络费用混用。
+**每个新代币有10%保证进入其社区资金池。** 发行时，创建者也可将曲线上未售出部分（最多约17%）送入社区资金池而非销毁 — 合计最高27%。写入协议，而非帖子承诺。由 PEOPLE timelock 治理，向已验证参与者随时间支付，非即时；这不是收益承诺。不与网络费用混用。
 
 ---
 
@@ -71,14 +71,14 @@ status: public-draft
 | EVM 链 ID | `97401` |
 | 原生币 | PPL（基础单位 `appl`，18位小数） |
 | 地址前缀 | `people1…`（与EVM中的同一账户为 `0x…`） |
-| 网络状态 | 公开测试网运行中；PEOPLE 主网 Beta 将于 2026 年 12 月 10 日开启 |
+| 网络状态 | 公开测试网运行中；PEOPLE Mainnet Beta 将于 2026 年 12 月 10 日开启 |
 
 **验证器。** 验证器运行网络，从预分配的验证器池和每笔网络费用的30%获得报酬。测试网验证器仅用于测试；向公众开放验证和质押是稍后的路线图阶段。
 
 **验证 — 一项检查你是真人的检查。** 免费，仅一次：
 
 - **第1级 — Telegram：** 在我们的Telegram机器人中分享你的手机号码一次。每位创始人一个号码。获得基础积分的50%。
-- **第2级 — 身份验证：** 使用身份验证进行验证。获得基础积分的100%。
+- **第2级 — Human Passport：** 使用Human Passport进行验证。获得基础积分的100%。
 - **无验证，无积分。** 测试网上无创始人积分，主网上无验证的个人PPL奖励。
 
 ---
@@ -144,7 +144,7 @@ status: public-draft
 | 阶段 | 发生什么 | 门 |
 |---|---|---|
 | **第0赛季 — 公开测试网** | 钱包、验证、代币发币、NFT卡、交换、百万创始人积分。 | 现在 |
-| **PEOPLE 主网 Beta + PPL 销售** | PEOPLE 主网 Beta 将于 2026 年 12 月 10 日开启：您在 Base 上用 USDC 或 USDT 支付（PplCurveHub），PPL 立即记入 PEOPLE 主网 Beta。已公布参数（指数曲线从每 PPL **$0.005** 起，曲线上最多 **1 亿 PPL**，**400 万美元**毕业）见 `/buy`。人与人之间的转账将在约 1,000 名已验证参与者后开放。 | 2026 年 12 月 10 日 · Base 上的 PplCurveHub 与收款多签公布 |
+| **PEOPLE Mainnet Beta + PPL 销售** | PEOPLE Mainnet Beta 将于 2026 年 12 月 10 日开启：您在 Base 上用 USDC 或 USDT 支付（PplCurveHub），PPL 立即记入 PEOPLE Mainnet Beta。已公布参数（指数曲线从每 PPL **$0.005** 起，曲线上最多 **1 亿 PPL**，**400 万美元**毕业）见 `/buy`。人与人之间的转账将在约 1,000 名已验证参与者后开放。 | 2026 年 12 月 10 日 · Base 上的 PplCurveHub 与收款多签公布 |
 | **质押与验证器** | 质押和验证器参与超越项目开放。 | 主网后 |
 
 没有承诺日期。每个阶段在其门开启时开始。
@@ -162,9 +162,9 @@ status: public-draft
 ## 9. 安全
 
 
-- 由 AI 模型审查：Claude Opus 5.5、GPT Astra、Fable 5.1、Gemini Argon（由项目团队运行）。这不是安全审计。目前尚未进行外部审计。 漏洞 赏金 on every page.
+- 由 AI 模型审查：Claude Opus 5.5、GPT Astra、Fable 5.1、Gemini Argon（由项目团队运行）。这不是安全审计。目前尚未进行外部审计。 Bug bounty on every page.
 - **多签。** 网络手续费金库：PEOPLE 网络上的 2/3 多签。销售资金：Base 上的项目多签；其地址和签名门槛会在销售开放前公布。
-- **公布的地址。** 销售合约和收款多签在销售开放前公布；归属 合约和 LP 锁定合约在网络全面上线时公布。不使用占位地址。
+- **公布的地址。** 销售合约和收款多签在销售开放前公布；vesting 合约和 LP 锁定合约在网络全面上线时公布。不使用占位地址。
 - **机器人防御。** 人类验证、每设备和每IP限额、每日积分上限和机器人追回。
 - **经证明的构建块。** 无代码合约由OpenZeppelin模板组装。
 
@@ -177,7 +177,7 @@ status: public-draft
 - **测试网不是主网。** 测试网代币和余额没有价值。积分是活动的记录，而非支付保证。
 - **一切都是初步数据。** 数字、日程和规则在主网前可能会改变，受社区治理影响。
 - **技术风险。** 软件可能有漏洞。审计降低风险；但不能消除它。
-- **监管。** 规则因国家而异且可能改变。PPL 销售参数已公布于 `/buy`（曲线从每 PPL **$0.005** 起）；在销售 hub 合约部署前购买功能保持关闭。购买前需完成一次免费的真人验证（Telegram 或 身份验证）；不收集身份证件（KYC）。
+- **监管。** 规则因国家而异且可能改变。PPL 销售参数已公布于 `/buy`（曲线从每 PPL **$0.005** 起）；在销售 hub 合约部署前购买功能保持关闭。购买前需完成一次免费的真人验证（Telegram 或 Human Passport）；不收集身份证件（KYC）。
 - **自己研究。** 本精简白皮书是信息，而非财务、法律或税务建议。
 
 ---
@@ -195,9 +195,9 @@ status: public-draft
 | 新代币社区份额 | 不是协议规则 | 不是协议规则 | **10%保证**（最高**27%**合计）（发行时10% + 可选曲线剩余） |
 
 1. ethereum.org — 燃气与手续费： https://ethereum.org/en/developers/docs/gas/
-2. solana.com — 费用: https://solana.com/docs/core/费用
+2. solana.com — Fees: https://solana.com/docs/core/fees
 3. ethereum.org — History (2014 Ether sale): https://ethereum.org/en/history/
-4. Solana Labs, "Solana Completes $20 百万 Raise Led by Multicoin Capital" (30 Jul 2019): https://medium.com/solana-labs/solana-completes-20-百万-raise-led-by-multicoin-capital-3d7f939475b6 · CoinDesk (30 Jul 2019): https://www.coindesk.com/markets/2019/07/30/multicoin-leads-20-百万-round-for-speed-focused-solana-blockchain
+4. Solana Labs, "Solana Completes $20 Million Raise Led by Multicoin Capital" (30 Jul 2019): https://medium.com/solana-labs/solana-completes-20-million-raise-led-by-multicoin-capital-3d7f939475b6 · CoinDesk (30 Jul 2019): https://www.coindesk.com/markets/2019/07/30/multicoin-leads-20-million-round-for-speed-focused-solana-blockchain
 5. ethereum.org — Accounts: https://ethereum.org/en/developers/docs/accounts/
 
 *来源于2026年10月检查。"不是协议规则/要求"意味着引用的文档没有描述这样的规则。这比较的是设计选择，而非质量。*
@@ -207,8 +207,8 @@ status: public-draft
 ## 链接
 
 - 网站: https://peopleblockchain.network
-- 百万创始人: https://peopleblockchain.network/创始人
-- 精简白皮书: https://peopleblockchain.network/精简白皮书
+- 百万创始人: https://peopleblockchain.network/founders
+- Litepaper: https://peopleblockchain.network/litepaper
 - Telegram: https://t.me/people_blockchain
 - X: https://x.com/Peoplebchain
 - YouTube: https://www.youtube.com/@PeoplesBlockchain
@@ -217,12 +217,12 @@ status: public-draft
 
 ### v1.0 变更内容
 
-- 新代币供应量最多 **27%** 可进入社区资金池：发行时保证 **10%**，若创建者在发行时选择社区资金池而非销毁，曲线剩余最多约 **17%** 也可进入。由 PEOPLE 时间锁 向已验证参与者随时间支付 — 非即时，非收益承诺。
+- 新代币供应量最多 **27%** 可进入社区资金池：发行时保证 **10%**，若创建者在发行时选择社区资金池而非销毁，曲线剩余最多约 **17%** 也可进入。由 PEOPLE timelock 向已验证参与者随时间支付 — 非即时，非收益承诺。
 - 团队归属为**发行时 0%、6 个月悬崖期，随后 18 个月线性释放**（共 24 个月）。
 
 - 发币费用：已批准方案为**每次代币发行 5 美元、每次 NFT 铸造 10 美元**的固定费用，可用 PPL、USDT 或 USDC 支付，使用 PPL 按 TWAP 价格支付可享 20% 折扣；已部署的工厂仍收取固定的 PPL 费用。
-- **PPL 社区销售**使用 `/buy` 上公布的指数曲线（起始每 PPL **$0.005**；价格与限额公开；hub 部署前购买关闭）。购买前需完成一次免费的真人验证（Telegram 或 身份验证）；不收集身份证件（KYC）。
-- 安全：由 AI 模型审查：Claude Opus 5.5、GPT Astra、Fable 5.1、Gemini Argon（由项目团队运行）。这不是安全审计。目前尚未进行外部审计。；全站 漏洞 赏金。
+- **PPL 社区销售**使用 `/buy` 上公布的指数曲线（起始每 PPL **$0.005**；价格与限额公开；hub 部署前购买关闭）。购买前需完成一次免费的真人验证（Telegram 或 Human Passport）；不收集身份证件（KYC）。
+- 安全：由 AI 模型审查：Claude Opus 5.5、GPT Astra、Fable 5.1、Gemini Argon（由项目团队运行）。这不是安全审计。目前尚未进行外部审计。；全站 bug bounty。
 - 多签。 网络手续费金库：PEOPLE 网络上的 2/3 多签。销售资金：Base 上的项目多签；其地址和签名门槛会在销售开放前公布。
 - 如果代币的联合曲线在发行后 **180 天**内未售罄，任何人都可以结束它，未售出的代币进入该代币的社区池。已售罄的曲线照常迁移到流动性。（已在测试网上线。）
-- 销售持续到售罄（曲线在募集 400 万美元时关闭）或自开放起 24 个月，以先到者为准。不会延期。未售出的 PPL 进入 社区 资金池。不支持退款：每笔购买均为最终交易。
+- 销售持续到售罄（曲线在募集 400 万美元时关闭）或自开放起 24 个月，以先到者为准。不会延期。未售出的 PPL 进入 Community Pool。不支持退款：每笔购买均为最终交易。

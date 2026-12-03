@@ -7,12 +7,12 @@
     "lead": "Un solo lugar para tu número de fundador, puntos, enlace de referido personal, recompensas y el fondo de recompensas de la comunidad.",
     "ctaEarn": "Empezar a ganar",
     "ctaSale": "Ir a la venta de PPL",
-    "disclaimer": "PEOPLE red principal Beta. Los puntos y las recompensas son preliminares, requieren verificación humana y no son una promesa de ingresos."
+    "disclaimer": "PEOPLE Mainnet Beta. Los puntos y las recompensas son preliminares, requieren verificación humana y no son una promesa de ingresos."
   },
   "countdown": {
     "eyebrow": "VENTA DE PPL · 1 DE DICIEMBRE DE 2026",
     "title": "Cuenta atrás para la venta de PPL",
-    "lead": "La venta pública de PPL abre el 10 de diciembre de 2026 como PEOPLE red principal Beta. Pagas en USDC o USDT en Base, y los PPL se acreditan de inmediato en tu dirección en PEOPLE red principal Beta.",
+    "lead": "La venta pública de PPL abre el 10 de diciembre de 2026 como PEOPLE Mainnet Beta. Pagas en USDC o USDT en Base, y los PPL se acreditan de inmediato en tu dirección en PEOPLE Mainnet Beta.",
     "days": "días",
     "hours": "horas",
     "minutes": "minutos",
@@ -43,7 +43,7 @@
   "tasks": {
     "eyebrow": "PUNTOS",
     "title": "Tus puntos y tareas",
-    "lead": "Los puntos se otorgan por acciones reales tras la verificación humana. Comprar PPL y participar en entregas de tokens no se recompensa.",
+    "lead": "Los puntos se otorgan por acciones reales tras la verificación humana. Comprar PPL y participar en airdrops no se recompensa.",
     "yourPoints": "Tus puntos",
     "yourNumber": "Número de fundador",
     "notFounder": "Inicia sesión y reclama un número de fundador para empezar a ganar puntos.",
@@ -57,14 +57,14 @@
   },
   "taskItems": [
     {
-      "id": "intercambio",
+      "id": "swap",
       "label": "Intercambiar PPL",
-      "href": "/intercambio"
+      "href": "/swap"
     },
     {
-      "id": "participación",
-      "label": "Hacer participación de PPL",
-      "href": "/participación"
+      "id": "stake",
+      "label": "Hacer staking de PPL",
+      "href": "/staking"
     },
     {
       "id": "token_launch",
@@ -79,7 +79,7 @@
     {
       "id": "governance_vote",
       "label": "Votar en la gobernanza",
-      "href": "/gobernanza"
+      "href": "/governance"
     },
     {
       "id": "discover_reaction",
@@ -92,14 +92,14 @@
       "href": "/discover"
     },
     {
-      "id": "invitación",
+      "id": "invite",
       "label": "Invitar a una persona verificada",
-      "href": "#referido"
+      "href": "#referral"
     }
   ],
   "referral": {
     "eyebrow": "REFERIDOS",
-    "title": "Invita a personas y gana del Crecimiento Pool",
+    "title": "Invita a personas y gana del Growth Pool",
     "lead": "Dos niveles: L1 para invitados directos y L2 para sus invitados. Los puntos solo se acreditan por invitados verificados que realizan una acción real.",
     "l1": "L1 · invitado directo",
     "points": "puntos",
@@ -107,12 +107,12 @@
     "l2Value": "{{percent}} de los puntos de referido del invitado L1 (L2)",
     "poolLabel": "Fondo de referidos de la temporada 1",
     "poolValue": "6M PPL",
-    "vestingLabel": "devengo",
+    "vestingLabel": "Vesting",
     "vestingValue": "10% de inmediato y el resto durante 52 semanas, condicionado a la actividad.",
     "yourLink": "Tu enlace de referido personal",
     "signIn": "Inicia sesión y reclama un número de fundador para obtener tu enlace personal.",
     "cabinet": "Abrir el panel de socio",
-    "growthNote": "Los pagos de referidos Crecimiento provienen del Crecimiento Pool: 15% de las comisiones de red elegibles. Los pesos L1 y L2 son 70/30 de ese presupuesto."
+    "growthNote": "Los pagos de referidos Growth provienen del Growth Pool: 15% de las comisiones de red elegibles. Los pesos L1 y L2 son 70/30 de ese presupuesto."
   },
   "bounties": {
     "eyebrow": "RECOMPENSAS",
@@ -136,9 +136,9 @@
     "communityNote": "Liberado durante 6 años.",
     "seasonLabel": "Temporada 1 (propuesta)",
     "seasonValue": "20M PPL en 3 meses",
-    "vestingLabel": "devengo",
+    "vestingLabel": "Vesting",
     "vestingValue": "10% de inmediato y el resto durante 12 meses, condicionado a la actividad.",
-    "growthLabel": "Crecimiento Pool",
+    "growthLabel": "Growth Pool",
     "growthValue": "15% de las comisiones de red elegibles",
     "sourceCta": "Leer la tokenomía"
   },

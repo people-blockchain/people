@@ -8,13 +8,13 @@
     "relatedTerms": "Términos del servicio",
     "relatedPrivacy": "Política de privacidad",
     "contactTitle": "Contacto",
-    "contactBody": "Para consultas sobre privacidad, solicitudes de acceso o rectificación, o para eliminar tu cuenta, escribe a {correo}. Respondemos desde esa dirección para este sitio.",
+    "contactBody": "Para consultas sobre privacidad, solicitudes de acceso o rectificación, o para eliminar tu cuenta, escribe a {email}. Respondemos desde esa dirección para este sitio.",
     "blocks": [
       {
         "title": "A quién se dirige esta política",
         "body": [
           "Esta política describe el sitio web www.peopleblockchain.network (el «sitio»), operado por los operadores del proyecto PEOPLE Blockchain («nosotros»). Se aplica cuando visitas las páginas públicas, usas la billetera en el navegador, exploras la red de prueba o inicias sesión en el portal de socios.",
-          "Esta política no altera el carácter público de los datos de la blockchain. La actividad en cadena en la red de prueba de PEOPLE Blockchain es visible para cualquiera y no puede hacerse privada una vez confirmada."
+          "Esta política no altera el carácter público de los datos de la blockchain. La actividad on-chain en la red de prueba de PEOPLE Blockchain es visible para cualquiera y no puede hacerse privada una vez confirmada."
         ]
       },
       {
@@ -53,13 +53,13 @@
         "title": "Blockchain y red de prueba",
         "body": [
           "PEOPLE Blockchain se ofrece como una red de prueba pública (beta). Las transacciones, direcciones y saldos de la cadena son públicos y permanentes una vez incluidos. El PPL de prueba no tiene valor monetario y no constituye una promesa de valor ni de ingresos futuros. Las compras en la venta de PPL son transacciones públicas en Base.",
-          "Eliminar tu cuenta del sitio web no borra ni modifica el historial en cadena."
+          "Eliminar tu cuenta del sitio web no borra ni modifica el historial on-chain."
         ]
       },
       {
         "title": "Proveedores de servicios",
         "body": [
-          "Contamos con proveedores de servicios que tratan datos por cuenta nuestra: Vercel (alojamiento), Neon (base de datos), Google (inicio de sesión opcional con OAuth) y Resend (correo transaccional para los enlaces mágicos). Tratan los datos conforme a sus propios términos y a nuestras instrucciones para operar el sitio. También intervienen verificación de identidad y Telegram (verificación), LI.FI (widget de intercambio y puente en /buy) y WalletConnect (conexión de billeteras)."
+          "Contamos con proveedores de servicios que tratan datos por cuenta nuestra: Vercel (alojamiento), Neon (base de datos), Google (inicio de sesión opcional con OAuth) y Resend (correo transaccional para los enlaces mágicos). Tratan los datos conforme a sus propios términos y a nuestras instrucciones para operar el sitio. También intervienen Human Passport y Telegram (verificación), LI.FI (widget de intercambio y puente en /buy) y WalletConnect (conexión de billeteras)."
         ]
       },
       {
@@ -72,7 +72,7 @@
         "title": "Tus derechos",
         "body": [
           "Según el lugar donde residas, puedes tener derecho a acceder a los datos personales que conservamos sobre ti, a rectificarlos o a suprimirlos.",
-          "Puedes solicitarnos una copia de los datos de la cuenta que almacenamos o pedirnos que corrijamos información de perfil inexacta escribiendo a {correo}.",
+          "Puedes solicitarnos una copia de los datos de la cuenta que almacenamos o pedirnos que corrijamos información de perfil inexacta escribiendo a {email}.",
           "Puedes solicitarnos que eliminemos tu cuenta. Cuando eliminamos tu registro de usuario de nuestra base de datos, las filas relacionadas (vínculos de cuenta, sesiones, tokens de verificación y perfil de socio) se eliminan mediante las reglas de borrado en cascada de la base de datos. No podemos eliminar los datos públicos de la blockchain asociados a las direcciones de tu billetera.",
           "Puedes borrar el localStorage del navegador en cualquier momento para eliminar las billeteras y preferencias almacenadas en tu dispositivo. Eso no elimina los datos de la cuenta que se conservan en el servidor."
         ]
@@ -102,7 +102,7 @@
     "relatedTerms": "Términos del servicio",
     "relatedPrivacy": "Política de privacidad",
     "contactTitle": "Contacto",
-    "contactBody": "Para consultas sobre estos términos, escribe a {correo}.",
+    "contactBody": "Para consultas sobre estos términos, escribe a {email}.",
     "blocks": [
       {
         "title": "Acuerdo",
@@ -115,15 +115,15 @@
         "title": "Red de prueba y estado beta",
         "body": [
           "PEOPLE Blockchain se ofrece como una red de prueba/beta. Las funciones pueden cambiar, fallar o retirarse sin previo aviso. El sitio y la red se proporcionan «tal cual» y «según disponibilidad».",
-          "El 10 de diciembre de 2026 la red PEOPLE abre como PEOPLE red principal Beta: es la red principal real, en una etapa inicial. Pagas en USDC o USDT en Base y los PPL se acreditan de inmediato en PEOPLE red principal Beta. «Beta» indica esa etapa inicial y los límites asociados, como que las transferencias entre personas se abren después de unos 1.000 participantes verificados. Puede seguir ofreciéndose una red de pruebas pública independiente para probar el producto; los tokens de prueba allí no tienen valor monetario."
+          "El 10 de diciembre de 2026 la red PEOPLE abre como PEOPLE Mainnet Beta: es la red principal real, en una etapa inicial. Pagas en USDC o USDT en Base y los PPL se acreditan de inmediato en PEOPLE Mainnet Beta. «Beta» indica esa etapa inicial y los límites asociados, como que las transferencias entre personas se abren después de unos 1.000 participantes verificados. Puede seguir ofreciéndose una red de pruebas pública independiente para probar el producto; los tokens de prueba allí no tienen valor monetario."
         ]
       },
       {
         "title": "Venta pública de PPL",
         "body": [
           "Los parámetros de la venta (fórmula de la curva, trayectoria de precios, límites y el plazo de la venta: hasta que se agote o 24 meses, lo que ocurra primero) se publican en la página /buy. Las compras permanecen deshabilitadas hasta que se publique el contrato de la venta; conectar una billetera no te compromete a nada.",
-          "No se exige KYC para comprar. La recompra por la reserva requiere prueba de humanidad (verificación de identidad o Telegram), que no es KYC.",
-          "La venta dura hasta que se agote (la curva se cierra al alcanzar $4M recaudados) o durante 24 meses desde su apertura, lo que ocurra primero. Sin prórrogas. El PPL no vendido pasa al Comunidad Pool. Sin reembolsos: toda compra es definitiva.",
+          "No se exige KYC para comprar. La recompra por la reserva requiere prueba de humanidad (Human Passport o Telegram), que no es KYC.",
+          "La venta dura hasta que se agote (la curva se cierra al alcanzar $4M recaudados) o durante 24 meses desde su apertura, lo que ocurra primero. Sin prórrogas. El PPL no vendido pasa al Community Pool. Sin reembolsos: toda compra es definitiva.",
           "El plazo de la venta, la fórmula de precio y los límites no cambian una vez abierta la venta.",
           "La recompra no es un reembolso: recompra por la reserva — solo para usuarios verificados. Cada lote puede venderse de vuelta tras un periodo de tenencia de 30 días, al precio de la curva en el momento en que vendes. El total de recompras está limitado al 2% de la reserva en cualquier periodo de 24 horas corridas para todos los usuarios y a $2,000 por dirección en una ventana de 24 horas corridas. Comisión: 1.5%, o 3% solo sobre la parte de las recompras de esas 24 horas que supere el 1% de la reserva. Se cierra tras la graduación. Pagos en USDC en Base.",
           "Nada de este sitio constituye una oferta ni una promesa de vender PPL donde la venta esté restringida, y es posible que la participación no esté disponible en tu jurisdicción."
@@ -133,7 +133,7 @@
         "title": "Sin asesoramiento financiero ni de inversión",
         "body": [
           "Nada de este sitio constituye asesoramiento de inversión, fiscal ni jurídico. No prometemos beneficios, rendimientos, precio del token, cotización ni ingresos de ningún tipo.",
-          "El PPL de prueba y otros activos de la red de prueba no tienen valor monetario. Poseer u obtener tokens de prueba no te da derecho a tokens de red principal, dinero ni asignaciones futuras, salvo que publiquemos un programa distinto y vinculante; aquí no se promete ninguno."
+          "El PPL de prueba y otros activos de la red de prueba no tienen valor monetario. Poseer u obtener tokens de prueba no te da derecho a tokens de mainnet, dinero ni asignaciones futuras, salvo que publiquemos un programa distinto y vinculante; aquí no se promete ninguno."
         ]
       },
       {
@@ -141,7 +141,7 @@
         "body": [
           "PPL es el token de utilidad de la red PEOPLE. En la curva su precio sigue la fórmula publicada y, tras la venta, lo fija el mercado: puede subir o bajar. PPL no es un valor, una participación en una empresa, un depósito ni un producto de inversión; no se promete ni garantiza beneficio, rendimiento o retorno.",
           "La participación puede estar restringida o no disponible donde vives; comprobar las normas aplicables es tu responsabilidad. Usa solo dinero que puedas permitirte perder.",
-          "Las revisiones de seguridad asistidas por IA mencionadas en el sitio las realizó el equipo del proyecto. No son una auditoría externa; se completa una auditoría de seguridad de terceros antes del red principal. El programa de recompensas por bugs reduce el riesgo, pero no lo elimina."
+          "Las revisiones de seguridad asistidas por IA mencionadas en el sitio las realizó el equipo del proyecto. No son una auditoría externa; se completa una auditoría de seguridad de terceros antes del mainnet. El programa de recompensas por bugs reduce el riesgo, pero no lo elimina."
         ]
       },
       {
@@ -161,15 +161,15 @@
       {
         "title": "Programa de socios y referidos",
         "body": [
-          "El portal de socios te permite iniciar sesión, recibir un código de referido y un enlace de invitación, ver en nuestra base de datos a los socios directos (L1) y de segunda línea (L2) que referiste, y vincular una dirección de billetera para consultar las cifras públicas en cadena relacionadas con Crecimiento.",
-          "Las relaciones de referido se almacenan fuera de la cadena (fuera de cadena) para el sitio web cuando te registras con el enlace de invitación de alguien, sujetas a límites de profundidad (no hay referidos de tercera línea en el grafo de socios). El reparto en cadena de comisiones de Crecimiento sigue las reglas del protocolo (incluido L1 70% / L2 30% del presupuesto de recompensas de Crecimiento cuando corresponda en la red). Los importes devengados que se muestran dependen de datos en vivo de la red y pueden no estar disponibles si no hay un nodo conectado.",
-          "Los mecanismos de referidos y Crecimiento no garantizan referidos, pagos, socios ni ingresos. Los resultados dependen de la actividad real de la red, de las reglas de elegibilidad y de parámetros del protocolo que pueden cambiar."
+          "El portal de socios te permite iniciar sesión, recibir un código de referido y un enlace de invitación, ver en nuestra base de datos a los socios directos (L1) y de segunda línea (L2) que referiste, y vincular una dirección de billetera para consultar las cifras públicas on-chain relacionadas con Growth.",
+          "Las relaciones de referido se almacenan fuera de la cadena (off-chain) para el sitio web cuando te registras con el enlace de invitación de alguien, sujetas a límites de profundidad (no hay referidos de tercera línea en el grafo de socios). El reparto on-chain de comisiones de Growth sigue las reglas del protocolo (incluido L1 70% / L2 30% del presupuesto de recompensas de Growth cuando corresponda en la red). Los importes devengados que se muestran dependen de datos en vivo de la red y pueden no estar disponibles si no hay un nodo conectado.",
+          "Los mecanismos de referidos y Growth no garantizan referidos, pagos, socios ni ingresos. Los resultados dependen de la actividad real de la red, de las reglas de elegibilidad y de parámetros del protocolo que pueden cambiar."
         ]
       },
       {
         "title": "Servicios de terceros",
         "body": [
-          "El inicio de sesión puede usar Google o el envío de correo a través de Resend. Pagar desde otras redes usa LI.FI (intercambio y puente); las conexiones de billetera pueden usar WalletConnect; la verificación usa verificación de identidad o Telegram. El uso de esos servicios también está sujeto a sus propios términos."
+          "El inicio de sesión puede usar Google o el envío de correo a través de Resend. Pagar desde otras redes usa LI.FI (intercambio y puente); las conexiones de billetera pueden usar WalletConnect; la verificación usa Human Passport o Telegram. El uso de esos servicios también está sujeto a sus propios términos."
         ]
       },
       {
