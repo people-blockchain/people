@@ -6,6 +6,16 @@ import test from "node:test";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
+test("turnkey autoConnect does not surface createFailed for guests", () => {
+  const signIn = readFileSync(join(root, "src/components/wallet/WalletTurnkeySignIn.tsx"), "utf8");
+  assert.doesNotMatch(signIn, /if \(autoConnect\) void start\(\)/);
+  const auto = signIn.slice(signIn.indexOf("if (!autoConnect) return;"));
+  const autoBlock = auto.slice(0, auto.indexOf("}, [autoConnect, start]);"));
+  assert.match(autoBlock, /fetchAuthSessionUser/);
+  assert.match(autoBlock, /if \(!user\?\.id \|\| cancelled\) return/);
+  assert.doesNotMatch(autoBlock, /turnkeyCreateFailed/);
+});
+
 test("turnkey login surfaces Google/email even when social/cloud flags are off", () => {
   const login = readFileSync(join(root, "src/app/login/LoginForm.tsx"), "utf8");
   assert.match(login, /isTurnkeyWalletProvider/);
