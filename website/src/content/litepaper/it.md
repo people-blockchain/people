@@ -1,18 +1,18 @@
 ---
-title: "People Blockchain — Litepaper"
+title: "PEOPLE Blockchain — documento sintetico"
 description: "La blockchain dove ogni utente è una persona verificata. Posseduta da persone, non da VC."
-slug: /litepaper
+slug: /documento sintetico
 version: "1.0"
 date: 2026-10
 status: public-draft
 ---
 
-# People Blockchain — Litepaper
+# PEOPLE Blockchain — documento sintetico
 
 > **La blockchain dove ogni utente è una persona verificata.**
 > **Posseduta da persone, non da VC.**
 
-*v1.0 · Ottobre 2026 · I numeri sono preliminari e soggetti a governance comunitaria. Niente in questo documento è una promessa di reddito.*
+*v1.0 · Ottobre 2026 · I numeri sono preliminari e soggetti a governanza comunitaria. Niente in questo documento è una promessa di reddito.*
 
 ---
 
@@ -25,7 +25,7 @@ status: public-draft
 | Commissioni di rete bruciate | **0%** — ogni commissione è condivisa |
 | Chi guadagna ricompense | **Persone verificate** (Telegram con numero di telefono o Human Passport) |
 | Finanziamento | **Autofinanziato.** Nessun VC. Nessuna allocazione agli investitori. |
-| Rete oggi | Testnet pubblico — Cosmos EVM, chain id `people_97401-1` / EVM `97401` |
+| Rete oggi | Rete di test pubblica — Cosmos EVM, id. catena `people_97401-1` / EVM `97401` |
 
 ---
 
@@ -33,7 +33,7 @@ status: public-draft
 
 **La cripto è stata costruita per gli insider.** La maggior parte delle chain assume che tu possa leggere il codice, gestire frasi seed e riconoscere una truffa autonomamente.
 
-**I bot ottengono le ricompense.** Gli airdrop e i programmi di ricompensa sono coltivati da script e account falsi. Le persone reali ottengono una frazione.
+**I bot ottengono le ricompense.** Gli lancio aereo e i programmi di ricompensa sono coltivati da script e account falsi. Le persone reali ottengono una frazione.
 
 **I lanci favoriscono le balene.** I round privati e le allocazioni insider significano che la comunità spesso arriva per ultima e paga il prezzo più alto.
 
@@ -43,7 +43,7 @@ status: public-draft
 
 **Persone verificate, non bot.** Le ricompense vanno ad account che hanno superato un controllo umano gratuito. Una persona, un account. Solo l'iscrizione non guadagna nulla.
 
-**Il 10% di ogni nuovo token va al fondo comunitario — garantito.** Al lancio, il creatore può anche inviare il resto invenduto sulla curva (fino a ~17%) al fondo invece di bruciarlo — fino al 27% in totale. Integrato nel protocollo, non promesso in un post. Il fondo è governato dal timelock PEOPLE e pagato alle persone verificate nel tempo, non all'istante; non è una promessa di rendimento. Non si mescola mai con le commissioni di rete.
+**Il 10% di ogni nuovo token va al fondo comunitario — garantito.** Al lancio, il creatore può anche inviare il resto invenduto sulla curva (fino a ~17%) al fondo invece di bruciarlo — fino al 27% in totale. Integrato nel protocollo, non promesso in un post. Il fondo è governato dal blocco temporale PEOPLE e pagato alle persone verificate nel tempo, non all'istante; non è una promessa di rendimento. Non si mescola mai con le commissioni di rete.
 
 ---
 
@@ -53,11 +53,11 @@ Quello che puoi fare senza codice:
 
 | Strumento | Cosa fa | Stato |
 |---|---|---|
-| **Token senza codice** | Nome, ticker, immagine, fornitura. Il token entra in live sulla sua curva di bonding; il primo scambio fissa il prezzo. Il 10% della fornitura va al fondo comunitario del token al lancio (fino a ~17% in più dal resto invenduto sulla curva se il creatore lo sceglie); la quota del creatore si accumula in 180 giorni. | Live on testnet |
-| **Carte club NFT** | Carte di iscrizione per un club, un caffè o una comunità — una per membro, con un'immagine che carichi o generi. | Live on testnet |
-| **Raccolta fondi** | Raccogli supporto per un progetto con modelli di contratti revisionati: escrow, vesting, voto ponderato per token. La tua comunità acquista sulla curva, quindi la domanda fissa il prezzo — non un round privato. | Live on testnet |
-| **Contratti AI** | Descrivi un contratto intelligente a parole. Viene assemblato da modelli OpenZeppelin e vedi il risultato prima di distribuirlo. | Live on testnet |
-| **Agenti AI comunitari** | Agenti che lavorano per un gruppo: un portafoglio comunitario basato su Safe con limiti di spesa, whitelist e un blocco di emergenza. I parametri cambiano solo per voto del token; ogni azione è visibile nell'explorer. | Testnet: 1 agente comunitario attivo |
+| **Token senza codice** | Nome, simbolo, immagine, fornitura. Il token entra in live sulla sua curva di collegamento; il primo scambio fissa il prezzo. Il 10% della fornitura va al fondo comunitario del token al lancio (fino a ~17% in più dal resto invenduto sulla curva se il creatore lo sceglie); la quota del creatore si accumula in 180 giorni. | Live on rete di test |
+| **Carte club NFT** | Carte di iscrizione per un club, un caffè o una comunità — una per membro, con un'immagine che carichi o generi. | Live on rete di test |
+| **Raccolta fondi** | Raccogli supporto per un progetto con modelli di contratti revisionati: escrow, sblocco graduale, voto ponderato per token. La tua comunità acquista sulla curva, quindi la domanda fissa il prezzo — non un round privato. | Live on rete di test |
+| **Contratti AI** | Descrivi un contratto intelligente a parole. Viene assemblato da modelli OpenZeppelin e vedi il risultato prima di distribuirlo. | Live on rete di test |
+| **Agenti AI comunitari** | Agenti che lavorano per un gruppo: un portafoglio comunitario basato su Safe con limiti di spesa, lista consentita e un blocco di emergenza. I parametri cambiano solo per voto del token; ogni azione è visibile nell'esploratore. | Rete di test: 1 agente comunitario attivo |
 
 ---
 
@@ -71,15 +71,15 @@ Quello che puoi fare senza codice:
 | Id chain EVM | `97401` |
 | Moneta nativa | PPL (denom base `appl`, 18 decimali) |
 | Prefisso indirizzo | `people1…` (e lo stesso account come `0x…` in EVM) |
-| Stato della rete | Testnet pubblico attivo; PEOPLE Mainnet Beta apre il 10 dicembre 2026 |
+| Stato della rete | Rete di test pubblica attiva; PEOPLE Mainnet Beta apre il 10 dicembre 2026 |
 
-**Validatori.** I validatori gestiscono la rete e vengono pagati dal fondo pre-allocato dei validatori più il 30% di ogni commissione di rete. I validatori testnet funzionano solo per il test; l'apertura della validazione e dello staking al pubblico è una fase successiva della roadmap.
+**Validatori.** I validatori gestiscono la rete e vengono pagati dal fondo pre-allocato dei validatori più il 30% di ogni commissione di rete. I validatori rete di test funzionano solo per il test; l'apertura della validazione e dello delega al pubblico è una fase successiva della roadmap.
 
 **Verifica — un controllo che sei una persona.** Gratuito, fatto una volta:
 
 - **Livello 1 — Telegram:** condividi il tuo numero di telefono una volta nel nostro bot Telegram. Un numero per fondatore. Guadagna il 50% dei punti base.
 - **Livello 2 — Human Passport:** verifica con Human Passport. Guadagna il 100% dei punti base.
-- **Nessuna verifica, nessun punto.** Nessun punto fondatore su testnet e nessuna ricompensa PPL personale su mainnet senza di essa.
+- **Nessuna verifica, nessun punto.** Nessun punto fondatore su rete di test e nessuna ricompensa PPL personale su rete principale senza di essa.
 
 ---
 
@@ -92,15 +92,15 @@ Quello che puoi fare senza codice:
 | Bucket | Quota | PPL |
 |---|---:|---:|
 | Community & rewards | 35% | 350.000.000 |
-| Validators & staking | 20% | 200.000.000 |
+| Validators & delega | 20% | 200.000.000 |
 | Team & founders | 15% | 150.000.000 |
 | Ecosystem treasury (DAO) | 15% | 150.000.000 |
 | Community sale | 10% | 100.000.000 |
 | Liquidity | 5% | 50.000.000 |
 
-- **Vesting team & founders (15% della fornitura):** 0% al lancio, cliff di 6 mesi, poi 18 mesi lineari (24 mesi totali).
+- **Sblocco graduale team e fondatori (15% della fornitura):** 0% al lancio, carenza di 6 mesi, poi 18 mesi lineari (24 mesi totali).
 - **Nessun bucket per investitori.** Non c'è nessuna allocazione VC o round privato.
-- **Le ricompense provengono da fondi esistenti.** Fondatori, bounty, ambasciatori e airdrop vengono pagati solo dal bucket Community & rewards. Non vengono coniate nuove monete per loro.
+- **Le ricompense provengono da fondi esistenti.** Fondatori, incentivo, ambasciatori e lancio aereo vengono pagati solo dal bucket Community & rewards. Non vengono coniate nuove monete per loro.
 
 ### Divisione commissioni di rete
 
@@ -117,25 +117,25 @@ Ogni commissione di protocollo, incluse le commissioni frazionarie, viene divisa
 
 **Buyback.** Le quote del tesoro (20%) e della liquidità (10%) vengono utilizzate per i buyback pubblici di PPL. Niente viene bruciato per fingere scarsità — le commissioni tornano alla rete e alle sue persone.
 
-**Commissione di lancio token.** Attiva sulla testnet: le factory distribuite applicano ancora una commissione fissa in PPL — 1,045005 PPL per lanciare un token e 2,925 PPL per coniare un NFT. Il piano approvato è un importo fisso di **5 USD per il lancio di un token e 10 USD per il mint di un NFT**, pagabile in PPL, USDT o USDC, con uno sconto del 20% pagando in PPL a un prezzo TWAP. L'opzione stablecoin e lo sconto TWAP non sono ancora nel codice distribuito. Il 100% delle commissioni di lancio va al riacquisto pubblico di PPL, e il PPL riacquistato viene diviso 30/25/20/10/15 dal multisig del tesoro, come ogni altro riacquisto.
+**Commissione di lancio token.** Attiva sulla rete di test: le factory distribuite applicano ancora una commissione fissa in PPL — 1,045005 PPL per lanciare un token e 2,925 PPL per coniare un NFT. Il piano approvato è un importo fisso di **5 USD per il lancio di un token e 10 USD per il mint di un NFT**, pagabile in PPL, USDT o USDC, con uno sconto del 20% pagando in PPL a un prezzo TWAP. L'opzione stablecoin e lo sconto TWAP non sono ancora nel codice distribuito. Il 100% delle commissioni di lancio va al riacquisto pubblico di PPL, e il PPL riacquistato viene diviso 30/25/20/10/15 dal multifirma del tesoro, come ogni altro riacquisto.
 
 ---
 
-## 6. Million Founders
+## 6. Un milione di fondatori
 
 **Sii uno dei primi milioni di persone verificate.** Ottieni un numero fondatore, invita amici e guadagna punti quando *loro* fanno cose reali sulla rete.
 
-**I punti provengono da azioni reali, non da iscrizioni.** Guadagni punti di invito solo dopo che il tuo invitato si è verificato, ha creato un portafoglio e ha eseguito almeno un'azione testnet reale (swap, fondo di liquidità, NFT mint, lancio di token o voto sulla governance). Solo l'iscrizione = 0.
+**I punti provengono da azioni reali, non da iscrizioni.** Guadagni punti di invito solo dopo che il tuo invitato si è verificato, ha creato un portafoglio e ha eseguito almeno un'azione rete di test reale (scambio, fondo di liquidità, NFT mint, lancio di token o voto sulla governanza). Solo l'iscrizione = 0.
 
 **Come i punti diventano PPL:**
 
 > **PPL per punto = fondo stagionale ÷ tutti i punti guadagnati nella stagione**
 
-- **Fondo stagione 1:** 6.000.000 PPL, pagati dal fondo Million Founders esistente. Nessuna moneta nuova. Quando il fondo è vuoto, il programma si ferma.
+- **Fondo stagione 1:** 6.000.000 PPL, pagati dal fondo Un milione di fondatori esistente. Nessuna moneta nuova. Quando il fondo è vuoto, il programma si ferma.
 - **Pagamento:** 10% in una volta, i restanti 90% in fette uguali settimanali per 52 settimane.
-- **Anti-farming:** due livelli di referral solo, un limite per stagione sugli invitati attivi e clawback dei punti da account contrassegnati come bot.
+- **Anti-farming:** due livelli di invito solo, un limite per stagione sugli invitati attivi e clawback dei punti da account contrassegnati come bot.
 
-*Preliminare. I punti, il tasso PPL-per-punto e il budget di stagione possono cambiare prima del mainnet. Non una promessa di reddito.*
+*Preliminare. I punti, il tasso PPL-per-punto e il budget di stagione possono cambiare prima del rete principale. Non una promessa di reddito.*
 
 ---
 
@@ -143,9 +143,9 @@ Ogni commissione di protocollo, incluse le commissioni frazionarie, viene divisa
 
 | Fase | Cosa succede | Gate |
 |---|---|---|
-| **Stagione 0 — Testnet pubblico** | Portafogli, verifica, lanci di token, carte NFT, swap, punti Million Founders. | Ora |
-| **PEOPLE Mainnet Beta + vendita PPL** | PEOPLE Mainnet Beta apre il 10 dicembre 2026: paghi in USDC o USDT su Base (PplCurveHub) e i PPL vengono accreditati subito su PEOPLE Mainnet Beta. Parametri pubblicati (curva esponenziale da **$0.005** per PPL, fino a **100M PPL** sulla curva, graduation a **$4M**) su `/buy`. I trasferimenti tra persone aprono dopo circa 1.000 partecipanti verificati. | 10 dicembre 2026 · PplCurveHub su Base e multisig ricevente pubblicati |
-| **Staking & validatori** | Staking e partecipazione dei validatori si aprono oltre il progetto. | Dopo mainnet |
+| **Stagione 0 — Rete di test pubblica** | Portafogli, verifica, lanci di token, carte NFT, scambio, punti Un milione di fondatori. | Ora |
+| **PEOPLE Mainnet Beta + vendita PPL** | PEOPLE Mainnet Beta apre il 10 dicembre 2026: paghi in USDC o USDT su Base (PplCurveHub) e i PPL vengono accreditati subito su PEOPLE Mainnet Beta. Parametri pubblicati (curva esponenziale da **$0.005** per PPL, fino a **100M PPL** sulla curva, graduazione a **$4M**) su `/buy`. I trasferimenti tra persone aprono dopo circa 1.000 partecipanti verificati. | 10 dicembre 2026 · PplCurveHub su Base e multifirma ricevente pubblicati |
+| **Delega e validatori** | Delega e partecipazione dei validatori si aprono oltre il progetto. | Dopo rete principale |
 
 Nessuna data è promessa. Ogni fase inizia quando il suo gate è soddisfatto.
 
@@ -155,30 +155,30 @@ Nessuna data è promessa. Ogni fase inizia quando il suo gate è soddisfatto.
 
 - **Anonimo per scelta.** Un piccolo team. Pubblichiamo lavoro, codice e regole, non volti.
 - **Autofinanziato.** Nessun denaro VC. Nessuna allocazione agli investitori. Nessun round privato.
-- **Stesse regole per tutti.** Il vesting del team è: 0% al lancio, cliff di 6 mesi, poi 18 mesi lineari (24 mesi totali). Non c'è nessuna riga team nella divisione delle commissioni di rete.
+- **Stesse regole per tutti.** Il sblocco graduale del team è: 0% al lancio, carenza di 6 mesi, poi 18 mesi lineari (24 mesi totali). Non c'è nessuna riga team nella divisione delle commissioni di rete.
 
 ---
 
 ## 9. Sicurezza
 
 
-- Esaminato da modelli di IA: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (eseguiti dal team del progetto). Non è un audit di sicurezza. Non è ancora stato fatto alcun audit esterno. Bug bounty on every page.
-- **Multisig.** Tesoreria delle commissioni di rete: un multisig 2 su 3 sulla rete PEOPLE. Proventi della vendita: il multisig del progetto su Base; indirizzo e soglia di firme vengono pubblicati prima dell’apertura della vendita.
-- **Indirizzi pubblicati.** Il contratto di vendita e il multisig ricevente vengono pubblicati prima dell’apertura della vendita; i contratti di vesting e di blocco LP al lancio completo della rete. Nessun segnaposto.
+- Esaminato da modelli di IA: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (eseguiti dal team del progetto). Non è un audit di sicurezza. Non è ancora stato fatto alcun audit esterno. Bug incentivo on every page.
+- **Multifirma.** Tesoreria delle commissioni di rete: un multifirma 2 su 3 sulla rete PEOPLE. Proventi della vendita: il multifirma del progetto su Base; indirizzo e soglia di firme vengono pubblicati prima dell’apertura della vendita.
+- **Indirizzi pubblicati.** Il contratto di vendita e il multifirma ricevente vengono pubblicati prima dell’apertura della vendita; i contratti di sblocco graduale e di blocco LP al lancio completo della rete. Nessun segnaposto.
 - **Difesa dai bot.** Verifica umana, limiti per dispositivo e per IP, limiti di punti giornalieri e clawback dei bot.
 - **Building block provati.** I contratti senza codice vengono assemblati da modelli OpenZeppelin.
 
 ---
 
-## 10. Rischi & disclaimer
+## 10. Rischi & disprelievoer
 
 - **Nessuna promessa di reddito.** PPL, punti e ricompense non sono un prodotto di investimento. Nulla qui promette profitto, rendimento o ritorni.
 - **I prezzi possono andare a zero.** I prezzi dei token possono salire, scendere o andare a zero.
-- **Testnet non è mainnet.** I token e i saldi testnet non hanno valore. I punti sono un record di attività, non una garanzia di pagamento.
-- **Tutto è preliminare.** I numeri, gli orari e le regole possono cambiare prima del mainnet e sono soggetti a governance comunitaria.
+- **La rete di test non è la rete principale.** I token e i saldi rete di test non hanno valore. I punti sono un record di attività, non una garanzia di pagamento.
+- **Tutto è preliminare.** I numeri, gli orari e le regole possono cambiare prima del rete principale e sono soggetti a governanza comunitaria.
 - **Rischio tecnologico.** Il software può avere bug. Un audit riduce il rischio; non lo elimina.
 - **Regolazione.** Le regole variano per paese e possono cambiare. I parametri di vendita PPL sono su `/buy` (curva da **$0.005** per PPL); gli acquisti restano disattivati finché l'hub non è deployato. Per acquistare serve una verifica umana gratuita e una tantum (Telegram o Human Passport); non vengono raccolti documenti di identità (KYC).
-- **Fai la tua ricerca.** Questo litepaper è informazione, non consiglio finanziario, legale o fiscale.
+- **Fai la tua ricerca.** Questo documento sintetico è informazione, non consiglio finanziario, legale o fiscale.
 
 ---
 
@@ -207,8 +207,8 @@ Solo fatti pubblici verificabili su altre reti. Fonti di seguito.
 ## Link
 
 - Website: https://peopleblockchain.network
-- Million Founders: https://peopleblockchain.network/founders
-- Litepaper: https://peopleblockchain.network/litepaper
+- Un milione di fondatori: https://peopleblockchain.network/founders
+- documento sintetico: https://peopleblockchain.network/documento sintetico
 - Telegram: https://t.me/people_blockchain
 - X: https://x.com/Peoplebchain
 - YouTube: https://www.youtube.com/@PeoplesBlockchain
@@ -217,12 +217,12 @@ Solo fatti pubblici verificabili su altre reti. Fonti di seguito.
 
 ### Cosa è cambiato nella v1.0
 
-- Fino al **27%** della fornitura può raggiungere il fondo comunitario: **10%** al lancio garantito, più fino a **~17%** di invenduti sulla curva se il creatore sceglie il fondo anziché la bruciatura al lancio. Pagamenti tramite timelock PEOPLE a persone verificate nel tempo — non istantanei, nessuna promessa di rendimento.
-- Il vesting del team è **0% al lancio, un cliff di 6 mesi e poi 18 mesi lineari** (24 mesi in totale).
+- Fino al **27%** della fornitura può raggiungere il fondo comunitario: **10%** al lancio garantito, più fino a **~17%** di invenduti sulla curva se il creatore sceglie il fondo anziché la bruciatura al lancio. Pagamenti tramite blocco temporale PEOPLE a persone verificate nel tempo — non istantanei, nessuna promessa di rendimento.
+- Il sblocco graduale del team è **0% al lancio, un carenza di 6 mesi e poi 18 mesi lineari** (24 mesi in totale).
 
 - Commissioni di lancio: il piano approvato è un importo fisso di **5 USD per il lancio di un token e 10 USD per il mint di un NFT**, pagabile in PPL, USDT o USDC, con uno sconto del 20% pagando in PPL a un prezzo TWAP; le factory distribuite applicano ancora una commissione fissa in PPL.
 - La **vendita comunitaria di PPL** usa la curva esponenziale pubblicata su `/buy` (partenza **$0.005** per PPL; prezzi e limiti pubblici; acquisto disattivato fino all'hub). Per acquistare serve una verifica umana gratuita e una tantum (Telegram o Human Passport); non vengono raccolti documenti di identità (KYC).
-- Sicurezza: Esaminato da modelli di IA: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (eseguiti dal team del progetto). Non è un audit di sicurezza. Non è ancora stato fatto alcun audit esterno.; bug bounty on every page.
-- Multisig. Tesoreria delle commissioni di rete: un multisig 2 su 3 sulla rete PEOPLE. Proventi della vendita: il multisig del progetto su Base; indirizzo e soglia di firme vengono pubblicati prima dell’apertura della vendita.
-- Se la curva di un token non si esaurisce entro **180 giorni** dal lancio, chiunque può finalizzarla e i token invenduti vanno al pool della community di quel token. Una curva esaurita passa alla liquidità come prima. (Attiva sulla testnet.)
+- Sicurezza: Esaminato da modelli di IA: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (eseguiti dal team del progetto). Non è un audit di sicurezza. Non è ancora stato fatto alcun audit esterno.; bug incentivo on every page.
+- Multifirma. Tesoreria delle commissioni di rete: un multifirma 2 su 3 sulla rete PEOPLE. Proventi della vendita: il multifirma del progetto su Base; indirizzo e soglia di firme vengono pubblicati prima dell’apertura della vendita.
+- Se la curva di un token non si esaurisce entro **180 giorni** dal lancio, chiunque può finalizzarla e i token invenduti vanno al pool della community di quel token. Una curva esaurita passa alla liquidità come prima. (Attiva sulla rete di test.)
 - La vendita dura fino all’esaurimento (la curva si chiude a $4M raccolti) o 24 mesi dall’apertura, a seconda di quale evento si verifichi prima. Nessuna proroga. I PPL invenduti vanno al Community Pool. Nessun rimborso: ogni acquisto è definitivo.

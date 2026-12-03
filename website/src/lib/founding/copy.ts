@@ -862,7 +862,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
         },
         roadmap: {
           title: "PEOPLE Mainnet Beta apre il 10 dicembre — entra nei Founding 1,000.",
-          body: "Inizia con la verifica di 20 secondi su Telegram per prenotare il posto in attesa e ottenere il link referral al 7% in USDC.",
+          body: "Inizia con la verifica di 20 secondi su Telegram per prenotare il posto in attesa e ottenere il link di invito al 7% in USDC.",
         },
         create: {
           title: "Vuoi lanciare un token o NFT? Prenota il tuo posto in Founding 1,000.",
@@ -893,7 +893,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     modal: {
       eyebrow: "Founding 1,000 Vault · PEOPLE Mainnet Beta (10° dic)",
       title: "Prenota un posto gratuito nel Founding 1,000 Vault prima del 10° dic",
-      lead: "Partecipa all'estrazione Founding 1,000 Bounty Draw per PPL bonus dal pool della Stagione 1 e attiva il tuo link referral al 7% in USDC.",
+      lead: "Partecipa all'estrazione Founding 1,000 per PPL bonus dal pool della Stagione 1 e attiva il tuo link di invito al 7% in USDC.",
       rewardNote: "Ricompensa del fondo incentivi, non rendimento finanziario.",
       sealedFraming:
         "Elenco e ordine restano sigillati finché 1.000 portafogli verificati non sono bloccati — sbloccando i trasferimenti e il Founding 1,000 PPL Bounty Draw.",
@@ -917,7 +917,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       sealedNote: "Elenco e ordine restano sigillati finché 1.000 portafogli verificati non sono bloccati.",
       step1Title: "Passo 1 · Verifica Telegram (20s, senza portafoglio)",
       step1Status: "In attesa in Founding 1,000",
-      step1Detail: "Link referral istantaneo al 7% in USDC (nessun minimo) + punti Stagione 1.",
+      step1Detail: "Link di invito istantaneo al 7% in USDC (nessun minimo) + punti Stagione 1.",
       step1Cta: "Verifica su Telegram (20s)",
       step2Title: "Passo 2 · Crea o collega portafoglio (richiesto per il conteggio dei 1.000 + biglietto estrazione)",
       step2Status: "Sigillato in Founding 1,000 · Biglietto estrazione attivo (50% punti Stagione 1)",
@@ -927,7 +927,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       step3Status: "100% punti Stagione 1 + Founder NFT gratuito + peso bonus nell'estrazione",
       step3Detail: "Completa la prova di umanità su /founders#verify per il 100% del peso nella Stagione 1.",
       step3Cta: "Apri Human Passport",
-      referralReadyLabel: "Il tuo link referral (7% USDC):",
+      referralReadyLabel: "Il tuo link di invito (7% USDC):",
       copyReferral: "Copia link",
       copiedReferral: "Copiato",
       expandAria: "Apri progresso Fondatore",
@@ -941,7 +941,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       vaultUnlockLead: "I primi 1.000 portafogli verificati sbloccano i trasferimenti e l'estrazione Founding 1,000.",
     },
     simulator: {
-      eyebrow: "Simulatore di curva di bonding e quota pool Stagione 1",
+      eyebrow: "Simulatore di curva di prezzo e quota pool Stagione 1",
       title: "Scopri come funzionano la posizione sulla curva e i punti Stagione 1",
       slogan: "Prima acquisti, più basso è il prezzo. Ogni acquisto spinge la curva verso l'alto.",
       curveSliderLabel: "In quale punto della curva entri",

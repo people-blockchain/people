@@ -58,7 +58,7 @@
     "chartEnd": "{price} alla chiusura della curva",
     "axisSold": "PPL venduti",
     "detailsToggle": "Dettagli: la formula",
-    "details": "È una curva dei prezzi (bonding curve): prezzo = {start} × e^(k·x), dove x sono i milioni di PPL venduti e k = ln(50)/100. Ogni acquisto sposta il prezzo in su lungo la curva, ogni rivendita in giù. Sulla curva ci sono {supply} PPL. Si chiude quando sono stati raccolti {graduation} (a circa {end} per PPL) oppure {term} dopo l’apertura, a seconda di cosa avviene prima."
+    "details": "È una curva dei prezzi (curva di prezzo): prezzo = {start} × e^(k·x), dove x sono i milioni di PPL venduti e k = ln(50)/100. Ogni acquisto sposta il prezzo in su lungo la curva, ogni rivendita in giù. Sulla curva ci sono {supply} PPL. Si chiude quando sono stati raccolti {graduazione} (a circa {end} per PPL) oppure {term} dopo l’apertura, a seconda di cosa avviene prima."
   },
   "how": {
     "eyebrow": "Come acquistare",
@@ -127,10 +127,10 @@
     "details": [
       "La riserva sono gli USDC custoditi nel contratto di vendita. Da lì si pagano le rivendite, e le loro commissioni restano lì. Più piccola è la riserva, più basso è il limite giornaliero di rivendita. Dopo la chiusura della curva la rivendita continua a funzionare, finché la riserva non passa in liquidità.",
       "La riserva esce dal contratto solo come liquidità PPL, alla chiusura della curva o al lancio della rete PEOPLE, e solo dopo un preavviso pubblico di {releaseDays} giorni. Durante il preavviso i nuovi acquisti si fermano, ma la rivendita continua.",
-      "Tesoreria: un wallet multisig ({signersM} firme su {signersN}) che riceve l’altro {treasuryPct} di ogni acquisto.",
-      "Il multisig può sospendere acquisti e rivendita e regolare, entro limiti fissi e con 48 ore di ritardo, la protezione anti-spam: quanti acquisti e rivendite al giorno e l’importo minimo. Non può prelevare la riserva per sé: la riserva può andare solo a un contratto di liquidità PPL annunciato con 30 giorni di anticipo. Non può cambiare la formula, i limiti per indirizzo o le commissioni, né prolungare la vendita.",
-      "La vendita dura finché non si raccolgono {graduation} oppure {term} dall’apertura, a seconda di cosa avviene prima. I PPL invenduti vanno al Community Pool. Gli acquisti sono definitivi.",
-      "Team: il {teamPct} di tutti i PPL. Niente per {cliff}, poi ogni mese per {linear}, a partire dal lancio completo della rete."
+      "Tesoreria: un wallet multifirma ({signersM} firme su {signersN}) che riceve l’altro {treasuryPct} di ogni acquisto.",
+      "Il multifirma può sospendere acquisti e rivendita e regolare, entro limiti fissi e con 48 ore di ritardo, la protezione anti-spam: quanti acquisti e rivendite al giorno e l’importo minimo. Non può prelevare la riserva per sé: la riserva può andare solo a un contratto di liquidità PPL annunciato con 30 giorni di anticipo. Non può cambiare la formula, i limiti per indirizzo o le commissioni, né prolungare la vendita.",
+      "La vendita dura finché non si raccolgono {graduazione} oppure {term} dall’apertura, a seconda di cosa avviene prima. I PPL invenduti vanno al Community Pool. Gli acquisti sono definitivi.",
+      "Team: il {teamPct} di tutti i PPL. Niente per {carenza}, poi ogni mese per {linear}, a partire dal lancio completo della rete."
     ]
   },
   "faq": {
@@ -170,7 +170,7 @@
     "notes": [
       {
         "marker": "*",
-        "text": "PPL è il token di utilità della rete PEOPLE. Durante la vendita il prezzo segue la formula pubblicata; dopo lo stabilisce il mercato, e può scendere come salire. PPL non è un titolo, né una quota societaria, né un deposito, né un prodotto d’investimento. Nessun profitto, rendimento o ritorno è promesso o garantito. Le cifre mostrate prima dell’acquisto sono stime; gli importi esatti vengono confermati on-chain prima della firma. Nulla in questa pagina costituisce consulenza d’investimento, legale o fiscale."
+        "text": "PPL è il token di utilità della rete PEOPLE. Durante la vendita il prezzo segue la formula pubblicata; dopo lo stabilisce il mercato, e può scendere come salire. PPL non è un titolo, né una quota societaria, né un deposito, né un prodotto d’investimento. Nessun profitto, rendimento o ritorno è promesso o garantito. Le cifre mostrate prima dell’acquisto sono stime; gli importi esatti vengono confermati in catena prima della firma. Nulla in questa pagina costituisce consulenza d’investimento, legale o fiscale."
       },
       {
         "marker": "**",
@@ -178,7 +178,7 @@
       },
       {
         "marker": "***",
-        "text": "Le revisioni assistite da IA citate sopra sono state svolte dal team del progetto. Non sono un audit di sicurezza, e non è ancora stato fatto alcun audit esterno. Un bug bounty riduce il rischio ma non lo elimina: nessuna revisione può dimostrare che un software sia privo di difetti."
+        "text": "Le revisioni assistite da IA citate sopra sono state svolte dal team del progetto. Non sono un audit di sicurezza, e non è ancora stato fatto alcun audit esterno. Un bug incentivo riduce il rischio ma non lo elimina: nessuna revisione può dimostrare che un software sia privo di difetti."
       }
     ]
   },
@@ -186,15 +186,15 @@
     "price": "Prezzo attuale",
     "priceStartHint": "Parte da {start}",
     "raised": "Raccolto",
-    "raisedTarget": "su {target} fino alla graduation",
+    "raisedTarget": "su {target} fino alla graduazione",
     "sold": "PPL venduti",
     "soldTarget": "su {supply} sulla curva",
     "buyers": "Acquirenti",
     "none": "—",
     "notOpenYet": "Non ancora aperta",
-    "progressLabel": "Avanzamento verso la graduation a {target}",
+    "progressLabel": "Avanzamento verso la graduazione a {target}",
     "saleStatus": "Stato della vendita",
-    "whitelistStatus": "Whitelist: solo utenti verificati",
+    "whitelistStatus": "Lista consentita: solo utenti verificati",
     "openStatus": "Aperta",
     "startPriceOnOpen": "Prezzo di partenza all’apertura: {start}",
     "saleWindow": "Durata della vendita",
@@ -210,7 +210,7 @@
     "stableLabel": "Paghi con",
     "avgPrice": "Prezzo medio",
     "priceAfter": "Prezzo dopo il tuo acquisto",
-    "estimate": "Stima. La quantità esatta viene confermata on-chain prima della firma.",
+    "estimate": "Stima. La quantità esatta viene confermata in catena prima della firma.",
     "limitPerBuy": "{min}–{max} per acquisto",
     "limitPerDay": "Fino a {amount} per indirizzo in una finestra mobile di 24 ore",
     "cooldown": "Pausa di {seconds} s tra un acquisto e l’altro",
@@ -225,7 +225,7 @@
     "basePayHint": "La vendita è su Base. Paga con USDC o USDT — l’USDT viene convertito in USDC prima.",
     "bridgeHint": "Scegli rete e token nel widget qui sotto. Vengono scambiati automaticamente in USDC su Base (tramite LI.FI); poi conferma l’acquisto.",
     "stableUsdtOption": "USDT (convertito in USDC)",
-    "usdtConvertHint": "Pagamento in USDT: prima conversione in USDC, poi acquisto in USDC. Piccola commissione di swap.",
+    "usdtConvertHint": "Pagamento in USDT: prima conversione in USDC, poi acquisto in USDC. Piccola commissione di scambio.",
     "usdtSwapTitle": "Converti USDT in USDC",
     "usdtSwapAwaiting": "Converti l’USDT sopra per sbloccare il pulsante di acquisto.",
     "usdtSwapReady": "Convertito. Completa l’acquisto in USDC sotto.",
@@ -273,7 +273,7 @@
     "riskTitle": "Avviso sul rischio",
     "riskBody": "Le crypto-attività sono rischiose: il prezzo può scendere, potresti non riuscire a vendere subito e gli acquisti non sono rimborsabili. Usa solo denaro che puoi permetterti di perdere.",
     "riskMoreToggle": "Tutti i rischi",
-    "riskMore": "Inoltre: i PPL vengono accreditati su PEOPLE Mainnet Beta subito dopo l’acquisto e i trasferimenti tra persone aprono dopo circa 1.000 partecipanti verificati. La rivendita alla riserva è solo per utenti verificati, 30 giorni dopo ogni acquisto ed entro i limiti giornalieri. Il contratto di vendita è stato esaminato solo da modelli di IA; non è ancora stato fatto alcun audit esterno. Il multisig del progetto può mettere in pausa acquisti e rivendita.",
+    "riskMore": "Inoltre: i PPL vengono accreditati su PEOPLE Mainnet Beta subito dopo l’acquisto e i trasferimenti tra persone aprono dopo circa 1.000 partecipanti verificati. La rivendita alla riserva è solo per utenti verificati, 30 giorni dopo ogni acquisto ed entro i limiti giornalieri. Il contratto di vendita è stato esaminato solo da modelli di IA; non è ancora stato fatto alcun audit esterno. Il multifirma del progetto può mettere in pausa acquisti e rivendita.",
     "saleTermsNote": "La vendita dura fino all’esaurimento (la curva si chiude a $4M raccolti) o 24 mesi dall’apertura, a seconda di quale evento si verifichi prima. Nessuna proroga. I PPL invenduti vanno al Community Pool. Nessun rimborso: ogni acquisto è definitivo.",
     "termsAgree": "Acquistando accetti i {terms}.",
     "termsLink": "Termini",
@@ -294,7 +294,7 @@
     "bridgeClosed": "Il pagamento da altre reti apre insieme alla vendita.",
     "bridgeStatus": "Scambio in corso. Seguilo su {link}.",
     "bridgeFailed": "Lo scambio non è stato completato. Controlla lo stato su scan.li.fi o riprova.",
-    "bridgeFundsHint": "Se il widget mostra «fondi insufficienti», ricarica prima il wallet sulla rete di origine — altrimenti lo swap non può andare a buon fine.",
+    "bridgeFundsHint": "Se il widget mostra «fondi insufficienti», ricarica prima il wallet sulla rete di origine — altrimenti lo scambio non può andare a buon fine.",
     "bridgeToAddressName": "Il tuo wallet su Base",
     "wrongNetwork": "L’acquisto avviene sulla rete Base. Il tuo wallet è su un’altra rete.",
     "switchToBase": "Passa a Base",
@@ -305,7 +305,7 @@
     "solanaHintSocial": "Paghi da Solana o Tron? Ti serve anche un indirizzo su Base per ricevere gli USDC: collega MetaMask, Trust Wallet o WalletConnect, oppure accedi con Google.",
     "solanaHintCloud": "Paghi da Solana o Tron? Ti serve anche un indirizzo su Base per ricevere gli USDC: collega MetaMask, Trust Wallet o WalletConnect, oppure accedi con email.",
     "walletsCloud": "PEOPLE Wallet (accesso con email) · MetaMask · Trust Wallet · WalletConnect",
-    "noWalletHintCloud": "Non hai un wallet? Scegli email o email: verrà creato per te un PEOPLE Wallet. Per pagare servono USDC su Base in quel wallet o in un wallet che colleghi."
+    "noWalletHintCloud": "Non hai un wallet? Scegli e-mail o Google: verrà creato per te un PEOPLE Wallet. Per pagare servono USDC su Base in quel wallet o in un wallet che colleghi."
   },
   "v2": {
     "banner": {
@@ -325,15 +325,15 @@
       "body": "Verificati via Telegram (numero di telefono) o Human Passport per partecipare.",
       "ctaVerify": "Verificati ora",
       "ctaSignIn": "Accedi per verificarti",
-      "confirmTitle": "Manca un passaggio on-chain",
+      "confirmTitle": "Manca un passaggio in catena",
       "confirmBody": "Conferma la tua identità verificata su Base per sbloccare l’acquisto.",
-      "ctaConfirm": "Conferma on-chain",
-      "confirming": "Conferma on-chain…",
-      "confirmed": "Confermato on-chain. Puoi acquistare.",
-      "error": "Impossibile confermare on-chain. Riprova.",
+      "ctaConfirm": "Conferma in catena",
+      "confirming": "Conferma in catena…",
+      "confirmed": "Confermato in catena. Puoi acquistare.",
+      "error": "Impossibile confermare in catena. Riprova.",
       "notEligible": "Questo account non soddisfa ancora i requisiti di verifica per comprare.",
       "connectWallet": "Collega un wallet per continuare.",
-      "alreadyVerified": "Già confermato on-chain."
+      "alreadyVerified": "Già confermato in catena."
     },
     "form": {
       "title": "Acquista PPL",

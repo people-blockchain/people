@@ -1,7 +1,7 @@
 {
   "heroEyebrow": "Vault dei 1.000 fondatori · PEOPLE Mainnet Beta (1 dic)",
   "heroTitle": "Vault dei 1.000 fondatori",
-  "heroSub": "I primi 1.000 wallet verificati sbloccano i trasferimenti e l'estrazione Bounty Draw dei 1.000 fondatori. Elenco e ordine restano sigillati finché quei wallet non si bloccano. Verifica su Telegram in 20 secondi per ottenere un posto in sospeso — serve un wallet connesso per bloccare il tuo posto tra i 1.000 fondatori e il biglietto del Bounty Draw. Il programma Million Founders continua dopo i primi 1.000.",
+  "heroSub": "I primi 1.000 wallet verificati sbloccano i trasferimenti e l'estrazione Bounty Draw dei 1.000 fondatori. Elenco e ordine restano sigillati finché quei wallet non si bloccano. Verifica su Telegram in 20 secondi per ottenere un posto in sospeso — serve un wallet connesso per bloccare il tuo posto tra i 1.000 fondatori e il biglietto del Bounty Draw. Il programma Un milione di fondatori continua dopo i primi 1.000.",
   "heroCta": "Verifica e partecipa",
   "heroCtaHow": "Come funzionano i numeri",
   "counterLabel": "persone verificate",
@@ -97,7 +97,7 @@
     }
   ],
   "finalTitle": "Diventa fondatore",
-  "finalSub": "Verifica con Human Passport, reclama il tuo posto tra i Million Founders e conserva il tuo numero nel blocco genesi per sempre.",
+  "finalSub": "Verifica con Human Passport, reclama il tuo posto tra i Un milione di fondatori e conserva il tuo numero nel blocco genesi per sempre.",
   "finalCta": "Inizia la verifica",
   "specialPerks": [
     "Cornice animata e badge sul tuo Founder NFT",

@@ -77,8 +77,8 @@
   "seedCards": {
     "discover-seed-v1-roscash": {
       "title": "ROSCASH",
-      "summary": "Cerchi di risparmio rotativi e soldi tascabili comunitari on-chain.",
-      "idea": "Denaro comunitario on-chain: mance, piccoli pagamenti e ricompense locali senza banca in mezzo.",
+      "summary": "Cerchi di risparmio rotativi e soldi tascabili comunitari in catena.",
+      "idea": "Denaro comunitario in catena: mance, piccoli pagamenti e ricompense locali senza banca in mezzo.",
       "audience": "Gruppi di quartiere, creator e chi muove piccole somme tra amici.",
       "whyToken": "Un asset dedicato separa i saldi comunitari dalle commissioni di rete e rende visibili le regole di condivisione.",
       "tags": [
@@ -101,8 +101,8 @@
     },
     "discover-seed-v1-tmark": {
       "title": "TMARK",
-      "summary": "Badge on-chain per traguardi raggiunti insieme come gruppo.",
-      "idea": "Segnate i traguardi insieme — eventi, lanci e obiettivi condivisi con un token-badge on-chain.",
+      "summary": "Badge in catena per traguardi raggiunti insieme come gruppo.",
+      "idea": "Segnate i traguardi insieme — eventi, lanci e obiettivi condivisi con un token-badge in catena.",
       "audience": "Club, cohort e team di prodotto che celebrano i progressi in pubblico.",
       "whyToken": "I detentori possono dimostrare la partecipazione dal primo giorno senza esporre dati privati.",
       "tags": [
@@ -112,10 +112,10 @@
       ]
     },
     "discover-seed-v1-swap": {
-      "title": "PEOPLE Swap",
+      "title": "Scambio PEOPLE",
       "summary": "Scambia token comunitari di test per PPL nel browser.",
       "idea": "Scambia token demo comunitari con PPL nel browser — senza account exchange separato.",
-      "audience": "Chi prova asset testnet prima di impegnarsi in un progetto.",
+      "audience": "Chi prova asset rete di test prima di impegnarsi in un progetto.",
       "whyToken": "Le coppie di liquidità mostrano scoperta del prezzo reale per i nuovi lanci sulla rete.",
       "tags": [
         "Scambio",
@@ -128,7 +128,7 @@
       "summary": "Lancia un token comunitario equo con nome, immagine e regole integrate.",
       "idea": "Lancia un token di progetto con immagine, nome e regole di lancio equo — direttamente dal sito.",
       "audience": "Fondatori che vogliono un asset comunitario senza scrivere smart contract a mano.",
-      "whyToken": "La factory applica vesting e quote del pool comunitario così tutti vedono le stesse regole.",
+      "whyToken": "La factory applica sblocco graduale e quote del pool comunitario così tutti vedono le stesse regole.",
       "tags": [
         "Lancio token",
         "Creator",

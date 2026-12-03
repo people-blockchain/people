@@ -5,7 +5,7 @@
   "blocks": [
     {
       "id": "live",
-      "title": "Già su testnet",
+      "title": "Già su rete di test",
       "items": [
         {
           "title": "Wallet",
@@ -15,7 +15,7 @@
         },
         {
           "title": "Crea un token",
-          "text": "Nome, ticker, immagine e supply, paga in PPL. Prezzo su curva dal primo scambio."
+          "text": "Nome, simbolo, immagine e supply, paga in PPL. Prezzo su curva dal primo scambio."
         },
         {
           "title": "Scambia",
@@ -30,11 +30,11 @@
           "text": "Dopo che la curva migra all'AMM — o se viene finalizzata dopo 180 giorni senza esaurirsi — i token rimanenti e invenduti seguono la scelta del creatore al lancio: bruciati per impostazione predefinita (consigliato), o inviati al pool della community di quel token. Mai al creatore o alla tesoreria del protocollo. Ogni token standard invia anche il 10% dell'offerta al suo pool della community al lancio."
         },
         {
-          "title": "Quota referral opzionale",
-          "text": "Al lancio, un creatore può aderire a un programma referral dell'emittente: per impostazione predefinita, il 5% dell'offerta (massimo 10%) può essere riservato a ricompense per inviti, con un bounty invito predefinito del 5% dell'acquisto dell'invitato. Disattivato finché il creatore non aderisce."
+          "title": "Quota invito opzionale",
+          "text": "Al lancio, un creatore può aderire a un programma invito dell'emittente: per impostazione predefinita, il 5% dell'offerta (massimo 10%) può essere riservato a ricompense per inviti, con un incentivo invito predefinito del 5% dell'acquisto dell'invitato. Disattivato finché il creatore non aderisce."
         },
         {
-          "title": "Vesting del creator",
+          "title": "Sblocco graduale del creator",
           "text": "La quota del creator si sblocca in 180 giorni, niente dump al giorno uno."
         }
       ]
@@ -64,9 +64,9 @@
       "bullets": [
         "Anni 1–4: 0% inflazione — 1B PPL.",
         "Validatori: 200M PPL, 6% / 5% / 5% / 4% del supply (60M, 50M, 50M, 40M) + 30% commissioni.",
-        "Fondatori, bounty, ambasciatori, airdrop: solo fondo 35%.",
+        "Fondatori, incentivo, ambasciatori, lancio aereo: solo fondo 35%.",
         "Dal quinto anno: max 2% emissione/anno, solo voto community.",
-        "Airdrop ai fondatori prima; la vendita PPL apre il 10 dicembre 2026 come PEOPLE Mainnet Beta (pagamento in USDC o USDT su Base; i PPL vengono accreditati su PEOPLE Mainnet Beta).",
+        "Distribuzione ai fondatori prima; la vendita PPL apre il 10 dicembre 2026 come PEOPLE Mainnet Beta (pagamento in USDC o USDT su Base; i PPL vengono accreditati su PEOPLE Mainnet Beta).",
         "Ogni commissione: 30% validatori, 25% community, 20% tesoreria, 10% liquidità, 15% Growth, 0% burn."
       ]
     },
@@ -92,7 +92,7 @@
           "pct": 10
         },
         {
-          "label": "Growth Pool (referral)",
+          "label": "Growth Pool (invito)",
           "pct": 15
         },
         {
@@ -102,7 +102,7 @@
       ],
       "communityPoolExample": "Il Community Pool è condiviso tra partecipanti attivi in proporzione ai punti. Esempio: 600 token nel pool, tre persone con 1, 2 e 3 punti ricevono 100, 200 e 300.",
       "tokenPoolNote": "Separatamente, il 10% community di ogni token resta nel pool di quel token. Non si mescola con le commissioni PPL.",
-      "buybackNote": "100% delle commissioni di lancio di token e NFT (USDC/USDT) va ai riacquisti pubblici di PPL. Il 30% delle commissioni di rete va ai riacquisti pubblici di PPL (tesoreria 20% + liquidità 10%). Il restante 70% va ai validatori (30%), al pool della community (25%) e al Growth Pool (15%). Tutto alla fine torna ai partecipanti — i riacquisti avvengono tramite il multisig pubblicato e sono visibili nell'explorer.",
+      "buybackNote": "100% delle commissioni di lancio di token e NFT (USDC/USDT) va ai riacquisti pubblici di PPL. Il 30% delle commissioni di rete va ai riacquisti pubblici di PPL (tesoreria 20% + liquidità 10%). Il restante 70% va ai validatori (30%), al pool della community (25%) e al Growth Pool (15%). Tutto alla fine torna ai partecipanti — i riacquisti avvengono tramite il multifirma pubblicato e sono visibili nell'esploratore.",
       "launchFeeNote": "Lanciare un token o un NFT costa una commissione di protocollo, pagabile in PPL o in una stablecoin supportata (USDC/USDT), a tua scelta. Il gas si paga sempre in PPL."
     },
     {

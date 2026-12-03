@@ -134,7 +134,7 @@
   "signInFinishing": "Completamento dell’accesso…",
   "signInSlow": "L’accesso sta richiedendo più tempo del solito. Puoi attendere o riprovare.",
   "faucetAction": "Ottieni PPL di prova",
-  "faucetActionHint": "Solo testnet · fino a 100 PPL al giorno",
+  "faucetActionHint": "Solo rete di test · fino a 100 PPL al giorno",
   "faucetRequesting": "Richiesta di PPL di prova…",
   "faucetSent": "100 PPL di prova inviati al tuo indirizzo.",
   "faucetErrRateLimited": "Questo indirizzo ha già ricevuto PPL di prova nelle ultime 24 ore (limite 100 PPL al giorno). Riprova domani.",

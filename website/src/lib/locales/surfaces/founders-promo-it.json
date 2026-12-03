@@ -1,7 +1,7 @@
 {
-  "eyebrow": "Million Founders · Stagione 1",
+  "eyebrow": "Un milione di fondatori · Stagione 1",
   "heroTitle": "Sii tra i primi milione di persone che costruiscono una blockchain per tutti.",
-  "heroSub": "Niente codice, niente competenze crypto. Ottieni il tuo numero founder, invita amici e guadagna punti quando lanciano token, NFT e tessere club sulla testnet PEOPLE.",
+  "heroSub": "Niente codice, niente competenze crypto. Ottieni il tuo numero founder, invita amici e guadagna punti quando lanciano token, NFT e tessere club sulla rete di test PEOPLE.",
   "ctaClaim": "Richiedi il mio numero founder",
   "ctaHow": "Come funziona",
   "disclaimer": "Preliminare. Punti, tassi e budget stagione possono cambiare prima di PEOPLE Mainnet Beta. Non è una promessa di reddito.",
@@ -9,7 +9,7 @@
   "stripGoal": "obiettivo",
   "cardFounder": "Founder",
   "cardNumberPlaceholder": "Svelato a 1.000 wallet",
-  "cardNetwork": "testnet PEOPLE",
+  "cardNetwork": "rete di test PEOPLE",
   "cardFlipHint": "Tocca per girare",
   "cardBackTitle": "La tua tessera founder",
   "cardBackLines": [
@@ -31,12 +31,12 @@
     "Bonjour",
     "Halo"
   ],
-  "poolEyebrow": "Pool referral stagione 1",
-  "poolNoNewCoins": "Pagato dal pool Million Founders. Nessuna moneta nuova.",
+  "poolEyebrow": "Pool invito stagione 1",
+  "poolNoNewCoins": "Pagato dal pool Un milione di fondatori. Nessuna moneta nuova.",
   "poolSpent": "Speso",
   "poolRemaining": "Rimanente",
   "poolLiveHint": "Il saldo speso/rimanente live è mostrato ai founder registrati.",
-  "poolEmpty": "Il pool referral della Stagione 1 è vuoto. Nuovi punti referral non vengono accreditati.",
+  "poolEmpty": "Il pool invito della Stagione 1 è vuoto. Nuovi punti invito non vengono accreditati.",
   "howEyebrow": "Come funziona",
   "howTitle": "Tre passi per diventare un founder attivo",
   "steps": [
@@ -51,8 +51,8 @@
       "bodyCloud": "Accedi con email e collega il wallet PEOPLE in pochi tap."
     },
     {
-      "title": "Fai un'azione testnet",
-      "body": "Uno swap, un mint NFT o un lancio token sulla testnet PEOPLE."
+      "title": "Fai un'azione rete di test",
+      "body": "Uno scambio, un mint NFT o un lancio token sulla rete di test PEOPLE."
     }
   ],
   "inviteLine": "Invita amici: guadagni quando LORO fanno il passo 3.",
@@ -64,35 +64,35 @@
   "levelL1": "{{pts}} punti per ogni amico attivo",
   "levelL2": "+{{pct}}% del L1 del tuo amico — non gli viene tolto",
   "levelsTagline": "Solo 2 livelli. Solo persone reali e attive.",
-  "gpplEyebrow": "Governance",
-  "gpplTitle": "gPPL — voti di governance",
+  "gpplEyebrow": "Governo",
+  "gpplTitle": "gPPL — voti di governanza",
   "gppl": [
     {
-      "title": "Token di governance PEOPLE",
-      "body": "gPPL è il token di governance PEOPLE. I detentori votano le proposte del DAO."
+      "title": "Token di governanza PEOPLE",
+      "body": "gPPL è il token di governanza PEOPLE. I detentori votano le proposte del DAO."
     },
     {
       "title": "1.000.000 gPPL, detenuti dal DAO",
-      "body": "L'intera supply è nel timelock del DAO — un contratto on-chain, non una persona."
+      "body": "L'intera supply è nel blocco temporale del DAO — un contratto in catena, non una persona."
     },
     {
       "title": "Quota uguale per founder verificato",
-      "body": "Ogni founder verificato riceve una quota uguale di gPPL. La distribuzione avviene a batch dalla treasury con multisig 2-su-3."
+      "body": "Ogni founder verificato riceve una quota uguale di gPPL. La distribuzione avviene a batch dalla treasury con multifirma 2-su-3."
     },
     {
-      "title": "Multisig ora, voto DAO dopo",
-      "body": "Finché non ci sono abbastanza founder verificati, la multisig 2-su-3 decide batch e tempistiche. Poi le decisioni passano al voto DAO dei detentori di gPPL."
+      "title": "Multifirma ora, voto DAO dopo",
+      "body": "Finché non ci sono abbastanza founder verificati, la multifirma 2-su-3 decide batch e tempistiche. Poi le decisioni passano al voto DAO dei detentori di gPPL."
     }
   ],
-  "gpplNote": "Testnet: gPPL non ha prezzo e non è reddito. L'importo per founder è annunciato per batch.",
+  "gpplNote": "Rete di test: gPPL non ha prezzo e non è reddito. L'importo per founder è annunciato per batch.",
   "activeEyebrow": "Chi conta come attivo",
   "activeTitle": "Tutti e tre, altrimenti non conta",
   "activeChecklist": [
     "Verificato (telefono Telegram o Human Passport)",
     "Wallet creato",
-    "Almeno 1 azione testnet reale"
+    "Almeno 1 azione rete di test reale"
   ],
-  "activeActionsHint": "Azioni reali: swap, stake, pool di liquidità, mint NFT, lancio token, voto governance. Like e follow non contano.",
+  "activeActionsHint": "Azioni reali: scambio, delega, pool di liquidità, mint NFT, lancio token, voto governanza. Like e follow non contano.",
   "signupZero": "Sola iscrizione = 0",
   "bonusTitle": "Punti bonus dai tuoi amici attivi",
   "bonusStay": "+{{pts}} · ancora attivo dopo {{days}} giorni",
@@ -101,7 +101,7 @@
   "build": [
     {
       "title": "Lancia un token",
-      "body": "Nome, ticker, supply — un modulo breve, niente codice. Va live sulla testnet.",
+      "body": "Nome, simbolo, supply — un modulo breve, niente codice. Va live sulla rete di test.",
       "href": "/create/token",
       "cta": "Lancia un token"
     },
@@ -113,12 +113,12 @@
     },
     {
       "title": "Raccogli fondi",
-      "body": "Raccogli supporto per un progetto con modelli di contratto revisionati — escrow, vesting, voto ponderato per token.",
+      "body": "Raccogli supporto per un progetto con modelli di contratto revisionati — escrow, sblocco graduale, voto ponderato per token.",
       "href": "/create/contract",
       "cta": "Apri modelli"
     }
   ],
-  "buildTestnet": "Apri la testnet PEOPLE",
+  "buildTestnet": "Apri la rete di test PEOPLE",
   "ranksEyebrow": "Ingresso anticipato",
   "ranksTitle": "I founder più precoci ottengono un moltiplicatore maggiore",
   "ranksHint": "Si applica ai punti attività del titolare del numero founder. Preliminare.",
@@ -154,7 +154,7 @@
   "faq": [
     {
       "q": "È una promessa di reddito?",
-      "a": "No. Tutto qui è preliminare: punti, tasso PPL per punto e budget stagione possono cambiare prima di PEOPLE Mainnet Beta. I punti sono registrazione di attività reale sulla testnet, non garanzia di pagamento."
+      "a": "No. Tutto qui è preliminare: punti, tasso PPL per punto e budget stagione possono cambiare prima di PEOPLE Mainnet Beta. I punti sono registrazione di attività reale sulla rete di test, non garanzia di pagamento."
     },
     {
       "q": "Perché solo 2 livelli?",
@@ -162,11 +162,11 @@
     },
     {
       "q": "Chi conta come attivo?",
-      "a": "Chi ha verificato (telefono Telegram o Human Passport), ha un wallet e ha fatto almeno un'azione testnet reale: swap, stake, pool, NFT, lancio token o voto governance. Solo iscrizione non dà nulla."
+      "a": "Chi ha verificato (telefono Telegram o Human Passport), ha un wallet e ha fatto almeno un'azione rete di test reale: scambio, delega, pool, NFT, lancio token o voto governanza. Solo iscrizione non dà nulla."
     },
     {
       "q": "Quando posso vendere?",
-      "a": "Non sulla testnet. Dopo che la distribuzione mainnet è attiva, il 10% del PPL accreditato è liquido subito e il 90% si sblocca settimanalmente in 52 settimane. Nei primi 30 giorni mainnet si applica una commissione vendita anticipata, da 10% a 0%."
+      "a": "Non sulla rete di test. Dopo che la distribuzione rete principale è attiva, il 10% del PPL accreditato è liquido subito e il 90% si sblocca settimanalmente in 52 settimane. Nei primi 30 giorni rete principale si applica una commissione vendita anticipata, da 10% a 0%."
     },
     {
       "q": "E se il pool si esaurisce?",
@@ -181,7 +181,7 @@
   "finalTitle": "Il tuo numero ti aspetta.",
   "finalSub": "Richiedilo e condividilo con le persone con cui vorresti costruire.",
   "shareTitle": "Condividi il programma",
-  "shareText": "Mi unisco a Million Founders su PEOPLE Blockchain — una blockchain per tutti, senza codice.",
+  "shareText": "Mi unisco a Un milione di fondatori su PEOPLE Blockchain — una blockchain per tutti, senza codice.",
   "shareMine": "Sono Founder #{{n}} su PEOPLE Blockchain. Ottieni il tuo numero founder:",
   "shareCopy": "Copia",
   "shareCopied": "Copiato",
