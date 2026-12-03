@@ -1,5 +1,5 @@
 {
-  "eyebrow": "Million Founders · Temporada 1",
+  "eyebrow": "Un millón de fundadores · Temporada 1",
   "heroTitle": "Sé una de las primeras millones de personas que construyen una blockchain para todos.",
   "heroSub": "Sin código ni conocimientos de cripto. Consigue tu número de fundador, invita amigos y gana puntos cuando lancen tokens, NFT y tarjetas de club en el testnet de PEOPLE.",
   "ctaClaim": "Reclamar mi número de fundador",
@@ -9,7 +9,7 @@
   "stripGoal": "objetivo",
   "cardFounder": "Fundador",
   "cardNumberPlaceholder": "Se revela con 1.000 wallets",
-  "cardNetwork": "testnet PEOPLE",
+  "cardNetwork": "Red de prueba PEOPLE",
   "cardFlipHint": "Toca para girar",
   "cardBackTitle": "Tu tarjeta de fundador",
   "cardBackLines": [
@@ -32,7 +32,7 @@
     "Halo"
   ],
   "poolEyebrow": "Pool de referidos temporada 1",
-  "poolNoNewCoins": "Pagado desde el pool Million Founders. Sin monedas nuevas.",
+  "poolNoNewCoins": "Pagado desde el fondo de un millón de fundadores. Sin monedas nuevas.",
   "poolSpent": "Gastado",
   "poolRemaining": "Restante",
   "poolLiveHint": "El saldo gastado/restante en vivo se muestra a fundadores registrados.",

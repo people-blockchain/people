@@ -3,8 +3,8 @@
     "eyebrow": "PEOPLE Blockchain",
     "title": "一分钟了解 People 如何运作。",
     "lead": "一个钱包、一次真人验证，然后即可发行、铸造、兑换或投票。无需编程，也无需加密背景。",
-    "betaBadge": "PEOPLE Mainnet Beta 将于 2026 年 12 月 1 日上线。",
-    "saleNote": "PEOPLE Mainnet Beta 将于 2026 年 12 月 1 日上线 — 早期阶段的真实主网，在更多人完成验证前有限制。在 Base 上用 USDC 或 USDT 支付；PPL 记入 PEOPLE Mainnet Beta。"
+    "betaBadge": "PEOPLE Mainnet Beta 将于 2026 年 12 月 10 日上线。",
+    "saleNote": "PEOPLE Mainnet Beta 将于 2026 年 12 月 10 日上线 — 早期阶段的真实主网，在更多人完成验证前有限制。在 Base 上用 USDC 或 USDT 支付；PPL 记入 PEOPLE Mainnet Beta。"
   },
   "steps": {
     "eyebrow": "三步",
@@ -102,7 +102,7 @@
     "curveNote": "曲线示意形状 — 展示机制如何运作，非价格预测。"
   },
   "founders": {
-    "eyebrow": "Million Founders",
+    "eyebrow": "百万创始人",
     "title": "早到，并带上你的人",
     "lead": "创始人编号仍可申请。两级推荐，仅活跃的人计入。",
     "bullets": [
@@ -119,7 +119,7 @@
     "items": [
       {
         "q": "这是主网吗？",
-        "a": "PEOPLE Mainnet Beta 于 2026 年 12 月 1 日上线。这是早期阶段的真实 PEOPLE 主网，在更多人完成验证前有限制。你在 Base 上用 USDC 或 USDT 支付，PPL 记入 PEOPLE Mainnet Beta。"
+        "a": "PEOPLE Mainnet Beta 于 2026 年 12 月 10 日上线。这是早期阶段的真实 PEOPLE 主网，在更多人完成验证前有限制。你在 Base 上用 USDC 或 USDT 支付，PPL 记入 PEOPLE Mainnet Beta。"
       },
       {
         "q": "我需要会编程吗？",
