@@ -10,6 +10,8 @@ import feesPt from "./locales/surfaces/fees-pt.json" with { type: "json" };
 import feesTr from "./locales/surfaces/fees-tr.json" with { type: "json" };
 import feesVi from "./locales/surfaces/fees-vi.json" with { type: "json" };
 import feesZh from "./locales/surfaces/fees-zh.json" with { type: "json" };
+import feesRu from "./locales/surfaces/fees-ru.json" with { type: "json" };
+import { resolveLocaleCopy } from "./locale-strict";
 import { formatPplExact } from "@/lib/asset-amounts";
 import {
   APPROVED_CONTRACT_GAS_PRICE_WEI,
@@ -87,55 +89,7 @@ const baseFeesCopy: Record<string, FeesCopyContent> = {
     tableColNote: "Note",
     createContractLink: "Create a contract",
   },
-  ru: {
-    tag: "КОМИССИИ И ТАРИФЫ",
-    title: "Публичные тарифы в PPL",
-    lead:
-      "Сколько стоят обычные действия в PEOPLE Blockchain. Все комиссии платятся в PPL — собственной монете сети.",
-    approvedNote:
-      "Это цены, которые сайт использует сейчас. Кошелёк всегда показывает точную комиссию перед подписью.",
-    table: [
-      {
-        operation: "Обычный перевод",
-        amount: `${formatPplExact(DEFAULT_TRANSFER_FEE_WEI)} PPL`,
-        note: "Отправка PPL или токена другому человеку",
-      },
-      {
-        operation: "Создание токена (минимум)",
-        amount: `${formatPplExact(DEFAULT_TOKEN_CREATE_FEE_WEI)} PPL`,
-        note: "Запуск собственного токена",
-      },
-      {
-        operation: "Минт NFT (минимум)",
-        amount: `${formatPplExact(DEFAULT_NFT_MINT_FEE_WEI)} PPL`,
-        note: "Создание одного NFT",
-      },
-      {
-        operation: "Цена газа контракта",
-        amount: `${formatPplExact(APPROVED_CONTRACT_GAS_PRICE_WEI)} PPL за единицу газа`,
-        note: "Оплачивается заранее, когда вы публикуете или используете контракт",
-      },
-      {
-        operation: "Типичный деплой (оценка)",
-        amount: `~${formatPplExact(TYPICAL_CONTRACT_DEPLOY_FEE_WEI)} PPL`,
-        note: "Простой контракт токена (около 1 200 000 единиц газа)",
-      },
-    ],
-    contractNote:
-      "Точная стоимость зависит от размера контракта. Перед подписью вы задаёте лимит газа; неиспользованный газ не возвращается.",
-    modelANote: FEE_SPLIT_PLAIN.ru,
-    payOptionsNote:
-      "Комиссию за создание токена или NFT можно платить в PPL, либо в поддерживаемом тестовом стейблкоине (tUSDC/tUSDT) через контракт StableFeeGateway — на ваш выбор. 100% комиссий за запуск токенов и NFT (USDC/USDT) идут на публичный выкуп PPL; выкупленный PPL затем делится 30/25/20/10/15 казначейским мультисигом, как и любой другой выкуп. 30% сетевых комиссий идут на публичный выкуп PPL (казна 20% + ликвидность 10%); оставшиеся 70% — валидаторам (30%), пулу сообщества (25%) и Growth Pool (15%) — и в итоге всё возвращается участникам. Утверждённая политика: 1.00 USD за запуск токена и 2.00 USD за минт NFT — в USDC/USDT либо в PPL со скидкой 20% по TWAP. Сейчас развёрнуто меньше: фабрика берёт фиксированную сумму в PPL (см. таблицу выше), а StableFeeGateway — фиксированную сумму в USD, утверждённую владельцем (1.00 USD / 2.00 USD). Оплата в PPL со скидкой по TWAP утверждена, но ещё не развёрнута. Газ всегда оплачивается в PPL.",
-    stableFeeNetworkNote:
-      "Комиссии сети PEOPLE в стейблкоине платятся только в сети PEOPLE. Это не относится к покупке PPL в продаже (см. /buy).",
-    growthReferralTitle: "Growth-рефералы (L1 / L2)",
-    growthReferralBody:
-      "15% допустимых комиссий протокола идёт в Growth Pool. При распределении наград Growth два платных уровня делят этот бюджет: L1 — 70%, L2 — 30%. Это отдельно от доли сообщества в самом токене и от обычной маршрутизации комиссий валидаторам и Community Pool.",
-    tableColOperation: "Операция",
-    tableColTariff: "Тариф",
-    tableColNote: "Примечание",
-    createContractLink: "Создать контракт",
-  },
+  ru: feesRu as FeesCopyContent,
   es: feesEs as FeesCopyContent,
   pt: feesPt as FeesCopyContent,
   fr: feesFr as FeesCopyContent,
@@ -151,6 +105,7 @@ const baseFeesCopy: Record<string, FeesCopyContent> = {
 export const feesCopy: Record<Language, FeesCopyContent> = new Proxy(
   baseFeesCopy as unknown as Record<Language, FeesCopyContent>,
   {
-    get: (target, prop: string) => target[prop as keyof typeof target] ?? target.en,
+    get: (target, prop: string) =>
+      resolveLocaleCopy("fees", prop as Language, baseFeesCopy as Record<Language, FeesCopyContent>),
   }
 );
