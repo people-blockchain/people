@@ -169,6 +169,7 @@ export function findMixedStrings(surface, lang) {
       continue;
     }
     if (value.trim().length === 0) {
+      if (enValue.trim().length === 0) continue;
       mixed.push({ path, reason: "empty string" });
       continue;
     }
