@@ -2,21 +2,14 @@ import type { Metadata } from "next";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { TokenomicsPage } from "@/components/tokenomics/TokenomicsPage";
-import { SITE_NAME } from "@/lib/site";
+import { tokenomicsCopy } from "@/lib/tokenomics-content";
+import { resolveRequestLang } from "@/lib/request-lang";
+import { buildDocumentTitleMetadata } from "@/lib/route-metadata";
 
-export const metadata: Metadata = {
-  title: "Tokenomics | PEOPLE Blockchain",
-  description:
-    "Fixed 1B PPL supply, genesis allocation, community sale bonding curve, vesting schedules and network fee split.",
-  alternates: { canonical: "/tokenomics" },
-  openGraph: {
-    title: "PPL tokenomics",
-    description: "Genesis allocation, sale curve and circulating supply plan for PEOPLE Blockchain.",
-    type: "website",
-    siteName: SITE_NAME,
-    url: "/tokenomics",
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const lang = await resolveRequestLang();
+  return buildDocumentTitleMetadata(lang, "tokenomics", "/tokenomics", tokenomicsCopy[lang].lead);
+}
 
 export default function Page() {
   return (
