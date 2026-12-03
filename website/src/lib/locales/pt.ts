@@ -238,7 +238,7 @@ export const pt: LocaleContent = {
       },
       {
         "num": "03",
-        "name": "Community Pool",
+        "name": "Pool comunitário",
         "desc": "Captura 25% das taxas de protocolo (em PPL, provisório) e 10% do fornecimento de novos tokens em reservas dedicadas.",
         "highlight": "Reservas compartilhadas"
       },
@@ -376,7 +376,7 @@ export const pt: LocaleContent = {
         },
         {
           "id": "pool",
-          "label": "Community Pool",
+          "label": "Pool comunitário",
           "sub": "reserva compartilhada"
         },
         {
@@ -392,7 +392,7 @@ export const pt: LocaleContent = {
         },
         {
           "id": "pool",
-          "label": "Community Pool"
+          "label": "Pool comunitário"
         },
         {
           "id": "treasury",
@@ -586,7 +586,7 @@ export const pt: LocaleContent = {
           "tone": "brand"
         },
         {
-          "label": "Community Pool",
+          "label": "Pool comunitário",
           "share": "25%",
           "tone": "value"
         },
@@ -740,7 +740,7 @@ export const pt: LocaleContent = {
         "0": "Origem na rede",
         "3": "Atividade on-chain",
         "4": "Divisão determinística",
-        "5": "25% Community Pool",
+        "5": "25% pool comunitário",
         "6": "Fatia por época",
         "8": "Pagamento proporcional"
       }
@@ -832,7 +832,7 @@ export const pt: LocaleContent = {
       "subtitle": "Uma distribuição proporcional e simples com base na fatia relativa de cada participante sobre o Poder ativo total.",
       "exampleTitle": "Exemplo proporcional simplificado",
       "exampleSubtitle": "Suponha que a Dynamic Participant Pool tenha 600 tokens disponíveis em uma época e três participantes ativos:",
-      "poolLabel": "Dynamic Participant Pool",
+      "poolLabel": "Pool dinâmica de participantes",
       "poolAmount": "600",
       "poolUnit": "tokens",
       "powerLabel": "Poder",

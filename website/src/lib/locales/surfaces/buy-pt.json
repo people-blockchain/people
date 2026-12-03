@@ -294,7 +294,7 @@
     "bridgeClosed": "O pagamento a partir de outras redes abre junto com a venda.",
     "bridgeStatus": "Troca em andamento. Acompanhe em {link}.",
     "bridgeFailed": "A troca não foi concluída. Confira o status em scan.li.fi ou tente de novo.",
-    "bridgeFundsHint": "Se o widget mostrar “not enough funds”, primeiro recarregue sua carteira na rede de origem — sem isso a troca não acontece.",
+    "bridgeFundsHint": "Se o widget mostrar «fundos insuficientes», primeiro recarregue a carteira na rede de origem — sem isso a troca não acontece.",
     "bridgeToAddressName": "Sua carteira na Base",
     "wrongNetwork": "A compra acontece na rede Base. Sua carteira está em outra rede.",
     "switchToBase": "Mudar para Base",

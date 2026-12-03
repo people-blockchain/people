@@ -136,16 +136,16 @@
       "summary": "Mais tarde: IA negocia por um grupo de compradores — só roadmap, sem implementação."
     },
     "token-project-pages-lightpaper": {
-      "title": "Token project pages & lightpaper",
-      "summary": "Launch form captures goal, distribution, vesting, team and links; the site builds a project page with a tokenomics chart and short lightpaper (extendable to a white paper), PDF download and embed. Planning only."
+      "title": "Páginas de projeto de token e lightpaper",
+      "summary": "O formulário de lançamento recolhe objetivo, distribuição, vesting, equipa e ligações; o site constrói uma página de projeto com gráfico de tokenomics e lightpaper curto (extensível a white paper), descarga PDF e incorporação. Apenas planeamento."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Mainnet migration via testnet snapshot",
-      "summary": "Move projects to mainnet using a testnet balance snapshot; each project confirms its tokenomics before migration. Planning only."
+      "title": "Migração para mainnet via snapshot do testnet",
+      "summary": "Mover projetos para a mainnet usando um snapshot de saldos no testnet; cada projeto confirma a tokenomics antes da migração. Apenas planeamento."
     },
     "ambassador-promo-kit": {
-      "title": "Ambassador promo kit",
-      "summary": "Promo materials for ambassadors and active founders after the Million Founders launch. Planning only."
+      "title": "Kit promocional para embaixadores",
+      "summary": "Material promocional para embaixadores e fundadores ativos após o lançamento Milhão de Fundadores. Apenas planeamento."
     },
     "app-builder-audited-templates": {
       "title": "App Builder: templates auditados para apps (clube com acesso via NFT, votação DAO, assinatura, loja USDC, sorteio), sem código",
@@ -153,7 +153,7 @@
     },
     "people-node-device": {
       "title": "PEOPLE Node",
-      "summary": "PEOPLE Node — um nó de software com um clique e, depois, um dispositivo plug-and-play pronto a usar para quem quiser apoiar a rede."
+      "summary": "PEOPLE Node — nó de software com um clique e, depois, dispositivo pronto a ligar e usar para quem quiser apoiar a rede."
     }
   }
 }

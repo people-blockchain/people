@@ -52,7 +52,7 @@
       },
       {
         "id": "lines",
-        "label": "L1 70% → L2 30%",
+        "label": "Duas linhas: L1 70% → L2 30%",
         "sub": "Duas linhas pagas de Growth-referral"
       }
     ]
@@ -75,7 +75,7 @@
         "id": "fees",
         "kicker": "ECONOMIA DE REDE",
         "title": "As taxas não desaparecem — são encaminhadas",
-        "body": "As taxas de rede elegíveis seguem o the fee split aprovado. Isto é encaminhamento da economia de rede, não uma promessa de que cada participante é pago de cada taxa.",
+        "body": "As taxas de rede elegíveis seguem o repartição de taxas do protocolo aprovado. Isto é encaminhamento da economia de rede, não uma promessa de que cada participante é pago de cada taxa.",
         "href": "#economics",
         "cta": "Encaminhamento de taxas"
       },
@@ -83,7 +83,7 @@
         "id": "partner",
         "kicker": "GROWTH-REFERRAL",
         "title": "L1 70% · L2 30% do orçamento de recompensa Growth",
-        "body": "O Growth Pool (15% das taxas elegíveis) financia duas linhas de referral pagas: L1 a 70% e L2 a 30% do orçamento de recompensa Growth. Distinto da oferta Token Factory e da divisão de taxas the fee split.",
+        "body": "O Growth Pool (15% das taxas elegíveis) financia duas linhas de referral pagas: L1 a 70% e L2 a 30% do orçamento de recompensa Growth. Distinto da oferta Token Factory e da divisão de taxas repartição de taxas do protocolo.",
         "href": "#partner",
         "cta": "Growth-referral"
       }
@@ -93,9 +93,9 @@
     "id": "partner",
     "tag": "GROWTH-REFERRAL",
     "title": "Tu → L1 → L2",
-    "subtitle": "Pagamento Growth Beta ativo: L1 70% · L2 30% do orçamento de recompensa Growth. O Growth Pool é 15% das taxas elegíveis. Distinto dos destinos the fee split de taxas de rede e dos Até 27% de cada novo token que vão para o pool da comunidade.",
+    "subtitle": "Pagamento Growth Beta ativo: L1 70% · L2 30% do orçamento de recompensa Growth. O Growth Pool é 15% das taxas elegíveis. Distinto dos destinos repartição de taxas do protocolo de taxas de rede e dos Até 27% de cada novo token que vão para o pool da comunidade.",
     "you": "Tu",
-    "budgetNote": "As percentagens são quotas do orçamento de recompensa Growth depois de o the fee split encaminhar 15% das taxas elegíveis para o Growth Pool — não quotas de cada taxa de rede.",
+    "budgetNote": "As percentagens são quotas do orçamento de recompensa Growth depois de o repartição de taxas do protocolo encaminhar 15% das taxas elegíveis para o Growth Pool — não quotas de cada taxa de rede.",
     "detailsTitle": "Como funciona o Growth-referral",
     "details": [
       {
@@ -104,7 +104,7 @@
       },
       {
         "title": "Separado de taxas e tokens",
-        "body": "Os pesos Growth L1/L2 não são a divisão the fee split de taxas de rede nem os Até 27% de cada novo token para o pool da comunidade. O Growth Pool é um destino de taxa the fee split com regras próprias de liquidação."
+        "body": "Os pesos Growth L1/L2 não são a divisão repartição de taxas do protocolo de taxas de rede nem os Até 27% de cada novo token para o pool da comunidade. O Growth Pool é um destino de taxa repartição de taxas do protocolo com regras próprias de liquidação."
       },
       {
         "title": "Este sítio",
@@ -164,7 +164,7 @@
       {
         "id": "economics",
         "title": "Economia",
-        "summary": "As taxas de rede elegíveis seguem o the fee split aprovado. Os mercados de tokens de utilizador são um canal separado."
+        "summary": "As taxas de rede elegíveis seguem o repartição de taxas do protocolo aprovado. Os mercados de tokens de utilizador são um canal separado."
       },
       {
         "id": "participation",
@@ -207,7 +207,7 @@
       {
         "id": "grow",
         "title": "GROW",
-        "summary": "O Growth Pool é um destino de taxa the fee split — não é rendimento garantido nem passivo.",
+        "summary": "O Growth Pool é um destino de taxa repartição de taxas do protocolo — não é rendimento garantido nem passivo.",
         "href": "#economics"
       },
       {
@@ -258,7 +258,7 @@
         "id": "community",
         "title": "COMMUNITY",
         "summary": "As taxas de rede e a quota comunitária de cada token ficam em canais separados.",
-        "detail": "As taxas de rede em PPL seguem the fee split. Tokens padrão criados por utilizadores enviam Até 27% da oferta desse token para o próprio pool da comunidade — isso não é uma taxa de rede."
+        "detail": "As taxas de rede em PPL seguem repartição de taxas do protocolo. Tokens padrão criados por utilizadores enviam Até 27% da oferta desse token para o próprio pool da comunidade — isso não é uma taxa de rede."
       }
     ],
     "storyCta": "História visual completa"
@@ -275,7 +275,7 @@
       },
       {
         "title": "NETWORK",
-        "body": "Denomina taxas de protocolo elegíveis que o divisor em vivo encaminha segundo the fee split."
+        "body": "Denomina taxas de protocolo elegíveis que o divisor em vivo encaminha segundo repartição de taxas do protocolo."
       },
       {
         "title": "FEES",
@@ -321,7 +321,7 @@
         "tone": "brand"
       },
       {
-        "label": "Community Pool",
+        "label": "Pool comunitário",
         "pct": 25,
         "tone": "value"
       },
@@ -473,7 +473,7 @@
       {
         "href": "#economics",
         "label": "Taxas de rede",
-        "hint": "Encaminhamento the fee split de taxas PPL elegíveis"
+        "hint": "Encaminhamento repartição de taxas do protocolo de taxas PPL elegíveis"
       }
     ]
   }
