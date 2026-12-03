@@ -42,7 +42,7 @@ export type HelpEntryStatus = "published" | "needs-confirmation";
 export type HelpEntry = {
   id: string;
   topic: HelpTopicId;
-  q: { en: string; ru: string } & Partial<Record<HelpLang, string>>;
+  q: Record<HelpLang, string>;
   source: HelpSource;
   /** Site routes the answer points to; each must exist under `src/app`. */
   links: readonly string[];
@@ -57,7 +57,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "what-is-ppl",
     topic: "ppl",
-    q: { en: "What is PPL?", ru: "Что такое PPL?" },
+    q: {
+      en: "What is PPL?",
+      ru: "Что такое PPL?",
+      es: "¿Qué es PPL?",
+      zh: "什么是 PPL？",
+    },
     source: { kind: "docs", section: "basics", item: 0, title: "PPL is the network coin" },
     links: ["/docs", "/tokenomics"],
     status: "published",
@@ -65,7 +70,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "ppl-fees",
     topic: "ppl",
-    q: { en: "What do I pay fees in?", ru: "В чём платятся комиссии?" },
+    q: {
+      en: "What do I pay fees in?",
+      ru: "В чём платятся комиссии?",
+      es: "¿En qué pago las comisiones?",
+      zh: "我用什么支付手续费？",
+    },
     source: { kind: "docs", section: "ppl-native", item: 1, title: "Fees only in PPL" },
     links: ["/fees"],
     status: "published",
@@ -73,7 +83,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "fee-split",
     topic: "ppl",
-    q: { en: "Where do network fees go?", ru: "Куда идут комиссии сети?" },
+    q: {
+      en: "Where do network fees go?",
+      ru: "Куда идут комиссии сети?",
+      es: "¿A dónde van las comisiones de la red?",
+      zh: "网络手续费去向哪里？",
+    },
     source: { kind: "docs", section: "fees", item: 0, title: "How protocol fees are split" },
     links: ["/fees"],
     status: "published",
@@ -81,7 +96,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "ppl-supply",
     topic: "ppl",
-    q: { en: "How much PPL exists and how is it allocated?", ru: "Сколько всего PPL и как он распределён?" },
+    q: {
+      en: "How much PPL exists and how is it allocated?",
+      ru: "Сколько всего PPL и как он распределён?",
+      es: "¿Cuánto PPL existe y cómo se asigna?",
+      zh: "共有多少 PPL，如何分配？",
+    },
     source: { kind: "none" },
     links: ["/tokenomics"],
     status: "needs-confirmation",
@@ -90,7 +110,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "roles",
     topic: "participation",
-    q: { en: "Participant, node, validator — what is the difference?", ru: "Участник, нода, валидатор — в чём разница?" },
+    q: {
+      en: "Participant, node, validator — what is the difference?",
+      ru: "Участник, нода, валидатор — в чём разница?",
+      es: "Participante, nodo, validador: ¿cuál es la diferencia?",
+      zh: "参与者、节点、验证者——有什么区别？",
+    },
     source: { kind: "docs", section: "basics", item: 1, title: "Participant, node, validator" },
     links: ["/docs"],
     status: "published",
@@ -98,7 +123,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "proof-of-humanity",
     topic: "participation",
-    q: { en: "How does PEOPLE check that I am a real person?", ru: "Как PEOPLE проверяет, что я реальный человек?" },
+    q: {
+      en: "How does PEOPLE check that I am a real person?",
+      ru: "Как PEOPLE проверяет, что я реальный человек?",
+      es: "¿Cómo comprueba PEOPLE que soy una persona real?",
+      zh: "PEOPLE 如何验证我是真人？",
+    },
     source: { kind: "docs", section: "earn", item: 4, title: "Proof of humanity" },
     links: ["/docs"],
     status: "published",
@@ -106,7 +136,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "participation-power",
     topic: "participation",
-    q: { en: "What are participation points?", ru: "Что такое очки участия?" },
+    q: {
+      en: "What are participation points?",
+      ru: "Что такое очки участия?",
+      es: "¿Qué son los puntos de participación?",
+      zh: "什么是参与积分？",
+    },
     source: { kind: "docs", section: "participation-depth", item: 0, title: "Participation Power" },
     links: ["/how-it-works"],
     status: "published",
@@ -114,7 +149,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "growth-referrals",
     topic: "participation",
-    q: { en: "How do Growth referrals work?", ru: "Как работают рефералы Growth?" },
+    q: {
+      en: "How do Growth referrals work?",
+      ru: "Как работают рефералы Growth?",
+      es: "¿Cómo funcionan las referencias de Growth?",
+      zh: "Growth 推荐如何运作？",
+    },
     source: { kind: "docs", section: "earn", item: 2, title: "Growth referrals" },
     links: ["/docs"],
     status: "published",
@@ -122,7 +162,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "season-0",
     topic: "participation",
-    q: { en: "What are Season 0 points and how do they convert to PPL?", ru: "Что такое очки Season 0 и как они превратятся в PPL?" },
+    q: {
+      en: "What are Season 0 points and how do they convert to PPL?",
+      ru: "Что такое очки Season 0 и как они превратятся в PPL?",
+      es: "¿Qué son los puntos de la Temporada 0 y cómo se convierten en PPL?",
+      zh: "什么是 Season 0 积分，如何兑换为 PPL？",
+    },
     source: { kind: "none" },
     links: [],
     status: "needs-confirmation",
@@ -131,7 +176,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "create-wallet",
     topic: "wallet",
-    q: { en: "How do I create or restore a wallet?", ru: "Как создать или восстановить кошелёк?" },
+    q: {
+      en: "How do I create or restore a wallet?",
+      ru: "Как создать или восстановить кошелёк?",
+      es: "¿Cómo creo o restauro una billetera?",
+      zh: "如何创建或恢复钱包？",
+    },
     source: { kind: "docs", section: "start", item: 0, title: "01 · Create or restore a wallet" },
     links: ["/wallet"],
     status: "published",
@@ -139,7 +189,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "test-ppl",
     topic: "wallet",
-    q: { en: "How do I get test PPL?", ru: "Как получить тестовые PPL?" },
+    q: {
+      en: "How do I get test PPL?",
+      ru: "Как получить тестовые PPL?",
+      es: "¿Cómo obtengo PPL de prueba?",
+      zh: "如何获取测试 PPL？",
+    },
     source: { kind: "docs", section: "start", item: 2, title: "03 · Get test PPL" },
     links: ["/wallet"],
     status: "published",
@@ -147,7 +202,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "transfer-missing",
     topic: "wallet",
-    q: { en: "I sent a transfer but the balance did not change", ru: "Я отправил перевод, а баланс не изменился" },
+    q: {
+      en: "I sent a transfer but the balance did not change",
+      ru: "Я отправил перевод, а баланс не изменился",
+      es: "Envié una transferencia pero el saldo no cambió",
+      zh: "我发起了转账，但余额没有变化",
+    },
     source: { kind: "docs", section: "help", item: 1, title: "I sent a transfer but the balance did not change" },
     links: ["/explorer"],
     status: "published",
@@ -155,7 +215,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "transfers-open",
     topic: "wallet",
-    q: { en: "When can I send purchased PPL to other people?", ru: "Когда купленные PPL можно отправлять другим людям?" },
+    q: {
+      en: "When can I send purchased PPL to other people?",
+      ru: "Когда купленные PPL можно отправлять другим людям?",
+      es: "¿Cuándo puedo enviar el PPL comprado a otras personas?",
+      zh: "何时可以把购买的 PPL 转给他人？",
+    },
     source: { kind: "buy", item: 1 },
     links: ["/buy"],
     status: "needs-confirmation",
@@ -164,7 +229,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "how-to-stake",
     topic: "staking",
-    q: { en: "How do I stake PPL?", ru: "Как стейкать PPL?" },
+    q: {
+      en: "How do I stake PPL?",
+      ru: "Как стейкать PPL?",
+      es: "¿Cómo hago staking de PPL?",
+      zh: "如何质押 PPL？",
+    },
     source: { kind: "staking", keys: ["lead", "aprDisclaimer"] },
     links: ["/staking"],
     status: "published",
@@ -172,7 +242,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "unbonding",
     topic: "staking",
-    q: { en: "How long does it take to unstake?", ru: "Сколько ждать вывода из стейкинга?" },
+    q: {
+      en: "How long does it take to unstake?",
+      ru: "Сколько ждать вывода из стейкинга?",
+      es: "¿Cuánto tarda en retirar el staking?",
+      zh: "解除质押需要多长时间？",
+    },
     source: { kind: "none" },
     links: ["/staking"],
     status: "needs-confirmation",
@@ -181,7 +256,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "how-to-buy",
     topic: "buy",
-    q: { en: "How do I buy PPL?", ru: "Как купить PPL?" },
+    q: {
+      en: "How do I buy PPL?",
+      ru: "Как купить PPL?",
+      es: "¿Cómo compro PPL?",
+      zh: "如何购买 PPL？",
+    },
     source: { kind: "none" },
     links: ["/buy"],
     status: "needs-confirmation",
@@ -190,7 +270,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "buy-verification",
     topic: "buy",
-    q: { en: "Why do I need verification to buy?", ru: "Зачем нужна верификация для покупки?" },
+    q: {
+      en: "Why do I need verification to buy?",
+      ru: "Зачем нужна верификация для покупки?",
+      es: "¿Por qué necesito verificación para comprar?",
+      zh: "为什么购买需要验证？",
+    },
     source: { kind: "buy", item: 0 },
     links: ["/buy"],
     status: "needs-confirmation",
@@ -199,7 +284,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "payment-networks",
     topic: "buy",
-    q: { en: "Which networks can I pay from?", ru: "Из каких сетей можно платить?" },
+    q: {
+      en: "Which networks can I pay from?",
+      ru: "Из каких сетей можно платить?",
+      es: "¿Desde qué redes puedo pagar?",
+      zh: "可以从哪些网络付款？",
+    },
     source: { kind: "buy", item: 2 },
     links: ["/buy"],
     status: "needs-confirmation",
@@ -208,7 +298,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "sell-back",
     topic: "buy",
-    q: { en: "Can I sell PPL back, and what are the limits?", ru: "Можно ли продать PPL обратно и какие лимиты?" },
+    q: {
+      en: "Can I sell PPL back, and what are the limits?",
+      ru: "Можно ли продать PPL обратно и какие лимиты?",
+      es: "¿Puedo vender PPL de vuelta y cuáles son los límites?",
+      zh: "可以卖回 PPL 吗，有什么限制？",
+    },
     source: { kind: "buy", item: 3 },
     links: ["/buy"],
     status: "needs-confirmation",
@@ -217,7 +312,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "refund",
     topic: "buy",
-    q: { en: "Can I get a refund?", ru: "Можно ли вернуть деньги?" },
+    q: {
+      en: "Can I get a refund?",
+      ru: "Можно ли вернуть деньги?",
+      es: "¿Puedo obtener un reembolso?",
+      zh: "可以退款吗？",
+    },
     source: { kind: "buy", item: 4 },
     links: ["/buy"],
     status: "needs-confirmation",
@@ -226,7 +326,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "testnet",
     topic: "network",
-    q: { en: "Are test PPL worth money?", ru: "Тестовые PPL чего-то стоят?" },
+    q: {
+      en: "Are test PPL worth money?",
+      ru: "Тестовые PPL чего-то стоят?",
+      es: "¿Los PPL de prueba valen dinero?",
+      zh: "测试 PPL 有钱价值吗？",
+    },
     source: { kind: "docs", section: "ppl-native", item: 0, title: "Test coins" },
     links: ["/docs"],
     status: "published",
@@ -234,7 +339,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "available-now",
     topic: "network",
-    q: { en: "What can I use on the test network today?", ru: "Что уже работает в тестовой сети?" },
+    q: {
+      en: "What can I use on the test network today?",
+      ru: "Что уже работает в тестовой сети?",
+      es: "¿Qué puedo usar hoy en la red de prueba?",
+      zh: "测试网上现在可以使用什么？",
+    },
     source: { kind: "docs", section: "product-phases", item: 0, title: "Available now · test network" },
     links: ["/wallet", "/swap", "/create"],
     status: "published",
@@ -242,7 +352,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "recovery-phrase",
     topic: "safety",
-    q: { en: "Who can I share my recovery phrase with?", ru: "Кому можно сообщать фразу восстановления?" },
+    q: {
+      en: "Who can I share my recovery phrase with?",
+      ru: "Кому можно сообщать фразу восстановления?",
+      es: "¿Con quién puedo compartir mi frase de recuperación?",
+      zh: "可以把恢复短语告诉谁？",
+    },
     source: { kind: "docs", section: "safety", item: 0, title: "Your recovery phrase is yours alone" },
     links: [],
     status: "published",
@@ -250,7 +365,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "before-signing",
     topic: "safety",
-    q: { en: "What should I check before signing?", ru: "Что проверить перед подписью?" },
+    q: {
+      en: "What should I check before signing?",
+      ru: "Что проверить перед подписью?",
+      es: "¿Qué debo comprobar antes de firmar?",
+      zh: "签名前应该检查什么？",
+    },
     source: { kind: "docs", section: "safety", item: 1, title: "Before signing" },
     links: [],
     status: "published",
@@ -258,7 +378,12 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
   {
     id: "support-report",
     topic: "safety",
-    q: { en: "What should I include in a support request?", ru: "Что написать в поддержку?" },
+    q: {
+      en: "What should I include in a support request?",
+      ru: "Что написать в поддержку?",
+      es: "¿Qué debo incluir en una solicitud de soporte?",
+      zh: "支持请求应包含哪些内容？",
+    },
     source: { kind: "docs", section: "help", item: 3, title: "What to include in a support report" },
     links: [],
     status: "published",
