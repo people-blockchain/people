@@ -58,7 +58,7 @@
     "chartEnd": "{price} à la fermeture de la courbe",
     "axisSold": "PPL vendus",
     "detailsToggle": "Détails : la formule",
-    "details": "C’est une courbe de prix (courbe de prix) : prix = {start} × e^(k·x), où x est le nombre de millions de PPL vendus et k = ln(50)/100. Chaque achat fait monter le prix le long de la courbe, chaque revente le fait descendre. La courbe compte {supply} PPL. Elle se ferme quand {fin de courbe} ont été levés (vers {end} par PPL) ou {term} après l’ouverture, selon ce qui arrive en premier."
+    "details": "C’est une courbe de prix : prix = {start} × e^(k·x), où x est le nombre de millions de PPL vendus et k = ln(50)/100. Chaque achat fait monter le prix le long de la courbe, chaque revente le fait descendre. La courbe compte {supply} PPL. Elle se ferme quand {graduation} ont été levés (vers {end} par PPL) ou {term} après l’ouverture, selon ce qui arrive en premier."
   },
   "how": {
     "eyebrow": "Comment acheter",
@@ -129,8 +129,8 @@
       "La réserve ne quitte le contrat que sous forme de liquidité PPL, à la fermeture de la courbe ou au lancement du réseau PEOPLE, et seulement après un préavis public de {releaseDays} jours. Pendant le préavis, les nouveaux achats s’arrêtent, mais la revente continue.",
       "Trésorerie : un portefeuille multisignature ({signersM} signatures sur {signersN}) qui reçoit les {treasuryPct} restants de chaque achat.",
       "Le multisignature peut suspendre les achats et la revente, et régler dans des limites fixes, avec un délai de 48 heures, la protection anti-spam : nombre d’achats et de reventes par jour et montant minimum. Il ne peut pas retirer la réserve pour lui-même : elle ne peut aller qu’à un contrat de liquidité PPL annoncé 30 jours à l’avance. Il ne peut pas modifier la formule, les plafonds par adresse ou les frais, ni prolonger la vente.",
-      "La vente dure jusqu’à ce que {fin de courbe} soient levés ou {term} après l’ouverture, selon ce qui arrive en premier. Les PPL invendus vont au Community Pool. Les achats sont définitifs.",
-      "Équipe : {teamPct} de tous les PPL. Rien pendant {carence}, puis chaque mois pendant {linear}, à compter du lancement complet du réseau."
+      "La vente dure jusqu’à ce que {graduation} soient levés ou {term} après l’ouverture, selon ce qui arrive en premier. Les PPL invendus vont au Community Pool. Les achats sont définitifs.",
+      "Équipe : {teamPct} de tous les PPL. Rien pendant {cliff}, puis chaque mois pendant {linear}, à compter du lancement complet du réseau."
     ]
   },
   "faq": {

@@ -71,7 +71,7 @@ O que você pode fazer sem código:
 | Id. de cadeia EVM | `97401` |
 | Moeda nativa | PPL (denom base `appl`, 18 decimais) |
 | Prefixo de endereço | `people1…` (e a mesma conta como `0x…` em EVM) |
-| Status da rede | Rede de testes público no ar; a PEOPLE Rede principal Beta abre em 10 de dezembro de 2026 |
+| Status da rede | Rede de testes público no ar; a PEOPLE Mainnet Beta abre em 10 de dezembro de 2026 |
 
 **Validadores.** Os validadores executam a rede e são pagos do fundo pré-alocado de validadores mais 30% de cada taxa de rede. Os validadores de rede de testes são executados apenas para testes; abrir validação e delegação ao público é um estágio posterior do roadmap.
 
@@ -144,7 +144,7 @@ Cada taxa de protocolo, incluindo taxas fracionárias, é dividida da mesma form
 | Estágio | O que acontece | Gate |
 |---|---|---|
 | **Temporada 0 — Rede de testes público** | Carteiras, verificação, lançamentos de tokens, cartões NFT, trocas, pontos do Um milhão de fundadores. | Agora |
-| **PEOPLE Rede principal Beta + venda de PPL** | A PEOPLE Rede principal Beta abre em 10 de dezembro de 2026: você paga em USDC ou USDT na Base (PplCurveHub) e os PPL são creditados imediatamente na PEOPLE Rede principal Beta. Os parâmetros publicados (curva exponencial a partir de **$0.005** por PPL, até **100M PPL** na curva, graduação em **$4M**) estão em `/buy`. As transferências entre pessoas abrem após cerca de 1.000 participantes verificados. | 10 de dezembro de 2026 · PplCurveHub na Base e multifirma receptor publicados |
+| **PEOPLE Mainnet Beta + venda de PPL** | A PEOPLE Mainnet Beta abre em 10 de dezembro de 2026: você paga em USDC ou USDT na Base (PplCurveHub) e os PPL são creditados imediatamente na PEOPLE Mainnet Beta. Os parâmetros publicados (curva exponencial a partir de **$0.005** por PPL, até **100M PPL** na curva, graduação em **$4M**) estão em `/buy`. As transferências entre pessoas abrem após cerca de 1.000 participantes verificados. | 10 de dezembro de 2026 · PplCurveHub na Base e multifirma receptor publicados |
 | **Delegação e validadores** | Delegação e participação de validador abrem além do projeto. | Após rede principal |
 
 Nenhuma data é prometida. Cada estágio começa quando seu gate é atendido.

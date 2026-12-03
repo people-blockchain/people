@@ -311,7 +311,7 @@
   },
   "economics": {
     "id": "economics",
-    "tag": "NETWORK FEES",
+    "tag": "COMISIONES DE RED",
     "title": "Economía de comisiones de red",
     "summary": "Cada comisión del protocolo se reparte: 30% validadores, 25% comunidad, 20% tesorería, 10% liquidez, 15% Growth, 0% quemado — también las fraccionarias.",
     "splits": [

@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "title": "Équipe et transparence | PEOPLE Blockchain",
+    "description": "Comment PEOPLE Blockchain est financé : pas de capital-risque, petite équipe cœur, offre fixe d’un milliard de PPL, multisignature de trésorerie 2-sur-3, revues de sécurité par IA (Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon) ; aucun audit externe pour l’instant."
+  },
+  "hero": {
+    "eyebrow": "TRANSPARENCE",
+    "title": "Équipe et transparence",
+    "lead": "Qui est derrière PEOPLE, comment le projet est financé et ce que chacun peut vérifier sur la chaîne. Pas de noms d’équipe ni de visages — seulement des faits vérifiables.",
+    "secondaryCta": "Consulter l’explorateur"
+  },
+  "investors": {
+    "eyebrow": "FINANCEMENT",
+    "title": "Pas d’investisseurs",
+    "body": "PEOPLE Blockchain n’a ni capital-risque ni investisseurs privés. Le développement est autofinancé et il n’y a pas d’allocations pour les investisseurs précoces : personne ne détient de tokens pour de l’argent investi avant le lancement.",
+    "points": [
+      "Pas de tour VC ni de vente privée à des fonds.",
+      "Le développement est payé par l’équipe elle-même.",
+      "Aucune allocation aux investisseurs précoces dans le split genesis."
+    ]
+  },
+  "team": {
+    "eyebrow": "ÉQUIPE",
+    "title": "Une petite équipe cœur",
+    "body": "Une petite équipe cœur travaille sous le nom du projet, pas sous des noms personnels. Cela protège ceux qui font le travail et permet de juger le projet sur ce qu’il livre, pas sur qui figure sur une photo.",
+    "points": [
+      "Les membres de l’équipe restent privés pour leur sécurité.",
+      "La confiance ici ne repose pas sur la connaissance des visages.",
+      "Chaque affirmation sur cette page renvoie à des données que vous pouvez vérifier."
+    ]
+  },
+  "tokenomics": {
+    "eyebrow": "TOKENOMICS",
+    "title": "Offre fixe, répartition fixe",
+    "lead": "L’offre totale est fixe : un milliard de PPL. La répartition genesis en six segments est la même que celle publiée sur la page tokenomics :",
+    "supplyLabel": "Offre totale",
+    "supplyValue": "1 000 000 000 PPL",
+    "splitTitle": "Répartition genesis",
+    "splitLead": "Parts de l’offre fixe d’un milliard au genesis du réseau principal.",
+    "bucketNote": "Les noms des segments viennent de la page tokenomics ; aucun chiffre distinct n’est introduit ici.",
+    "vestTitle": "Déblocage progressif de l’équipe",
+    "vestBody": "La part équipe est à 0 % liquide au lancement : période de carence de 6 mois puis 18 mois de déblocage linéaire (24 mois au total).",
+    "vestSplit": {
+      "genesis": "Au lancement",
+      "genesisPct": "0 %",
+      "remainder": "Carence de 6 mois, puis linéaire sur 18 mois",
+      "remainderPct": "100 %"
+    },
+    "linkCta": "Tokenomics complète"
+  },
+  "treasury": {
+    "eyebrow": "TRÉSORERIE",
+    "title": "Trésorerie et dépenses",
+    "body": "La trésorerie des frais réseau est une multisignature 2-sur-3 sur le réseau PEOPLE ; chaque dépense est visible dans l’explorateur. Les recettes de la vente vont à la multisignature du projet sur Base, publiée avant l’ouverture de la vente.",
+    "points": [
+      "Les adresses signataires des multisignatures sont publiées avant l’ouverture de la vente.",
+      "Chaque transaction sortante de trésorerie est une entrée publique dans l’explorateur.",
+      "Rien ne bouge en silence : chacun peut lire les dépenses de trésorerie."
+    ]
+  },
+  "audit": {
+    "eyebrow": "REVUES DE SÉCURITÉ",
+    "title": "Revues de sécurité",
+    "body": "Revu par des modèles d’IA : Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (exécuté par l’équipe du projet). Ce n’est pas un audit de sécurité. Aucun audit externe n’a encore été réalisé. Prime aux bugs : signalez une vulnérabilité via le bouton sur n’importe quelle page.",
+    "placeholderTitle": "Rapport d’audit externe",
+    "placeholderBody": "Un rapport d’audit de sécurité tiers sera publié ici dès qu’il sera disponible. D’ici là, aucun résultat d’audit externe n’est revendiqué sur le site."
+  },
+  "launch": {
+    "eyebrow": "PLAN DE LANCEMENT",
+    "title": "Un million de fondateurs, réseau de test, PEOPLE Mainnet Beta",
+    "lead": "L’ordre est fixe et chaque étape s’ouvre seulement quand la précédente est terminée.",
+    "steps": [
+      {
+        "title": "Réseau de test public avec points",
+        "body": "Le réseau est déjà ouvert à tous. Les fondateurs obtiennent leur numéro, invitent des personnes et gagnent des points pour des actions réelles sur le réseau de test."
+      },
+      {
+        "title": "1 000 personnes vérifiées",
+        "body": "Les transferts entre personnes sur PEOPLE Mainnet Beta s’ouvrent après environ 1 000 participants vérifiés."
+      },
+      {
+        "title": "Multisignature de trésorerie",
+        "body": "La trésorerie des frais réseau est une multisignature 2-sur-3, afin que les dépenses soient visibles dans l’explorateur."
+      },
+      {
+        "title": "PEOPLE Mainnet Beta et vente de PPL",
+        "body": "La vente de PPL ouvre le 10 décembre 2026 comme PEOPLE Mainnet Beta : vous payez en USDC ou USDT sur Base (PplCurveHub) et les PPL sont crédités immédiatement sur PEOPLE Mainnet Beta. Les transferts entre personnes s’ouvrent après environ 1 000 participants vérifiés."
+      }
+    ]
+  },
+  "community": {
+    "eyebrow": "COMMUNAUTÉ",
+    "title": "Compteurs communautaires",
+    "lead": "Chiffres en direct lus sur le réseau et la base fondateurs. Un compteur est masqué tant que sa source est indisponible — rien sur cette page n’est simulé.",
+    "verified": "Personnes vérifiées",
+    "countries": "Pays",
+    "tokens": "Tokens créés",
+    "nfts": "NFT créés",
+    "hidden": "Indisponible pour l’instant"
+  },
+  "ambassadors": {
+    "eyebrow": "AMBASSADEURS",
+    "title": "Meilleurs ambassadeurs",
+    "lead": "Fondateurs classés par le nombre de personnes vérifiées qu’ils ont invitées. Noms et avatars uniquement pour ceux qui ont choisi de les afficher.",
+    "empty": "Aucune invitation vérifiée pour l’instant — la liste apparaîtra avec les premières données.",
+    "rank": "Rang",
+    "founder": "Fondateur",
+    "wallet": "Portefeuille",
+    "invites": "Invitations vérifiées",
+    "ambassadorBadge": "Ambassadeur"
+  },
+  "search": {
+    "eyebrow": "RECHERCHE FONDATEUR",
+    "title": "Trouver un fondateur",
+    "lead": "Recherchez un fondateur par numéro ou adresse de portefeuille.",
+    "placeholder": "Numéro de fondateur ou adresse 0x",
+    "button": "Rechercher",
+    "notFound": "Aucun fondateur ne correspond à ce numéro ou cette adresse.",
+    "error": "La recherche n’est pas disponible pour l’instant.",
+    "founderLabel": "Numéro de fondateur",
+    "walletLabel": "Portefeuille",
+    "countryLabel": "Pays",
+    "registeredLabel": "Inscription",
+    "privateNote": "Ce fondateur n’a pas activé l’affichage du nom ni de l’avatar."
+  },
+  "report": {
+    "eyebrow": "RAPPORT MENSUEL",
+    "title": "Rapport mensuel de la communauté",
+    "lead": "Généré à partir des données du réseau pour le mois choisi.",
+    "monthLabel": "Mois",
+    "growthLabel": "Croissance",
+    "countriesLabel": "Principaux pays",
+    "launchedLabel": "Ce qui a été lancé",
+    "newPeople": "nouvelles personnes vérifiées",
+    "launches": "lancements enregistrés",
+    "nothing": "Rien n’est encore enregistré pour ce mois.",
+    "error": "Le rapport n’est pas disponible pour l’instant."
+  }
+}

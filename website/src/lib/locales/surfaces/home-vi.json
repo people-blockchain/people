@@ -13,7 +13,7 @@
       "không về cá voi."
     ],
     "sub": "PEOPLE Blockchain là nơi creator ra mã thông báo với giá công bằng ngay từ block đầu, và cộng đồng có phần trong mọi thứ họ giúp phát triển.",
-    "testnetBadge": "PEOPLE mạng chính Beta · Mở ngày 10 tháng 12",
+    "testnetBadge": "PEOPLE Mainnet Beta · Mở ngày 10 tháng 12",
     "ctaCreate": "Tạo mã thông báo",
     "ctaWallet": "Mở ví",
     "flowAria": "Bốn bước: từ ví đến giao dịch mã thông báo",
@@ -69,7 +69,7 @@
     }
   ],
   "footerCta": {
-    "title": "PEOPLE mạng chính Beta · Mở ngày 10 tháng 12",
+    "title": "PEOPLE Mainnet Beta · Mở ngày 10 tháng 12",
     "body": "Đến sớm, phá thử, nói chúng tôi chỗ nào tệ.",
     "cta": "Bắt đầu trên mạng thử nghiệm"
   },
@@ -124,7 +124,7 @@
     "lead": "Người tham gia đã xác minh nhận số, thưởng vào sớm và điểm hoạt động trên mạng thử nghiệm PEOPLE Blockchain.",
     "cta": "Tham gia chương trình",
     "href": "/founders",
-    "titleWithNumber": "Trở thành nhà sáng lập số {{n}} trước PEOPLE mạng chính Beta",
-    "titleFallback": "Trở thành một trong những nhà sáng lập đầu tiên trước PEOPLE mạng chính Beta"
+    "titleWithNumber": "Trở thành nhà sáng lập số {{n}} trước PEOPLE Mainnet Beta",
+    "titleFallback": "Trở thành một trong những nhà sáng lập đầu tiên trước PEOPLE Mainnet Beta"
   }
 }

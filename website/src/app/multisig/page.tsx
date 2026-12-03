@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-
-export const dynamic = "force-dynamic";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { MultisigPanel } from "@/components/multisig/MultisigPanel";
 import { getMultisigCopy } from "@/lib/multisig-copy";
 import { resolveRequestLang } from "@/lib/request-lang";
 import { buildDocumentTitleMetadata } from "@/lib/route-metadata";
+
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata(): Promise<Metadata> {
   const lang = await resolveRequestLang();

@@ -10,12 +10,12 @@
   "counterStub": "Daftar dan urutan tetap tertutup sampai 1.000 dompet terverifikasi terkunci.",
   "vaultCalloutTitle": "1.000 dompet terverifikasi pertama membuka transfer dan Undian hadiah 1.000 Pendiri",
   "vaultCalloutBody": "Daftar dan urutan tetap tertutup sampai 1.000 dompet terverifikasi terkunci. Tidak ada hitungan pendaftaran langsung saat daftar tertutup.",
-  "disclaimer": "Detail program awal dapat berubah sebelum PEOPLE jaringan utama Beta. Bukan saran keuangan. Tanpa janji pendapatan atau kenaikan harga aset.",
+  "disclaimer": "Detail program awal dapat berubah sebelum PEOPLE Mainnet Beta. Bukan saran keuangan. Tanpa janji pendapatan atau kenaikan harga aset.",
   "nftEyebrow": "Founder NFT",
   "nftTitle": "Founder NFT bernomor gratis Anda",
-  "nftBody": "Setiap orang terverifikasi yang bergabung sebelum PEOPLE jaringan utama Beta menerima Founder NFT dengan nomor publik mereka. Gratis. Rekamannya ditulis ke blok genesis dan tetap di sana — tidak akan ada genesis kedua.",
+  "nftBody": "Setiap orang terverifikasi yang bergabung sebelum PEOPLE Mainnet Beta menerima Founder NFT dengan nomor publik mereka. Gratis. Rekamannya ditulis ke blok genesis dan tetap di sana — tidak akan ada genesis kedua.",
   "nftBullets": [
-    "Gratis untuk pendiri terverifikasi sebelum PEOPLE jaringan utama Beta",
+    "Gratis untuk pendiri terverifikasi sebelum PEOPLE Mainnet Beta",
     "Nomor Anda bagian dari sejarah chain sejak hari pertama",
     "Hak dasar sama untuk setiap pendiri — nomor spesial hanya menambah keuntungan sekali pakai kecil"
   ],
@@ -77,7 +77,7 @@
   "faq": [
     {
       "q": "Apakah gratis?",
-      "a": "Ya. Verifikasi dengan Human Passport di PEOPLE gratis, dan Founder NFT Anda gratis sebelum PEOPLE jaringan utama Beta."
+      "a": "Ya. Verifikasi dengan Human Passport di PEOPLE gratis, dan Founder NFT Anda gratis sebelum PEOPLE Mainnet Beta."
     },
     {
       "q": "Bisakah saya memilih nomor pendiri?",
@@ -93,7 +93,7 @@
     },
     {
       "q": "Apa itu PEOPLE?",
-      "a": "PEOPLE adalah blockchain komunitas — dibuat oleh orang-orang, untuk komunitas. Pendiri adalah manusia terverifikasi yang bergabung sebelum PEOPLE jaringan utama Beta."
+      "a": "PEOPLE adalah blockchain komunitas — dibuat oleh orang-orang, untuk komunitas. Pendiri adalah manusia terverifikasi yang bergabung sebelum PEOPLE Mainnet Beta."
     }
   ],
   "finalTitle": "Jadilah pendiri",

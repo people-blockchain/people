@@ -64,6 +64,10 @@ async function localeTable(lang) {
   return (await import(`../src/lib/locales/${lang}.ts`))[lang];
 }
 
+test("iterateSources includes legal surfaces", () => {
+  assert.ok(listSurfaceIds().includes("legal"), "legal-en.json must be in surface ids");
+});
+
 async function iterateSources() {
   const sources = [];
   for (const surface of listSurfaceIds()) {

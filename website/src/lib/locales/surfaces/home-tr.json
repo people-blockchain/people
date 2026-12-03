@@ -13,7 +13,7 @@
       "balinalara değil."
     ],
     "sub": "PEOPLE Blockchain, yaratıcıların jeton'ları ilk bloktan adil fiyatla çıkardığı ve topluluğun büyütmeye yardım ettiği her şeyden pay aldığı yerdir.",
-    "testnetBadge": "PEOPLE ana ağ Beta · 10 Aralık'ta açılıyor",
+    "testnetBadge": "PEOPLE Mainnet Beta · 10 Aralık'ta açılıyor",
     "ctaCreate": "jeton oluştur",
     "ctaWallet": "Cüzdanı aç",
     "flowAria": "Dört adım: cüzdandan jeton alım satımına",
@@ -69,7 +69,7 @@
     }
   ],
   "footerCta": {
-    "title": "PEOPLE ana ağ Beta · 10 Aralık'ta açılıyor",
+    "title": "PEOPLE Mainnet Beta · 10 Aralık'ta açılıyor",
     "body": "Erken gelin, bir şeyleri kırın, neyin kötü olduğunu söyleyin.",
     "cta": "Testnette başla"
   },
@@ -124,7 +124,7 @@
     "lead": "Doğrulanmış katılımcılar numara, erken giriş bonusu ve PEOPLE Blockchain test ağı aktivite puanları alır.",
     "cta": "Kuruculara katıl",
     "href": "/founders",
-    "titleWithNumber": "PEOPLE ana ağ Beta öncesi {{n}}. kurucu olun",
-    "titleFallback": "PEOPLE ana ağ Beta başlamadan ilk kuruculardan biri olun"
+    "titleWithNumber": "PEOPLE Mainnet Beta öncesi {{n}}. kurucu olun",
+    "titleFallback": "PEOPLE Mainnet Beta başlamadan ilk kuruculardan biri olun"
   }
 }

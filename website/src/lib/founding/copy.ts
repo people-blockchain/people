@@ -623,7 +623,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "Les créateurs vérifiés avant 1 000 portefeuilles participent au tirage Founding 1,000 PPL et activent 7 % en USDC dès le premier achat parrainé.",
         },
         explorer: {
-          title: "Vous explorez la chaîne ? Réservez une place dans Coffre des 1 000 fondateurs.",
+          title: "Vous explorez la chaîne ? Réservez une place dans le Coffre des 1 000 fondateurs.",
           body: "La liste et l'ordre restent scellés jusqu'à ce que 1 000 portefeuilles vérifiés soient verrouillés.",
         },
         wallet: {
@@ -639,14 +639,14 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "La liste et l'ordre restent scellés jusqu'à 1 000 portefeuilles vérifiés. Vérifiez-vous sur Telegram en 20 secondes.",
         },
         default: {
-          title: "Réservez une place gratuite dans Coffre des 1 000 fondateurs avant le 10 déc.",
+          title: "Réservez une place gratuite dans le Coffre des 1 000 fondateurs avant le 10 déc.",
           body: "La liste et l'ordre restent scellés jusqu'à 1 000 portefeuilles vérifiés. Commencez sur Telegram en 20 secondes.",
         },
       },
     },
     modal: {
       eyebrow: "Coffre des 1 000 fondateurs · PEOPLE Mainnet Beta (10 déc)",
-      title: "Réservez une place gratuite dans Coffre des 1 000 fondateurs avant le 10 déc",
+      title: "Réservez une place gratuite dans le Coffre des 1 000 fondateurs avant le 10 déc",
       lead: "Participez au tirage Founding 1,000 Bounty Draw pour des PPL bonus de la Saison 1 et activez votre lien de parrainage à 7 % USDC.",
       rewardNote: "Récompense du fonds d'incitation, pas un rendement financier.",
       sealedFraming:
@@ -842,13 +842,13 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Cassaforte dei primi 1.000",
       messageFull:
-        "PEOPLE Mainnet Beta · Apre il 10° dic · Cassaforte dei primi 1.000 sigillato fino a 1.000 portafogli",
-      messageCompact: "PEOPLE Mainnet Beta · 10° dic · Cassaforte dei primi 1.000 sigillato fino a 1.000 portafogli",
+        "PEOPLE Mainnet Beta · Apre il 10 dic · Cassaforte dei primi 1.000 sigillato fino a 1.000 portafogli",
+      messageCompact: "PEOPLE Mainnet Beta · 10 dic · Cassaforte dei primi 1.000 sigillato fino a 1.000 portafogli",
       cta: "Prenota posto (60s)",
       daysShort: "g",
       hoursShort: "h",
       minutesShort: "m",
-      messageMobile: "Cassaforte dei primi 1.000 · 10° dic",
+      messageMobile: "Cassaforte dei primi 1.000 · 10 dic",
       ctaShort: "Prenota posto",
     },
     drawer: {
@@ -858,7 +858,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       byRoute: {
         docs: {
           title: "Stai leggendo l'architettura? Blocca il tuo posto in Founding 1,000.",
-          body: "Verifica su Telegram in 20 secondi (nessun portafoglio richiesto ora). Elenco e ordine restano sigillati fino a 1.000 portafogli verificati prima di PEOPLE Mainnet Beta il 10° dic.",
+          body: "Verifica su Telegram in 20 secondi (nessun portafoglio richiesto ora). Elenco e ordine restano sigillati fino a 1.000 portafogli verificati prima di PEOPLE Mainnet Beta il 10 dic.",
         },
         roadmap: {
           title: "PEOPLE Mainnet Beta apre il 10 dicembre — entra nei Founding 1,000.",
@@ -869,7 +869,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "I creatori verificati prima dei 1.000 portafogli partecipano all'estrazione Founding 1,000 PPL e attivano il 7% in USDC dal primo acquisto invitato.",
         },
         explorer: {
-          title: "Esplori la rete? Riservati un posto nel Cassaforte dei primi 1.000.",
+          title: "Esplori la rete? Riservati un posto nella Cassaforte dei primi 1.000.",
           body: "Elenco e ordine restano sigillati finché 1.000 portafogli verificati non sono confermati.",
         },
         wallet: {
@@ -877,22 +877,22 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "Il Passo 1 richiede 20 secondi su Telegram; il Passo 2 sigilla il tuo portafoglio nell'elenco Founding 1,000.",
         },
         bounty: {
-          title: "Partecipa al Founding 1,000 PPL Bounty Draw prima del 10° dic.",
+          title: "Partecipa al Founding 1,000 PPL Bounty Draw prima del 10 dic.",
           body: "Verifica su Telegram in 20 secondi senza portafoglio, poi collega il portafoglio per sigillare il tuo posto.",
         },
         home: {
-          title: "Cassaforte dei primi 1.000 aperto prima di PEOPLE Mainnet Beta (10° dic).",
+          title: "Cassaforte dei primi 1.000 aperto prima di PEOPLE Mainnet Beta (10 dic).",
           body: "Elenco e ordine restano sigillati fino a 1.000 portafogli verificati. Verifica su Telegram in 20 secondi.",
         },
         default: {
-          title: "Prenota un posto gratuito nel Cassaforte dei primi 1.000 prima del 10° dic.",
+          title: "Prenota un posto gratuito nella Cassaforte dei primi 1.000 prima del 10 dic.",
           body: "Elenco e ordine restano sigillati fino a 1.000 portafogli verificati. Inizia su Telegram in 20 secondi.",
         },
       },
     },
     modal: {
-      eyebrow: "Cassaforte dei primi 1.000 · PEOPLE Mainnet Beta (10° dic)",
-      title: "Prenota un posto gratuito nel Cassaforte dei primi 1.000 prima del 10° dic",
+      eyebrow: "Cassaforte dei primi 1.000 · PEOPLE Mainnet Beta (10 dic)",
+      title: "Prenota un posto gratuito nella Cassaforte dei primi 1.000 prima del 10 dic",
       lead: "Partecipa all'estrazione Founding 1,000 per PPL bonus dal pool della Stagione 1 e attiva il tuo link di invito al 7% in USDC.",
       rewardNote: "Ricompensa del fondo incentivi, non rendimento finanziario.",
       sealedFraming:
@@ -966,12 +966,12 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       badge: "İlk 1.000 Kurucular Kasası",
       messageFull:
         "PEOPLE Mainnet Beta · 10 Aralık'ta açılır · İlk 1.000 Kurucular Kasası 1.000 cüzdana kadar mühürlü",
-      messageCompact: "PEOPLE Mainnet Beta · 1 Ara · İlk 1.000 Kurucular Kasası 1.000 cüzdana kadar mühürlü",
+      messageCompact: "PEOPLE Mainnet Beta · 10 Ara · İlk 1.000 Kurucular Kasası 1.000 cüzdana kadar mühürlü",
       cta: "Koltuk Ayır (60sn)",
       daysShort: "g",
       hoursShort: "s",
       minutesShort: "dk",
-      messageMobile: "İlk 1.000 Kurucular Kasası · 1 Ara",
+      messageMobile: "İlk 1.000 Kurucular Kasası · 10 Ara",
       ctaShort: "Koltuk Ayır",
     },
     drawer: {
@@ -1008,14 +1008,14 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "1.000 doğrulanmış cüzdan kilitlenene kadar liste ve sıra mühürlü kalır. Telegram'da 20 saniyede doğrulayın.",
         },
         default: {
-          title: "10 Aralık'tan önce İlk 1.000 Kurucular Kasası'ta ücretsiz koltuk ayırın.",
+          title: "10 Aralık'tan önce İlk 1.000 Kurucular Kasası'nda ücretsiz koltuk ayırın.",
           body: "1.000 doğrulanmış cüzdan kilitlenene kadar liste ve sıra mühürlü kalır. Telegram'da 20 saniyede başlayın.",
         },
       },
     },
     modal: {
       eyebrow: "İlk 1.000 Kurucular Kasası · PEOPLE Mainnet Beta (10 Aralık)",
-      title: "10 Aralık'tan önce İlk 1.000 Kurucular Kasası'ta ücretsiz koltuk ayırın",
+      title: "10 Aralık'tan önce İlk 1.000 Kurucular Kasası'nda ücretsiz koltuk ayırın",
       lead: "Sezon 1 havuzundan bonus PPL için Founding 1,000 Ödül Çekilişine katılın ve ilk satın alımdan itibaren geçerli %7 USDC referans bağlantınızı açın.",
       rewardNote: "Ödül havuzu teşvikidir, finansal getiri vaadi değildir.",
       sealedFraming:

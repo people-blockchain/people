@@ -58,7 +58,7 @@
     "chartEnd": "{price} alla chiusura della curva",
     "axisSold": "PPL venduti",
     "detailsToggle": "Dettagli: la formula",
-    "details": "È una curva dei prezzi (curva di prezzo): prezzo = {start} × e^(k·x), dove x sono i milioni di PPL venduti e k = ln(50)/100. Ogni acquisto sposta il prezzo in su lungo la curva, ogni rivendita in giù. Sulla curva ci sono {supply} PPL. Si chiude quando sono stati raccolti {graduazione} (a circa {end} per PPL) oppure {term} dopo l’apertura, a seconda di cosa avviene prima."
+    "details": "È una curva dei prezzi: prezzo = {start} × e^(k·x), dove x sono i milioni di PPL venduti e k = ln(50)/100. Ogni acquisto sposta il prezzo in su lungo la curva, ogni rivendita in giù. Sulla curva ci sono {supply} PPL. Si chiude quando sono stati raccolti {graduation} (a circa {end} per PPL) oppure {term} dopo l’apertura, a seconda di cosa avviene prima."
   },
   "how": {
     "eyebrow": "Come acquistare",
@@ -129,8 +129,8 @@
       "La riserva esce dal contratto solo come liquidità PPL, alla chiusura della curva o al lancio della rete PEOPLE, e solo dopo un preavviso pubblico di {releaseDays} giorni. Durante il preavviso i nuovi acquisti si fermano, ma la rivendita continua.",
       "Tesoreria: un wallet multifirma ({signersM} firme su {signersN}) che riceve l’altro {treasuryPct} di ogni acquisto.",
       "Il multifirma può sospendere acquisti e rivendita e regolare, entro limiti fissi e con 48 ore di ritardo, la protezione anti-spam: quanti acquisti e rivendite al giorno e l’importo minimo. Non può prelevare la riserva per sé: la riserva può andare solo a un contratto di liquidità PPL annunciato con 30 giorni di anticipo. Non può cambiare la formula, i limiti per indirizzo o le commissioni, né prolungare la vendita.",
-      "La vendita dura finché non si raccolgono {graduazione} oppure {term} dall’apertura, a seconda di cosa avviene prima. I PPL invenduti vanno al Community Pool. Gli acquisti sono definitivi.",
-      "Team: il {teamPct} di tutti i PPL. Niente per {carenza}, poi ogni mese per {linear}, a partire dal lancio completo della rete."
+      "La vendita dura finché non si raccolgono {graduation} oppure {term} dall’apertura, a seconda di cosa avviene prima. I PPL invenduti vanno al Community Pool. Gli acquisti sono definitivi.",
+      "Team: il {teamPct} di tutti i PPL. Niente per {cliff}, poi ogni mese per {linear}, a partire dal lancio completo della rete."
     ]
   },
   "faq": {
@@ -303,8 +303,8 @@
     "walletsSocial": "PEOPLE Wallet (accesso con Google o email) · MetaMask · Trust Wallet · WalletConnect",
     "noWalletHintSocial": "Non hai un wallet? Scegli Google o email: verrà creato per te un PEOPLE Wallet. Per pagare servono USDC su Base in quel wallet o in un wallet che colleghi.",
     "solanaHintSocial": "Paghi da Solana o Tron? Ti serve anche un indirizzo su Base per ricevere gli USDC: collega MetaMask, Trust Wallet o WalletConnect, oppure accedi con Google.",
-    "solanaHintCloud": "Paghi da Solana o Tron? Ti serve anche un indirizzo su Base per ricevere gli USDC: collega MetaMask, Trust Wallet o WalletConnect, oppure accedi con email.",
     "walletsCloud": "PEOPLE Wallet (accesso con email) · MetaMask · Trust Wallet · WalletConnect",
+    "solanaHintCloud": "Paghi da Solana o Tron? Ti serve anche un indirizzo su Base per ricevere gli USDC: collega MetaMask, Trust Wallet o WalletConnect, oppure accedi con email.",
     "noWalletHintCloud": "Non hai un wallet? Scegli e-mail o Google: verrà creato per te un PEOPLE Wallet. Per pagare servono USDC su Base in quel wallet o in un wallet che colleghi."
   },
   "v2": {

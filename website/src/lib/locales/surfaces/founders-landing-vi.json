@@ -1,5 +1,5 @@
 {
-  "heroEyebrow": "Kho 1.000 sáng lập · PEOPLE mạng chính Beta (1 thg 12)",
+  "heroEyebrow": "Kho 1.000 sáng lập · PEOPLE Mainnet Beta (10 thg 12)",
   "heroTitle": "Kho 1.000 sáng lập",
   "heroSub": "1.000 ví xác minh đầu tiên mở khóa chuyển khoản và Quay thưởng 1.000 sáng lập. Danh sách và thứ tự giữ bí mật đến khi các ví đó khóa chỗ. Xác minh trên Telegram trong 20 giây để bắt đầu ghế chờ — cần ví đã kết nối để khóa chỗ 1.000 sáng lập và vé Quay thưởng. Chương trình Triệu nhà sáng lập tiếp tục sau 1.000 người đầu.",
   "heroCta": "Xác minh và tham gia",
@@ -10,12 +10,12 @@
   "counterStub": "Danh sách và thứ tự giữ bí mật đến khi 1.000 ví xác minh khóa chỗ.",
   "vaultCalloutTitle": "1.000 ví xác minh đầu tiên mở khóa chuyển khoản và Quay thưởng 1.000 sáng lập",
   "vaultCalloutBody": "Danh sách và thứ tự giữ bí mật đến khi 1.000 ví xác minh khóa chỗ. Không hiển thị số đăng ký trực tiếp khi danh sách còn bí mật.",
-  "disclaimer": "Chi tiết chương trình sơ bộ có thể thay đổi trước PEOPLE mạng chính Beta. Không phải lời khuyên tài chính. Không hứa thu nhập hay tăng giá mã thông báo.",
+  "disclaimer": "Chi tiết chương trình sơ bộ có thể thay đổi trước PEOPLE Mainnet Beta. Không phải lời khuyên tài chính. Không hứa thu nhập hay tăng giá mã thông báo.",
   "nftEyebrow": "Founder NFT",
   "nftTitle": "Founder NFT có số miễn phí của bạn",
-  "nftBody": "Mọi người đã xác minh tham gia trước PEOPLE mạng chính Beta nhận Founder NFT với số công khai. Miễn phí. Bản ghi được ghi vào khối genesis và ở lại đó — sẽ không có genesis thứ hai.",
+  "nftBody": "Mọi người đã xác minh tham gia trước PEOPLE Mainnet Beta nhận Founder NFT với số công khai. Miễn phí. Bản ghi được ghi vào khối genesis và ở lại đó — sẽ không có genesis thứ hai.",
   "nftBullets": [
-    "Miễn phí cho nhà sáng lập đã xác minh trước PEOPLE mạng chính Beta",
+    "Miễn phí cho nhà sáng lập đã xác minh trước PEOPLE Mainnet Beta",
     "Số của bạn là một phần lịch sử chuỗi từ ngày đầu",
     "Quyền cơ bản giống nhau cho mọi nhà sáng lập — số đặc biệt chỉ thêm vài ưu đãi một lần nhỏ"
   ],
@@ -77,7 +77,7 @@
   "faq": [
     {
       "q": "Có miễn phí không?",
-      "a": "Có. Xác minh với Human Passport trên PEOPLE miễn phí, và Founder NFT của bạn miễn phí trước PEOPLE mạng chính Beta."
+      "a": "Có. Xác minh với Human Passport trên PEOPLE miễn phí, và Founder NFT của bạn miễn phí trước PEOPLE Mainnet Beta."
     },
     {
       "q": "Tôi có chọn số sáng lập không?",
@@ -93,7 +93,7 @@
     },
     {
       "q": "PEOPLE là gì?",
-      "a": "PEOPLE là blockchain cộng đồng — do con người tạo, cho cộng đồng. Nhà sáng lập là người đã xác minh tham gia trước PEOPLE mạng chính Beta."
+      "a": "PEOPLE là blockchain cộng đồng — do con người tạo, cho cộng đồng. Nhà sáng lập là người đã xác minh tham gia trước PEOPLE Mainnet Beta."
     }
   ],
   "finalTitle": "Trở thành nhà sáng lập",

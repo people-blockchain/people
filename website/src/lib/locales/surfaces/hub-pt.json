@@ -304,14 +304,14 @@
       },
       {
         "label": "Rede pública",
-        "value": "A rede de testes pública v2 está a correr. A PEOPLE Rede principal Beta abre em 10 de dezembro de 2026."
+        "value": "A rede de testes pública v2 está a correr. A PEOPLE Mainnet Beta abre em 10 de dezembro de 2026."
       }
     ],
     "caveat": ""
   },
   "economics": {
     "id": "economics",
-    "tag": "NETWORK FEES",
+    "tag": "TAXAS DE REDE",
     "title": "Economia das taxas de rede",
     "summary": "Cada taxa do protocolo reparte-se: 30% validadores, 25% comunidade, 20% tesouraria, 10% liquidez, 15% Growth, 0% queimado — incluindo fracionárias.",
     "splits": [
@@ -439,7 +439,7 @@
         "title": "REDE DE TESTES",
         "items": [
           "Uma rede de testes pública está a correr.",
-          "A PEOPLE Rede principal Beta abre em 10 de dezembro de 2026; os tokens de teste não têm valor."
+          "A PEOPLE Mainnet Beta abre em 10 de dezembro de 2026; os tokens de teste não têm valor."
         ]
       },
       {

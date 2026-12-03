@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "title": "Team und Transparenz | PEOPLE Blockchain",
+    "description": "Wie PEOPLE Blockchain finanziert wird: kein Risikokapital, kleines Kernteam, festes Angebot von 1 Mrd. PPL, 2-von-3-Mehrfachsignatur-Treasury, KI-Sicherheitsreviews (Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon); noch kein externes Audit."
+  },
+  "hero": {
+    "eyebrow": "TRANSPARENZ",
+    "title": "Team und Transparenz",
+    "lead": "Wer hinter PEOPLE steht, wie das Projekt finanziert wird und was jeder in der Blockchain prüfen kann. Keine Teamnamen und keine Gesichter — nur überprüfbare Fakten.",
+    "secondaryCta": "Blockexplorer öffnen"
+  },
+  "investors": {
+    "eyebrow": "FINANZIERUNG",
+    "title": "Keine Investoren",
+    "body": "PEOPLE Blockchain hat kein Risikokapital und keine privaten Investoren. Die Entwicklung ist selbstfinanziert, und es gibt keine Allokationen für Frühinvestoren: niemand hält PPL für Geld, das vor dem Start investiert wurde.",
+    "points": [
+      "Keine VC-Runde und kein Privatverkauf an Fonds.",
+      "Die Entwicklung zahlt das Team selbst.",
+      "Keine Frühinvestoren-Allokation im Genesis-Split."
+    ]
+  },
+  "team": {
+    "eyebrow": "TEAM",
+    "title": "Ein kleines Kernteam",
+    "body": "Ein kleines Kernteam arbeitet unter dem Projektnamen, nicht unter persönlichen Namen. Das schützt die Menschen, die die Arbeit machen, und lässt das Projekt nach dem Ergebnis beurteilen, nicht nach einem Foto.",
+    "points": [
+      "Teammitglieder bleiben aus Sicherheitsgründen privat.",
+      "Vertrauen hier beruht nicht darauf, Gesichter zu kennen.",
+      "Jede Aussage auf dieser Seite verweist auf Daten, die Sie selbst prüfen können."
+    ]
+  },
+  "tokenomics": {
+    "eyebrow": "TOKENOMICS",
+    "title": "Festes Angebot, feste Aufteilung",
+    "lead": "Das Gesamtangebot ist fest: eine Milliarde PPL. Der Genesis-Split in sechs Buckets ist derselbe wie auf der Tokenomics-Seite veröffentlicht:",
+    "supplyLabel": "Gesamtangebot",
+    "supplyValue": "1.000.000.000 PPL",
+    "splitTitle": "Genesis-Split",
+    "splitLead": "Anteile des festen Milliarden-Angebots beim Start des Hauptnetzwerks.",
+    "bucketNote": "Bucket-Namen stammen von der Tokenomics-Seite — hier werden keine separaten Zahlen eingeführt.",
+    "vestTitle": "Freischaltung für das Team",
+    "vestBody": "Der Team-Anteil ist beim Start zu 0 % liquide: 6-monatige Sperrfrist, danach 18 Monate lineare Freischaltung (insgesamt 24 Monate).",
+    "vestSplit": {
+      "genesis": "Beim Start",
+      "genesisPct": "0 %",
+      "remainder": "6-monatige Sperrfrist, dann linear über 18 Monate",
+      "remainderPct": "100 %"
+    },
+    "linkCta": "Vollständige Tokenomics"
+  },
+  "treasury": {
+    "eyebrow": "TREASURY",
+    "title": "Treasury und Ausgaben",
+    "body": "Die Netzgebühren-Treasury ist eine 2-von-3-Mehrfachsignatur im PEOPLE-Netz; jede Ausgabe ist im Blockexplorer sichtbar. Verkaufserlöse gehen an die Projekt-Mehrfachsignatur auf Base, veröffentlicht vor Verkaufsstart.",
+    "points": [
+      "Signer-Adressen der Mehrfachsignaturen werden vor Verkaufsstart veröffentlicht.",
+      "Jede ausgehende Treasury-Transaktion ist ein öffentlicher Blockexplorer-Eintrag.",
+      "Nichts bewegt sich leise: Treasury-Ausgaben kann jeder lesen."
+    ]
+  },
+  "audit": {
+    "eyebrow": "SICHERHEITSREVIEWS",
+    "title": "Sicherheitsreviews",
+    "body": "Geprüft von KI-Modellen: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (vom Projektteam ausgeführt). Das ist kein Sicherheitsaudit. Es wurde noch kein externes Audit durchgeführt. Schwachstellenprämie: melden Sie Lücken über den Fehler-Button auf jeder Seite.",
+    "placeholderTitle": "Externer Audit-Bericht",
+    "placeholderBody": "Ein Sicherheitsaudit-Bericht eines Drittanbieters wird hier veröffentlicht, sobald er vorliegt. Bis dahin wird nirgends auf der Site ein externes Audit-Ergebnis behauptet."
+  },
+  "launch": {
+    "eyebrow": "STARTPLAN",
+    "title": "Million Gründer, Testnetzwerk, PEOPLE Mainnet Beta",
+    "lead": "Die Reihenfolge ist fest, und jeder Schritt öffnet erst, wenn der vorherige abgeschlossen ist.",
+    "steps": [
+      {
+        "title": "Öffentliches Testnetzwerk mit Punkten",
+        "body": "Das Netz ist heute für alle offen. Gründer erhalten ihre Nummer, laden Menschen ein und sammeln Punkte für echte Aktionen im Testnetzwerk."
+      },
+      {
+        "title": "1.000 verifizierte Menschen",
+        "body": "Überweisungen zwischen Menschen auf PEOPLE Mainnet Beta öffnen nach etwa 1.000 verifizierten Teilnehmern."
+      },
+      {
+        "title": "Treasury-Mehrfachsignatur",
+        "body": "Die Netzgebühren-Treasury ist eine 2-von-3-Mehrfachsignatur, damit Ausgaben im Blockexplorer sichtbar sind."
+      },
+      {
+        "title": "PEOPLE Mainnet Beta und PPL-Verkauf",
+        "body": "Der PPL-Verkauf öffnet am 10. Dezember 2026 als PEOPLE Mainnet Beta: Sie zahlen in USDC oder USDT auf Base (PplCurveHub), und PPL werden sofort auf PEOPLE Mainnet Beta gutgeschrieben. Überweisungen zwischen Menschen öffnen nach etwa 1.000 verifizierten Teilnehmern."
+      }
+    ]
+  },
+  "community": {
+    "eyebrow": "COMMUNITY",
+    "title": "Community-Zähler",
+    "lead": "Live-Zahlen aus dem Netz und der Gründer-Datenbank. Ein Zähler bleibt ausgeblendet, wenn die Quelle fehlt — nichts auf dieser Seite ist simuliert.",
+    "verified": "Verifizierte Menschen",
+    "countries": "Länder",
+    "tokens": "Ausgegebene PPL",
+    "nfts": "Ausgegebene NFT",
+    "hidden": "Derzeit nicht verfügbar"
+  },
+  "ambassadors": {
+    "eyebrow": "BOTSCHAFTER",
+    "title": "Top-Botschafter",
+    "lead": "Gründer sortiert nach der Zahl verifizierter Menschen, die sie eingeladen haben. Namen und Avatare nur für diejenigen, die die Anzeige aktiviert haben.",
+    "empty": "Noch keine verifizierten Einladungen — die Liste erscheint mit den ersten Daten.",
+    "rank": "Rang",
+    "founder": "Gründer",
+    "wallet": "Wallet",
+    "invites": "Verifizierte Einladungen",
+    "ambassadorBadge": "Botschafter"
+  },
+  "search": {
+    "eyebrow": "GRÜNDERSUCHE",
+    "title": "Gründer finden",
+    "lead": "Suchen Sie einen Gründer nach Nummer oder Wallet-Adresse.",
+    "placeholder": "Gründernummer oder 0x-Adresse",
+    "button": "Suchen",
+    "notFound": "Kein Gründer passt zu dieser Nummer oder Adresse.",
+    "error": "Suche derzeit nicht verfügbar.",
+    "founderLabel": "Gründernummer",
+    "walletLabel": "Wallet",
+    "countryLabel": "Land",
+    "registeredLabel": "Registriert",
+    "privateNote": "Dieser Gründer hat die Anzeige von Name und Avatar nicht aktiviert."
+  },
+  "report": {
+    "eyebrow": "MONATSBERICHT",
+    "title": "Monatlicher Community-Bericht",
+    "lead": "Aus Netzwerkdaten für den gewählten Monat erzeugt.",
+    "monthLabel": "Monat",
+    "growthLabel": "Wachstum",
+    "countriesLabel": "Top-Länder",
+    "launchedLabel": "Was gestartet wurde",
+    "newPeople": "neue verifizierte Menschen",
+    "launches": "registrierte Starts",
+    "nothing": "Für diesen Monat ist noch nichts registriert.",
+    "error": "Bericht derzeit nicht verfügbar."
+  }
+}

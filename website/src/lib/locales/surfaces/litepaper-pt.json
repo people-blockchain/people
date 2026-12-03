@@ -50,14 +50,14 @@
         "gate": "Agora"
       },
       {
-        "title": "PEOPLE Rede principal Beta e venda de PPL",
-        "body": "A PEOPLE Rede principal Beta abre em 10 de dezembro de 2026. Você paga em USDC ou USDT na Base (PplCurveHub) e os PPL são creditados imediatamente na PEOPLE Rede principal Beta. Os parâmetros publicados (curva exponencial a partir de $0.005 por PPL, até 100M PPL na curva, graduação em $4M) estão em /buy. As transferências entre pessoas abrem após cerca de 1.000 participantes verificados.",
+        "title": "PEOPLE Mainnet Beta e venda de PPL",
+        "body": "A PEOPLE Mainnet Beta abre em 10 de dezembro de 2026. Você paga em USDC ou USDT na Base (PplCurveHub) e os PPL são creditados imediatamente na PEOPLE Mainnet Beta. Os parâmetros publicados (curva exponencial a partir de $0.005 por PPL, até 100M PPL na curva, graduação em $4M) estão em /buy. As transferências entre pessoas abrem após cerca de 1.000 participantes verificados.",
         "gate": "10 de dezembro de 2026 · contrato de venda (PplCurveHub na Base) e multifirma receptor publicados"
       },
       {
         "title": "Delegação e validadores",
         "body": "A participação de delegação e validadores se abre além do projeto.",
-        "gate": "Após a PEOPLE Rede principal Beta"
+        "gate": "Após a PEOPLE Mainnet Beta"
       }
     ],
     "verificationTitle": "Uma verificação de que você é uma pessoa",

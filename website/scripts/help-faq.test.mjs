@@ -18,7 +18,8 @@ import { V2_SALE } from "../src/lib/sale/v2/constants.ts";
 import { SITE_ROUTES } from "../src/lib/site.ts";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const LANGS = ["en", "ru", "es", "zh"];
+const LANGS = ["en", "ru", "es", "zh", "pt", "fr", "de", "it", "tr", "vi", "id", "ar"];
+const NON_EN_GATE = LANGS.filter((l) => l !== "en");
 const published = HELP_ENTRIES.filter((e) => e.status === "published");
 
 test("entry ids are unique and every entry belongs to a known topic", () => {
@@ -26,12 +27,10 @@ test("entry ids are unique and every entry belongs to a known topic", () => {
   for (const e of HELP_ENTRIES) assert.ok(HELP_TOPICS.includes(e.topic), e.id);
 });
 
-test("every published entry has localized questions (en, ru, es, zh) and a non-empty answer", () => {
+test("every published entry has localized questions in all 12 langs and a non-empty answer", () => {
   for (const e of published) {
     for (const lang of LANGS) assert.ok(e.q[lang]?.trim(), `${e.id} missing q.${lang}`);
-    assert.notEqual(e.q.en, e.q.ru, e.id);
-    assert.notEqual(e.q.en, e.q.es, e.id);
-    assert.notEqual(e.q.en, e.q.zh, e.id);
+    for (const lang of NON_EN_GATE) assert.notEqual(e.q.en, e.q[lang], `${e.id} ${lang}`);
     for (const lang of ["en", "ru"]) assert.ok(answerFor(e.source, lang)?.trim(), `${e.id} ${lang}`);
   }
 });
@@ -91,28 +90,25 @@ test("sale answers fill every placeholder from the live sale config", () => {
   }
 });
 
-test("helpLang maps site locales; zh and es use localized questions", () => {
-  assert.equal(helpLang("ru"), "ru");
-  assert.equal(helpLang("es"), "es");
-  assert.equal(helpLang("zh"), "zh");
-  assert.equal(helpLang("de"), "en");
+test("helpLang maps site locales; gate langs use localized questions", () => {
+  for (const lang of LANGS) assert.equal(helpLang(lang), lang);
+  assert.equal(helpLang("xx"), "en");
   const en = resolveHelpFaq("en").flatMap((t) => t.entries);
-  const zh = resolveHelpFaq("zh").flatMap((t) => t.entries);
-  const es = resolveHelpFaq("es").flatMap((t) => t.entries);
-  assert.equal(zh.length, en.length);
-  assert.equal(es.length, en.length);
-  for (let i = 0; i < en.length; i++) {
-    assert.notEqual(zh[i].q, en[i].q, zh[i].id);
-    assert.notEqual(es[i].q, en[i].q, es[i].id);
+  for (const lang of NON_EN_GATE) {
+    const localized = resolveHelpFaq(lang).flatMap((t) => t.entries);
+    assert.equal(localized.length, en.length, lang);
+    for (let i = 0; i < en.length; i++) {
+      assert.notEqual(localized[i].q, en[i].q, `${lang} ${localized[i].id}`);
+    }
   }
 });
 
-test("every help entry defines zh and es questions", () => {
+test("every help entry defines questions in all 12 langs", () => {
   for (const e of HELP_ENTRIES) {
-    assert.ok(e.q.zh?.trim(), `${e.id} missing q.zh`);
-    assert.ok(e.q.es?.trim(), `${e.id} missing q.es`);
-    assert.notEqual(e.q.zh, e.q.en, `${e.id}: zh should differ from en`);
-    assert.notEqual(e.q.es, e.q.en, `${e.id}: es should differ from en`);
+    for (const lang of LANGS) {
+      assert.ok(e.q[lang]?.trim(), `${e.id} missing q.${lang}`);
+      if (lang !== "en") assert.notEqual(e.q[lang], e.q.en, `${e.id}: ${lang} should differ from en`);
+    }
   }
 });
 

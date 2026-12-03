@@ -2,7 +2,7 @@ import type { LocaleContent } from "./types";
 
 export const tr: LocaleContent = {
   "nav": {
-    "statusBadge": "PEOPLE ana ağ Beta · 10 Aralık'ta açılıyor",
+    "statusBadge": "PEOPLE Mainnet Beta · 10 Aralık'ta açılıyor",
     "links": [
       {
         "label": "Nasıl Çalışır",
@@ -1287,7 +1287,7 @@ export const tr: LocaleContent = {
   "networkMode": {
     "label": "Ağ modu",
     "mainnet": "Ana ağ",
-    "mainnetTitle": "PEOPLE ana ağ Beta: Base üzerinde USDC veya USDT ile ödeyin; PPL, PEOPLE ağında tanımlanır.",
+    "mainnetTitle": "PEOPLE Mainnet Beta: Base üzerinde USDC veya USDT ile ödeyin; PPL, PEOPLE ağında tanımlanır.",
     "testnet": "Test ağı",
     "testnetTitle": "Test ağı: jeton ve NFT oluşturmak için PEOPLE test ağı"
   },

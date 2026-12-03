@@ -4,7 +4,7 @@
   "heroSub": "Sem código, sem conhecimento de cripto. Obtenha o seu número de fundador, convide amigos e ganhe pontos quando lançarem tokens, NFT e cartões de clube na rede de testes PEOPLE.",
   "ctaClaim": "Reivindicar o meu número de fundador",
   "ctaHow": "Como funciona",
-  "disclaimer": "Preliminar. Pontos, taxas e orçamento da temporada podem mudar antes do PEOPLE Rede principal Beta. Não é promessa de rendimento.",
+  "disclaimer": "Preliminar. Pontos, taxas e orçamento da temporada podem mudar antes do PEOPLE Mainnet Beta. Não é promessa de rendimento.",
   "stripVerified": "fundadores verificados",
   "stripGoal": "meta",
   "cardFounder": "Fundador",
@@ -154,7 +154,7 @@
   "faq": [
     {
       "q": "Isto é promessa de rendimento?",
-      "a": "Não. Tudo aqui é preliminar: pontos, a taxa PPL por ponto e o orçamento da temporada podem mudar antes do PEOPLE Rede principal Beta. Os pontos são registo de atividade real na rede de testes, não garantia de pagamento."
+      "a": "Não. Tudo aqui é preliminar: pontos, a taxa PPL por ponto e o orçamento da temporada podem mudar antes do PEOPLE Mainnet Beta. Os pontos são registo de atividade real na rede de testes, não garantia de pagamento."
     },
     {
       "q": "Por que só 2 níveis?",

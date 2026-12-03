@@ -3,7 +3,7 @@
   "title": "Percebe.\nExperimenta.\nParticipa.",
   "description": "Da tua primeira carteira ao teu próprio nó — um guia prático da PEOPLE Blockchain.",
   "notice": "Rede de teste",
-  "noticeText": "Esta documentação descreve a rede de testes pública. A PEOPLE Rede principal Beta abre em 10 de dezembro de 2026: você paga em USDC ou USDT na Base e os PPL são creditados imediatamente na PEOPLE Rede principal Beta. As operações disponíveis dependem da ligação do sítio e da versão da rede. Moedas de teste não são uma promessa de rendimento.",
+  "noticeText": "Esta documentação descreve a rede de testes pública. A PEOPLE Mainnet Beta abre em 10 de dezembro de 2026: você paga em USDC ou USDT na Base e os PPL são creditados imediatamente na PEOPLE Mainnet Beta. As operações disponíveis dependem da ligação do sítio e da versão da rede. Moedas de teste não são uma promessa de rendimento.",
   "contents": "Neste guia",
   "search": "Pesquisar documentação",
   "empty": "Sem resultados. Tenta «carteira», «recompensas» ou «nó».",
@@ -377,7 +377,7 @@
     {
       "id": "product-phases",
       "title": "O que pode usar",
-      "lead": "O que já funciona na rede de testes e o que vem depois. A PEOPLE Rede principal Beta abre em 10 de dezembro de 2026.",
+      "lead": "O que já funciona na rede de testes e o que vem depois. A PEOPLE Mainnet Beta abre em 10 de dezembro de 2026.",
       "items": [
         {
           "title": "Disponível agora · rede de testes",

@@ -265,7 +265,7 @@
   },
   "ppl": {
     "id": "ppl",
-    "tag": "NATIVE ASSET",
+    "tag": "ASSET NATIVO",
     "title": "People (PPL)",
     "summary": "People è l’asset nativo di Blockchain per la comunità. Simbolo: PPL.",
     "cards": [
@@ -311,7 +311,7 @@
   },
   "economics": {
     "id": "economics",
-    "tag": "NETWORK FEES",
+    "tag": "COMMISSIONI DI RETE",
     "title": "Economia delle commissioni di rete",
     "summary": "Ogni commissione di protocollo si divide: 30% validatori, 25% comunità, 20% tesoreria, 10% liquidità, 15% Growth, 0% bruciato — incluse le frazionarie.",
     "splits": [

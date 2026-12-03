@@ -1,11 +1,11 @@
 {
   "tag": "TOKENOMİ",
   "title": "PPL arzı ve lansman planı",
-  "lead": "Sabit bir milyar PPL’nin PEOPLE ana ağ Beta öncesi ve sonrası nasıl dağıtıldığı, açıldığı ve satıldığı. Rakamlar ön çalışma; topluluk yönetimine tabidir.",
+  "lead": "Sabit bir milyar PPL’nin PEOPLE Mainnet Beta öncesi ve sonrası nasıl dağıtıldığı, açıldığı ve satıldığı. Rakamlar ön çalışma; topluluk yönetimine tabidir.",
   "banner": "Ön çalışma — topluluk yönetimi oylamasına tabidir.",
   "supplyTitle": "Sabit arz",
   "supplyBody": "Sabit arz: 1.000.000.000 PPL (bir milyar). Yıl 1–4: %0 enflasyon — planlı açılımlar dışında yeni coin yok. 5. yıldan itibaren ek emisyon yılda en fazla %2 ve yalnızca topluluk oyuyla.",
-  "testnetNote": "İç test ağı deneyler için 1M PPL premine kullandı. Devredilmez — ana ağ Beta muhasebesi sıfırdan başlar.",
+  "testnetNote": "İç test ağı deneyler için 1M PPL premine kullandı. Devredilmez — PEOPLE Mainnet Beta muhasebesi sıfırdan başlar.",
   "allocationTitle": "Genesis dağılımı",
   "allocationLead": "Lansmanda altı havuz. Dokunun veya üzerine gelin: pay, miktar ve açılış yolu.",
   "bucketLabels": {
@@ -21,7 +21,7 @@
     "validators": "200M PPL (%20): yıl 1–4 toplam arzın yıllık %6, %5, %5, %4 (60M / 50M / 50M / 40M PPL) artı ağ ücretlerinin %30’u.",
     "team": "Arzın %15'i: lansmanda %0, 6 aylık bekleme süresi, ardından 18 ay doğrusal aylık kilit açılımı (toplam 24 ay).",
     "treasury": "Yalnızca DAO oylarından sonra; çoklu imza’de.",
-    "sale": "Base üzerindeki herkese açık eğride satılır (PplCurveHub). PPL, PEOPLE ana ağ Beta üzerinde alımdan hemen sonra hesaba yazılır; kişiler arasındaki transferler yaklaşık 1.000 doğrulanmış katılımcıdan sonra açılır.",
+    "sale": "Base üzerindeki herkese açık eğride satılır (PplCurveHub). PPL, PEOPLE Mainnet Beta üzerinde alımdan hemen sonra hesaba yazılır; kişiler arasındaki transferler yaklaşık 1.000 doğrulanmış katılımcıdan sonra açılır.",
     "liquidity": "mezuniyet eşiği'da PPL/USDC havuzu; LP jeton'ları 24 ay kilitli."
   },
   "donutTitle": "Dağılım",
@@ -36,11 +36,11 @@
   "salePayTitle": "Nasıl ödeyeceksiniz",
   "salePayBody": "Base'de USDC veya USDT ile. Diğer ağlardan yerleşik otomatik takas (LI.FI) ile: EVM ağları (Ethereum, BNB Chain, Polygon, Arbitrum, Optimism, Avalanche ve diğerleri), Tron ve Solana çalışır. TON desteklenmez. Ödemeyi USDC olarak Base ağında alırsınız.",
   "saleDeliveryTitle": "PPL nasıl alınır",
-  "saleDeliveryBody": "PPL hemen PEOPLE ana ağ Beta üzerindeki adresinize yazılır, ancak yaklaşık 1.000 doğrulanmış katılımcıya ulaşılana kadar başkalarına gönderemezsiniz. Geri satış yalnızca doğrulanmış kullanıcılar için, her alımdan 30 gün sonra mümkündür.",
+  "saleDeliveryBody": "PPL hemen PEOPLE Mainnet Beta üzerindeki adresinize yazılır, ancak yaklaşık 1.000 doğrulanmış katılımcıya ulaşılana kadar başkalarına gönderemezsiniz. Geri satış yalnızca doğrulanmış kullanıcılar için, her alımdan 30 gün sonra mümkündür.",
   "curveTitle": "fiyat eğrisi",
   "curveLead": "Üstel eğri: fiyat PPL başına $0,005'ten başlar ve eğri açıkken her alımla $0,25 tavanına kadar yükselir. Mezuniyet eğriyi $4M toplanınca kapatır.",
   "unsoldTitle": "Satılmayan tokenler",
-  "unsoldBody": "Satış, tükenene kadar (eğri $4M toplanınca kapanır) veya açılıştan itibaren 24 ay boyunca sürer; hangisi önce gerçekleşirse. Uzatma yoktur. Satılmayan PPL Community havuz'a gider. İade yoktur: her alım kesindir.",
+  "unsoldBody": "Satış, tükenene kadar (eğri $4M toplanınca kapanır) veya açılıştan itibaren 24 ay boyunca sürer; hangisi önce gerçekleşirse. Uzatma yoktur. Satılmayan PPL Community Pool'a gider. İade yoktur: her alım kesindir.",
   "feeTitle": "Ağ ücreti dağılımı",
   "feeLead": "PEOPLE’daki her protokol ücreti onaylı Model A’yı izler:",
   "feeNote": "Her protokol ücreti: %30 doğrulayıcı, %25 topluluk havuzu, %20 hazine, %10 likidite, %15 Growth, %0 yakım.",
@@ -88,7 +88,7 @@
     "5. yıldan itibaren yeni emisyon yılda en fazla %2 ve yalnızca topluluk oyuyla."
   ],
   "launchOrderTitle": "Lansman sırası",
-  "launchOrderBody": "PPL satışı 10 Aralık 2026'da PEOPLE ana ağ Beta olarak açılır. Kişiler arasındaki transferler yaklaşık 1.000 doğrulanmış katılımcıdan sonra etkinleştirilir.",
+  "launchOrderBody": "PPL satışı 10 Aralık 2026'da PEOPLE Mainnet Beta olarak açılır. Kişiler arasındaki transferler yaklaşık 1.000 doğrulanmış katılımcıdan sonra etkinleştirilir.",
   "pplFeeTariffsLink": "PPL ücret tarifeleri",
   "explorerLink": "Kaşif",
   "backToDocsLink": "Belgelere geri dön",
@@ -97,9 +97,9 @@
   "salePublicCta": "/buy sayfasını aç",
   "saleCurveBullets": [
     "Eğrida 100.000.000 PPL (arzın %10'u); başlangıç $0,005, üstel artış, yalnızca eğrida $0,25 tavan.",
-    "Satış, tükenene kadar (eğri $4M toplanınca kapanır) veya açılıştan itibaren 24 ay boyunca sürer; hangisi önce gerçekleşirse. Uzatma yoktur. Satılmayan PPL Community havuz'a gider. İade yoktur: her alım kesindir.",
+    "Satış, tükenene kadar (eğri $4M toplanınca kapanır) veya açılıştan itibaren 24 ay boyunca sürer; hangisi önce gerçekleşirse. Uzatma yoktur. Satılmayan PPL Community Pool'a gider. İade yoktur: her alım kesindir.",
     "Toplanan %50 kilitli likidite / %50 proje çoklu imza; LP tokenları 24 ay kilitli.",
-    "Rezerve geri satış yalnızca doğrulanmış kullanıcılar içindir. Her lot, 30 günlük bekleme süresinden sonra satış anındaki eğri fiyatından satılabilir. Toplam sınır: herkes için kayan herhangi bir 24 saatte rezervin %2'si ve adres başına kayan 24 saatte $2.000. Ücret %1,5 (o 24 saatteki geri satışlarda yalnızca rezervin %1'ini aşan kısım için %3). Eğri kapandıktan sonra da rezerv likiditeye aktarılana kadar açık kalır. Ödemeyi USDC olarak Base ağında alırsınız. PPL, PEOPLE ana ağ Beta üzerindeki satış cüzdanına geri döner; hiçbir şey yakılmaz.",
+    "Rezerve geri satış yalnızca doğrulanmış kullanıcılar içindir. Her lot, 30 günlük bekleme süresinden sonra satış anındaki eğri fiyatından satılabilir. Toplam sınır: herkes için kayan herhangi bir 24 saatte rezervin %2'si ve adres başına kayan 24 saatte $2.000. Ücret %1,5 (o 24 saatteki geri satışlarda yalnızca rezervin %1'ini aşan kısım için %3). Eğri kapandıktan sonra da rezerv likiditeye aktarılana kadar açık kalır. Ödemeyi USDC olarak Base ağında alırsınız. PPL, PEOPLE Mainnet Beta üzerindeki satış cüzdanına geri döner; hiçbir şey yakılmaz.",
     "Alım başına $10–$500; Kayan 24 saatte kişi başına en fazla $2,000; Alımlar arasında 60 sn bekleme"
   ],
   "curveTableSold": "% satıldı",

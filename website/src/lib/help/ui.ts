@@ -5,7 +5,11 @@
 
 import type { Language } from "../preferences";
 
-export type HelpLang = "en" | "ru" | "es" | "zh";
+export type HelpLang = "en" | "ru" | "es" | "zh" | "pt" | "fr" | "de" | "it" | "tr" | "vi" | "id" | "ar";
+
+const HELP_LANGS: readonly HelpLang[] = [
+  "en", "ru", "es", "zh", "pt", "fr", "de", "it", "tr", "vi", "id", "ar",
+];
 
 export type HelpTopicId = "ppl" | "participation" | "wallet" | "buy" | "staking" | "network" | "safety";
 
@@ -101,10 +105,170 @@ export const helpUi: Record<HelpLang, {
       safety: "Безопасность и поддержка",
     },
   },
+  pt: {
+    eyebrow: "AJUDA / PEOPLE",
+    title: "Ajuda",
+    lead: "Respostas curtas às perguntas mais comuns. Cada resposta vem de uma página deste site e liga a ela.",
+    search: "Procurar perguntas",
+    empty: "Nada encontrado. Tente «carteira», «taxas» ou «staking».",
+    source: "Fonte",
+    verified: "Verificado",
+    walletButton: "Ajuda",
+    more: "Não encontrou resposta? Veja a documentação.",
+    topics: {
+      ppl: "PPL",
+      participation: "Participação",
+      wallet: "Carteira e transferências",
+      staking: "Staking",
+      buy: "Comprar PPL",
+      network: "Rede de testes",
+      safety: "Segurança e apoio",
+    },
+  },
+  fr: {
+    eyebrow: "AIDE / PEOPLE",
+    title: "Aide",
+    lead: "Réponses courtes aux questions les plus fréquentes. Chaque réponse provient d’une page de ce site et y renvoie.",
+    search: "Rechercher des questions",
+    empty: "Aucun résultat. Essayez « portefeuille », « frais » ou « staking ».",
+    source: "Source",
+    verified: "Vérifié",
+    walletButton: "Aide",
+    more: "Pas de réponse ? Consultez la documentation.",
+    topics: {
+      ppl: "PPL",
+      participation: "Participation",
+      wallet: "Portefeuille et virements",
+      staking: "Staking",
+      buy: "Acheter du PPL",
+      network: "Réseau de test",
+      safety: "Sécurité et assistance",
+    },
+  },
+  de: {
+    eyebrow: "HILFE / PEOPLE",
+    title: "Hilfe",
+    lead: "Kurze Antworten auf die häufigsten Fragen. Jede Antwort stammt von einer Seite dieser Website und verlinkt dorthin.",
+    search: "Fragen suchen",
+    empty: "Nichts gefunden. Versuchen Sie „Wallet“, „Gebühren“ oder „Staking“.",
+    source: "Quelle",
+    verified: "Geprüft",
+    walletButton: "Hilfe",
+    more: "Keine Antwort gefunden? Siehe Dokumentation.",
+    topics: {
+      ppl: "PPL",
+      participation: "Teilnahme",
+      wallet: "Wallet und Überweisungen",
+      staking: "Staking",
+      buy: "PPL kaufen",
+      network: "Testnetz",
+      safety: "Sicherheit und Support",
+    },
+  },
+  it: {
+    eyebrow: "AIUTO / PEOPLE",
+    title: "Aiuto",
+    lead: "Risposte brevi alle domande più comuni. Ogni risposta proviene da una pagina di questo sito e rimanda a essa.",
+    search: "Cerca domande",
+    empty: "Nessun risultato. Prova «portafoglio», «commissioni» o «staking».",
+    source: "Fonte",
+    verified: "Verificato",
+    walletButton: "Aiuto",
+    more: "Non hai trovato risposta? Vedi la documentazione.",
+    topics: {
+      ppl: "PPL",
+      participation: "Partecipazione",
+      wallet: "Portafoglio e trasferimenti",
+      staking: "Staking",
+      buy: "Acquistare PPL",
+      network: "Rete di prova",
+      safety: "Sicurezza e assistenza",
+    },
+  },
+  tr: {
+    eyebrow: "YARDIM / PEOPLE",
+    title: "Yardım",
+    lead: "En sık sorulara kısa yanıtlar. Her yanıt bu sitedeki bir sayfadan gelir ve oraya bağlanır.",
+    search: "Soru ara",
+    empty: "Sonuç yok. «cüzdan», «ücret» veya «staking» deneyin.",
+    source: "Kaynak",
+    verified: "Kontrol edildi",
+    walletButton: "Yardım",
+    more: "Yanıt bulamadınız mı? Belgelere bakın.",
+    topics: {
+      ppl: "PPL",
+      participation: "Katılım",
+      wallet: "Cüzdan ve transferler",
+      staking: "Staking",
+      buy: "PPL satın alma",
+      network: "Test ağı",
+      safety: "Güvenlik ve destek",
+    },
+  },
+  vi: {
+    eyebrow: "TRỢ GIÚP / PEOPLE",
+    title: "Trợ giúp",
+    lead: "Câu trả lời ngắn cho các câu hỏi thường gặp. Mỗi câu trả lời đến từ một trang trên site và liên kết tới trang đó.",
+    search: "Tìm câu hỏi",
+    empty: "Không có kết quả. Thử «ví», «phí» hoặc «staking».",
+    source: "Nguồn",
+    verified: "Đã kiểm tra",
+    walletButton: "Trợ giúp",
+    more: "Chưa có câu trả lời? Xem tài liệu.",
+    topics: {
+      ppl: "PPL",
+      participation: "Tham gia",
+      wallet: "Ví và chuyển khoản",
+      staking: "Staking",
+      buy: "Mua PPL",
+      network: "Mạng thử nghiệm",
+      safety: "An toàn và hỗ trợ",
+    },
+  },
+  id: {
+    eyebrow: "BANTUAN / PEOPLE",
+    title: "Bantuan",
+    lead: "Jawaban singkat untuk pertanyaan paling umum. Setiap jawaban berasal dari halaman di situs ini dan menaut ke sana.",
+    search: "Cari pertanyaan",
+    empty: "Tidak ada hasil. Coba «dompet», «biaya», atau «staking».",
+    source: "Sumber",
+    verified: "Diperiksa",
+    walletButton: "Bantuan",
+    more: "Tidak menemukan jawaban? Lihat dokumentasi.",
+    topics: {
+      ppl: "PPL",
+      participation: "Partisipasi",
+      wallet: "Dompet dan transfer",
+      staking: "Staking",
+      buy: "Membeli PPL",
+      network: "Jaringan uji",
+      safety: "Keamanan dan dukungan",
+    },
+  },
+  ar: {
+    eyebrow: "مساعدة / PEOPLE",
+    title: "مساعدة",
+    lead: "إجابات قصيرة على الأسئلة الأكثر شيوعاً. كل إجابة من صفحة على هذا الموقع وتربط بها.",
+    search: "بحث في الأسئلة",
+    empty: "لا نتائج. جرّب «محفظة» أو «رسوم» أو «ستيكينغ».",
+    source: "المصدر",
+    verified: "تم التحقق",
+    walletButton: "مساعدة",
+    more: "لم تجد إجابة؟ راجع الوثائق.",
+    topics: {
+      ppl: "PPL",
+      participation: "المشاركة",
+      wallet: "المحفظة والتحويلات",
+      staking: "الستيكينغ",
+      buy: "شراء PPL",
+      network: "شبكة الاختبار",
+      safety: "الأمان والدعم",
+    },
+  },
 };
 
 export function helpLang(lang: Language | string): HelpLang {
-  if (lang === "ru" || lang === "es" || lang === "zh") return lang;
+  if ((HELP_LANGS as readonly string[]).includes(lang)) return lang as HelpLang;
   return "en";
 }
 

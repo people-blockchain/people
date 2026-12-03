@@ -2,7 +2,7 @@ import type { LocaleContent } from "./types";
 
 export const vi: LocaleContent = {
   "nav": {
-    "statusBadge": "PEOPLE mạng chính Beta · Mở ngày 10/12",
+    "statusBadge": "PEOPLE Mainnet Beta · Mở ngày 10/12",
     "links": [
       {
         "label": "Cách hoạt động",
@@ -1287,7 +1287,7 @@ export const vi: LocaleContent = {
   "networkMode": {
     "label": "Chế độ mạng",
     "mainnet": "Mạng chính",
-    "mainnetTitle": "PEOPLE mạng chính Beta: thanh toán bằng USDC hoặc USDT trên Base; PPL được ghi có trên mạng PEOPLE.",
+    "mainnetTitle": "PEOPLE Mainnet Beta: thanh toán bằng USDC hoặc USDT trên Base; PPL được ghi có trên mạng PEOPLE.",
     "testnet": "Mạng thử nghiệm",
     "testnetTitle": "Mạng thử nghiệm: mạng thử nghiệm PEOPLE để tạo mã thông báo và NFT"
   },

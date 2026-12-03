@@ -71,7 +71,7 @@ Những gì bạn có thể làm mà không cần mã:
 | EVM mã chuỗi | `97401` |
 | Đồng tiền asli | PPL (denom cơ sở `appl`, 18 chữ số thập phân) |
 | Tiền tố địa chỉ | `people1…` (và cùng một tài khoản như `0x…` trong EVM) |
-| Trạng thái mạng | Mạng thử nghiệm công khai đang chạy; PEOPLE mạng chính Beta mở vào ngày 10 tháng 12 năm 2026 |
+| Trạng thái mạng | Mạng thử nghiệm công khai đang chạy; PEOPLE Mainnet Beta mở vào ngày 10 tháng 12 năm 2026 |
 
 **Trình xác thực.** Các trình xác thực chạy mạng và được trả tiền từ nhóm xác thực được phân bổ trước cộng với 30% của mỗi phí mạng. Các trình xác thực mạng thử nghiệm chạy cho mục đích thử nghiệm; mở xác thực và cược cho công chúng là một giai đoạn lộ trình sau này.
 
@@ -144,7 +144,7 @@ Mỗi phí giao thức, bao gồm phí phân số, được chia theo cách tư�
 | Giai đoạn | Điều gì xảy ra | Cổng |
 |---|---|---|
 | **Mùa 0 — Mạng thử nghiệm công cộng** | Ví, xác minh, khởi chạy mã thông báo, thẻ NFT, hoán đổi, điểm Triệu nhà sáng lập. | Bây giờ |
-| **PEOPLE mạng chính Beta + bán PPL** | PEOPLE mạng chính Beta mở vào ngày 10 tháng 12 năm 2026: bạn thanh toán bằng USDC hoặc USDT trên Base (PplCurveHub) và PPL được ghi có ngay trên PEOPLE mạng chính Beta. Tham số công bố (đường cong mũ từ **$0.005**/PPL, tối đa **100M PPL** trên đường cong, ngưỡng tốt nghiệp **$4M**) trên `/buy`. Chuyển khoản giữa mọi người mở sau khoảng 1.000 người tham gia đã xác minh. | 10 tháng 12 năm 2026 · PplCurveHub trên Base và đa chữ ký nhận tiền được công bố |
+| **PEOPLE Mainnet Beta + bán PPL** | PEOPLE Mainnet Beta mở vào ngày 10 tháng 12 năm 2026: bạn thanh toán bằng USDC hoặc USDT trên Base (PplCurveHub) và PPL được ghi có ngay trên PEOPLE Mainnet Beta. Tham số công bố (đường cong mũ từ **$0.005**/PPL, tối đa **100M PPL** trên đường cong, ngưỡng tốt nghiệp **$4M**) trên `/buy`. Chuyển khoản giữa mọi người mở sau khoảng 1.000 người tham gia đã xác minh. | 10 tháng 12 năm 2026 · PplCurveHub trên Base và đa chữ ký nhận tiền được công bố |
 | **Cược & trình xác thực** | Cược và tham gia trình xác thực mở ra ngoài dự án. | Sau mạng chính |
 
 Không có ngày được hứa hẹn. Mỗi giai đoạn bắt đầu khi cổng của nó đạt được.
@@ -225,4 +225,4 @@ Chỉ các sự kiện công cộng có thể xác minh về các mạng khác. 
 - Bảo mật: Được các mô hình AI xem xét: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (do đội ngũ dự án chạy). Đây không phải là kiểm toán bảo mật. Chưa có kiểm toán độc lập bên ngoài.; bug thưởng on every page.
 - đa chữ ký. Kho bạc phí mạng: một đa chữ ký 2/3 trên mạng PEOPLE. Tiền bán: đa chữ ký của dự án trên Base; địa chỉ và ngưỡng chữ ký được công bố trước khi mở bán.
 - Nếu đường cong của một mã thông báo không bán hết trong **180 ngày** kể từ khi ra mắt, bất kỳ ai cũng có thể kết thúc nó và các mã thông báo chưa bán sẽ vào quỹ cộng đồng của mã thông báo đó. Đường cong bán hết vẫn chuyển sang thanh khoản như trước. (Đang chạy trên mạng thử nghiệm.)
-- Đợt bán kéo dài đến khi bán hết (đường cong đóng khi gom đủ $4M) hoặc 24 tháng kể từ ngày mở, tùy mốc nào đến trước. Không gia hạn. PPL chưa bán sẽ chuyển vào Community quỹ. Không hoàn tiền: mọi giao dịch mua đều là cuối cùng.
+- Đợt bán kéo dài đến khi bán hết (đường cong đóng khi gom đủ $4M) hoặc 24 tháng kể từ ngày mở, tùy mốc nào đến trước. Không gia hạn. PPL chưa bán sẽ chuyển vào Community Pool. Không hoàn tiền: mọi giao dịch mua đều là cuối cùng.

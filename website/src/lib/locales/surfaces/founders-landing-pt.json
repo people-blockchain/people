@@ -1,5 +1,5 @@
 {
-  "heroEyebrow": "Cofre dos 1.000 · PEOPLE Rede principal Beta (10 dez.)",
+  "heroEyebrow": "Cofre dos 1.000 · PEOPLE Mainnet Beta (10 dez.)",
   "heroTitle": "Cofre dos 1.000 fundadores",
   "heroSub": "As primeiras 1.000 carteiras verificadas desbloqueiam transferências e o sorteio Incentivo Draw dos 1.000 fundadores. A lista e a ordem ficam seladas até essas carteiras serem bloqueadas. Verifique no Telegram em 20 segundos para obter um lugar pendente — é preciso uma carteira conectada para fixar seu lugar entre os 1.000 fundadores e o bilhete do Incentivo Draw. O programa Um milhão de fundadores continua depois dos primeiros 1.000.",
   "heroCta": "Verificar e entrar",
@@ -10,12 +10,12 @@
   "counterStub": "A lista e a ordem ficam seladas até que 1.000 carteiras verificadas sejam bloqueadas.",
   "vaultCalloutTitle": "As primeiras 1.000 carteiras verificadas desbloqueiam transferências e o Incentivo Draw dos 1.000 fundadores",
   "vaultCalloutBody": "A lista e a ordem ficam seladas até que 1.000 carteiras verificadas sejam bloqueadas. Nenhuma contagem de inscrições ao vivo é exibida enquanto a lista estiver selada.",
-  "disclaimer": "Detalhes preliminares do programa podem mudar antes da PEOPLE Rede principal Beta. Não é aconselhamento financeiro. Sem promessa de renda nem de alta de preço do token.",
+  "disclaimer": "Detalhes preliminares do programa podem mudar antes da PEOPLE Mainnet Beta. Não é aconselhamento financeiro. Sem promessa de renda nem de alta de preço do token.",
   "nftEyebrow": "Founder NFT",
   "nftTitle": "Seu Founder NFT numerado gratuito",
-  "nftBody": "Cada pessoa verificada que entra antes da PEOPLE Rede principal Beta recebe um Founder NFT com seu número público. É gratuito. O registro é gravado no bloco gênese e permanece lá — nunca haverá uma segunda gênese.",
+  "nftBody": "Cada pessoa verificada que entra antes da PEOPLE Mainnet Beta recebe um Founder NFT com seu número público. É gratuito. O registro é gravado no bloco gênese e permanece lá — nunca haverá uma segunda gênese.",
   "nftBullets": [
-    "Gratuito para fundadores verificados antes da PEOPLE Rede principal Beta",
+    "Gratuito para fundadores verificados antes da PEOPLE Mainnet Beta",
     "Seu número faz parte da história da chain desde o primeiro dia",
     "Os mesmos direitos base para cada fundador — números especiais só acrescentam pequenas vantagens únicas"
   ],
@@ -77,7 +77,7 @@
   "faq": [
     {
       "q": "É gratuito?",
-      "a": "Sim. A verificação com Human Passport na PEOPLE é gratuita, e seu Founder NFT é gratuito antes da PEOPLE Rede principal Beta."
+      "a": "Sim. A verificação com Human Passport na PEOPLE é gratuita, e seu Founder NFT é gratuito antes da PEOPLE Mainnet Beta."
     },
     {
       "q": "Posso escolher meu número de fundador?",
@@ -93,7 +93,7 @@
     },
     {
       "q": "O que é PEOPLE?",
-      "a": "PEOPLE é uma blockchain comunitária — criada por pessoas, para a comunidade. Fundadores são humanos verificados que entram antes da PEOPLE Rede principal Beta."
+      "a": "PEOPLE é uma blockchain comunitária — criada por pessoas, para a comunidade. Fundadores são humanos verificados que entram antes da PEOPLE Mainnet Beta."
     }
   ],
   "finalTitle": "Torne-se fundador",

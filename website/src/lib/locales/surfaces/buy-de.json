@@ -58,7 +58,7 @@
     "chartEnd": "{price} beim Schließen der Kurve",
     "axisSold": "Verkaufte PPL",
     "detailsToggle": "Details: die Formel",
-    "details": "Das ist eine Preiskurve (Bindungskurve): Preis = {start} × e^(k·x), wobei x die verkauften PPL in Millionen ist und k = ln(50)/100. Jeder Kauf schiebt den Preis die Kurve hinauf, jeder Rückverkauf hinunter. Auf der Kurve liegen {supply} PPL. Sie schließt, sobald {Marktreife} eingenommen sind (bei etwa {end} pro PPL), oder {term} nach dem Start – je nachdem, was zuerst eintritt."
+    "details": "Das ist eine Preiskurve: Preis = {start} × e^(k·x), wobei x die verkauften PPL in Millionen ist und k = ln(50)/100. Jeder Kauf schiebt den Preis die Kurve hinauf, jeder Rückverkauf hinunter. Auf der Kurve liegen {supply} PPL. Sie schließt, sobald {graduation} eingenommen sind (bei etwa {end} pro PPL), oder {term} nach dem Start – je nachdem, was zuerst eintritt."
   },
   "how": {
     "eyebrow": "So kaufen Sie",
@@ -129,7 +129,7 @@
       "Die Reserve verlässt den Vertrag nur als PPL-Liquidität, wenn die Kurve schließt oder das PEOPLE-Netzwerk startet, und nur nach einer öffentlichen Ankündigung von {releaseDays} Tagen. Während der Ankündigung sind neue Käufe gestoppt, der Rückverkauf läuft weiter.",
       "Treasury: ein Mehrfachsignatur-Wallet ({signersM} von {signersN} Signaturen), das die anderen {treasuryPct} jedes Kaufs erhält.",
       "Die Mehrfachsignatur kann Käufe und Rückverkauf pausieren und den Spamschutz in festen Grenzen mit 48 Stunden Verzögerung einstellen: wie viele Käufe und Rückverkäufe pro Tag und den Mindestbetrag. Sie kann die Reserve nicht selbst abziehen: Die Reserve kann nur an einen Vertrag für PPL-Liquidität gehen, der 30 Tage vorher angekündigt wird. Formel, Limits pro Adresse und Gebühren kann sie nicht ändern und den Verkauf nicht verlängern.",
-      "Der Verkauf läuft, bis {Marktreife} eingenommen sind, oder {term} ab Start – je nachdem, was zuerst eintritt. Nicht verkaufte PPL gehen in den Community Pool. Käufe sind endgültig.",
+      "Der Verkauf läuft, bis {graduation} eingenommen sind, oder {term} ab Start – je nachdem, was zuerst eintritt. Nicht verkaufte PPL gehen in den Community Pool. Käufe sind endgültig.",
       "Team: {teamPct} aller PPL. {cliff} lang nichts, danach monatlich über {linear}, gerechnet ab dem vollständigen Netzwerkstart."
     ]
   },

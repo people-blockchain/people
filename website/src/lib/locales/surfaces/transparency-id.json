@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "title": "Tim dan transparansi | PEOPLE Blockchain",
+    "description": "Cara pendanaan PEOPLE Blockchain: tanpa modal ventura, tim inti kecil, pasokan tetap 1 miliar PPL, multi-tanda tangan perbendaharaan 2-dari-3, tinjauan keamanan AI (Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon); belum ada audit eksternal."
+  },
+  "hero": {
+    "eyebrow": "TRANSPARANSI",
+    "title": "Tim dan transparansi",
+    "lead": "Siapa di balik PEOPLE, bagaimana proyek didanai, dan apa yang siapa pun bisa verifikasi di rantai. Tanpa nama atau wajah tim — hanya fakta yang dapat diverifikasi.",
+    "secondaryCta": "Buka penjelajah"
+  },
+  "investors": {
+    "eyebrow": "PENDANAAN",
+    "title": "Tanpa investor",
+    "body": "PEOPLE Blockchain tidak punya modal ventura atau investor privat. Pengembangan didanai sendiri dan tidak ada alokasi investor awal: tidak ada yang memegang aset atas uang yang diinvestasikan sebelum peluncuran.",
+    "points": [
+      "Tanpa putaran VC atau penjualan privat ke dana.",
+      "Pengembangan dibayar tim sendiri.",
+      "Tanpa alokasi investor awal dalam pembagian genesis."
+    ]
+  },
+  "team": {
+    "eyebrow": "TIM",
+    "title": "Tim inti kecil",
+    "body": "Tim inti kecil bekerja atas nama proyek, bukan nama pribadi. Ini melindungi yang mengerjakan dan membuat proyek dinilai dari hasil, bukan wajah di foto.",
+    "points": [
+      "Anggota tim tetap privat demi keamanan.",
+      "Kepercayaan di sini tidak bergantung pada mengenal wajah.",
+      "Setiap klaim di halaman ini mengarah ke data yang bisa Anda periksa sendiri."
+    ]
+  },
+  "tokenomics": {
+    "eyebrow": "TOKENOMICS",
+    "title": "Pasokan tetap, pembagian tetap",
+    "lead": "Pasokan total tetap: satu miliar PPL. Pembagian genesis enam ember sama dengan yang dipublikasikan di halaman tokenomics:",
+    "supplyLabel": "Pasokan total",
+    "supplyValue": "1.000.000.000 PPL",
+    "splitTitle": "Pembagian genesis",
+    "splitLead": "Bagian pasokan tetap satu miliar saat genesis jaringan utama.",
+    "bucketNote": "Nama ember diambil dari halaman tokenomics — tidak ada angka terpisah di sini.",
+    "vestTitle": "Buka bertahap tim",
+    "vestBody": "Bagian tim 0% likuid saat peluncuran: tunggu 6 bulan lalu buka linear 18 bulan (total 24 bulan).",
+    "vestSplit": {
+      "genesis": "Saat peluncuran",
+      "genesisPct": "0%",
+      "remainder": "Tunggu 6 bulan, lalu linear 18 bulan",
+      "remainderPct": "100%"
+    },
+    "linkCta": "Tokenomics lengkap"
+  },
+  "treasury": {
+    "eyebrow": "PERBENDAHARAAN",
+    "title": "Perbendaharaan dan pengeluaran",
+    "body": "Perbendaharaan biaya jaringan adalah multi-tanda tangan 2-dari-3 di jaringan PEOPLE; setiap pengeluaran terlihat di penjelajah. Hasil penjualan masuk ke multi-tanda tangan proyek di Base, dipublikasikan sebelum penjualan dibuka.",
+    "points": [
+      "Alamat penandatangan multi-tanda tangan dipublikasikan sebelum penjualan dibuka.",
+      "Setiap transaksi keluar perbendaharaan adalah entri publik di penjelajah.",
+      "Tidak ada yang bergerak diam-diam: siapa pun bisa membaca pengeluaran perbendaharaan."
+    ]
+  },
+  "audit": {
+    "eyebrow": "TINJAUAN KEAMANAN",
+    "title": "Tinjauan keamanan",
+    "body": "Ditinjau oleh model AI: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (dijalankan tim proyek). Ini bukan audit keamanan. Belum ada audit eksternal. Hadiah celah: laporkan kerentanan lewat tombol bug di halaman mana pun.",
+    "placeholderTitle": "Laporan audit pihak ketiga",
+    "placeholderBody": "Laporan audit keamanan pihak ketiga akan dipublikasikan di sini begitu tersedia. Sampai saat itu, tidak ada klaim hasil audit eksternal di situs."
+  },
+  "launch": {
+    "eyebrow": "RENCANA PELUNCURAN",
+    "title": "Sejuta pendiri, jaringan uji, PEOPLE Mainnet Beta",
+    "lead": "Urutannya tetap; setiap langkah hanya terbuka setelah langkah sebelumnya selesai.",
+    "steps": [
+      {
+        "title": "Jaringan uji publik dengan poin",
+        "body": "Jaringan sudah terbuka untuk semua orang. Pendiri mendapat nomor, mengundang orang, dan memperoleh poin untuk tindakan nyata di jaringan uji."
+      },
+      {
+        "title": "1.000 orang terverifikasi",
+        "body": "Transfer antar orang di PEOPLE Mainnet Beta terbuka setelah sekitar 1.000 peserta terverifikasi."
+      },
+      {
+        "title": "Multi-tanda tangan perbendaharaan",
+        "body": "Perbendaharaan biaya jaringan adalah multi-tanda tangan 2-dari-3 agar pengeluaran terlihat di penjelajah."
+      },
+      {
+        "title": "PEOPLE Mainnet Beta dan penjualan PPL",
+        "body": "Penjualan PPL dibuka 10 Desember 2026 sebagai PEOPLE Mainnet Beta: bayar dengan USDC atau USDT di Base (PplCurveHub) dan PPL langsung dikreditkan di PEOPLE Mainnet Beta. Transfer antar orang terbuka setelah sekitar 1.000 peserta terverifikasi."
+      }
+    ]
+  },
+  "community": {
+    "eyebrow": "KOMUNITAS",
+    "title": "Penghitung komunitas",
+    "lead": "Angka langsung dari jaringan dan basis pendiri. Penghitung disembunyikan saat sumber tidak tersedia — tidak ada yang disimulasikan di halaman ini.",
+    "verified": "Orang terverifikasi",
+    "countries": "Negara",
+    "tokens": "PPL dibuat",
+    "nfts": "NFT dibuat",
+    "hidden": "Tidak tersedia sekarang"
+  },
+  "ambassadors": {
+    "eyebrow": "DUTA",
+    "title": "Duta teratas",
+    "lead": "Pendiri diurutkan menurut jumlah orang terverifikasi yang mereka undang. Nama dan avatar hanya untuk yang memilih menampilkan.",
+    "empty": "Belum ada undangan terverifikasi — daftar muncul dengan data pertama.",
+    "rank": "Peringkat",
+    "founder": "Pendiri",
+    "wallet": "Dompet",
+    "invites": "Undangan terverifikasi",
+    "ambassadorBadge": "Duta"
+  },
+  "search": {
+    "eyebrow": "CARI PENDIRI",
+    "title": "Temukan pendiri",
+    "lead": "Cari pendiri berdasarkan nomor atau alamat dompet.",
+    "placeholder": "Nomor pendiri atau alamat 0x",
+    "button": "Cari",
+    "notFound": "Tidak ada pendiri yang cocok dengan nomor atau alamat itu.",
+    "error": "Pencarian tidak tersedia sekarang.",
+    "founderLabel": "Nomor pendiri",
+    "walletLabel": "Dompet",
+    "countryLabel": "Negara",
+    "registeredLabel": "Terdaftar",
+    "privateNote": "Pendiri ini belum mengaktifkan tampilan nama dan avatar."
+  },
+  "report": {
+    "eyebrow": "LAPORAN BULANAN",
+    "title": "Laporan komunitas bulanan",
+    "lead": "Dibuat dari data jaringan untuk bulan yang Anda pilih.",
+    "monthLabel": "Bulan",
+    "growthLabel": "Pertumbuhan",
+    "countriesLabel": "Negara teratas",
+    "launchedLabel": "Yang diluncurkan",
+    "newPeople": "orang terverifikasi baru",
+    "launches": "peluncuran tercatat",
+    "nothing": "Belum ada catatan untuk bulan ini.",
+    "error": "Laporan tidak tersedia sekarang."
+  }
+}

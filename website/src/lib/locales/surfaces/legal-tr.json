@@ -8,7 +8,7 @@
     "relatedTerms": "Hizmet Şartları",
     "relatedPrivacy": "Gizlilik Politikası",
     "contactTitle": "İletişim",
-    "contactBody": "Gizlilikle ilgili sorular, erişim veya düzeltme talepleri ya da hesabın silinmesi için {e-posta} adresine e-posta gönderin. Bu site için yanıtlarımızı bu adres üzerinden veriyoruz.",
+    "contactBody": "Gizlilikle ilgili sorular, erişim veya düzeltme talepleri ya da hesabın silinmesi için {email} adresine e-posta gönderin. Bu site için yanıtlarımızı bu adres üzerinden veriyoruz.",
     "blocks": [
       {
         "title": "Bu politika kimler için geçerlidir",
@@ -72,7 +72,7 @@
         "title": "Haklarınız",
         "body": [
           "Yaşadığınız yere bağlı olarak, hakkınızda tuttuğumuz kişisel verilere erişme, bunları düzeltme veya sildirme haklarına sahip olabilirsiniz.",
-          "{e-posta} adresine e-posta göndererek sakladığımız hesap verilerinin bir kopyasını isteyebilir veya hatalı profil bilgilerinin düzeltilmesini talep edebilirsiniz.",
+          "{email} adresine e-posta göndererek sakladığımız hesap verilerinin bir kopyasını isteyebilir veya hatalı profil bilgilerinin düzeltilmesini talep edebilirsiniz.",
           "Hesabınızın silinmesini talep edebilirsiniz. Kullanıcı kaydınızı veri tabanımızdan sildiğimizde, ilişkili satırlar (hesap bağlantıları, oturumlar, doğrulama belirteçleri ve iş ortağı profili) veri tabanındaki basamaklı silme (cascade) kuralları aracılığıyla kaldırılır. Cüzdan adreslerinize bağlı herkese açık blokzincir verilerini silemeyiz.",
           "Cihazınızda saklanan cüzdanları ve tercihleri kaldırmak için tarayıcı localStorage'ını istediğiniz zaman temizleyebilirsiniz. Bu işlem, sunucu tarafındaki hesap verilerini silmez."
         ]
@@ -102,7 +102,7 @@
     "relatedTerms": "Hizmet Şartları",
     "relatedPrivacy": "Gizlilik Politikası",
     "contactTitle": "İletişim",
-    "contactBody": "Bu şartlarla ilgili sorularınız için {e-posta} adresine e-posta gönderin.",
+    "contactBody": "Bu şartlarla ilgili sorularınız için {email} adresine e-posta gönderin.",
     "blocks": [
       {
         "title": "Sözleşme",
@@ -115,7 +115,7 @@
         "title": "Test ağı ve beta durumu",
         "body": [
           "PEOPLE Blockchain, bir test / beta ağı olarak sunulmaktadır. Özellikler önceden bildirilmeksizin değişebilir, bozulabilir veya kaldırılabilir. Site ve ağ \"olduğu gibi\" ve \"mevcut olduğu şekilde\" sunulmaktadır.",
-          "10 Aralık 2026 tarihinde PEOPLE ağı PEOPLE ana ağ Beta olarak açılır: bu, erken bir aşamadaki gerçek ana ağdır. Base üzerinde USDC veya USDT ile ödeme yaparsınız ve PPL anında PEOPLE ana ağ Beta üzerinde tanımlanır. \"Beta\", bu erken aşamayı ve kişiler arasındaki transferlerin yaklaşık 1.000 doğrulanmış katılımcıdan sonra açılması gibi beraberindeki sınırları ifade eder. Ürünü denemek için ayrı bir halka açık test ağı sunulmaya devam edebilir; oradaki test jeton'larının parasal değeri yoktur."
+          "10 Aralık 2026 tarihinde PEOPLE ağı PEOPLE Mainnet Beta olarak açılır: bu, erken bir aşamadaki gerçek ana ağdır. Base üzerinde USDC veya USDT ile ödeme yaparsınız ve PPL anında PEOPLE Mainnet Beta üzerinde tanımlanır. \"Beta\", bu erken aşamayı ve kişiler arasındaki transferlerin yaklaşık 1.000 doğrulanmış katılımcıdan sonra açılması gibi beraberindeki sınırları ifade eder. Ürünü denemek için ayrı bir halka açık test ağı sunulmaya devam edebilir; oradaki test jeton'larının parasal değeri yoktur."
         ]
       },
       {
@@ -123,7 +123,7 @@
         "body": [
           "Satış parametreleri (eğri formülü, fiyat yolu, limitler ve satış süresi: tükenene kadar veya 24 ay, hangisi önce gerçekleşirse) /buy sayfasında yayımlanır. Satış sözleşmesi yayımlanana kadar alımlar devre dışı kalır; bir cüzdanı bağlamak sizi hiçbir şeye bağlamaz.",
           "Satın almak için KYC gerekmez. Geri satış, KYC olmayan bir insan olduğunu kanıtlama (Human Passport veya Telegram) gerektirir.",
-          "Satış, tükenene kadar (eğri 4 milyon $ toplandığında kapanır) veya açılıştan itibaren 24 ay boyunca, hangisi önce gerçekleşirse o zamana kadar sürer. Uzatma yoktur. Satılmayan PPL, Community havuz'a gider. İade yoktur: her satın alma kesindir.",
+          "Satış, tükenene kadar (eğri 4 milyon $ toplandığında kapanır) veya açılıştan itibaren 24 ay boyunca, hangisi önce gerçekleşirse o zamana kadar sürer. Uzatma yoktur. Satılmayan PPL, Community Pool'a gider. İade yoktur: her satın alma kesindir.",
           "Satış süresi, fiyat formülü ve limitler satış açıldıktan sonra değişmez.",
           "Geri satış bir iade değildir: rezerve geri satış — yalnızca doğrulanmış kullanıcılar için. Her lot, 30 günlük bekletme süresinin ardından, sattığınız andaki eğri fiyatından geri satılabilir. Toplam geri satışlar, herkes için herhangi bir kayan 24 saatte rezervin %2'si ve adres başına kayan 24 saatlik pencerede 2.000 $ ile sınırlıdır. Ücret: %1,5; %3 yalnızca o 24 saatteki geri satışların rezervin %1'ini aşan kısmına uygulanır. mezuniyet eşiği sonrasında kapanır. Ödemeler Base üzerinde USDC ile yapılır.",
           "Bu sitedeki hiçbir şey, satışın kısıtlandığı yerlerde PPL satışı yönünde bir teklif veya vaat değildir ve katılım bulunduğunuz yargı bölgesinde mümkün olmayabilir."

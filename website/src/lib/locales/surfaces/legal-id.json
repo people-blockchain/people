@@ -8,7 +8,7 @@
     "relatedTerms": "Ketentuan Layanan",
     "relatedPrivacy": "Kebijakan Privasi",
     "contactTitle": "Kontak",
-    "contactBody": "Untuk pertanyaan privasi, permintaan akses atau koreksi data, atau penghapusan akun, kirim surel ke {surel}. Kami membalas melalui alamat tersebut untuk situs ini.",
+    "contactBody": "Untuk pertanyaan privasi, permintaan akses atau koreksi data, atau penghapusan akun, kirim surel ke {email}. Kami membalas melalui alamat tersebut untuk situs ini.",
     "blocks": [
       {
         "title": "Siapa yang tercakup dalam kebijakan ini",
@@ -72,7 +72,7 @@
         "title": "Hak Anda",
         "body": [
           "Tergantung tempat tinggal Anda, Anda mungkin memiliki hak untuk mengakses, mengoreksi, atau menghapus data pribadi yang kami simpan tentang Anda.",
-          "Anda dapat meminta salinan data akun yang kami simpan atau meminta kami mengoreksi informasi profil yang tidak akurat dengan mengirim surel ke {surel}.",
+          "Anda dapat meminta salinan data akun yang kami simpan atau meminta kami mengoreksi informasi profil yang tidak akurat dengan mengirim surel ke {email}.",
           "Anda dapat meminta kami menghapus akun Anda. Ketika kami menghapus catatan pengguna Anda dari basis data, baris terkait (tautan akun, sesi, aset verifikasi, dan profil mitra) ikut terhapus melalui aturan cascade basis data. Kami tidak dapat menghapus data blockchain publik yang terkait dengan alamat dompet Anda.",
           "Anda dapat menghapus localStorage browser kapan saja untuk menghilangkan dompet dan preferensi yang tersimpan di perangkat Anda. Hal itu tidak menghapus data akun di sisi server."
         ]
@@ -102,7 +102,7 @@
     "relatedTerms": "Ketentuan Layanan",
     "relatedPrivacy": "Kebijakan Privasi",
     "contactTitle": "Kontak",
-    "contactBody": "Pertanyaan tentang ketentuan ini: kirim surel ke {surel}.",
+    "contactBody": "Pertanyaan tentang ketentuan ini: kirim surel ke {email}.",
     "blocks": [
       {
         "title": "Perjanjian",
@@ -115,7 +115,7 @@
         "title": "Jaringan uji coba dan status beta",
         "body": [
           "PEOPLE Blockchain disediakan sebagai jaringan uji coba / beta. Fitur dapat berubah, rusak, atau ditarik tanpa pemberitahuan. Situs dan jaringan disediakan \"apa adanya\" (\"as is\") dan \"sebagaimana tersedia\" (\"as available\").",
-          "Pada 10 Desember 2026 jaringan PEOPLE dibuka sebagai PEOPLE jaringan utama Beta: ini adalah jaringan utama yang sesungguhnya pada tahap awal. Anda membayar dengan USDC atau USDT di Base, dan PPL langsung dikreditkan di PEOPLE jaringan utama Beta. \"Beta\" menandai tahap awal tersebut beserta batasannya, seperti transfer antar orang yang dibuka setelah sekitar 1.000 peserta terverifikasi. Jaringan uji publik terpisah masih dapat disediakan untuk mencoba produk; aset uji di sana tidak memiliki nilai uang."
+          "Pada 10 Desember 2026 jaringan PEOPLE dibuka sebagai PEOPLE Mainnet Beta: ini adalah jaringan utama yang sesungguhnya pada tahap awal. Anda membayar dengan USDC atau USDT di Base, dan PPL langsung dikreditkan di PEOPLE Mainnet Beta. \"Beta\" menandai tahap awal tersebut beserta batasannya, seperti transfer antar orang yang dibuka setelah sekitar 1.000 peserta terverifikasi. Jaringan uji publik terpisah masih dapat disediakan untuk mencoba produk; aset uji di sana tidak memiliki nilai uang."
         ]
       },
       {
@@ -123,7 +123,7 @@
         "body": [
           "Parameter penjualan (rumus kurva, jalur harga, batas, dan jangka waktu penjualan: hingga habis terjual atau 24 bulan, mana yang lebih dulu) dipublikasikan di halaman /buy. Pembelian tetap dinonaktifkan hingga kontrak penjualan dipublikasikan; menghubungkan dompet tidak mengikat Anda pada apa pun.",
           "KYC tidak diperlukan untuk membeli. Menjual kembali memerlukan bukti kemanusiaan (Human Passport atau Telegram), yang bukan KYC.",
-          "Penjualan berlangsung hingga habis terjual (kurva ditutup saat dana terkumpul mencapai $4 juta) atau selama 24 bulan sejak dibuka, mana yang lebih dulu. Tanpa perpanjangan. PPL yang tidak terjual masuk ke Community kolam. Tanpa pengembalian dana: setiap pembelian bersifat final.",
+          "Penjualan berlangsung hingga habis terjual (kurva ditutup saat dana terkumpul mencapai $4 juta) atau selama 24 bulan sejak dibuka, mana yang lebih dulu. Tanpa perpanjangan. PPL yang tidak terjual masuk ke Community Pool. Tanpa pengembalian dana: setiap pembelian bersifat final.",
           "Jangka waktu penjualan, rumus harga, dan batas tidak berubah setelah penjualan dibuka.",
           "Jual kembali bukan pengembalian dana: Jual kembali ke cadangan (reserve) — hanya untuk pengguna terverifikasi. Setiap lot dapat dijual kembali setelah masa tahan 30 hari, pada harga kurva saat Anda menjual. Total penjualan kembali dibatasi 2% dari cadangan dalam 24 jam bergulir mana pun untuk semua orang dan $2.000 per alamat dalam jendela 24 jam bergulir. Biaya: 1,5%, atau 3% hanya pada bagian penjualan kembali dalam 24 jam itu di atas 1% dari cadangan. Ditutup setelah batas kelulusan. Pembayaran dalam USDC di Base.",
           "Tidak ada apa pun di situs ini yang merupakan penawaran atau janji untuk menjual PPL di tempat yang penjualannya dibatasi, dan partisipasi mungkin tidak tersedia di yurisdiksi Anda."

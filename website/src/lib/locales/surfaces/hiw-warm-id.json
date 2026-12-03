@@ -3,8 +3,8 @@
     "eyebrow": "PEOPLE Blockchain",
     "title": "Cara kerja People, dalam 1 menit.",
     "lead": "Dompet, satu pemeriksaan bahwa Anda manusia, lalu Anda bisa meluncurkan, cetak, tukar, atau memilih. Tanpa kode dan tanpa latar belakang kripto.",
-    "betaBadge": "PEOPLE jaringan utama Beta diluncurkan 1 Desember 2026.",
-    "saleNote": "PEOPLE jaringan utama Beta diluncurkan 1 Desember 2026 — jaringan utama nyata di tahap awal, dengan batas sampai lebih banyak orang terverifikasi. Bayar dengan USDC atau USDT di Base; PPL dikreditkan di PEOPLE jaringan utama Beta."
+    "betaBadge": "PEOPLE Mainnet Beta diluncurkan 10 Desember 2026.",
+    "saleNote": "PEOPLE Mainnet Beta diluncurkan 10 Desember 2026 — jaringan utama nyata di tahap awal, dengan batas sampai lebih banyak orang terverifikasi. Bayar dengan USDC atau USDT di Base; PPL dikreditkan di PEOPLE Mainnet Beta."
   },
   "steps": {
     "eyebrow": "Tiga langkah",
@@ -119,7 +119,7 @@
     "items": [
       {
         "q": "Apakah ini jaringan utama?",
-        "a": "PEOPLE jaringan utama Beta diluncurkan 1 Desember 2026. Ini jaringan utama PEOPLE nyata di tahap awal, dengan batas sampai lebih banyak orang terverifikasi. Anda membayar dengan USDC atau USDT di Base, dan PPL dikreditkan di PEOPLE jaringan utama Beta."
+        "a": "PEOPLE Mainnet Beta diluncurkan 10 Desember 2026. Ini jaringan utama PEOPLE nyata di tahap awal, dengan batas sampai lebih banyak orang terverifikasi. Anda membayar dengan USDC atau USDT di Base, dan PPL dikreditkan di PEOPLE Mainnet Beta."
       },
       {
         "q": "Apakah saya perlu bisa coding?",

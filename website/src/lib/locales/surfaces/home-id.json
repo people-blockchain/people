@@ -13,7 +13,7 @@
       "bukan untuk paus."
     ],
     "sub": "PEOPLE Blockchain tempat kreator meluncurkan aset dengan harga adil sejak blok pertama, dan komunitas mendapat bagian dari semua yang mereka bantu tumbuh.",
-    "testnetBadge": "PEOPLE jaringan utama Beta · Dibuka 10 Desember",
+    "testnetBadge": "PEOPLE Mainnet Beta · Dibuka 10 Desember",
     "ctaCreate": "Buat aset",
     "ctaWallet": "Buka dompet",
     "flowAria": "Empat langkah: dari dompet ke perdagangan aset",
@@ -69,7 +69,7 @@
     }
   ],
   "footerCta": {
-    "title": "PEOPLE jaringan utama Beta · Dibuka 10 Desember",
+    "title": "PEOPLE Mainnet Beta · Dibuka 10 Desember",
     "body": "Datang lebih awal, rusakkan hal-hal, beri tahu apa yang jelek.",
     "cta": "Mulai di jaringan uji"
   },
@@ -124,7 +124,7 @@
     "lead": "Peserta terverifikasi mendapat nomor, bonus masuk awal, dan poin aktivitas di jaringan uji PEOPLE Blockchain.",
     "cta": "Gabung pendiri",
     "href": "/founders",
-    "titleWithNumber": "Jadilah pendiri #{{n}} sebelum PEOPLE jaringan utama Beta",
-    "titleFallback": "Jadilah salah satu pendiri pertama sebelum PEOPLE jaringan utama Beta"
+    "titleWithNumber": "Jadilah pendiri #{{n}} sebelum PEOPLE Mainnet Beta",
+    "titleFallback": "Jadilah salah satu pendiri pertama sebelum PEOPLE Mainnet Beta"
   }
 }

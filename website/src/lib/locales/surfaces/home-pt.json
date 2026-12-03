@@ -13,7 +13,7 @@
       "não para baleias."
     ],
     "sub": "PEOPLE Blockchain é onde criadores lançam tokens com preço justo desde o primeiro bloco, e a comunidade recebe uma fatia de tudo o que ajuda a crescer.",
-    "testnetBadge": "PEOPLE Rede principal Beta · Abre em 10 de dezembro",
+    "testnetBadge": "PEOPLE Mainnet Beta · Abre em 10 de dezembro",
     "ctaCreate": "Criar um token",
     "ctaWallet": "Abrir carteira",
     "flowAria": "Quatro passos: da carteira ao trading do token",
@@ -69,7 +69,7 @@
     }
   ],
   "footerCta": {
-    "title": "PEOPLE Rede principal Beta · Abre em 10 de dezembro",
+    "title": "PEOPLE Mainnet Beta · Abre em 10 de dezembro",
     "body": "Chegue cedo, quebre coisas, diga o que não presta.",
     "cta": "Começar no rede de testes"
   },
@@ -124,7 +124,7 @@
     "lead": "Participantes verificados recebem número, bónus de entrada antecipada e pontos de atividade no rede de testes PEOPLE Blockchain.",
     "cta": "Juntar-me aos fundadores",
     "href": "/founders",
-    "titleWithNumber": "Seja o fundador n.º {{n}} antes da PEOPLE Rede principal Beta",
-    "titleFallback": "Esteja entre os primeiros fundadores antes da PEOPLE Rede principal Beta"
+    "titleWithNumber": "Seja o fundador n.º {{n}} antes da PEOPLE Mainnet Beta",
+    "titleFallback": "Esteja entre os primeiros fundadores antes da PEOPLE Mainnet Beta"
   }
 }

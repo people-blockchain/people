@@ -71,7 +71,7 @@ Apa yang dapat Anda lakukan tanpa kode:
 | EVM ID rantai | `97401` |
 | Koin asli | PPL (base denom `appl`, 18 decimals) |
 | Prefiks alamat | `people1…` (dan akun yang sama seperti `0x…` di EVM) |
-| Status jaringan | Jaringan uji publik aktif; PEOPLE jaringan utama Beta dibuka 10 Desember 2026 |
+| Status jaringan | Jaringan uji publik aktif; PEOPLE Mainnet Beta dibuka 10 Desember 2026 |
 
 **Validator.** Validator menjalankan jaringan dan dibayar dari dana validator pra-alokasi ditambah 30% dari setiap biaya jaringan. Validator jaringan uji berjalan untuk pengujian saja; pembukaan validasi dan penyimpanan ke publik adalah tahap roadmap yang lebih lambat.
 
@@ -144,7 +144,7 @@ Setiap biaya protokol, termasuk biaya fraksional, dibagi dengan cara yang sama:
 | Tahap | Apa yang terjadi | Gerbang |
 |---|---|---|
 | **Musim 0 — Jaringan uji publik** | Dompet, verifikasi, peluncuran aset, kartu NFT, tukar, poin Satu Juta Founder. | Sekarang |
-| **PEOPLE jaringan utama Beta + penjualan PPL** | PEOPLE jaringan utama Beta dibuka pada 10 Desember 2026: Anda membayar dengan USDC atau USDT di Base (PplCurveHub), dan PPL langsung dikreditkan di PEOPLE jaringan utama Beta. Parameter dipublikasikan (kurva eksponensial dari **$0.005**/PPL, hingga **100M PPL** di kurva, batas kelulusan **$4M**) di `/buy`. Transfer antar orang dibuka setelah sekitar 1.000 peserta terverifikasi. | 10 Desember 2026 · PplCurveHub di Base dan multi-tanda tangan penerima dipublikasikan |
+| **PEOPLE Mainnet Beta + penjualan PPL** | PEOPLE Mainnet Beta dibuka pada 10 Desember 2026: Anda membayar dengan USDC atau USDT di Base (PplCurveHub), dan PPL langsung dikreditkan di PEOPLE Mainnet Beta. Parameter dipublikasikan (kurva eksponensial dari **$0.005**/PPL, hingga **100M PPL** di kurva, batas kelulusan **$4M**) di `/buy`. Transfer antar orang dibuka setelah sekitar 1.000 peserta terverifikasi. | 10 Desember 2026 · PplCurveHub di Base dan multi-tanda tangan penerima dipublikasikan |
 | **penyimpanan & validator** | penyimpanan dan partisipasi validator terbuka di luar proyek. | Setelah jaringan utama |
 
 Tidak ada tanggal yang dijanjikan. Setiap tahap dimulai ketika gerbangnya terpenuhi.
@@ -225,4 +225,4 @@ Hanya fakta publik yang dapat diverifikasi tentang jaringan lain. Sumber di bawa
 - Keamanan: Ditinjau oleh model AI: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (dijalankan oleh tim proyek). Ini bukan audit keamanan. Belum ada audit eksternal.; bug hadiah on every page.
 - multi-tanda tangan. Kas biaya jaringan: multi-tanda tangan 2-dari-3 di jaringan PEOPLE. Dana penjualan: multi-tanda tangan proyek di Base; alamat dan ambang tanda tangannya dipublikasikan sebelum penjualan dibuka.
 - Jika kurva aset tidak habis terjual dalam **180 hari** sejak peluncuran, siapa pun dapat memfinalisasinya dan aset yang tidak terjual masuk ke kolam komunitas aset tersebut. Kurva yang habis terjual tetap pindah ke likuiditas seperti sebelumnya. (Aktif di jaringan uji.)
-- Penjualan berlangsung hingga habis terjual (kurva tutup saat $4M terkumpul) atau 24 bulan sejak dibuka, mana yang lebih dulu. Tidak ada perpanjangan. PPL yang tidak terjual masuk ke Community kolam. Tidak ada pengembalian dana: setiap pembelian bersifat final.
+- Penjualan berlangsung hingga habis terjual (kurva tutup saat $4M terkumpul) atau 24 bulan sejak dibuka, mana yang lebih dulu. Tidak ada perpanjangan. PPL yang tidak terjual masuk ke Community Pool. Tidak ada pengembalian dana: setiap pembelian bersifat final.

@@ -73,7 +73,7 @@
   "networkMismatch": "Bağlı ağ bu cüzdanın ağıyla eşleşmiyor.",
   "unavailable": "Yenilenemedi. Son kullanılabilir veriler gösteriliyor.",
   "feeChanged": "Bakiye veya ücret değişti. Ödemeyi yeniden gözden geçirin.",
-  "memoLong": "İşlem notu çok uzun",
+  "memoLong": "İşlem notu en fazla 256 karakter olmalıdır.",
   "backupHint": "Yedek, cüzdan parolanızla şifrelenir. Parolayı ayrı saklayın.",
   "addressError": "Alıcı adresini kontrol edin.",
   "amountError": "Geçerli bir pozitif tutar girin.",

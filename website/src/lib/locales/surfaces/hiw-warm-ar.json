@@ -3,8 +3,8 @@
     "eyebrow": "PEOPLE Blockchain",
     "title": "كيف يعمل People، في دقيقة واحدة.",
     "lead": "محفظة، وفحص واحد يثبت أنك إنسان، ثم يمكنك الإطلاق أو السك أو المبادلة أو التصويت. بلا برمجة ولا خلفية في العملات المشفرة.",
-    "betaBadge": "PEOPLE Mainnet Beta يُطلق في 1 ديسمبر 2026.",
-    "saleNote": "PEOPLE Mainnet Beta يُطلق في 1 ديسمبر 2026 — شبكة رئيسية حقيقية في مرحلة مبكرة، بحدود حتى يُتحقق من مزيد من الأشخاص. ادفع بـ USDC أو USDT على Base؛ يُضاف PPL على PEOPLE Mainnet Beta."
+    "betaBadge": "PEOPLE Mainnet Beta يُطلق في 10 ديسمبر 2026.",
+    "saleNote": "PEOPLE Mainnet Beta يُطلق في 10 ديسمبر 2026 — شبكة رئيسية حقيقية في مرحلة مبكرة، بحدود حتى يُتحقق من مزيد من الأشخاص. ادفع بـ USDC أو USDT على Base؛ يُضاف PPL على PEOPLE Mainnet Beta."
   },
   "steps": {
     "eyebrow": "ثلاث خطوات",
@@ -119,7 +119,7 @@
     "items": [
       {
         "q": "هل هذه الشبكة الرئيسية؟",
-        "a": "PEOPLE Mainnet Beta يُطلق في 1 ديسمبر 2026. إنها شبكة PEOPLE الرئيسية الحقيقية في مرحلة مبكرة، بحدود حتى يُتحقق من مزيد من الأشخاص. تدفع بـ USDC أو USDT على Base، ويُضاف PPL على PEOPLE Mainnet Beta."
+        "a": "PEOPLE Mainnet Beta يُطلق في 10 ديسمبر 2026. إنها شبكة PEOPLE الرئيسية الحقيقية في مرحلة مبكرة، بحدود حتى يُتحقق من مزيد من الأشخاص. تدفع بـ USDC أو USDT على Base، ويُضاف PPL على PEOPLE Mainnet Beta."
       },
       {
         "q": "هل أحتاج أن أعرف البرمجة؟",

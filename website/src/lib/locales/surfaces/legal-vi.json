@@ -8,7 +8,7 @@
     "relatedTerms": "Điều khoản Dịch vụ",
     "relatedPrivacy": "Chính sách Quyền riêng tư",
     "contactTitle": "Liên hệ",
-    "contactBody": "Nếu có câu hỏi về quyền riêng tư, yêu cầu truy cập hoặc chỉnh sửa dữ liệu, hay yêu cầu xóa tài khoản, vui lòng gửi thư điện tử đến {thư điện tử}. Chúng tôi phản hồi qua địa chỉ này đối với trang web này.",
+    "contactBody": "Nếu có câu hỏi về quyền riêng tư, yêu cầu truy cập hoặc chỉnh sửa dữ liệu, hay yêu cầu xóa tài khoản, vui lòng gửi thư điện tử đến {email}. Chúng tôi phản hồi qua địa chỉ này đối với trang web này.",
     "blocks": [
       {
         "title": "Chính sách này áp dụng cho ai",
@@ -72,7 +72,7 @@
         "title": "Quyền của bạn",
         "body": [
           "Tùy theo nơi bạn sinh sống, bạn có thể có quyền truy cập, chỉnh sửa hoặc xóa dữ liệu cá nhân mà chúng tôi lưu giữ về bạn.",
-          "Bạn có thể yêu cầu chúng tôi cung cấp bản sao dữ liệu tài khoản đang lưu hoặc yêu cầu chỉnh sửa thông tin hồ sơ không chính xác bằng cách gửi thư điện tử đến {thư điện tử}.",
+          "Bạn có thể yêu cầu chúng tôi cung cấp bản sao dữ liệu tài khoản đang lưu hoặc yêu cầu chỉnh sửa thông tin hồ sơ không chính xác bằng cách gửi thư điện tử đến {email}.",
           "Bạn có thể yêu cầu chúng tôi xóa tài khoản của bạn. Khi chúng tôi xóa bản ghi người dùng của bạn khỏi cơ sở dữ liệu, các dòng dữ liệu liên quan (liên kết tài khoản, phiên, mã thông báo xác minh và hồ sơ đối tác) sẽ bị xóa theo quy tắc xóa dây chuyền (cascade) của cơ sở dữ liệu. Chúng tôi không thể xóa dữ liệu blockchain công khai gắn với địa chỉ ví của bạn.",
           "Bạn có thể xóa localStorage của trình duyệt bất cứ lúc nào để gỡ bỏ ví và các tùy chọn được lưu trên thiết bị của bạn. Việc này không xóa dữ liệu tài khoản trên máy chủ."
         ]
@@ -102,7 +102,7 @@
     "relatedTerms": "Điều khoản Dịch vụ",
     "relatedPrivacy": "Chính sách Quyền riêng tư",
     "contactTitle": "Liên hệ",
-    "contactBody": "Nếu có câu hỏi về các điều khoản này, vui lòng gửi thư điện tử đến {thư điện tử}.",
+    "contactBody": "Nếu có câu hỏi về các điều khoản này, vui lòng gửi thư điện tử đến {email}.",
     "blocks": [
       {
         "title": "Thỏa thuận",
@@ -115,7 +115,7 @@
         "title": "Mạng thử nghiệm và trạng thái beta",
         "body": [
           "PEOPLE Blockchain được cung cấp dưới dạng mạng thử nghiệm / beta. Các tính năng có thể thay đổi, gặp lỗi hoặc bị gỡ bỏ mà không cần báo trước. Trang web và mạng được cung cấp trên cơ sở \"nguyên trạng\" (\"as is\") và \"theo khả năng sẵn có\" (\"as available\").",
-          "Vào ngày 10 tháng 12 năm 2026, mạng PEOPLE mở dưới tên PEOPLE mạng chính Beta: đây là mạng chính thực sự ở giai đoạn đầu. Bạn thanh toán bằng USDC hoặc USDT trên Base và PPL được ghi có ngay lập tức trên PEOPLE mạng chính Beta. \"Beta\" biểu thị giai đoạn đầu đó cùng các giới hạn đi kèm, chẳng hạn như việc chuyển khoản giữa mọi người mở sau khoảng 1.000 người tham gia đã xác minh. Một mạng thử nghiệm công khai riêng biệt vẫn có thể được cung cấp để dùng thử sản phẩm; mã thông báo thử nghiệm tại đó không có giá trị tiền tệ."
+          "Vào ngày 10 tháng 12 năm 2026, mạng PEOPLE mở dưới tên PEOPLE Mainnet Beta: đây là mạng chính thực sự ở giai đoạn đầu. Bạn thanh toán bằng USDC hoặc USDT trên Base và PPL được ghi có ngay lập tức trên PEOPLE Mainnet Beta. \"Beta\" biểu thị giai đoạn đầu đó cùng các giới hạn đi kèm, chẳng hạn như việc chuyển khoản giữa mọi người mở sau khoảng 1.000 người tham gia đã xác minh. Một mạng thử nghiệm công khai riêng biệt vẫn có thể được cung cấp để dùng thử sản phẩm; mã thông báo thử nghiệm tại đó không có giá trị tiền tệ."
         ]
       },
       {
@@ -123,7 +123,7 @@
         "body": [
           "Các thông số của đợt bán (công thức đường cong, lộ trình giá, giới hạn và thời hạn bán: cho đến khi bán hết hoặc 24 tháng, tùy điều kiện nào đến trước) được công bố trên trang /buy. Việc mua vẫn bị vô hiệu hóa cho đến khi hợp đồng bán được công bố; việc kết nối ví không ràng buộc bạn với bất kỳ điều gì.",
           "Không yêu cầu KYC để mua. Việc bán lại yêu cầu bằng chứng về danh tính con người (Human Passport hoặc Telegram), và đây không phải là KYC.",
-          "Đợt bán diễn ra cho đến khi bán hết (đường cong đóng khi huy động đạt 4 triệu USD) hoặc trong 24 tháng kể từ khi mở bán, tùy điều kiện nào đến trước. Không gia hạn. PPL chưa bán sẽ chuyển vào Community quỹ. Không hoàn tiền: mọi giao dịch mua đều là cuối cùng.",
+          "Đợt bán diễn ra cho đến khi bán hết (đường cong đóng khi huy động đạt 4 triệu USD) hoặc trong 24 tháng kể từ khi mở bán, tùy điều kiện nào đến trước. Không gia hạn. PPL chưa bán sẽ chuyển vào Community Pool. Không hoàn tiền: mọi giao dịch mua đều là cuối cùng.",
           "Thời hạn bán, công thức giá và các giới hạn không thay đổi sau khi đợt bán mở.",
           "Bán lại không phải là hoàn tiền: Bán lại cho quỹ dự trữ — chỉ dành cho người dùng đã xác minh. Mỗi lô có thể được bán lại sau 30 ngày nắm giữ, theo giá trên đường cong tại thời điểm bạn bán. Tổng lượng bán lại được giới hạn ở mức 2% quỹ dự trữ trong bất kỳ 24 giờ trượt nào cho tất cả mọi người và 2.000 USD mỗi địa chỉ trong cửa sổ 24 giờ trượt. Phí: 1,5%, hoặc 3% chỉ trên phần bán lại trong 24 giờ đó vượt quá 1% quỹ dự trữ. Đóng lại sau ngưỡng tốt nghiệp. Thanh toán bằng USDC trên Base.",
           "Không nội dung nào trên trang web này là lời chào bán hay cam kết bán PPL tại những nơi việc bán bị hạn chế, và việc tham gia có thể không khả dụng tại khu vực pháp lý của bạn."

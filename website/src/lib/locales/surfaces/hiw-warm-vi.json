@@ -3,8 +3,8 @@
     "eyebrow": "PEOPLE Blockchain",
     "title": "People hoạt động thế nào, trong 1 phút.",
     "lead": "Một ví, một bước xác nhận bạn là người thật, rồi bạn có thể khởi chạy, đúc, hoán đổi hoặc bỏ phiếu. Không cần code, không cần nền tảng crypto.",
-    "betaBadge": "PEOPLE mạng chính Beta khởi chạy ngày 1 tháng 12 năm 2026.",
-    "saleNote": "PEOPLE mạng chính Beta khởi chạy ngày 1 tháng 12 năm 2026 — mạng chính thật ở giai đoạn sớm, có giới hạn cho đến khi nhiều người được xác minh hơn. Thanh toán bằng USDC hoặc USDT trên Base; PPL được ghi có trên PEOPLE mạng chính Beta."
+    "betaBadge": "PEOPLE Mainnet Beta khởi chạy ngày 10 tháng 12 năm 2026.",
+    "saleNote": "PEOPLE Mainnet Beta khởi chạy ngày 10 tháng 12 năm 2026 — mạng chính thật ở giai đoạn sớm, có giới hạn cho đến khi nhiều người được xác minh hơn. Thanh toán bằng USDC hoặc USDT trên Base; PPL được ghi có trên PEOPLE Mainnet Beta."
   },
   "steps": {
     "eyebrow": "Ba bước",
@@ -119,7 +119,7 @@
     "items": [
       {
         "q": "Đây có phải mạng chính?",
-        "a": "PEOPLE mạng chính Beta khởi chạy ngày 1 tháng 12 năm 2026. Đó là mạng chính PEOPLE thật ở giai đoạn sớm, có giới hạn cho đến khi nhiều người được xác minh hơn. Bạn thanh toán bằng USDC hoặc USDT trên Base, và PPL được ghi có trên PEOPLE mạng chính Beta."
+        "a": "PEOPLE Mainnet Beta khởi chạy ngày 10 tháng 12 năm 2026. Đó là mạng chính PEOPLE thật ở giai đoạn sớm, có giới hạn cho đến khi nhiều người được xác minh hơn. Bạn thanh toán bằng USDC hoặc USDT trên Base, và PPL được ghi có trên PEOPLE Mainnet Beta."
       },
       {
         "q": "Tôi có cần biết code không?",

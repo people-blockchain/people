@@ -265,7 +265,7 @@
   },
   "ppl": {
     "id": "ppl",
-    "tag": "NATIVE ASSET",
+    "tag": "ACTIF NATIF",
     "title": "People (PPL)",
     "summary": "People est l’actif natif de Blockchain pour la communauté. Symbole : PPL.",
     "cards": [
@@ -311,7 +311,7 @@
   },
   "economics": {
     "id": "economics",
-    "tag": "NETWORK FEES",
+    "tag": "FRAIS DE RÉSEAU",
     "title": "Économie des frais de réseau",
     "summary": "Chaque frais de protocole se répartit : 30 % validateurs, 25 % communauté, 20 % trésorerie, 10 % liquidité, 15 % Growth, 0 % brûlé — y compris les fractionnaires.",
     "splits": [

@@ -43,6 +43,14 @@ const REGRESSION = [
   "Obtener PPL de testnet",
   "Grifo de testnet",
   "faucet de testnet",
+  "1 December",
+  "December 1",
+  "1. December",
+  "December 1,",
+  "Rede principal Beta",
+  "ana ağ Beta",
+  "jaringan utama Beta",
+  "mạng chính Beta",
 ];
 
 function stripIgnored(raw) {
@@ -77,6 +85,19 @@ test("ru/zh/es: regression English leftovers", () => {
     const text = stripIgnored(readFileSync(md, "utf8"));
     for (const needle of REGRESSION) {
       if (text.includes(needle)) problems.push(`${rel}: ${needle}`);
+    }
+  }
+  assert.deepEqual(problems, [], problems.join("\n"));
+});
+
+test("buy surfaces: brand stays PEOPLE Mainnet Beta in pt/tr/vi/id", () => {
+  const problems = [];
+  for (const lang of ["pt", "tr", "vi", "id"]) {
+    const file = join(surfaces, `buy-${lang}.json`);
+    const j = JSON.parse(readFileSync(file, "utf8"));
+    const sub = j.hero?.subUpcoming ?? "";
+    if (!sub.includes("PEOPLE Mainnet Beta")) {
+      problems.push(`buy-${lang}.json hero.subUpcoming must include PEOPLE Mainnet Beta`);
     }
   }
   assert.deepEqual(problems, [], problems.join("\n"));

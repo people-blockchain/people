@@ -71,7 +71,7 @@ Kod olmadan yapabileceğiniz şeyler:
 | EVM zincir kimliği | `97401` |
 | Yerel madeni para | PPL (temel denom `appl`, 18 ondalık) |
 | Adres öneki | `people1…` (ve EVM'de aynı hesap olarak `0x…`) |
-| Ağ durumu | Halka açık test ağı yayında; PEOPLE ana ağ Beta 10 Aralık 2026'da açılıyor |
+| Ağ durumu | Halka açık test ağı yayında; PEOPLE Mainnet Beta 10 Aralık 2026'da açılıyor |
 
 **Doğrulayıcılar.** Doğrulayıcılar ağı çalıştırır ve önceden tahsis edilen doğrulayıcı havuzundan artı her ağ ücretinin %30'undan ödeme alırlar. Test ağı doğrulayıcıları yalnızca test için çalışır; doğrulama ve hisse senedi halka açmak daha sonraki bir yol haritası aşamasıdır.
 
@@ -144,7 +144,7 @@ Her protokol ücreti, kesirli ücretler dahil, aynı şekilde bölünür:
 | Aşama | Ne olur | Kapı |
 |---|---|---|
 | **Sezon 0 — Halka açık test ağı** | Cüzdanlar, doğrulama, jeton başlatmaları, NFT kartları, takaslalar, Milyon Kurucusu puanları. | Şimdi |
-| **PEOPLE ana ağ Beta + PPL satışı** | PEOPLE ana ağ Beta 10 Aralık 2026'da açılır: Base üzerinde USDC veya USDT ile ödeme yaparsınız (PplCurveHub) ve PPL anında PEOPLE ana ağ Beta üzerinde tanımlanır. Yayınlanan parametreler (üstel eğri **$0.005**/PPL'den, eğride **100M PPL**, **$4M** mezuniyet eşiği) `/buy` sayfasında. Kişiler arasındaki transferler yaklaşık 1.000 doğrulanmış katılımcıdan sonra açılır. | 10 Aralık 2026 · Base üzerinde PplCurveHub ve alıcı çoklu imza yayınlandı |
+| **PEOPLE Mainnet Beta + PPL satışı** | PEOPLE Mainnet Beta 10 Aralık 2026'da açılır: Base üzerinde USDC veya USDT ile ödeme yaparsınız (PplCurveHub) ve PPL anında PEOPLE Mainnet Beta üzerinde tanımlanır. Yayınlanan parametreler (üstel eğri **$0.005**/PPL'den, eğride **100M PPL**, **$4M** mezuniyet eşiği) `/buy` sayfasında. Kişiler arasındaki transferler yaklaşık 1.000 doğrulanmış katılımcıdan sonra açılır. | 10 Aralık 2026 · Base üzerinde PplCurveHub ve alıcı çoklu imza yayınlandı |
 | **Hisse senedi ve doğrulayıcılar** | Hisse senedi ve doğrulayıcı katılımı proje ötesinde açılır. | ana ağ'ten sonra |
 
 Hiçbir tarih vaat edilmez. Her aşama, kapısı karşılandığında başlar.
@@ -225,4 +225,4 @@ Yalnızca diğer ağlar hakkında doğrulanabilir halka açık gerçekler. Kayna
 - Güvenlik: Yapay zekâ modelleri tarafından incelendi: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (proje ekibi çalıştırdı). Bu bir güvenlik denetimi değildir. Henüz harici bir denetim yapılmadı.; bug ödül on every page.
 - Çoklu imza cüzdanları. Ağ ücreti hazinesi: PEOPLE ağında 2/3 çoklu imza cüzdanı. Satış gelirleri: Base üzerindeki proje çoklu imza cüzdanı; adresi ve imza eşiği satış açılmadan önce yayımlanır.
 - Bir jetonın eğrisi lansmandan sonraki **180 gün** içinde tükenmezse herkes onu sonlandırabilir ve satılmayan tokenlar o jetonın topluluk havuzuna gider. Tükenen eğri eskisi gibi likiditeye geçer. (Test ağında canlı.)
-- Satış, tükenene kadar (eğri $4M toplanınca kapanır) veya açılıştan itibaren 24 ay boyunca sürer; hangisi önce gerçekleşirse. Uzatma yoktur. Satılmayan PPL Community havuz'a gider. İade yoktur: her alım kesindir.
+- Satış, tükenene kadar (eğri $4M toplanınca kapanır) veya açılıştan itibaren 24 ay boyunca sürer; hangisi önce gerçekleşirse. Uzatma yoktur. Satılmayan PPL Community Pool'a gider. İade yoktur: her alım kesindir.

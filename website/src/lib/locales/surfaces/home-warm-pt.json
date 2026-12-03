@@ -44,9 +44,9 @@
     ],
     "shareBadge": "Até 10% para a comunidade",
     "peopleLine": "A sua gente, não as baleias",
-    "saleNote": "PEOPLE Rede principal Beta abre em 10 de dezembro de 2026: pague em USDC ou USDT na Base; PPL são creditados na PEOPLE Rede principal Beta.",
+    "saleNote": "PEOPLE Mainnet Beta abre em 10 de dezembro de 2026: pague em USDC ou USDT na Base; PPL são creditados na PEOPLE Mainnet Beta.",
     "subheadline": "Lance um token para a sua comunidade em um minuto — sem código. 10% de cada token vai para o seu povo, garantido.",
-    "betaBadge": "PEOPLE Rede principal Beta · lança 10 dez",
+    "betaBadge": "PEOPLE Mainnet Beta · lança 10 dez",
     "trustLine": "Somente pessoas verificadas · uma pessoa, um endereço · Construído na Base",
     "ctaWallet": "Criar uma carteira grátis",
     "countdown": {
@@ -55,7 +55,7 @@
       "minutes": "min",
       "seconds": "seg",
       "dateLabel": "Abre",
-      "open": "Rede principal Beta está no ar."
+      "open": "PEOPLE Mainnet Beta está no ar."
     }
   },
   "community": {
@@ -153,7 +153,7 @@
     "note": "Blocos ao vivo da rede PEOPLE."
   },
   "final": {
-    "title": "A PEOPLE Rede principal Beta abre em 10 de dezembro. Garanta seu lugar no programa fundador 1.000.",
+    "title": "A PEOPLE Mainnet Beta abre em 10 de dezembro. Garanta seu lugar no programa fundador 1.000.",
     "body": "Cada relato de bug e cada pergunta confusa vai direto para o que construímos a seguir.",
     "ctaWallet": "Criar uma carteira grátis",
     "ctaExplore": "Veja o explorador",

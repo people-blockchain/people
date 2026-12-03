@@ -2,7 +2,7 @@ import type { LocaleContent } from "./types";
 
 export const id: LocaleContent = {
   "nav": {
-    "statusBadge": "PEOPLE jaringan utama Beta · Dibuka 10 Des",
+    "statusBadge": "PEOPLE Mainnet Beta · Dibuka 10 Des",
     "links": [
       {
         "label": "Cara Kerja",
@@ -1287,7 +1287,7 @@ export const id: LocaleContent = {
   "networkMode": {
     "label": "Mode jaringan",
     "mainnet": "Jaringan utama",
-    "mainnetTitle": "PEOPLE jaringan utama Beta: bayar dengan USDC atau USDT di Base; PPL dikreditkan di jaringan PEOPLE.",
+    "mainnetTitle": "PEOPLE Mainnet Beta: bayar dengan USDC atau USDT di Base; PPL dikreditkan di jaringan PEOPLE.",
     "testnet": "Jaringan uji",
     "testnetTitle": "Jaringan uji: jaringan uji PEOPLE untuk membuat aset dan NFT"
   },

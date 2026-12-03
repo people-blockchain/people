@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "title": "Ekip ve şeffaflık | PEOPLE Blockchain",
+    "description": "PEOPLE Blockchain nasıl finanse ediliyor: risk sermayesi yok, küçük çekirdek ekip, sabit 1 milyar PPL arzı, 2/3 hazine çoklu imzası, yapay zekâ güvenlik incelemeleri (Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon); henüz harici denetim yok."
+  },
+  "hero": {
+    "eyebrow": "ŞEFFAFLIK",
+    "title": "Ekip ve şeffaflık",
+    "lead": "PEOPLE’ın arkasında kim var, proje nasıl finanse ediliyor ve herkesin zincir üzerinde doğrulayabileceği şeyler. Ekip adı ve yüz yok — yalnızca doğrulanabilir gerçekler.",
+    "secondaryCta": "Blok gezginini aç"
+  },
+  "investors": {
+    "eyebrow": "FİNANSMAN",
+    "title": "Yatırımcı yok",
+    "body": "PEOPLE Blockchain’de risk sermayesi ve özel yatırımcı yok. Geliştirme öz finansmanlıdır ve erken yatırımcı tahsisi yoktur: lansmandan önce yatırılan para karşılığı kimse jeton tutmaz.",
+    "points": [
+      "VC turu ve fonlara özel satış yok.",
+      "Geliştirmeyi ekibin kendisi öder.",
+      "Genesis dağılımında erken yatırımcı payı yok."
+    ]
+  },
+  "team": {
+    "eyebrow": "EKİP",
+    "title": "Küçük çekirdek ekip",
+    "body": "Küçük bir çekirdek ekip kişisel adlar yerine proje adı altında çalışır. Bu, işi yapanları korur ve projeyi fotoğraftaki yüzlerle değil, çıktılarıyla değerlendirmenizi sağlar.",
+    "points": [
+      "Ekip üyeleri güvenlikleri için gizli kalır.",
+      "Buradaki güven yüzleri tanımaya dayanmaz.",
+      "Bu sayfadaki her iddia kendiniz kontrol edebileceğiniz verilere işaret eder."
+    ]
+  },
+  "tokenomics": {
+    "eyebrow": "TOKENOMİK",
+    "title": "Sabit arz, sabit dağılım",
+    "lead": "Toplam arz sabittir: bir milyar PPL. Altı kovaya bölünen genesis dağılımı tokenomics sayfasında yayımlananla aynıdır:",
+    "supplyLabel": "Toplam arz",
+    "supplyValue": "1.000.000.000 PPL",
+    "splitTitle": "Genesis dağılımı",
+    "splitLead": "Ana ağ genesis’inde sabit bir milyar arzın payları.",
+    "bucketNote": "Kova adları tokenomics sayfasından alınır — burada ayrı rakamlar kullanılmaz.",
+    "vestTitle": "Ekip hak ediş kilidi",
+    "vestBody": "Ekip payı lansmanda %0 likit: 6 aylık bekleme süresi, ardından 18 ay lineer açılım (toplam 24 ay).",
+    "vestSplit": {
+      "genesis": "Lansmanda",
+      "genesisPct": "%0",
+      "remainder": "6 ay bekleme, ardından 18 ay lineer",
+      "remainderPct": "%100"
+    },
+    "linkCta": "Tam tokenomics"
+  },
+  "treasury": {
+    "eyebrow": "HAZİNE",
+    "title": "Hazine ve harcamalar",
+    "body": "Ağ ücreti hazinesi PEOPLE ağında 2/3 çoklu imzadır; her harcama blok gezgininde görünür. Satış geliri, satış açılmadan önce yayımlanan Base’deki proje çoklu imzasına gider.",
+    "points": [
+      "Çoklu imza imzacı adresleri satış açılmadan önce yayımlanır.",
+      "Hazineden çıkan her işlem blok gezgininde kamuya açık kayıttır.",
+      "Sessizce hiçbir şey taşınmaz: hazine harcamalarını herkes okuyabilir."
+    ]
+  },
+  "audit": {
+    "eyebrow": "GÜVENLİK İNCELEMELERİ",
+    "title": "Güvenlik incelemeleri",
+    "body": "Yapay zekâ modelleriyle incelendi: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (proje ekibi tarafından çalıştırıldı). Bu bir güvenlik denetimi değildir. Henüz harici denetim yapılmadı. Bug ödülü: herhangi bir sayfadaki hata düğmesiyle açık bildirin.",
+    "placeholderTitle": "Harici denetim raporu",
+    "placeholderBody": "Üçüncü taraf güvenlik denetim raporu hazır olur olmaz burada yayımlanacaktır. O zamana kadar sitede hiçbir yerde harici denetim sonucu iddia edilmez."
+  },
+  "launch": {
+    "eyebrow": "LANSMAN PLANI",
+    "title": "Milyon kurucu, test ağı, PEOPLE Mainnet Beta",
+    "lead": "Sıra sabittir; her adım yalnızca önceki tamamlandığında açılır.",
+    "steps": [
+      {
+        "title": "Puanlı herkese açık test ağı",
+        "body": "Ağ bugün herkese açıktır. Kurucular numaralarını alır, insan davet eder ve test ağındaki gerçek eylemler için puan kazanır."
+      },
+      {
+        "title": "1.000 doğrulanmış kişi",
+        "body": "PEOPLE Mainnet Beta’da kişiler arası transferler yaklaşık 1.000 doğrulanmış katılımcıdan sonra açılır."
+      },
+      {
+        "title": "Hazine çoklu imzası",
+        "body": "Ağ ücreti hazinesi 2/3 çoklu imzadır; harcamalar blok gezgininde görünür."
+      },
+      {
+        "title": "PEOPLE Mainnet Beta ve PPL satışı",
+        "body": "PPL satışı 10 Aralık 2026’da PEOPLE Mainnet Beta olarak açılır: Base’de USDC veya USDT ile ödersiniz (PplCurveHub) ve PPL anında PEOPLE Mainnet Beta’ya yatırılır. Kişiler arası transferler yaklaşık 1.000 doğrulanmış katılımcıdan sonra açılır."
+      }
+    ]
+  },
+  "community": {
+    "eyebrow": "TOPLULUK",
+    "title": "Topluluk sayaçları",
+    "lead": "Ağ ve kurucu veritabanından okunan canlı rakamlar. Kaynak yokken sayaç gizlenir — bu sayfada hiçbir şey sahte değildir.",
+    "verified": "Doğrulanmış kişiler",
+    "countries": "Ülkeler",
+    "tokens": "Oluşturulan tokenlar",
+    "nfts": "Oluşturulan NFT’ler",
+    "hidden": "Şu an kullanılamıyor"
+  },
+  "ambassadors": {
+    "eyebrow": "ELÇİLER",
+    "title": "Önde gelen elçiler",
+    "lead": "Davet ettikleri doğrulanmış kişi sayısına göre sıralanan kurucular. Ad ve avatar yalnızca göstermeyi seçenler için.",
+    "empty": "Henüz doğrulanmış davet yok — liste ilk verilerle görünür.",
+    "rank": "Sıra",
+    "founder": "Kurucu",
+    "wallet": "Cüzdan",
+    "invites": "Doğrulanmış davetler",
+    "ambassadorBadge": "Elçi"
+  },
+  "search": {
+    "eyebrow": "KURUCU ARA",
+    "title": "Kurucu bul",
+    "lead": "Numara veya cüzdan adresiyle kurucu arayın.",
+    "placeholder": "Kurucu numarası veya 0x adresi",
+    "button": "Ara",
+    "notFound": "Bu numara veya adrese uyan kurucu yok.",
+    "error": "Arama şu an kullanılamıyor.",
+    "founderLabel": "Kurucu numarası",
+    "walletLabel": "Cüzdan",
+    "countryLabel": "Ülke",
+    "registeredLabel": "Kayıt",
+    "privateNote": "Bu kurucu ad ve avatar göstermeyi açmadı."
+  },
+  "report": {
+    "eyebrow": "AYLIK RAPOR",
+    "title": "Aylık topluluk raporu",
+    "lead": "Seçtiğiniz ay için ağın kendi verilerinden üretilir.",
+    "monthLabel": "Ay",
+    "growthLabel": "Büyüme",
+    "countriesLabel": "Önde gelen ülkeler",
+    "launchedLabel": "Neler başlatıldı",
+    "newPeople": "yeni doğrulanmış kişi",
+    "launches": "kaydedilen lansman",
+    "nothing": "Bu ay için henüz kayıt yok.",
+    "error": "Rapor şu an kullanılamıyor."
+  }
+}
