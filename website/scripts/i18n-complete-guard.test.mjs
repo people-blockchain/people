@@ -5,7 +5,6 @@ import { join } from "node:path";
 import {
   COMPLETE_SURFACES,
   LANGS,
-  NON_EN,
   STRICT_GATE_LANGS,
   findMixedStrings,
   mixedCountByLang,

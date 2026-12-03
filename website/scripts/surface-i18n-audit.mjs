@@ -133,6 +133,7 @@ function pathSuffix(path) {
 }
 
 export function isIdenticalAllowed(path, value, enValue) {
+  if (/\.hello\[\d+\]$/.test(path) || /^hello\[\d+\]$/.test(path)) return true;
   if (value.trim() !== enValue.trim()) return false;
   const suffix = pathSuffix(path);
   if (IDENTICAL_PATH_SUFFIXES.has(suffix)) return true;

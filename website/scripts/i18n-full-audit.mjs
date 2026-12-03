@@ -1,7 +1,5 @@
 #!/usr/bin/env node
 import { readdirSync } from "node:fs";
-import { join, dirname } from "node:path";
-import { fileURLToPath } from "node:url";
 import { findMixedStrings, surfacesDir } from "./surface-i18n-audit.mjs";
 
 const dir = surfacesDir();
