@@ -32,6 +32,7 @@ const config = {
     "bug-button.spec.mjs",
     "buy-page-screenshots.spec.mjs",
     "wallet-keep-current.spec.mjs",
+    "../e2e/i18n-routes.spec.mjs",
   ],
   fullyParallel: false,
   workers: 1,
