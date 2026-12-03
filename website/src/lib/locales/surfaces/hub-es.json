@@ -52,7 +52,7 @@
       },
       {
         "id": "lines",
-        "label": "L1 70% → L2 30%",
+        "label": "Dos líneas: L1 70% → L2 30%",
         "sub": "Dos líneas pagadas de Growth-referral"
       }
     ]
@@ -321,7 +321,7 @@
         "tone": "brand"
       },
       {
-        "label": "Community Pool",
+        "label": "Pool comunitario",
         "pct": 25,
         "tone": "value"
       },
