@@ -20,7 +20,7 @@
   "registered": "您已加入计划。",
   "pointsTitle": "活动积分",
   "pointsTotal": "总积分",
-  "pointsTodayHint": "每项操作及总计均有每日上限（UTC）。",
+  "pointsTodayHint": "每日基础积分上限 {{dailyCap}} 点（计入入场倍数之前）。先应用验证等级。",
   "dailyCapValue": "1000",
   "poolTitle": "赛季奖励池",
   "poolProgramLine": "项目池：{{program}} PPL（Community 与奖励排放的 5%）。",
