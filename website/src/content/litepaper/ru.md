@@ -1,7 +1,6 @@
 ---
 title: "PEOPLE Blockchain — обзорная бумага"
 description: "Блокчейн, где каждый пользователь — верифицированный человек. Принадлежит людям, не VC."
-slug: /litepaper
 version: "1.0"
 date: 2026-10
 status: public-draft
