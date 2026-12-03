@@ -50,7 +50,7 @@
   "signInGoogle": "متابعة",
   "signInMagicCta": "متابعة",
   "signInEmailLabel": "البريد الإلكتروني",
-  "signInEmailPlaceholder": "you@example.com",
+  "signInEmailPlaceholder": "anta@misal.com",
   "signInDivider": "أو استخدم كلمة مرور على هذا الجهاز",
   "signInOpening": "جارٍ فتح PEOPLE Wallet الخاصة بك…",
   "signInUnavailable": "تسجيل الدخول إلى محفظة الحساب غير متاح في هذا النشر.",
@@ -65,5 +65,5 @@
   "signInHeadingCloud": "تسجيل الدخول باستخدام email أو البريد الإلكتروني",
   "signInGoogleCloud": "المتابعة باستخدام email",
   "signInMagicCtaCloud": "Send login link",
-  "faucetExternalLink": "PEOPLE Blockchain testnet · PPL · 97401 ↗"
+  "faucetExternalLink": "شبكة PEOPLE التجريبية · PPL · 97401 ↗"
 }

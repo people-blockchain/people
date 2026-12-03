@@ -5,6 +5,7 @@
   "searchHint": "عنوان أو معرّف معاملة أو ارتفاع كتلة",
   "blocks": "الكتل",
   "transactions": "المعاملات",
+  "recentTransactionsEmpty": "لا توجد معاملات في آخر 40 كتلة.",
   "tokens": "الرموز",
   "nfts": "NFT",
   "contracts": "العقود",
