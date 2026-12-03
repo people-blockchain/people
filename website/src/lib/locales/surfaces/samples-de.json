@@ -2,7 +2,7 @@
   "title": "Beispiel-Vertragsvorlagen",
   "lead": "Beispielverträge, bereit zum Lesen und Bereitstellen. Prüfen Sie den Quellcode und stellen Sie ihn direkt aus Ihrer verbundenen Wallet bereit.",
   "notDeployed": "Noch nicht bereitgestellt",
-  "testnetAddress": "Adresse im Testnet",
+  "TestnetzAddress": "Adresse im Testnetzzz",
   "viewSource": "Quellcode anzeigen",
   "hideSource": "Quellcode ausblenden",
   "copy": "Kopieren",
@@ -25,8 +25,8 @@
       "title": "Treuhand (Escrow)",
       "description": "Ein Käufer hinterlegt PPL für einen Verkäufer. Ein neutraler Schiedsrichter kann die Mittel an den Verkäufer freigeben oder dem Käufer erstatten; der Käufer kann die Freigabe auch vorzeitig auslösen. Unterstützt sowohl natives PPL als auch einen Test-Stablecoin (tUSDC/tUSDT)."
     },
-    "vesting": {
-      "title": "Vesting-Timelock",
+    "Freigabe": {
+      "title": "Freigabe-Zeitsperre",
       "description": "Sperrt PPL für einen einzigen Begünstigten und gibt sie linear zwischen einem Start- und einem Endzeitpunkt frei."
     },
     "crowdfund": {

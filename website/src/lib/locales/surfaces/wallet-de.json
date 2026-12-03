@@ -33,15 +33,15 @@
   "tokens": "Token",
   "nfts": "NFTs",
   "nonce": "Nonce",
-  "explorer": "Im Explorer ansehen",
+  "explorer": "Im Blockansicht ansehen",
   "factory": "Token oder NFT erstellen",
   "submitted": "Die Transaktion wurde vom Node akzeptiert.",
   "error": "Konnte nicht abgeschlossen werden",
-  "testnet": "Testnet",
+  "Testnetz": "Testnetzzz",
   "minPassword": "Mindestens 8 Zeichen verwenden.",
-  "faucet": "Testnet-PPL holen",
-  "faucetHint": "Nur Testnet-Faucet — kein echter Wert. Mit Ratenlimit.",
-  "faucetOk": "Testnet-PPL an diese Adresse gesendet.",
+  "faucet": "Testnetzzz-PPL holen",
+  "faucetHint": "Nur Testnetzzz-Faucet — kein echter Wert. Mit Ratenlimit.",
+  "faucetOk": "Testnetzzz-PPL an diese Adresse gesendet.",
   "createdConnected": "Wallet erstellt und mit dem Netz verbunden.",
   "registrationPending": "Verbindung zum Netz — automatischer Wiederholversuch.",
   "networkChecking": "Verbindung…",
@@ -65,5 +65,5 @@
   "signInHeadingCloud": "Mit E-Mail anmelden",
   "signInGoogleCloud": "Mit E-Mail fortfahren",
   "signInMagicCtaCloud": "Send login link",
-  "faucetExternalLink": "PEOPLE-Blockchain-Testnet · PPL · 97401 ↗"
+  "faucetExternalLink": "PEOPLE-Blockchain-Testnetzzz · PPL · 97401 ↗"
 }

@@ -5,7 +5,7 @@
   "blocks": [
     {
       "id": "live",
-      "title": "Jetzt im Testnet",
+      "title": "Jetzt im Testnetzzz",
       "items": [
         {
           "title": "Wallet",
@@ -15,7 +15,7 @@
         },
         {
           "title": "Token erstellen",
-          "text": "Name, Ticker, Bild und Menge, zahlen in PPL. Preis ab erstem Trade über die Kurve."
+          "text": "Name, Kürzel, Bild und Menge, zahlen in PPL. Preis ab erstem Trade über die Kurve."
         },
         {
           "title": "Handeln",
@@ -26,7 +26,7 @@
           "text": "Jeder Standard-Token sendet 10 % seines Angebots in den Community-Pool dieses Tokens."
         },
         {
-          "title": "Creator-Vesting",
+          "title": "Creator-Freigabe",
           "text": "Der Creator-Anteil unlockt über 180 Tage – kein Dump am Tag eins."
         },
         {
@@ -64,9 +64,9 @@
       "bullets": [
         "Jahre 1–4: 0 % Inflation — 1B PPL.",
         "Validatoren: 200M PPL, 6 % / 5 % / 5 % / 4 % des Angebots (60M, 50M, 50M, 40M) + 30 % Gebühren.",
-        "Gründer, Prämien, Botschafter, Airdrops: nur 35 %-Community-Topf.",
+        "Gründer, Prämien, Botschafter, Verteilungen: nur 35 %-Community-Topf.",
         "Ab Jahr 5: max. 2 % neue Emission/Jahr, nur Community-Vote.",
-        "Gründer-Airdrop zuerst; der PPL-Verkauf startet am 10. Dezember 2026 als PEOPLE Mainnet Beta (Zahlung in USDC oder USDT auf Base; PPL werden in der PEOPLE Mainnet Beta gutgeschrieben).",
+        "Gründer-Verteilung zuerst; der PPL-Verkauf startet am 10. Dezember 2026 als PEOPLE Mainnetzz Beta (Zahlung in USDC oder USDT auf Base; PPL werden in der PEOPLE Mainnetzz Beta gutgeschrieben).",
         "Jede Gebühr: 30 % Validatoren, 25 % Community, 20 % Treasury, 10 % Liquidität, 15 % Growth, 0 % Burn."
       ]
     },
@@ -92,7 +92,7 @@
           "pct": 10
         },
         {
-          "label": "Growth Pool (Referrals)",
+          "label": "Growth Pool (Empfehlungen)",
           "pct": 15
         },
         {
@@ -102,7 +102,7 @@
       ],
       "communityPoolExample": "Der Community Pool wird unter aktiven Teilnehmern proportional zu Teilnahmepunkten geteilt. Beispiel: 600 Tokens im Pool, drei Personen mit 1, 2 und 3 Punkten erhalten 100, 200 und 300.",
       "tokenPoolNote": "Getrennt davon bleiben die 10 % Community-Anteile jedes Tokens im eigenen Pool. Sie werden nicht mit PPL-Gebühren vermischt.",
-      "buybackNote": "100% der Token- und NFT-Launch-Gebühren (USDC/USDT) fließen in öffentliche PPL-Rückkäufe. 30% der Netzwerkgebühren fließen in öffentliche PPL-Rückkäufe (Treasury 20% + Liquidität 10%). Die verbleibenden 70% gehen an Validatoren (30%), den Community Pool (25%) und den Growth Pool (15%). Alles fließt letztendlich an die Teilnehmer zurück — Rückkäufe laufen über den veröffentlichten Multisig und sind im Explorer sichtbar.",
+      "buybackNote": "100% der Token- und NFT-Launch-Gebühren (USDC/USDT) fließen in öffentliche PPL-Rückkäufe. 30% der Netzwerkgebühren fließen in öffentliche PPL-Rückkäufe (Treasury 20% + Liquidität 10%). Die verbleibenden 70% gehen an Validatoren (30%), den Community Pool (25%) und den Growth Pool (15%). Alles fließt letztendlich an die Teilnehmer zurück — Rückkäufe laufen über den veröffentlichten Multisignatur und sind im Blockansicht sichtbar.",
       "launchFeeNote": "Das Starten eines Tokens oder NFTs kostet eine Protokollgebühr, zahlbar in PPL oder einem unterstützten Stablecoin (USDC/USDT) — Ihre Wahl. Gas wird immer in PPL bezahlt."
     },
     {

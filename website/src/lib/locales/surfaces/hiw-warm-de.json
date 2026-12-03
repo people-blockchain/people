@@ -3,13 +3,13 @@
     "eyebrow": "PEOPLE Blockchain",
     "title": "So funktioniert People, in 1 Minute.",
     "lead": "Eine Wallet, eine Prüfung dass du eine Person bist, dann kannst du starten, minten, tauschen oder abstimmen. Ohne Code und ohne Krypto-Hintergrund.",
-    "betaBadge": "PEOPLE Mainnet Beta startet am 1. Dezember 2026.",
-    "saleNote": "PEOPLE Mainnet Beta startet am 1. Dezember 2026 — ein echtes Mainnet in einer frühen Phase, mit Limits bis mehr Menschen verifiziert sind. Zahle in USDC oder USDT auf Base; PPL wird auf PEOPLE Mainnet Beta gutgeschrieben."
+    "betaBadge": "PEOPLE Mainnetzz Beta startet am 1. Dezember 2026.",
+    "saleNote": "PEOPLE Mainnetzz Beta startet am 1. Dezember 2026 — ein echtes Mainnetzz in einer frühen Phase, mit Limits bis mehr Menschen verifiziert sind. Zahle in USDC oder USDT auf Base; PPL wird auf PEOPLE Mainnetzz Beta gutgeschrieben."
   },
   "steps": {
     "eyebrow": "Drei Schritte",
     "title": "Was eine normale Person wirklich tut",
-    "lead": "Das ist das gesamte Onboarding. Alles andere auf dieser Seite ist Detail für Neugierige.",
+    "lead": "Das ist das gesamte Einstieg. Alles andere auf dieser Seite ist Detail für Neugierige.",
     "items": [
       {
         "title": "Wallet in 30 Sekunden",
@@ -77,7 +77,7 @@
     "points": [
       {
         "title": "Die Kurve setzt den Preis ab dem ersten Trade",
-        "body": "Keine private Runde und kein Festpreis. Der Token startet auf einer Bonding Curve, der allererste Kauf setzt den Preis, den alle sehen."
+        "body": "Keine private Runde und kein Festpreis. Der Token startet auf einer Preiskurve, der allererste Kauf setzt den Preis, den alle sehen."
       },
       {
         "title": "10 % gehen in den Community-Pool dieses Tokens — garantiert",
@@ -92,23 +92,23 @@
         "body": "Nach Migration der Kurve zum AMM — oder wenn sie nach 180 Tagen ohne Ausverkauf finalisiert wird — folgen übrige und unverkaufte Tokens der Startwahl des Erstellers: standardmäßig verbrannt (empfohlen), oder in den Community-Pool dieses Tokens. Nie an Ersteller oder Protokoll-Treasury. Jeder Standard-Token sendet beim Start auch 10 % des Angebots in seinen Community-Pool."
       },
       {
-        "title": "Optionale Referral-Anteile",
-        "body": "Beim Start kann ein Ersteller in ein Issuer-Referral-Programm einsteigen: standardmäßig können 5 % des Angebots (maximal 10 %) für Einladungsbelohnungen reserviert werden, mit Standard-Einladungsprämie von 5 % des Kaufs des Eingeladenen. Aus bis der Ersteller einsteigt."
+        "title": "Optionale Empfehlung-Anteile",
+        "body": "Beim Start kann ein Ersteller in ein Issuer-Empfehlung-Programm einsteigen: standardmäßig können 5 % des Angebots (maximal 10 %) für Einladungsbelohnungen reserviert werden, mit Standard-Einladungsprämie von 5 % des Kaufs des Eingeladenen. Aus bis der Ersteller einsteigt."
       }
     ],
-    "curveCaption": "Preis entlang der Bonding Curve",
+    "curveCaption": "Preis entlang der Preiskurve",
     "curveStartLabel": "Erster Trade",
     "curveEndLabel": "Ausverkauft",
     "curveNote": "Illustrative Kurvenform — so funktioniert der Mechanismus, keine Preisprognose."
   },
   "founders": {
-    "eyebrow": "Million Founders",
+    "eyebrow": "Eine Million Gründer",
     "title": "Sei früh dabei und bring deine Leute",
-    "lead": "Gründernummern sind noch offen. Zwei Referral-Ebenen, und nur aktive Menschen zählen.",
+    "lead": "Gründernummern sind noch offen. Zwei Empfehlung-Ebenen, und nur aktive Menschen zählen.",
     "bullets": [
       "Zwei Ebenen: du verdienst von deinen Eingeladenen und einen kleineren Anteil von deren Eingeladenen.",
       "Inaktive Konten verdienen nichts — hundert Fake-Konten sind hundert mal null.",
-      "Belohnungen mit Vesting: 10 % sofort liquid, der Rest in wöchentlichen Anteilen über 52 Wochen."
+      "Belohnungen mit Freigabe: 10 % sofort liquid, der Rest in wöchentlichen Anteilen über 52 Wochen."
     ],
     "cta": "Gründer werden",
     "href": "/founders"
@@ -118,8 +118,8 @@
     "title": "Klare Antworten",
     "items": [
       {
-        "q": "Ist das Mainnet?",
-        "a": "PEOPLE Mainnet Beta startet am 1. Dezember 2026. Es ist das echte PEOPLE-Mainnet in einer frühen Phase, mit Limits bis mehr Menschen verifiziert sind. Du zahlst in USDC oder USDT auf Base, und PPL wird auf PEOPLE Mainnet Beta gutgeschrieben."
+        "q": "Ist das Mainnetzz?",
+        "a": "PEOPLE Mainnetzz Beta startet am 1. Dezember 2026. Es ist das echte PEOPLE-Mainnetzz in einer frühen Phase, mit Limits bis mehr Menschen verifiziert sind. Du zahlst in USDC oder USDT auf Base, und PPL wird auf PEOPLE Mainnetzz Beta gutgeschrieben."
       },
       {
         "q": "Muss ich programmieren können?",

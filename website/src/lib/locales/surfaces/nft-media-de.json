@@ -68,7 +68,7 @@
   "errNotCollection": "Diese Adresse ist keine Kollektion dieser Factory. Prüfe sie oder wechsle zu einem einzelnen Objekt.",
   "errInvalidAddress": "Gib eine gültige 0x-Adresse ein.",
   "errFactoryMissing": "Die NFT-Factory ist in diesem Netzwerk noch nicht bereitgestellt.",
-  "errWrongNetwork": "Deine Wallet ist in einem anderen Netzwerk. Wechsle zum Testnetz von PEOPLE Blockchain und versuche es erneut.",
+  "errWrongNetwork": "Deine Wallet ist in einem anderen Netzwerk. Wechsle zum Testnetzzzz von PEOPLE Blockchain und versuche es erneut.",
   "errTimeout": "Die Transaktion dauert zu lange. Sie wurde nicht erneut gesendet; prüfe sie mit „Mint fortsetzen“.",
   "errUnknown": "Etwas ist schiefgelaufen. Es wurde nicht doppelt geminted. Versuche es erneut.",
   "errStableFeeUnavailable": "Stablecoin-Zahlung ist vorübergehend nicht verfügbar. Bitte zahlen Sie in PPL.",
@@ -78,9 +78,9 @@
   "errNetworkRpc": "Das Netzwerk antwortet nicht. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
   "createSuccessTitle": "Token erstellt",
   "createSuccessLead": "Der Token ist jetzt auf PEOPLE Blockchain live.",
-  "createViewToken": "Token im Explorer öffnen",
-  "createViewAddress": "Adresse im Explorer öffnen",
+  "createViewToken": "Token im Blockansicht öffnen",
+  "createViewAddress": "Adresse im Blockansicht öffnen",
   "createTimeoutTitle": "Transaktion gesendet",
-  "createTimeoutBody": "Die Bestätigung dauert länger als gewöhnlich. Prüfe den Explorer und sende die Transaktion nicht erneut. Nutze „Weiteren erstellen“ nur, wenn du sicher bist, dass nichts erstellt wurde.",
-  "createTimeoutExplorer": "Deine Adresse im Explorer prüfen"
+  "createTimeoutBody": "Die Bestätigung dauert länger als gewöhnlich. Prüfe den Blockansicht und sende die Transaktion nicht erneut. Nutze „Weiteren erstellen“ nur, wenn du sicher bist, dass nichts erstellt wurde.",
+  "createTimeoutBlockansicht": "Deine Adresse im Blockansicht prüfen"
 }

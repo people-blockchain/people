@@ -8,15 +8,15 @@
     "lead": "Ein Agent ist Software, die Transaktionen aus einer gemeinsamen Wallet senden kann — nur innerhalb der Regeln, die deine Community festlegt und genehmigt."
   },
   "liveAgent": {
-    "badge": "Live auf Testnet",
+    "badge": "Live auf Testnetzzz",
     "title": "Community-Agent Nr. 1",
-    "lead": "Ein echtes CommunityAgentWallet v2 gibt bereits kleine Beträge on-chain aus — innerhalb strikter Limits, die jeder prüfen kann.",
+    "lead": "Ein echtes CommunityAgentWallet v2 gibt bereits kleine Beträge in der Kette aus — innerhalb strikter Limits, die jeder prüfen kann.",
     "walletLabel": "Wallet",
     "executorLabel": "Executor",
     "guardianLabel": "Guardian (sofortiges Einfrieren)",
     "balanceLabel": "Aktueller Kontostand",
     "limitsLabel": "Limits",
-    "limitsText": "1 PPL pro Transaktion · 5 PPL pro gleitende 24 Stunden · 20 PPL pro gleitende 7 Tage · Empfänger-Whitelist aktiv",
+    "limitsText": "1 PPL pro Transaktion · 5 PPL pro gleitende 24 Stunden · 20 PPL pro gleitende 7 Tage · Empfänger-Zulassungsliste aktiv",
     "eventsTitle": "Letzte Ausgaben",
     "eventsEmpty": "Noch keine Ausgaben erfasst.",
     "eventsLoading": "Lade letzte Ausgaben…",
@@ -24,12 +24,12 @@
     "amountLabel": "Betrag",
     "recipientLabel": "Empfänger",
     "timeLabel": "Zeit",
-    "viewTx": "Im Explorer ansehen"
+    "viewTx": "Im Blockansicht ansehen"
   },
   "sections": {
     "how": {
       "title": "Wie es funktioniert",
-      "body": "Die Community finanziert eine gemeinsame Smart-Wallet. Ein KI-Agent schlägt Auszahlungen vor — für Grants, Tools oder Dienstleistungen. Jede Ausgabe muss in tägliche und wöchentliche Limits sowie eine Allow-List der Empfänger passen. Token-Halter können die Regeln per Abstimmung ändern. Nichts passiert heimlich: Jede Aktion hat einen Hash, den du im Explorer öffnen kannst."
+      "body": "Die Community finanziert eine gemeinsame Smart-Wallet. Ein KI-Agent schlägt Auszahlungen vor — für Grants, Tools oder Dienstleistungen. Jede Ausgabe muss in tägliche und wöchentliche Limits sowie eine Allow-List der Empfänger passen. Token-Halter können die Regeln per Abstimmung ändern. Nichts passiert heimlich: Jede Aktion hat einen Hash, den du im Blockansicht öffnen kannst."
     },
     "limits": {
       "title": "Limits und Abstimmung",
@@ -44,7 +44,7 @@
         },
         {
           "title": "Governor-Abstimmung",
-          "text": "Limits, Allow-List oder der Agent selbst lassen sich nur per On-Chain-Token-Abstimmung ändern."
+          "text": "Limits, Allow-List oder der Agent selbst lassen sich nur per In der Kette-Token-Abstimmung ändern."
         },
         {
           "title": "Notfall-Einfrierung",
@@ -64,7 +64,7 @@
           "text": "Wir planen zu veröffentlichen, wie wir einen „aktiven Agenten“ zählen (z. B. eine Wallet mit mindestens einer ausgehenden Transaktion pro Tag), damit jeder die Zahlen nachrechnen kann."
         },
         {
-          "title": "Kein Memecoin-Launcher",
+          "title": "Kein Meme-Token-Launcher",
           "text": "Agenten sind für echte Community-Arbeit — nicht zum Starten von Spaß-Token."
         }
       ]
@@ -78,12 +78,12 @@
           "body": "Warnungen vor riskanten Transfers und Verträgen — für den Alltag."
         },
         {
-          "title": "KI-Zusammenfassungen von Governance-Votes",
-          "body": "Kurze, neutrale Erklärungen on-chain-Votes auf der Website."
+          "title": "KI-Zusammenfassungen von Steuerung-Votes",
+          "body": "Kurze, neutrale Erklärungen in der Kette-Votes auf der Website."
         },
         {
           "title": "ERC-8004-Agentenregister / x402-Zahlungen",
-          "body": "On-chain-Register und Zahlungswege kompatibel mit neuen Agent-Standards."
+          "body": "In der Kette-Register und Zahlungswege kompatibel mit neuen Agent-Standards."
         }
       ]
     }
@@ -103,8 +103,8 @@
         "body": "Limits, Allow-Lists und Einfrierungen ändern sich nur per Token-Abstimmung."
       },
       {
-        "title": "Sichtbar im Explorer",
-        "body": "Jede Auszahlung ist on-chain — dieselbe Transparenz wie bei jeder anderen Wallet."
+        "title": "Sichtbar im Blockansicht",
+        "body": "Jede Auszahlung ist in der Kette — dieselbe Transparenz wie bei jeder anderen Wallet."
       },
       {
         "title": "Gebaut für Gruppen",
@@ -133,7 +133,7 @@
       {
         "id": "confirm",
         "title": "Netz",
-        "body": "Das Netz bestätigt on-chain."
+        "body": "Das Netz bestätigt in der Kette."
       },
       {
         "id": "result",

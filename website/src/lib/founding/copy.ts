@@ -734,7 +734,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       dismissAria: "Founding 1,000 Hinweis schließen",
       byRoute: {
         docs: {
-          title: "Sie lesen die Architektur? Sichern Sie Ihren Founding-1,000-Platz.",
+          title: "Sie lesen die Architektur? Sichern Sie Ihren Gründungs-1.000-Platz.",
           body: "In 20 Sekunden per Telegram verifizieren (noch keine Wallet nötig). Liste & Reihenfolge bleiben bis 1.000 verifizierte Wallets vor der PEOPLE Mainnet Beta am 10. Dez. versiegelt.",
         },
         roadmap: {
@@ -742,7 +742,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "Starten Sie mit der 20-Sekunden-Prüfung in Telegram und aktivieren Sie sofort Ihren 7 % USDC Empfehlungslink.",
         },
         create: {
-          title: "Token oder NFT geplant? Sichern Sie Ihren Founding-1,000-Platz.",
+          title: "Token oder NFT geplant? Sichern Sie Ihren Gründungs-1.000-Platz.",
           body: "Verifizierte Ersteller vor 1.000 Wallets nehmen am Founding 1,000 PPL Bounty Draw teil und erhalten 7 % USDC ab dem ersten vermittelten Kauf.",
         },
         explorer: {
@@ -751,7 +751,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
         },
         wallet: {
           title: "Verknüpfen Sie Ihre Wallet mit dem Founding 1,000 Vault.",
-          body: "Schritt 1 dauert 20 Sekunden in Telegram; Schritt 2 versiegelt Ihre Wallet in der Founding-1,000-Liste.",
+          body: "Schritt 1 dauert 20 Sekunden in Telegram; Schritt 2 versiegelt Ihre Wallet in der Gründungs-1.000-Liste.",
         },
         bounty: {
           title: "Am Founding 1,000 PPL Bounty Draw vor dem 10. Dez. teilnehmen.",
@@ -782,7 +782,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       emailSubmit: "Auf die Warteliste",
       emailSubmitting: "Wird gespeichert…",
       emailError: "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
-      emailSuccessTitle: "Sie stehen auf der Founding-1,000-Warteliste.",
+      emailSuccessTitle: "Sie stehen auf der Gründungs-1.000-Warteliste.",
       emailSuccessBody:
         "Schließen Sie jetzt die 20-Sekunden-Prüfung bei @PeopleVerifyBot in Telegram ab, um zusätzliche Season-1-Punkte zu erhalten und Ihren Platz zu sichern:",
       qrScanHint: "Mit der Handykamera scannen oder oben tippen, um @PeopleVerifyBot zu öffnen.",
@@ -797,7 +797,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       step1Detail: "Sofortiger 7 % USDC Empfehlungslink (kein Mindestvolumen) + Season-1-Punkte.",
       step1Cta: "In Telegram verifizieren (20s)",
       step2Title: "Schritt 2 · Wallet erstellen oder verbinden (erforderlich für 1.000er-Zählung + Verlosungsticket)",
-      step2Status: "Versiegelt in Founding 1,000 · Bounty-Draw-Ticket aktiv (50 % Season-1-Punkte)",
+      step2Status: "Versiegelt in Gründungs 1.000 · Prämien-Draw-Ticket aktiv (50 % Season-1-Punkte)",
       step2Detail: "Lokale Browser-Wallet oder MetaMask / Trust / WalletConnect nutzen, um Ihren Platz zu versiegeln.",
       step2Cta: "Wallet erstellen oder verbinden",
       step3Title: "Schritt 3 · Human Passport",
@@ -815,10 +815,10 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       step3Short: "Schritt 3: Human Passport",
       detailsToggle: "Einzelheiten",
       verifyShort: "Verifizieren",
-      vaultUnlockLead: "Die ersten 1.000 verifizierten Wallets schalten Transfers und die Founding-1,000-Verlosung frei.",
+      vaultUnlockLead: "Die ersten 1.000 verifizierten Wallets schalten Transfers und die Gründungs-1.000-Verlosung frei.",
     },
     simulator: {
-      eyebrow: "Bonding-Curve- & Season-1-Pool-Simulator",
+      eyebrow: "Preiskurven- & Season-1-Pool-Simulator",
       title: "Wie Kurveneinstieg und Season-1-Punkte zusammenwirken",
       slogan: "Je früher Sie kaufen, desto niedriger der Preis. Jeder Kauf bewegt die Kurve nach oben.",
       curveSliderLabel: "An welchem Punkt der Kurve Sie einsteigen",
@@ -834,7 +834,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       totalPointsLabel: "Angenommene Season-1-Gesamtpunkte (alle verifizierten Teilnehmer)",
       estimatedShareLabel: "Ihr illustrativer Anteil am Season-1-Pool",
       poolDisclaimer:
-        "Bounty-Belohnung aus dem festen 6.000.000-PPL-Pool der Season 1, keine finanzielle Rendite oder Einkommenszusage.",
+        "Prämien-Belohnung aus dem festen 6.000.000-PPL-Pool der Season 1, keine finanzielle Rendite oder Einkommenszusage.",
       ctaLockSeat: "Platz sichern, bevor die 1.000 schließen",
     },
   },
