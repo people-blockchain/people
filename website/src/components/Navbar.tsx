@@ -25,17 +25,17 @@ import type { Language } from "@/lib/preferences";
 
 const FOUNDERS_VERIFY_NAV_LABEL: Record<Language, string> = {
   en: "Founders / Verify",
-  ru: "Founders / Verify",
-  es: "Founders / Verificar",
-  pt: "Founders / Verificar",
-  fr: "Founders / Vérifier",
-  de: "Founders / Verifizieren",
-  it: "Founders / Verifica",
-  tr: "Founders / Doğrula",
-  vi: "Founders / Xác minh",
-  id: "Founders / Verifikasi",
-  zh: "Founders / 验证",
-  ar: "Founders / التحقق",
+  ru: "Основатели / Верификация",
+  es: "Fundadores / Verificar",
+  pt: "Fundadores / Verificar",
+  fr: "Fondateurs / Vérifier",
+  de: "Gründer / Verifizieren",
+  it: "Fondatori / Verifica",
+  tr: "Kurucular / Doğrula",
+  vi: "Nhà sáng lập / Xác minh",
+  id: "Pendiri / Verifikasi",
+  zh: "创始人 / 验证",
+  ar: "المؤسسون / التحقق",
 };
 
 /** Hidden when unset — no Vercel dashboard change required to ship without it. */
