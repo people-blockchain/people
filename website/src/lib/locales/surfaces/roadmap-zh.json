@@ -136,16 +136,16 @@
       "summary": "稍后：AI 代表买家群体议价 — 仅路线图，尚未实现。"
     },
     "token-project-pages-lightpaper": {
-      "title": "Token project pages & lightpaper",
-      "summary": "Launch form captures goal, distribution, vesting, team and links; the site builds a project page with a tokenomics chart and short lightpaper (extendable to a white paper), PDF download and embed. Planning only."
+      "title": "代币项目页与 litepaper",
+      "summary": "发行表单收集目标、分配、归属、团队和链接；站点生成带代币经济学图表与简短 litepaper 的项目页（可扩展为白皮书），支持 PDF 下载与嵌入。仅规划。"
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Mainnet migration via testnet snapshot",
-      "summary": "Move projects to mainnet using a testnet balance snapshot; each project confirms its tokenomics before migration. Planning only."
+      "title": "通过测试网快照迁移主网",
+      "summary": "使用测试网余额快照将项目迁移至主网；每个项目在迁移前确认其代币经济学。仅规划。"
     },
     "ambassador-promo-kit": {
-      "title": "Ambassador promo kit",
-      "summary": "Promo materials for ambassadors and active founders after the Million Founders launch. Planning only."
+      "title": "大使推广工具包",
+      "summary": "百万创始人启动后供大使与活跃创始人使用的推广素材。仅规划。"
     },
     "app-builder-audited-templates": {
       "title": "App Builder：经过审计的应用模板（NFT 门控俱乐部、DAO 投票、订阅、USDC 商店、赠品），无需代码",
@@ -153,7 +153,7 @@
     },
     "people-node-device": {
       "title": "PEOPLE Node",
-      "summary": "PEOPLE Node — 一键式软件节点，随后是为任何想要支持网络的人准备就绪的 plug-and-play 设备。"
+      "summary": "PEOPLE Node — 一键式软件节点，随后是为想支持网络的人准备的即插即用设备。"
     }
   }
 }
