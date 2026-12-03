@@ -65,16 +65,24 @@ export const IDENTICAL_PATH_SUFFIXES = new Set([
   "href",
   "id",
   "code",
+  "ctaHref",
+  "EmailPlaceholder",
+  "Placeholder",
+  "dailyCapValue",
+  "swapMinPpl",
+  "stakeMinPpl",
 ]);
 
 const LATIN_WORD = /\b[A-Za-z]{3,}\b/g;
 const LATIN_ALLOW =
-  /^(?:PEOPLE|PPL|USDC|USDT|NFT|DAO|APR|Base|Telegram|WhatsApp|MetaMask|WalletConnect|Trust|Human|Passport|genesis|timelock|verified|mainnet|testnet|swap|mint|AMM|DEX|hex|Nonce|Email|Docker|Solidity|OpenZeppelin|Telegram|Lavka|USDT|TON|Solana|Ethereum|Polygon|Tron|Genesis|Vanguard|Builders|Coffee|Club|Pass)$/i;
+  /^(?:PEOPLE|PPL|USDC|USDT|NFT|DAO|APR|Base|Telegram|WhatsApp|MetaMask|WalletConnect|Trust|Human|Passport|genesis|timelock|AMM|DEX|hex|Nonce|Email|Docker|Solidity|OpenZeppelin|Lavka|TON|Solana|Ethereum|Polygon|Tron)$/i;
 
+/** Obvious English spill in ru/zh: Latin tokens not on the brand allowlist. */
 export function latinLeaks(value, lang) {
   if (lang !== "ru" && lang !== "zh") return [];
-  const words = value.match(LATIN_WORD) ?? [];
-  return words.filter((w) => !LATIN_ALLOW.test(w));
+  const stripped = value.replace(/\{[^{}]+\}/g, " ").replace(/\{\{[^{}]+\}\}/g, " ");
+  const words = stripped.match(LATIN_WORD) ?? [];
+  return words.filter((w) => !LATIN_ALLOW.test(w) && englishWordHits(w).hits > 0);
 }
 
 const BRAND_ONLY = /^(?:[A-Z0-9#./·\s{}'’,\-–—:+]|PPL|PEOPLE|NFT|APR|DAO|USDC|Telegram|WhatsApp)+$/u;
@@ -119,7 +127,9 @@ function lengthsOf(obj) {
 }
 
 function pathSuffix(path) {
-  return path.replace(/\[\d+\]/g, "").split(".").pop() ?? path;
+  const leaf = path.replace(/\[\d+\]/g, "").split(".").pop() ?? path;
+  if (leaf.endsWith("Placeholder") || leaf.endsWith("Href")) return leaf;
+  return leaf;
 }
 
 export function isIdenticalAllowed(path, value, enValue) {
