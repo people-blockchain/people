@@ -695,7 +695,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       vaultUnlockLead: "Les 1 000 premiers portefeuilles vérifiés débloquent les transferts et le tirage Founding 1,000.",
     },
     simulator: {
-      eyebrow: "Simulateur de courbe de liaison et de part du pool Saison 1",
+      eyebrow: "Simulateur de courbe de prix et de part du pool Saison 1",
       title: "Visualisez votre point d'entrée sur la courbe et votre part Saison 1",
       slogan: "Plus vous achetez tôt, plus le prix est bas. Chaque achat fait monter la courbe.",
       curveSliderLabel: "À quel point de la courbe vous entrez",

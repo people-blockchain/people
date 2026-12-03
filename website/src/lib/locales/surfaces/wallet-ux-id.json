@@ -102,7 +102,7 @@
   "buyAction": "Beli",
   "modalExplainer": "Gunakan dompet yang sudah Anda miliki, atau buat PEOPLE Wallet dengan pemulihan phrase di bawah.",
   "haveExistingWallet": "PEOPLE Wallet di perangkat ini",
-  "continueAs": "Lanjutkan sebagai {surel}",
+  "continueAs": "Lanjutkan sebagai {email}",
   "modalExplainerMpc": "Gunakan dompet yang sudah Anda miliki, atau buat PEOPLE Wallet dengan pemulihan phrase di bawah.",
   "migrationTitle": "Dompet yang ada ditemukan",
   "migrationBody": "Anda sudah memiliki PEOPLE Wallet yang terhubung ke akun mitra. Pertahankan alamat itu agar hadiah dan riwayat tetap aman.",

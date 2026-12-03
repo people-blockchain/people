@@ -33,7 +33,7 @@
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
-      "summary": "Validadores 30%, kolam comunitario 25%, tesoro 20%, liquidez 10%, Growth kolam 15%, quema 0%."
+      "summary": "Validadores 30%, kolam comunitario 25%, tesoro 20%, liquidez 10%, Growth Pool 15%, quema 0%."
     },
     "tokenomics-1b-ppl": {
       "title": "1 mil millones de PPL",
@@ -92,8 +92,8 @@
       "summary": "Ringkasan bulanan otomatis aktivitas proyek dan jaringan — metrik dan sorotan untuk komunitas."
     },
     "discover-referral-growth-pool": {
-      "title": "Tautan undangan di feed (Growth kolam)",
-      "summary": "Setiap kartu proyek di feed mendapat tautan undangan sendiri, terhubung ke hadiah Growth kolam (Model A)."
+      "title": "Tautan undangan di feed (Growth Pool)",
+      "summary": "Setiap kartu proyek di feed mendapat tautan undangan sendiri, terhubung ke hadiah Growth Pool (Model A)."
     },
     "founders-stage1-founders-page": {
       "title": "Sejuta pendiri — tahap 1: halaman program",
@@ -105,7 +105,7 @@
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Sejuta pendiri — tahap 3: registri & bagian Growth",
-      "summary": "Registri di rantai di 97401; bagian seumur hidup Growth kolam (Preliminary 10% / 3%) — kontrak baru, persetujuan vs Beta 70/30."
+      "summary": "Registri di rantai di 97401; bagian seumur hidup Growth Pool (Preliminary 10% / 3%) — kontrak baru, persetujuan vs Beta 70/30."
     },
     "founders-stage4-grants-mainnet-conversion": {
       "title": "Sejuta pendiri — tahap 4: hibah & jaringan utama",
@@ -121,7 +121,7 @@
     },
     "lavka-stage2-cross-tips-ambassador": {
       "title": "Lavka — tahap 2: bonus lintas & tip",
-      "summary": "Bagian duta penjual dari Growth kolam; bonus antar toko tetangga; tip QR dengan pembagian Model A."
+      "summary": "Bagian duta penjual dari Growth Pool; bonus antar toko tetangga; tip QR dengan pembagian Model A."
     },
     "lavka-stage3-escrow-disputes": {
       "title": "Lavka — tahap 3: escrow & sengketa",

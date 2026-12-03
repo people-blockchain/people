@@ -102,7 +102,7 @@
   "buyAction": "Satın al",
   "modalExplainer": "Mevcut cüzdanınızı kullanın ya da aşağıda kurtarma phrase ile PEOPLE Wallet oluşturun.",
   "haveExistingWallet": "Bu cihazdaki PEOPLE Wallet",
-  "continueAs": "{e-posta} olarak devam et",
+  "continueAs": "{email} olarak devam et",
   "modalExplainerMpc": "Mevcut cüzdanınızı kullanın ya da aşağıda kurtarma phrase ile PEOPLE Wallet oluşturun.",
   "migrationTitle": "Mevcut cüzdan bulundu",
   "migrationBody": "Partner hesabınıza bağlı bir PEOPLE Wallet'ınız zaten var. Ödüller ve geçmiş korunsun diye bu adresi saklayın.",

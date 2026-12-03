@@ -102,7 +102,7 @@
   "buyAction": "Mua",
   "modalExplainer": "Dùng ví bạn đã có, hoặc tạo PEOPLE Wallet bằng cụm từ khôi phục bên dưới.",
   "haveExistingWallet": "PEOPLE Wallet trên thiết bị này",
-  "continueAs": "Tiếp tục với {thư điện tử}",
+  "continueAs": "Tiếp tục với {email}",
   "modalExplainerMpc": "Dùng ví bạn đã có, hoặc tạo PEOPLE Wallet bằng cụm từ khôi phục bên dưới.",
   "migrationTitle": "Đã tìm thấy ví hiện có",
   "migrationBody": "Bạn đã có PEOPLE Wallet liên kết với tài khoản đối tác. Giữ địa chỉ đó để phần thưởng và lịch sử không mất.",

@@ -1,7 +1,7 @@
 {
   "eyebrow": "Million Gründer · Saison 1",
   "heroTitle": "Sei einer der ersten Million Menschen, die eine Blockchain für alle bauen.",
-  "heroSub": "Kein Code, keine Krypto-Kenntnisse. Hol dir deine Gründernummer, lade Freunde ein und verdiene Punkte, wenn sie Tokens, NFT und Clubkarten im PEOPLE-Testnetz starten.",
+  "heroSub": "Kein Code, keine Krypto-Kenntnisse. Holen Sie sich Ihre Gründernummer, laden Sie Freunde ein und verdienen Sie Punkte, wenn sie Tokens, NFT und Clubkarten im PEOPLE-Testnetz starten.",
   "ctaClaim": "Meine Gründernummer beanspruchen",
   "ctaHow": "So funktioniert's",
   "disclaimer": "Vorläufig. Punkte, Sätze und Saisonbudget können sich vor PEOPLE Mainnet Beta ändern. Kein Einkommensversprechen.",
@@ -11,11 +11,11 @@
   "cardNumberPlaceholder": "Wird bei 1.000 Wallets enthüllt",
   "cardNetwork": "PEOPLE-Testnetz",
   "cardFlipHint": "Tippen zum Umdrehen",
-  "cardBackTitle": "Deine Gründerkarte",
+  "cardBackTitle": "Ihre Gründerkarte",
   "cardBackLines": [
     "Eine verifizierte Person, eine Nummer.",
-    "Deine Stufe folgt bei der Verifizierung; deine Nummer wird innerhalb der Stufe gezogen.",
-    "Teilbar — deine Freunde bekommen ihre eigene."
+    "Ihre Stufe folgt bei der Verifizierung; Ihre Nummer wird innerhalb der Stufe gezogen.",
+    "Teilbar — Ihre Freunde bekommen ihre eigene."
   ],
   "cardCountry": "Land",
   "cardRank": "Früheinstiegs-Rang",
@@ -42,27 +42,27 @@
   "steps": [
     {
       "title": "Verifizieren",
-      "body": "Teile deine Telefonnummer einmal in unserem Telegram-Bot oder verifiziere mit Human Passport. Kostenlos."
+      "body": "Teilen Sie Ihre Telefonnummer einmal in unserem Telegram-Bot oder verifizieren Sie mit Human Passport. Kostenlos."
     },
     {
       "title": "Wallet erstellen",
-      "body": "Erstelle oder verbinde eine Wallet und verknüpfe deine PEOPLE-Wallet mit wenigen Taps.",
-      "bodySocial": "Melde dich mit Google oder E-Mail an und verknüpfe deine PEOPLE-Wallet mit wenigen Taps.",
-      "bodyCloud": "Melde dich mit E-Mail an und verknüpfe deine PEOPLE-Wallet mit wenigen Taps."
+      "body": "Erstellen oder verbinden Sie eine Wallet und verknüpfen Sie Ihre PEOPLE-Wallet mit wenigen Taps.",
+      "bodySocial": "Melden Sie sich mit Google oder E-Mail an und verknüpfen Sie Ihre PEOPLE-Wallet mit wenigen Taps.",
+      "bodyCloud": "Melden Sie sich mit E-Mail an und verknüpfen Sie Ihre PEOPLE-Wallet mit wenigen Taps."
     },
     {
       "title": "Eine Testnetz-Aktion ausführen",
       "body": "Ein Tausch, ein NFT-Mint oder ein Token-Launch im PEOPLE-Testnetz."
     }
   ],
-  "inviteLine": "Freunde einladen: Du verdienst, wenn SIE Schritt 3 machen.",
+  "inviteLine": "Freunde einladen: Sie verdienen, wenn SIE Schritt 3 machen.",
   "levelsEyebrow": "Zwei Ebenen",
   "levelsTitle": "So fließen Einladungspunkte",
-  "levelYou": "Du",
-  "levelFriend": "Dein Freund",
-  "levelFriendsFriends": "Freunde deines Freundes",
+  "levelYou": "Sie",
+  "levelFriend": "Ihr Freund",
+  "levelFriendsFriends": "Freunde Ihres Freundes",
   "levelL1": "{{pts}} Punkte pro aktivem Freund",
-  "levelL2": "+{{pct}}% vom L1 deines Freundes — nicht von ihm abgezogen",
+  "levelL2": "+{{pct}}% vom L1 Ihres Freundes — nicht von ihm abgezogen",
   "levelsTagline": "Nur 2 Ebenen. Nur echte, aktive Menschen.",
   "gpplEyebrow": "Protokollsteuerung",
   "gpplTitle": "gPPL — Protokollsteuerung-Stimmen",
@@ -94,10 +94,10 @@
   ],
   "activeActionsHint": "Echte Aktionen: Tausch, Delegation, Liquiditätspool, NFT-Mint, Token-Launch, Protokoll-Abstimmungen. Likes und Follows zählen nicht.",
   "signupZero": "Nur Anmeldung = 0",
-  "bonusTitle": "Bonuspunkte von deinen aktiven Freunden",
+  "bonusTitle": "Bonuspunkte von Ihren aktiven Freunden",
   "bonusStay": "+{{pts}} · noch aktiv nach {{days}} Tagen",
   "buildEyebrow": "Kein Code nötig",
-  "buildTitle": "Was deine Freunde bauen können",
+  "buildTitle": "Was Ihre Freunde bauen können",
   "build": [
     {
       "title": "Token starten",
@@ -146,8 +146,8 @@
   "countriesEyebrow": "Weltweit",
   "countriesTitle": "Gründer nach Land",
   "countriesHint": "Selbst angegebenes Land bei der Registrierung.",
-  "countriesEmpty": "Sei der erste Gründer aus deinem Land",
-  "countriesEmptyHint": "Beanspruche deine Nummer und setze dein Land auf die Karte.",
+  "countriesEmpty": "Seien Sie der erste Gründer aus Ihrem Land",
+  "countriesEmptyHint": "Beanspruchen Sie Ihre Nummer und setzen Sie Ihr Land auf die Karte.",
   "countriesCount": "{{count}} Gründer",
   "faqEyebrow": "FAQ",
   "faqTitle": "Häufige Fragen",
@@ -158,7 +158,7 @@
     },
     {
       "q": "Warum nur 2 Ebenen?",
-      "a": "Damit die Belohnung bei Menschen landet, die echte, aktive Freunde bringen — nicht bei tiefen Ketten. Du erhältst Punkte für deine Freunde und +30% von dem, was deine Freunde für ihre verdienen. Es wird deinem Freund nicht weggenommen."
+      "a": "Damit die Belohnung bei Menschen landet, die echte, aktive Freunde bringen — nicht bei tiefen Ketten. Sie erhalten Punkte für Ihre Freunde und +30% von dem, was Ihre Freunde für ihre verdienen. Es wird Ihrem Freund nicht weggenommen."
     },
     {
       "q": "Wer zählt als aktiv?",
@@ -166,7 +166,7 @@
     },
     {
       "q": "Wann kann ich verkaufen?",
-      "a": "Nicht im Testnetz. Nach Live-Gang der Hauptnetz-Verteilung sind 10% deines gutgeschriebenen PPL sofort liquid und 90% werden wöchentlich über 52 Wochen freigeschaltet. In den ersten 30 Hauptnetz-Tagen gilt eine Frühverkaufsgebühr, fallend von 10% auf 0%."
+      "a": "Nicht im Testnetz. Nach Live-Gang der Hauptnetz-Verteilung sind 10% Ihres gutgeschriebenen PPL sofort liquid und 90% werden wöchentlich über 52 Wochen freigeschaltet. In den ersten 30 Hauptnetz-Tagen gilt eine Frühverkaufsgebühr, fallend von 10% auf 0%."
     },
     {
       "q": "Was wenn der Pool leer ist?",
@@ -174,24 +174,24 @@
     },
     {
       "q": "Brauche ich Krypto-Kenntnisse?",
-      "a": "Nein. Du meldest dich an, verknüpfst eine Wallet und verifizierst einmal. Token starten oder NFT minten ist ein Formular, kein Code."
+      "a": "Nein. Sie melden sich an, verknüpfen eine Wallet und verifizieren einmal. Token starten oder NFT minten ist ein Formular, kein Code."
     }
   ],
   "rulesDetails": "Vollständige Programmregeln (vorläufig)",
-  "finalTitle": "Deine Nummer wartet.",
-  "finalSub": "Beanspruche sie und teile sie mit den Menschen, mit denen du bauen würdest.",
+  "finalTitle": "Ihre Nummer wartet.",
+  "finalSub": "Beanspruchen Sie sie und teilen Sie sie mit den Menschen, mit denen Sie bauen würden.",
   "shareTitle": "Programm teilen",
   "shareText": "Ich mache mit bei Million Gründer auf PEOPLE Blockchain — eine Blockchain für alle, ohne Code.",
-  "shareMine": "Ich bin Gründer #{{n}} auf PEOPLE Blockchain. Hol dir deine Gründernummer:",
+  "shareMine": "Ich bin Gründer #{{n}} auf PEOPLE Blockchain. Holen Sie sich Ihre Gründernummer:",
   "shareCopy": "Kopieren",
   "shareCopied": "Kopiert",
   "shareWhatsApp": "WhatsApp",
   "shareTelegram": "Telegram",
   "shareX": "X",
   "claimEyebrow": "Beanspruchen",
-  "claimTitle": "Hol dir deine Gründernummer",
-  "claimSignInLead": "Erstelle oder verbinde eine Wallet, verknüpfe sie, wähle dein Land — und die nächste Nummer gehört dir.",
-  "personalEyebrow": "Dein Gründerbereich",
+  "claimTitle": "Holen Sie sich Ihre Gründernummer",
+  "claimSignInLead": "Erstellen oder verbinden Sie eine Wallet, verknüpfen Sie sie, wählen Sie Ihr Land — und die nächste Nummer gehört Ihnen.",
+  "personalEyebrow": "Ihr Gründerbereich",
   "personalTitle": "Willkommen, Gründer #{{n}}",
   "downloadCard": "Karte herunterladen (PNG)",
   "shareCard": "Karte teilen",
@@ -207,13 +207,13 @@
   "vestingTimeline": "Freischalt-Zeitplan",
   "vestingWeek": "Woche {{w}}",
   "vestingNow": "jetzt",
-  "verifyTitle": "Deine Verifizierung",
+  "verifyTitle": "Ihre Verifizierung",
   "verifyHumanPassport": "Mit Human Passport verifizieren",
   "verifyHumanPassportBusy": "Human Passport wird geprüft…",
   "verifyHumanPassportOk": "Human Passport verifiziert.",
-  "verifyHumanPassportLow": "Dein Human-Passport-Score liegt unter dem erforderlichen Schwellenwert.",
-  "verifyHumanPassportError": "Human-Passport-Verifizierung fehlgeschlagen. Versuche es später erneut.",
+  "verifyHumanPassportLow": "Ihr Human-Passport-Score liegt unter dem erforderlichen Schwellenwert.",
+  "verifyHumanPassportError": "Human-Passport-Verifizierung fehlgeschlagen. Versuchen Sie es später erneut.",
   "verifyHumanPassportOff": "Human Passport ist in dieser Umgebung noch nicht konfiguriert.",
-  "claimSignInLeadSocial": "Melde dich mit Google oder E-Mail an, verknüpfe eine Wallet, wähle dein Land — und die nächste Nummer gehört dir.",
-  "claimSignInLeadCloud": "Melde dich mit E-Mail an, verknüpfe eine Wallet, wähle dein Land — und die nächste Nummer gehört dir."
+  "claimSignInLeadSocial": "Melden Sie sich mit Google oder E-Mail an, verknüpfen Sie eine Wallet, wählen Sie Ihr Land — und die nächste Nummer gehört Ihnen.",
+  "claimSignInLeadCloud": "Melden Sie sich mit E-Mail an, verknüpfen Sie eine Wallet, wählen Sie Ihr Land — und die nächste Nummer gehört Ihnen."
 }

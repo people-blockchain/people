@@ -37,7 +37,7 @@
   "salePayBody": "Sur Base, en USDC ou en USDT. Depuis d’autres réseaux, via l’échange automatique intégré (LI.FI) : les réseaux EVM (Ethereum, BNB Chain, Polygon, Arbitrum, Optimism, Avalanche et d’autres), Tron et Solana fonctionnent. TON n’est pas pris en charge. Vous recevez les fonds en USDC sur Base.",
   "saleDeliveryTitle": "Comment recevoir des PPL",
   "saleDeliveryBody": "Les PPL sont crédités sur votre adresse PEOPLE Mainnet Beta tout de suite, mais vous ne pouvez les envoyer à d’autres personnes qu’après environ 1 000 participants vérifiés. Seuls les utilisateurs vérifiés peuvent les revendre, 30 jours après chaque achat.",
-  "curveTitle": "Courbe de liaison",
+  "curveTitle": "Courbe de prix",
   "curveLead": "Courbe exponentielle : le prix démarre à 0,005 $ par PPL et monte à chaque achat, jusqu'à un plafond de 0,25 $ tant que la courbe est ouverte. La fin de courbe ferme la courbe à 4 M$ levés.",
   "unsoldTitle": "Jetons invendus",
   "unsoldBody": "La vente dure jusqu’à épuisement (la courbe se ferme à 4 M$ levés) ou 24 mois après l’ouverture, selon la première échéance. Aucune prolongation. Les PPL invendus vont au Community Pool. Aucun remboursement : tout achat est définitif.",

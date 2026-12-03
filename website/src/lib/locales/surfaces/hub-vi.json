@@ -47,7 +47,7 @@
       },
       {
         "id": "economy",
-        "label": "Kinh tế mạng + Growth quỹ",
+        "label": "Kinh tế mạng + Growth Pool",
         "sub": "Giá trị được định tuyến, không biến mất"
       },
       {
@@ -83,7 +83,7 @@
         "id": "partner",
         "kicker": "GROWTH giới thiệu",
         "title": "L1 70% · L2 30% ngân sách thưởng Growth",
-        "body": "Growth quỹ (15% phí đủ điều kiện) tài trợ hai tuyến giới thiệu trả phí: L1 70% và L2 30% ngân sách thưởng Growth. Tách biệt với nguồn cung mã thông báo nhà máy và phần chia phí phân chia phí giao thức.",
+        "body": "Growth Pool (15% phí đủ điều kiện) tài trợ hai tuyến giới thiệu trả phí: L1 70% và L2 30% ngân sách thưởng Growth. Tách biệt với nguồn cung mã thông báo nhà máy và phần chia phí phân chia phí giao thức.",
         "href": "#partner",
         "cta": "Growth-giới thiệu"
       }
@@ -93,9 +93,9 @@
     "id": "partner",
     "tag": "GROWTH giới thiệu",
     "title": "You → L1 → L2",
-    "subtitle": "Chi trả Growth Beta đang hoạt động: L1 70% · L2 30% ngân sách thưởng Growth. Growth quỹ là 15% phí đủ điều kiện. Tách biệt với đích phân chia phí giao thức của phí mạng và với Lên đến 27% mỗi mã thông báo mới đi vào quỹ cộng đồng.",
+    "subtitle": "Chi trả Growth Beta đang hoạt động: L1 70% · L2 30% ngân sách thưởng Growth. Growth Pool là 15% phí đủ điều kiện. Tách biệt với đích phân chia phí giao thức của phí mạng và với Lên đến 27% mỗi mã thông báo mới đi vào quỹ cộng đồng.",
     "you": "Bạn",
-    "budgetNote": "Phần trăm là phần ngân sách thưởng Growth sau khi phân chia phí giao thức đưa 15% phí đủ điều kiện vào Growth quỹ — không phải phần của mọi phí mạng.",
+    "budgetNote": "Phần trăm là phần ngân sách thưởng Growth sau khi phân chia phí giao thức đưa 15% phí đủ điều kiện vào Growth Pool — không phải phần của mọi phí mạng.",
     "detailsTitle": "Growth-giới thiệu hoạt động thế nào",
     "details": [
       {
@@ -104,7 +104,7 @@
       },
       {
         "title": "Tách khỏi phí và mã thông báo",
-        "body": "Trọng số Growth L1/L2 không phải phần chia phí mạng phân chia phí giao thức và không phải Lên đến 27% mỗi mã thông báo mới cho quỹ cộng đồng. Growth quỹ là đích phí phân chia phí giao thức với quy tắc quyết toán riêng."
+        "body": "Trọng số Growth L1/L2 không phải phần chia phí mạng phân chia phí giao thức và không phải Lên đến 27% mỗi mã thông báo mới cho quỹ cộng đồng. Growth Pool là đích phí phân chia phí giao thức với quy tắc quyết toán riêng."
       },
       {
         "title": "Site này",
@@ -207,7 +207,7 @@
       {
         "id": "grow",
         "title": "GROW",
-        "summary": "Growth quỹ là đích phí phân chia phí giao thức — không phải thu nhập bảo đảm hay thụ động.",
+        "summary": "Growth Pool là đích phí phân chia phí giao thức — không phải thu nhập bảo đảm hay thụ động.",
         "href": "#economics"
       },
       {
@@ -336,7 +336,7 @@
         "tone": "warm"
       },
       {
-        "label": "Growth quỹ",
+        "label": "Growth Pool",
         "pct": 15,
         "tone": "brand"
       },
@@ -346,7 +346,7 @@
         "tone": "neutral"
       }
     ],
-    "growthNote": "Growth quỹ nhận 15% phí đủ điều kiện. Không phải thu nhập bảo đảm, lợi nhuận thụ động hay sản phẩm đầu tư.",
+    "growthNote": "Growth Pool nhận 15% phí đủ điều kiện. Không phải thu nhập bảo đảm, lợi nhuận thụ động hay sản phẩm đầu tư.",
     "detailsTitle": "Định tuyến phí hoạt động thế nào",
     "detailsBody": "Mỗi phí giao thức chia: 30% validator, 25% cộng đồng, 20% kho bạc, 10% thanh khoản, 15% Growth, 0% đốt — kể cả phí phân số. Sau khi chia số nguyên, phần dư còn lại ở validator. Lên đến 27% mỗi mã thông báo mới vào quỹ cộng đồng là lộ trình khác — không phải phí mạng.",
     "storyLink": "Phần thưởng được giải thích thế nào"

@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "Equipa e transparência | PEOPLE Blockchain",
-    "description": "Como o PEOPLE Blockchain se financia: sem capital de risco, equipa núcleo pequena, oferta fixa de 1 mil milhões de PPL, multifirma de tesouraria 2-de-3, revisões de segurança com IA (Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon); ainda não há auditoria externa."
+    "title": "Equipe e transparência | PEOPLE Blockchain",
+    "description": "Como o PEOPLE Blockchain se financia: sem capital de risco, equipe núcleo pequena, oferta fixa de 1 bilhão de PPL, multifirma de tesouraria 2-de-3, revisões de segurança com IA (Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon); ainda não há auditoria externa."
   },
   "hero": {
     "eyebrow": "TRANSPARÊNCIA",
-    "title": "Equipa e transparência",
-    "lead": "Quem está por detrás do PEOPLE, como o projeto se financia e o que qualquer pessoa pode verificar na cadeia. Sem nomes da equipa nem rostos — apenas factos verificáveis.",
+    "title": "Equipe e transparência",
+    "lead": "Quem está por detrás do PEOPLE, como o projeto se financia e o que qualquer pessoa pode verificar na cadeia. Sem nomes da equipe nem rostos — apenas fatos verificáveis.",
     "secondaryCta": "Ver o explorador"
   },
   "investors": {
@@ -15,16 +15,16 @@
     "body": "O PEOPLE Blockchain não tem capital de risco nem investidores privados. O desenvolvimento é autofinanciado e não há alocações para investidores iniciais: ninguém detém tokens por dinheiro investido antes do lançamento.",
     "points": [
       "Sem ronda VC nem venda privada a fundos.",
-      "O desenvolvimento é pago pela própria equipa.",
+      "O desenvolvimento é pago pela própria equipe.",
       "Sem alocação a investidores iniciais no split genesis."
     ]
   },
   "team": {
     "eyebrow": "EQUIPA",
-    "title": "Uma equipa núcleo pequena",
-    "body": "Uma equipa núcleo pequena trabalha sob o nome do projeto, não sob nomes pessoais. Isso protege quem faz o trabalho e permite julgar o projeto pelo que entrega, não por quem aparece numa foto.",
+    "title": "Uma equipe núcleo pequena",
+    "body": "Uma equipe núcleo pequena trabalha sob o nome do projeto, não sob nomes pessoais. Isso protege quem faz o trabalho e permite julgar o projeto pelo que entrega, não por quem aparece numa foto.",
     "points": [
-      "Os membros da equipa permanecem privados por segurança.",
+      "Os membros da equipe permanecem privados por segurança.",
       "A confiança aqui não depende de conhecer rostos.",
       "Cada afirmação nesta página aponta para dados que pode verificar."
     ]
@@ -32,14 +32,14 @@
   "tokenomics": {
     "eyebrow": "TOKENOMICS",
     "title": "Oferta fixa, repartição fixa",
-    "lead": "A oferta total é fixa: mil milhões de PPL. A repartição genesis em seis baldeamentos é a mesma publicada na página de tokenomics:",
+    "lead": "A oferta total é fixa: bilhão de PPL. A repartição genesis em seis baldeamentos é a mesma publicada na página de tokenomics:",
     "supplyLabel": "Oferta total",
     "supplyValue": "1.000.000.000 PPL",
     "splitTitle": "Repartição genesis",
-    "splitLead": "Quotas da oferta fixa de mil milhões no genesis da rede principal.",
+    "splitLead": "Quotas da oferta fixa de bilhão no genesis da rede principal.",
     "bucketNote": "Os nomes dos baldeamentos vêm da página de tokenomics; aqui não se introduzem números à parte.",
-    "vestTitle": "Desbloqueio gradual da equipa",
-    "vestBody": "A parte da equipa fica 0% líquida no lançamento: período de carência de 6 meses e depois 18 meses de desbloqueio linear (24 meses no total).",
+    "vestTitle": "Desbloqueio gradual da equipe",
+    "vestBody": "A parte da equipe fica 0% líquida no lançamento: período de carência de 6 meses e depois 18 meses de desbloqueio linear (24 meses no total).",
     "vestSplit": {
       "genesis": "No lançamento",
       "genesisPct": "0%",
@@ -61,7 +61,7 @@
   "audit": {
     "eyebrow": "REVISÕES DE SEGURANÇA",
     "title": "Revisões de segurança",
-    "body": "Revisto por modelos de IA: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (executado pela equipa do projeto). Isto não é uma auditoria de segurança. Ainda não foi feita uma auditoria externa. Programa de recompensas por bugs: reporte uma vulnerabilidade com o botão de bugs em qualquer página.",
+    "body": "Revisto por modelos de IA: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (executado pela equipe do projeto). Isto não é uma auditoria de segurança. Ainda não foi feita uma auditoria externa. Programa de recompensas por bugs: reporte uma vulnerabilidade com o botão de bugs em qualquer página.",
     "placeholderTitle": "Relatório de auditoria externa",
     "placeholderBody": "Um relatório de auditoria de segurança de terceiros será publicado aqui assim que estiver disponível. Até lá, em lado nenhum do site se afirma um resultado de auditoria externa."
   },

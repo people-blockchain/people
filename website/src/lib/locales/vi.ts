@@ -601,7 +601,7 @@ export const vi: LocaleContent = {
         {
           "step": "05",
           "name": "PHÍ MẠNG LƯỚI",
-          "desc": "Phí giao thức bằng PPL: 30% Validator, 25% Quỹ Cộng đồng, 20% Kho bạc, 10% Thanh khoản, 15% Growth quỹ, 0% Đốt"
+          "desc": "Phí giao thức bằng PPL: 30% Validator, 25% Quỹ Cộng đồng, 20% Kho bạc, 10% Thanh khoản, 15% Growth Pool, 0% Đốt"
         },
         {
           "step": "06",
@@ -672,7 +672,7 @@ export const vi: LocaleContent = {
         {
           "step": "05",
           "name": "PHÍ MẠNG LƯỚI",
-          "desc": "Phí giao thức bằng PPL: 30% Validator, 25% Cộng đồng, 20% Kho bạc, 10% Thanh khoản, 15% Growth quỹ, 0% Đốt"
+          "desc": "Phí giao thức bằng PPL: 30% Validator, 25% Cộng đồng, 20% Kho bạc, 10% Thanh khoản, 15% Growth Pool, 0% Đốt"
         },
         {
           "step": "06",
@@ -734,7 +734,7 @@ export const vi: LocaleContent = {
           "tone": "warm"
         },
         {
-          "label": "Growth quỹ",
+          "label": "Growth Pool",
           "share": "15%",
           "tone": "brand"
         },
@@ -788,7 +788,7 @@ export const vi: LocaleContent = {
         {
           "source": "Phí Mạng lưới (PPL)",
           "share": "25% phí giao thức",
-          "desc": "Mọi giao dịch, hoán đổi và hoạt động mạng lưới đều chuyển 25% phí bằng PPL vào Quỹ Cộng đồng (phân chia đã duyệt: Validator 30%, Kho bạc 20%, Thanh khoản 10%, Growth quỹ 15%, Đốt 0%)."
+          "desc": "Mọi giao dịch, hoán đổi và hoạt động mạng lưới đều chuyển 25% phí bằng PPL vào Quỹ Cộng đồng (phân chia đã duyệt: Validator 30%, Kho bạc 20%, Thanh khoản 10%, Growth Pool 15%, Đốt 0%)."
         },
         {
           "source": "Phân bổ Phát hành mã thông báo",
@@ -1150,7 +1150,7 @@ export const vi: LocaleContent = {
       "desc": "Động cơ định tuyến tất định phân bổ phí giao dịch và mua bán cho validator, quỹ cộng đồng, kho bạc và cơ chế đốt giảm phát.",
       "f1": "Không tạo/hủy mã thông báo: Đảm bảo bảo toàn toán học nghiêm ngặt không sai số làm tròn.",
       "f2": "Phân bổ lấy phần nguyên: Phần dư được gán một cách tất định cho nhóm validator.",
-      "f3": "Phân chia đã duyệt: 30% Validator, 25% Cộng đồng, 20% Kho bạc, 10% Thanh khoản & Hệ sinh thái, 15% Growth quỹ, 0% Đốt.",
+      "f3": "Phân chia đã duyệt: 30% Validator, 25% Cộng đồng, 20% Kho bạc, 10% Thanh khoản & Hệ sinh thái, 15% Growth Pool, 0% Đốt.",
       "code": "∑(shares) ≡ totalFee (bảo toàn số nguyên chính xác)"
     },
     "card3": {

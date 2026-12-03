@@ -151,7 +151,7 @@ export const fr: LocaleContent = {
       {
         "id": "token-economy",
         "title": "Économie des jetons",
-        "desc": "La courbe de liaison virtuelle fournit une liquidité instantanée et une tarification continue",
+        "desc": "La courbe de prix virtuelle fournit une liquidité instantanée et une tarification continue",
         "status": "Implémenté",
         "badgeColor": "emerald"
       },

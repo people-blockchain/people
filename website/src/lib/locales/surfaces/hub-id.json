@@ -47,7 +47,7 @@
       },
       {
         "id": "economy",
-        "label": "Ekonomi jaringan + Growth kolam",
+        "label": "Ekonomi jaringan + Growth Pool",
         "sub": "Nilai dirutekan, tidak hilang"
       },
       {
@@ -83,7 +83,7 @@
         "id": "partner",
         "kicker": "GROWTH undangan",
         "title": "L1 70% · L2 30% anggaran imbalan Growth",
-        "body": "Growth kolam (15% biaya yang memenuhi syarat) mendanai dua jalur undangan berbayar: L1 70% dan L2 30% dari anggaran imbalan Growth. Terpisah dari pasokan aset pabrik dan dari pembagian biaya pembagian biaya protokol.",
+        "body": "Growth Pool (15% biaya yang memenuhi syarat) mendanai dua jalur undangan berbayar: L1 70% dan L2 30% dari anggaran imbalan Growth. Terpisah dari pasokan aset pabrik dan dari pembagian biaya pembagian biaya protokol.",
         "href": "#partner",
         "cta": "Growth-undangan"
       }
@@ -93,9 +93,9 @@
     "id": "partner",
     "tag": "GROWTH undangan",
     "title": "You → L1 → L2",
-    "subtitle": "Pembayaran Growth Beta aktif: L1 70% · L2 30% dari anggaran imbalan Growth. Growth kolam adalah 15% biaya yang memenuhi syarat. Terpisah dari tujuan pembagian biaya protokol biaya jaringan dan dari Hingga 27% setiap aset baru yang masuk ke kumpulan komunitas.",
+    "subtitle": "Pembayaran Growth Beta aktif: L1 70% · L2 30% dari anggaran imbalan Growth. Growth Pool adalah 15% biaya yang memenuhi syarat. Terpisah dari tujuan pembagian biaya protokol biaya jaringan dan dari Hingga 27% setiap aset baru yang masuk ke kumpulan komunitas.",
     "you": "Anda",
-    "budgetNote": "Persentase adalah bagian anggaran imbalan Growth setelah pembagian biaya protokol mengarahkan 15% biaya yang memenuhi syarat ke Growth kolam — bukan bagian dari setiap biaya jaringan.",
+    "budgetNote": "Persentase adalah bagian anggaran imbalan Growth setelah pembagian biaya protokol mengarahkan 15% biaya yang memenuhi syarat ke Growth Pool — bukan bagian dari setiap biaya jaringan.",
     "detailsTitle": "Cara kerja Growth-undangan",
     "details": [
       {
@@ -104,7 +104,7 @@
       },
       {
         "title": "Terpisah dari biaya dan aset",
-        "body": "Bobot Growth L1/L2 bukan pembagian biaya jaringan pembagian biaya protokol dan bukan Hingga 27% setiap aset baru untuk kumpulan komunitas. Growth kolam adalah tujuan biaya pembagian biaya protokol dengan aturan penyelesaian sendiri."
+        "body": "Bobot Growth L1/L2 bukan pembagian biaya jaringan pembagian biaya protokol dan bukan Hingga 27% setiap aset baru untuk kumpulan komunitas. Growth Pool adalah tujuan biaya pembagian biaya protokol dengan aturan penyelesaian sendiri."
       },
       {
         "title": "Situs ini",
@@ -207,7 +207,7 @@
       {
         "id": "grow",
         "title": "GROW",
-        "summary": "Growth kolam adalah tujuan biaya pembagian biaya protokol — bukan pendapatan terjamin atau pasif.",
+        "summary": "Growth Pool adalah tujuan biaya pembagian biaya protokol — bukan pendapatan terjamin atau pasif.",
         "href": "#economics"
       },
       {
@@ -336,7 +336,7 @@
         "tone": "warm"
       },
       {
-        "label": "Growth kolam",
+        "label": "Growth Pool",
         "pct": 15,
         "tone": "brand"
       },
@@ -346,7 +346,7 @@
         "tone": "neutral"
       }
     ],
-    "growthNote": "Growth kolam menerima 15% biaya yang memenuhi syarat. Bukan pendapatan terjamin, imbal hasil pasif, atau produk investasi.",
+    "growthNote": "Growth Pool menerima 15% biaya yang memenuhi syarat. Bukan pendapatan terjamin, imbal hasil pasif, atau produk investasi.",
     "detailsTitle": "Cara kerja perutean biaya",
     "detailsBody": "Setiap biaya protokol dibagi: 30% validator, 25% komunitas, 20% kas, 10% likuiditas, 15% Growth, 0% dibakar — termasuk pecahan. Setelah pembagian bilangan bulat, sisa apapun tetap pada validator. Hingga 27% setiap aset baru yang masuk ke dana komunitas adalah jalur berbeda — bukan biaya jaringan.",
     "storyLink": "Bagaimana imbalan dijelaskan"

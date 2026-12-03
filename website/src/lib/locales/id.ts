@@ -151,7 +151,7 @@ export const id: LocaleContent = {
       {
         "id": "aset-economy",
         "title": "Ekonomi aset",
-        "desc": "Kurva ikatan virtual menyediakan likuiditas instan & penetapan harga berkelanjutan",
+        "desc": "Kurva harga virtual menyediakan likuiditas instan & penetapan harga berkelanjutan",
         "status": "Terimplementasi",
         "badgeColor": "emerald"
       },
@@ -198,7 +198,7 @@ export const id: LocaleContent = {
       },
       {
         "title": "Ekonomi Kreator",
-        "desc": "Kreator meluncurkan ekonomi aset dengan kurva ikatan algoritmik bawaan, menghilangkan kebutuhan akan pembuat pasar pihak ketiga yang mahal atau presale spekulatif.",
+        "desc": "Kreator meluncurkan ekonomi aset dengan kurva harga algoritmik bawaan, menghilangkan kebutuhan akan pembuat pasar pihak ketiga yang mahal atau presale spekulatif.",
         "tag": "Likuiditas Algoritmik"
       },
       {
@@ -266,7 +266,7 @@ export const id: LocaleContent = {
         "desc": "Bagi kreator digital, pengembang, proyek, dan pendiri yang ingin menerbitkan aset komunitas tanpa smart contract yang rumit, penyedia likuiditas predator, atau peluncuran yang tidak adil.",
         "features": [
           "Pembuatan aset tingkat protokol 1-klik",
-          "Kurva ikatan algoritmik sejak blok nol",
+          "Kurva harga algoritmik sejak blok nol",
           "pembukaan bertahap 180 hari yang ditegakkan secara kriptografis",
           "Migrasi otomatis ke kolam likuiditas AMM terkunci"
         ],
@@ -342,7 +342,7 @@ export const id: LocaleContent = {
       "desc": "Mesin perutean deterministik yang mendistribusikan biaya transaksi dan perdagangan ke validator, kolam komunitas, perbendaharaan, dan pembakaran deflasi.",
       "f1": "Nol Penciptaan/Pemusnahan aset: Konservasi pembulatan matematis yang ketat terjamin.",
       "f2": "Alokasi Floor Bilangan Bulat: Sisa pembagian dialokasikan secara deterministik ke kolam validator.",
-      "f3": "Pembagian disetujui: 30% Validator, 25% Komunitas, 20% Perbendaharaan, 10% Likuiditas & Ekosistem, 15% Growth kolam, 0% Pembakaran.",
+      "f3": "Pembagian disetujui: 30% Validator, 25% Komunitas, 20% Perbendaharaan, 10% Likuiditas & Ekosistem, 15% Growth Pool, 0% Pembakaran.",
       "code": "∑(shares) ≡ totalFee (kesetaraan bilangan bulat eksak)"
     },
     "card3": {
@@ -371,7 +371,7 @@ export const id: LocaleContent = {
     },
     "card2": {
       "tag": "02 // kurva",
-      "title": "Kurva Ikatan Virtual",
+      "title": "Kurva Harga Virtual",
       "desc": "Kolam likuiditas produk konstan otonom yang menyediakan penetapan harga algoritmik berkelanjutan dari blok nol tanpa pembuat pasar eksternal.",
       "f1": "Formula: Invarian virtual K = X · Y dengan Y₀ = 60 PPL.",
       "f2": "Floor Deterministik: Nol pembulatan float, pembagian bilangan bulat floor eksak.",
@@ -390,7 +390,7 @@ export const id: LocaleContent = {
     "card4": {
       "tag": "04 // MIGRATION",
       "title": "Migrasi Likuiditas AMM",
-      "desc": "Pemicu protokol otomatis yang meluluskan kurva ikatan matang ke dalam kolam likuiditas terkunci permanen tukar AMM hasil kali konstan sudah aktif.",
+      "desc": "Pemicu protokol otomatis yang meluluskan kurva harga matang ke dalam kolam likuiditas terkunci permanen tukar AMM hasil kali konstan sudah aktif.",
       "f1": "TERIMPLEMENTASI: Ambang batas pemicu aktif saat persediaan kurva ≤ 1/3 alokasi awal.",
       "f2": "TERIMPLEMENTASI: LiquidityPoolState terkunci dibuat memasangkan cadangan native dengan aset cadangan.",
       "f3": "TERIMPLEMENTASI: Kontinuitas harga spot awal ($P_{\\text{AMM}} \\approx P_{\\text{final}}$); tukar AMM hasil kali konstan, saham LP, dan kolam aset/PPL sudah aktif.",
@@ -491,7 +491,7 @@ export const id: LocaleContent = {
     "phase1Title": "Fase 1 — Infrastruktur Inti",
     "phase1Subtitle": "Buku Besar, Registri Aset & Distribusi Biaya",
     "phase2Title": "Fase 2 — Lapisan Ekonomi",
-    "phase2Subtitle": "Penerbitan aset, Kurva Ikatan & pembukaan bertahap",
+    "phase2Subtitle": "Penerbitan aset, Kurva Harga & pembukaan bertahap",
     "phase3Title": "Fase 3 — Jaringan Manusia",
     "phase3Subtitle": "Partisipasi Seluler, Proof of Humanity & Anti-Sybil",
     "inspectorHeading": "Spesifikasi Teknis",
@@ -866,7 +866,7 @@ export const id: LocaleContent = {
           "tone": "warm"
         },
         {
-          "label": "Growth kolam",
+          "label": "Growth Pool",
           "share": "15%",
           "tone": "brand"
         },
@@ -900,7 +900,7 @@ export const id: LocaleContent = {
         {
           "step": "05",
           "name": "BIAYA JARINGAN",
-          "desc": "Biaya protokol dalam PPL: 30% Validator, 25% Kolam Komunitas, 20% Perbendaharaan, 10% Likuiditas, 15% Growth kolam, 0% Pembakaran"
+          "desc": "Biaya protokol dalam PPL: 30% Validator, 25% Kolam Komunitas, 20% Perbendaharaan, 10% Likuiditas, 15% Growth Pool, 0% Pembakaran"
         },
         {
           "step": "06",
@@ -971,7 +971,7 @@ export const id: LocaleContent = {
         {
           "step": "05",
           "name": "BIAYA JARINGAN",
-          "desc": "Biaya protokol dalam PPL: 30% Validator, 25% Komunitas, 20% Perbendaharaan, 10% Likuiditas, 15% Growth kolam, 0% Pembakaran"
+          "desc": "Biaya protokol dalam PPL: 30% Validator, 25% Komunitas, 20% Perbendaharaan, 10% Likuiditas, 15% Growth Pool, 0% Pembakaran"
         },
         {
           "step": "06",
@@ -1019,7 +1019,7 @@ export const id: LocaleContent = {
         {
           "type": "aset",
           "title": "aset yang Ditentukan Pengguna",
-          "desc": "Luncurkan aset komunitas atau proyek khusus dengan kurva ikatan deterministik, likuiditas blok nol, alokasi pasokan wajib 10% untuk Kolam Komunitas, dan pembukaan bertahap kreator yang ditegakkan.",
+          "desc": "Luncurkan aset komunitas atau proyek khusus dengan kurva harga deterministik, likuiditas blok nol, alokasi pasokan wajib 10% untuk Kolam Komunitas, dan pembukaan bertahap kreator yang ditegakkan.",
           "badge": "Likuiditas Otomatis & Kolam 10%"
         },
         {
@@ -1053,7 +1053,7 @@ export const id: LocaleContent = {
         {
           "source": "Biaya Jaringan (PPL)",
           "share": "25% dari biaya protokol",
-          "desc": "Setiap transaksi, tukar, dan operasi jaringan mengarahkan 25% biaya dalam PPL ke Kolam Komunitas (pembagian disetujui: Validator 30%, Perbendaharaan 20%, Likuiditas 10%, Growth kolam 15%, Pembakaran 0%)."
+          "desc": "Setiap transaksi, tukar, dan operasi jaringan mengarahkan 25% biaya dalam PPL ke Kolam Komunitas (pembagian disetujui: Validator 30%, Perbendaharaan 20%, Likuiditas 10%, Growth Pool 15%, Pembakaran 0%)."
         },
         {
           "source": "Alokasi Peluncuran aset",

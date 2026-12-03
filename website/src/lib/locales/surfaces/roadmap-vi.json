@@ -33,7 +33,7 @@
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
-      "summary": "Validadores 30%, quỹ comunitario 25%, tesoro 20%, liquidez 10%, Growth quỹ 15%, quema 0%."
+      "summary": "Validadores 30%, quỹ comunitario 25%, tesoro 20%, liquidez 10%, Growth Pool 15%, quema 0%."
     },
     "tokenomics-1b-ppl": {
       "title": "1 mil millones de PPL",
@@ -92,8 +92,8 @@
       "summary": "Tóm tắt tự động hàng tháng về hoạt động dự án và mạng — số liệu và điểm nổi bật cho cộng đồng."
     },
     "discover-referral-growth-pool": {
-      "title": "Liên kết giới thiệu trên bảng tin (Growth quỹ)",
-      "summary": "Mỗi thẻ dự án trên bảng tin có liên kết giới thiệu riêng, gắn với phần thưởng Growth quỹ (Model A)."
+      "title": "Liên kết giới thiệu trên bảng tin (Growth Pool)",
+      "summary": "Mỗi thẻ dự án trên bảng tin có liên kết giới thiệu riêng, gắn với phần thưởng Growth Pool (Model A)."
     },
     "founders-stage1-founders-page": {
       "title": "Một triệu nhà sáng lập — giai đoạn 1: trang chương trình",
@@ -105,7 +105,7 @@
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Một triệu nhà sáng lập — giai đoạn 3: sổ đăng ký & phần Growth",
-      "summary": "Sổ đăng ký trên chuỗi trên 97401; phần Growth quỹ trọn đời (Preliminary 10% / 3%) — hợp đồng mới, cần phê duyệt so với Beta 70/30."
+      "summary": "Sổ đăng ký trên chuỗi trên 97401; phần Growth Pool trọn đời (Preliminary 10% / 3%) — hợp đồng mới, cần phê duyệt so với Beta 70/30."
     },
     "founders-stage4-grants-mainnet-conversion": {
       "title": "Một triệu nhà sáng lập — giai đoạn 4: grant & mạng chính",
@@ -121,7 +121,7 @@
     },
     "lavka-stage2-cross-tips-ambassador": {
       "title": "Lavka — giai đoạn 2: bonus chéo & tip",
-      "summary": "Phần đại sứ người bán từ Growth quỹ; bonus giữa cửa hàng lân cận; tip QR với chia phí Model A."
+      "summary": "Phần đại sứ người bán từ Growth Pool; bonus giữa cửa hàng lân cận; tip QR với chia phí Model A."
     },
     "lavka-stage3-escrow-disputes": {
       "title": "Lavka — giai đoạn 3: escrow & tranh chấp",

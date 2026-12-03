@@ -601,7 +601,7 @@ export const tr: LocaleContent = {
           "tone": "warm"
         },
         {
-          "label": "Growth havuz",
+          "label": "Growth Pool",
           "share": "15%",
           "tone": "brand"
         },
@@ -635,7 +635,7 @@ export const tr: LocaleContent = {
         {
           "step": "05",
           "name": "AĞ ÜCRETLERİ",
-          "desc": "PPL cinsinden protokol ücretleri: %30 Doğrulayıcılar, %25 Topluluk Havuzu, %20 Hazine, %10 Likidite, %15 Growth havuz, %0 Yakım"
+          "desc": "PPL cinsinden protokol ücretleri: %30 Doğrulayıcılar, %25 Topluluk Havuzu, %20 Hazine, %10 Likidite, %15 Growth Pool, %0 Yakım"
         },
         {
           "step": "06",
@@ -706,7 +706,7 @@ export const tr: LocaleContent = {
         {
           "step": "05",
           "name": "AĞ ÜCRETLERİ",
-          "desc": "PPL cinsinden protokol ücretleri: %30 Doğrulayıcılar, %25 Topluluk Havuzu, %20 Hazine, %10 Likidite, %15 Growth havuz, %0 Yakım"
+          "desc": "PPL cinsinden protokol ücretleri: %30 Doğrulayıcılar, %25 Topluluk Havuzu, %20 Hazine, %10 Likidite, %15 Growth Pool, %0 Yakım"
         },
         {
           "step": "06",
@@ -788,7 +788,7 @@ export const tr: LocaleContent = {
         {
           "source": "Ağ Ücretleri (PPL)",
           "share": "Protokol ücretlerinin %25'i",
-          "desc": "PPL cinsinden protokol ücretleri: %30 Doğrulayıcılar, %25 Topluluk Havuzu, %20 Hazine, %10 Likidite, %15 Growth havuz, %0 Yakım"
+          "desc": "PPL cinsinden protokol ücretleri: %30 Doğrulayıcılar, %25 Topluluk Havuzu, %20 Hazine, %10 Likidite, %15 Growth Pool, %0 Yakım"
         },
         {
           "source": "jeton Lansman Tahsisi",
@@ -1150,7 +1150,7 @@ export const tr: LocaleContent = {
       "desc": "İşlem ve takas ücretlerini doğrulayıcılar, topluluk havuzları, hazine ve deflasyonist yakım arasında dağıtan deterministik yönlendirme motoru.",
       "f1": "Sıfır jeton Oluşturma/Yok Etme: Kesin matematiksel yuvarlama korunumu garanti edilir.",
       "f2": "Tam Sayı Taban Tahsisi: Kalan, deterministik olarak doğrulayıcı havuzuna atanır.",
-      "f3": "Onaylı dağılım: %30 Doğrulayıcı, %25 Topluluk, %20 Hazine, %10 Likidite ve Ekosistem, %15 Growth havuz, %0 Yakım.",
+      "f3": "Onaylı dağılım: %30 Doğrulayıcı, %25 Topluluk, %20 Hazine, %10 Likidite ve Ekosistem, %15 Growth Pool, %0 Yakım.",
       "code": "∑(shares) ≡ totalFee (kesin tam sayı eşitliği)"
     },
     "card3": {

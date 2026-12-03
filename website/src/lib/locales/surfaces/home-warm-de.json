@@ -77,7 +77,7 @@
       {
         "id": "token",
         "title": "Starten Sie einen Club- oder Community-Token in einer Minute",
-        "body": "Wählen Sie Name, Kürzel, Bild und Angebot. Zahlen Sie die Startgebühr in PPL und der Token läuft auf seiner eigenen Bindungskurve.",
+        "body": "Wählen Sie Name, Kürzel, Bild und Angebot. Zahlen Sie die Startgebühr in PPL und der Token läuft auf seiner eigenen Preiskurve.",
         "href": "/create/token"
       },
       {

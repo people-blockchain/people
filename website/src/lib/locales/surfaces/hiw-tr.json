@@ -92,7 +92,7 @@
           "pct": 10
         },
         {
-          "label": "Growth havuz (referans)",
+          "label": "Growth Pool (referans)",
           "pct": 15
         },
         {
@@ -102,7 +102,7 @@
       ],
       "communityPoolExample": "Topluluk havuzu, katılım puanlarına göre aktif katılımcılar arasında paylaşılır. Örnek: havuzda 600 jeton, 1, 2 ve 3 puanlı üç kişi 100, 200 ve 300 alır.",
       "tokenPoolNote": "Ayrıca her jeton'ın %10 topluluk payı kendi havuzunda kalır. PPL ücretleriyle karışmaz.",
-      "buybackNote": "jeton ve NFT lansman ücretlerinin %100'ü (USDC/USDT) halka açık PPL geri alımlarına gider. Ağ ücretlerinin %30'u halka açık PPL geri alımlarına gider (hazine %20 + likidite %10). Kalan %70'i doğrulayıcılara (%30), topluluk havuzuna (%25) ve Growth havuz'a (%15) gider. Hepsi nihayetinde katılımcılara geri döner — geri alımlar yayınlanmış çoklu imza aracılığıyla yürütülür ve gezginde görülebilir.",
+      "buybackNote": "jeton ve NFT lansman ücretlerinin %100'ü (USDC/USDT) halka açık PPL geri alımlarına gider. Ağ ücretlerinin %30'u halka açık PPL geri alımlarına gider (hazine %20 + likidite %10). Kalan %70'i doğrulayıcılara (%30), topluluk havuzuna (%25) ve Growth Pool'a (%15) gider. Hepsi nihayetinde katılımcılara geri döner — geri alımlar yayınlanmış çoklu imza aracılığıyla yürütülür ve gezginde görülebilir.",
       "launchFeeNote": "Bir jeton veya NFT başlatmak protokol ücreti gerektirir; PPL veya desteklenen bir stabilcoin (USDC/USDT) ile ödenebilir — seçim sizin. Gas her zaman PPL ile ödenir."
     },
     {

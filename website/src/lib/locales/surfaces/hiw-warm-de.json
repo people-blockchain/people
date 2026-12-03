@@ -77,7 +77,7 @@
     "points": [
       {
         "title": "Die Kurve setzt den Preis ab dem ersten Trade",
-        "body": "Keine private Runde und kein Festpreis. Der Token startet auf einer Bindungskurve, der allererste Kauf setzt den Preis, den alle sehen."
+        "body": "Keine private Runde und kein Festpreis. Der Token startet auf einer Preiskurve, der allererste Kauf setzt den Preis, den alle sehen."
       },
       {
         "title": "10 % gehen in den Community-Pool dieses Tokens — garantiert",
@@ -96,7 +96,7 @@
         "body": "Beim Start kann ein Ersteller in ein Issuer-Empfehlung-Programm einsteigen: standardmäßig können 5 % des Angebots (maximal 10 %) für Einladungsbelohnungen reserviert werden, mit Standard-Einladungsprämie von 5 % des Kaufs des Eingeladenen. Aus bis der Ersteller einsteigt."
       }
     ],
-    "curveCaption": "Preis entlang der Bindungskurve",
+    "curveCaption": "Preis entlang der Preiskurve",
     "curveStartLabel": "Erster Trade",
     "curveEndLabel": "Ausverkauft",
     "curveNote": "Illustrative Kurvenform — so funktioniert der Mechanismus, keine Preisprognose."

@@ -1,7 +1,7 @@
 {
   "navLabel": "Takas",
   "tag": "takas",
-  "title": "jeton takas et",
+  "title": "Jeton takas et",
   "lead": "Paylaşılan bir likidite havuzunda bir kullanıcı tokenini PPL ile veya PPL'yi bir tokenle takas edin. Tutarlar tam birimlerdir. %0,30 ücret likidite sağlayanlar için havuzda kalır. Olağan PPL ağ ücreti ayrıca ödenir.",
   "walletHint": "İmzalamak için cüzdanın kilidini açın. Ağa ulaşılabilmelidir.",
   "openWallet": "Cüzdanı aç",

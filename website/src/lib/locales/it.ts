@@ -108,7 +108,7 @@ export const it: LocaleContent = {
     "signIn": "Accedi",
     "becomePartner": "Diventa partner",
     "logoAlt": "Blockchain per la comunità",
-    "brandAria": "Home Blockchain per la comunità",
+    "brandAria": "Blockchain per la comunità",
     "buy": "Vendita di PPL"
   },
   "explainerVideo": {

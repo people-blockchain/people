@@ -38,7 +38,7 @@ const TRANSPARENCY_DESCRIPTION: Partial<Record<Language, string>> = {
   en: "How PEOPLE Blockchain is funded: no venture capital, a small core team, a fixed 1B PPL supply, a treasury multisig and a security audit before mainnet.",
   ru: "Как финансируется PEOPLE Blockchain: без венчурного капитала, небольшая команда, фиксированный выпуск 1 млрд PPL, мультисиг казны и аудит безопасности до mainnet.",
   es: "Cómo se financia PEOPLE Blockchain: sin capital riesgo, equipo pequeño, suministro fijo de 1.000 millones de PPL, multisig de tesorería y auditoría antes del mainnet.",
-  pt: "Como o PEOPLE Blockchain se financia: sem capital de risco, equipa núcleo pequena, oferta fixa de 1 mil milhões de PPL, multisig da tesouraria e auditoria antes do mainnet.",
+  pt: "Como o PEOPLE Blockchain se financia: sem capital de risco, equipe núcleo pequena, oferta fixa de 1 mil milhões de PPL, multisig da tesouraria e auditoria antes do mainnet.",
   fr: "Comment PEOPLE Blockchain est financé : sans capital-risque, petite équipe cœur, offre fixe d’un milliard de PPL, multisig de trésorerie et audit avant le mainnet.",
   de: "Wie PEOPLE Blockchain finanziert wird: kein Risikokapital, kleines Kernteam, festes Angebot von 1 Mrd. PPL, Treasury-Multisig und Sicherheitsaudit vor Mainnet.",
   it: "Come è finanziato PEOPLE Blockchain: niente venture capital, piccolo team core, offerta fissa di 1 miliardo di PPL, multisig del tesoro e audit prima del mainnet.",
@@ -53,7 +53,7 @@ const LITEPAPER_DESCRIPTION: Partial<Record<Language, string>> = {
   en: "The PEOPLE litepaper: a blockchain where every user is a verified human, owned by its community and not by VCs. Product, tokenomics, roadmap and risks.",
   ru: "Litepaper PEOPLE: блокчейн, где каждый пользователь — верифицированный человек, принадлежащий сообществу, а не венчурным фондам. Продукт, токеномика, роадмап и риски.",
   es: "Litepaper PEOPLE: una blockchain donde cada usuario es un humano verificado, perteneciente a la comunidad y no a fondos de riesgo. Producto, tokenomía, hoja de ruta y riesgos.",
-  pt: "Litepaper PEOPLE: uma blockchain em que cada utilizador é um humano verificado, pertencente à comunidade e não a fundos de risco. Produto, tokenomics, roteiro e riscos.",
+  pt: "Litepaper PEOPLE: uma blockchain em que cada usuário é um humano verificado, pertencente à comunidade e não a fundos de risco. Produto, tokenomics, roteiro e riscos.",
   fr: "Litepaper PEOPLE : une blockchain où chaque utilisateur est un humain vérifié, détenue par la communauté et non par des fonds VC. Produit, tokenomics, feuille de route et risques.",
   de: "PEOPLE-Litepaper: eine Blockchain, in der jeder Nutzer ein verifizierter Mensch ist — im Besitz der Community, nicht von VCs. Produkt, Tokenomics, Roadmap und Risiken.",
   it: "Litepaper PEOPLE: una blockchain in cui ogni utente è un umano verificato, di proprietà della community e non dei VC. Prodotto, tokenomics, roadmap e rischi.",
@@ -76,36 +76,34 @@ export function buildPageMetadata(page: PageKey, lang: Language): Metadata {
   const metaLang: Language = lang;
   const titles = DOCUMENT_TITLES[metaLang];
   const bounty = page === "bounty" ? bountyCopy(lang) : null;
-  const foundersOg = page === "founders";
   const title =
     bounty
       ? `${bounty.hero.title} | ${SITE_NAME}`
-      : foundersOg
-        ? DOCUMENT_TITLES.en.founders
-        : page === "home"
-          ? titles.home
+      : page === "home"
+        ? titles.home
+        : page === "founders"
+          ? titles.founders
           : page === "litepaper"
             ? titles.litepaper
             : titles.transparency;
   const description =
     bounty
       ? bounty.hero.lead
-      : foundersOg
-        ? FOUNDERS_DESCRIPTION.en!
-        : page === "home"
-          ? lang === "ru"
-            ? SITE_OG_DESCRIPTION_RU
-            : lang === "en"
-              ? SITE_OG_DESCRIPTION
-              : content[lang].hero.lead
+      : page === "home"
+        ? lang === "ru"
+          ? SITE_OG_DESCRIPTION_RU
+          : lang === "en"
+            ? SITE_OG_DESCRIPTION
+            : content[lang].hero.lead
+        : page === "founders"
+          ? FOUNDERS_DESCRIPTION[metaLang] ?? FOUNDERS_DESCRIPTION.en!
           : page === "litepaper"
             ? LITEPAPER_DESCRIPTION[lang] ?? LITEPAPER_DESCRIPTION.en!
             : TRANSPARENCY_DESCRIPTION[lang] ?? TRANSPARENCY_DESCRIPTION.en!;
   const path =
     page === "home" ? "/" : page === "founders" ? "/founders" : page === "bounty" ? "/bounty" : page === "litepaper" ? "/litepaper" : "/transparency";
-  const image = absoluteUrl(foundersOg ? OG_IMAGE_BY_LANG.en! : (OG_IMAGE_BY_LANG[metaLang] ?? OG_IMAGE_BY_LANG.en!));
-  const altLang = foundersOg ? "en" : metaLang;
-  const alt = `${SITE_NAME} — ${NETWORK_NAME_BY_LANG[altLang]}`;
+  const image = absoluteUrl(OG_IMAGE_BY_LANG[metaLang] ?? OG_IMAGE_BY_LANG.en!);
+  const alt = `${SITE_NAME} — ${NETWORK_NAME_BY_LANG[metaLang]}`;
   return {
     title,
     description,

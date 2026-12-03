@@ -87,7 +87,7 @@
     "payingStableFee": "Paiement des frais…",
     "creatingAfterStableFee": "Création…",
     "leftoverTitle": "Restes de courbe et invendus à 180 jours",
-    "leftoverHint": "Choisissez ce qui arrive aux tokens encore sur la courbe de liaison lors de sa migration vers l'AMM, ou si la courbe n'est pas épuisée dans les 180 jours. Jamais pour vous (le créateur) et jamais pour la trésorerie du protocole.",
+    "leftoverHint": "Choisissez ce qui arrive aux tokens encore sur la courbe de prix lors de sa migration vers l'AMM, ou si la courbe n'est pas épuisée dans les 180 jours. Jamais pour vous (le créateur) et jamais pour la trésorerie du protocole.",
     "leftoverBurnLabel": "Brûler (recommandé)",
     "leftoverBurnHint": "Par défaut. Les tokens restants et invendus sont brûlés définitivement.",
     "leftoverPoolLabel": "Vers le pool communautaire",

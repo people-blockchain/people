@@ -87,7 +87,7 @@
     "payingStableFee": "Pagando a taxa…",
     "creatingAfterStableFee": "Criando…",
     "leftoverTitle": "Sobra da curva e não vendidos em 180 dias",
-    "leftoverHint": "Escolha o que acontece com os tokens que ainda estão na curva de ligação quando ela migra para o AMM, ou se a curva não esgotar em 180 dias. Nunca para você (o criador) e nunca para o tesouro do protocolo.",
+    "leftoverHint": "Escolha o que acontece com os tokens que ainda estão na curva de preço quando ela migra para o AMM, ou se a curva não esgotar em 180 dias. Nunca para você (o criador) e nunca para o tesouro do protocolo.",
     "leftoverBurnLabel": "Queimar (recomendado)",
     "leftoverBurnHint": "Padrão. Tokens restantes e não vendidos são queimados permanentemente.",
     "leftoverPoolLabel": "Para o pool comunitário",

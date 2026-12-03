@@ -33,7 +33,7 @@
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
-      "summary": "Validadores 30%, havuz comunitario 25%, tesoro 20%, liquidez 10%, Growth havuz 15%, quema 0%."
+      "summary": "Validadores 30%, havuz comunitario 25%, tesoro 20%, liquidez 10%, Growth Pool 15%, quema 0%."
     },
     "tokenomics-1b-ppl": {
       "title": "1 mil millones de PPL",
@@ -92,8 +92,8 @@
       "summary": "Proje ve ağ etkinliğinin otomatik aylık özeti — topluluklar için metrikler ve öne çıkanlar."
     },
     "discover-referral-growth-pool": {
-      "title": "Akıştaki yönlendirme linkleri (Growth havuz)",
-      "summary": "Akıştaki her proje kartının Growth havuz (Model A) ödüllerine bağlı kendi yönlendirme linki olacak."
+      "title": "Akıştaki yönlendirme linkleri (Growth Pool)",
+      "summary": "Akıştaki her proje kartının Growth Pool (Model A) ödüllerine bağlı kendi yönlendirme linki olacak."
     },
     "founders-stage1-founders-page": {
       "title": "Bir milyon kurucu — aşama 1: kurucu sayfası",
@@ -105,7 +105,7 @@
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Bir milyon kurucu — aşama 3: kayıt ve Growth payı",
-      "summary": "97401 üzerinde zincir üstü kayıt; ömür boyu Growth havuz payı (Preliminary %10 / %3) — yeni sözleşmeler, Beta 70/30’a karşı onay gerekir."
+      "summary": "97401 üzerinde zincir üstü kayıt; ömür boyu Growth Pool payı (Preliminary %10 / %3) — yeni sözleşmeler, Beta 70/30’a karşı onay gerekir."
     },
     "founders-stage4-grants-mainnet-conversion": {
       "title": "Bir milyon kurucu — aşama 4: hibeler ve ana ağ",
@@ -121,7 +121,7 @@
     },
     "lavka-stage2-cross-tips-ambassador": {
       "title": "Lavka — aşama 2: çapraz bonus ve bahşiş",
-      "summary": "Satıcı elçi payı Growth havuz’dan; komşu işletmeler arası bonus; Model A bölüşümüyle bahşiş QR’si."
+      "summary": "Satıcı elçi payı Growth Pool’dan; komşu işletmeler arası bonus; Model A bölüşümüyle bahşiş QR’si."
     },
     "lavka-stage3-escrow-disputes": {
       "title": "Lavka — aşama 3: escrow ve uyuşmazlık",

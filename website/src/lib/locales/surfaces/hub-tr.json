@@ -47,7 +47,7 @@
       },
       {
         "id": "economy",
-        "label": "Ağ ekonomisi + Growth havuz",
+        "label": "Ağ ekonomisi + Growth Pool",
         "sub": "Değer yönlendirilir, yok olmaz"
       },
       {
@@ -83,7 +83,7 @@
         "id": "partner",
         "kicker": "GROWTH referans",
         "title": "Growth ödül bütçesinin L1 %70 · L2 %30’u",
-        "body": "Growth havuz (uygun ücretlerin %15’i) iki ücretli referans hattını finanse eder: Growth ödül bütçesinin L1 %70 ve L2 %30’u. jeton fabrika arzından ve protokol ücret paylaşımı ücret bölüşümünden ayrıdır.",
+        "body": "Growth Pool (uygun ücretlerin %15’i) iki ücretli referans hattını finanse eder: Growth ödül bütçesinin L1 %70 ve L2 %30’u. jeton fabrika arzından ve protokol ücret paylaşımı ücret bölüşümünden ayrıdır.",
         "href": "#partner",
         "cta": "Growth-referans"
       }
@@ -93,9 +93,9 @@
     "id": "partner",
     "tag": "GROWTH referans",
     "title": "You → L1 → L2",
-    "subtitle": "Aktif Beta Growth ödemesi: Growth ödül bütçesinin L1 %70 · L2 %30’u. Growth havuz, uygun ücretlerin %15’idir. Ağ ücreti protokol ücret paylaşımı hedeflerinden ve her yeni tokenin topluluk havuzuna giden %27'ye kadarından ayrıdır.",
+    "subtitle": "Aktif Beta Growth ödemesi: Growth ödül bütçesinin L1 %70 · L2 %30’u. Growth Pool, uygun ücretlerin %15’idir. Ağ ücreti protokol ücret paylaşımı hedeflerinden ve her yeni tokenin topluluk havuzuna giden %27'ye kadarından ayrıdır.",
     "you": "Sen",
-    "budgetNote": "Yüzdeler, protokol ücret paylaşımı uygun ücretlerin %15’ini Growth havuz’a yönlendirdikten sonra Growth ödül bütçesinin paylarıdır — her ağ ücretinin payı değildir.",
+    "budgetNote": "Yüzdeler, protokol ücret paylaşımı uygun ücretlerin %15’ini Growth Pool’a yönlendirdikten sonra Growth ödül bütçesinin paylarıdır — her ağ ücretinin payı değildir.",
     "detailsTitle": "Growth-referans nasıl çalışır",
     "details": [
       {
@@ -104,7 +104,7 @@
       },
       {
         "title": "Ücretlerden ve tokenlardan ayrı",
-        "body": "L1/L2 Growth ağırlıkları protokol ücret paylaşımı ağ ücreti bölüşümü değildir ve her yeni tokenin topluluk havuzu için %27'ye kadarı da değildir. Growth havuz, kendi mutabakat kuralları olan bir protokol ücret paylaşımı ücret hedefidir."
+        "body": "L1/L2 Growth ağırlıkları protokol ücret paylaşımı ağ ücreti bölüşümü değildir ve her yeni tokenin topluluk havuzu için %27'ye kadarı da değildir. Growth Pool, kendi mutabakat kuralları olan bir protokol ücret paylaşımı ücret hedefidir."
       },
       {
         "title": "Bu site",
@@ -207,7 +207,7 @@
       {
         "id": "grow",
         "title": "GROW",
-        "summary": "Growth havuz bir protokol ücret paylaşımı ücret hedefidir — garantili veya pasif gelir değildir.",
+        "summary": "Growth Pool bir protokol ücret paylaşımı ücret hedefidir — garantili veya pasif gelir değildir.",
         "href": "#economics"
       },
       {
@@ -336,7 +336,7 @@
         "tone": "warm"
       },
       {
-        "label": "Growth havuz",
+        "label": "Growth Pool",
         "pct": 15,
         "tone": "brand"
       },
@@ -346,7 +346,7 @@
         "tone": "neutral"
       }
     ],
-    "growthNote": "Growth havuz uygun ücretlerin %15’ini alır. Garantili gelir, pasif getiri veya yatırım ürünü değildir.",
+    "growthNote": "Growth Pool uygun ücretlerin %15’ini alır. Garantili gelir, pasif getiri veya yatırım ürünü değildir.",
     "detailsTitle": "Ücret yönlendirme nasıl çalışır",
     "detailsBody": "Her protokol ücreti bölünür: %30 doğrulayıcılar, %25 topluluk, %20 hazine, %10 likidite, %15 Growth, %0 yakma — kesirli ücretler dahil. Tam sayı bölünmesinden kalan miktar doğrulayıcılarda kalır. Her yeni tokenin topluluk havuzuna giden %27'ye kadarı farklı bir yoldur — ağ ücreti değildir.",
     "storyLink": "Ödüller nasıl açıklanır"
