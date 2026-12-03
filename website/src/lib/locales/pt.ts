@@ -66,7 +66,7 @@ export const pt: LocaleContent = {
         "href": "/swap"
       },
       {
-        "label": "Staking",
+        "label": "Delegação",
         "href": "/staking"
       },
       {
@@ -128,7 +128,7 @@ export const pt: LocaleContent = {
     "principles": [
       {
         "label": "Base do livro-razão",
-        "value": "Testnet multiativo"
+        "value": "Rede de testes multiativo"
       },
       {
         "label": "Motor de consenso",
@@ -144,14 +144,14 @@ export const pt: LocaleContent = {
       {
         "id": "creators",
         "title": "Criadores",
-        "desc": "Lance economias de tokens customizadas com regras padronizadas e vesting",
+        "desc": "Lance economias de tokens customizadas com regras padronizadas e desbloqueio gradual",
         "status": "Implementado",
         "badgeColor": "emerald"
       },
       {
         "id": "token-economy",
         "title": "Economia de tokens",
-        "desc": "A bonding curve virtual oferece liquidez instantânea e precificação contínua",
+        "desc": "A curva de preços virtual oferece liquidez instantânea e precificação contínua",
         "status": "Implementado",
         "badgeColor": "emerald"
       },
@@ -193,12 +193,12 @@ export const pt: LocaleContent = {
       },
       {
         "title": "Economia comunitária",
-        "desc": "Cada token criado no modelo padrão da testnet direciona deterministicamente 10% do seu fornecimento inicial e uma fatia das taxas de negociação para a Community Pool (parâmetro provisório).",
+        "desc": "Cada token criado no modelo padrão da rede de testes direciona deterministicamente 10% do seu fornecimento inicial e uma fatia das taxas de negociação para a Community Pool (parâmetro provisório).",
         "tag": "Reciclagem de valor"
       },
       {
         "title": "Economias de criadores",
-        "desc": "Criadores lançam economias de tokens com bonding curves algorítmicas integradas, eliminando a necessidade de formadores de mercado terceirizados caros ou pré-vendas especulativas.",
+        "desc": "Criadores lançam economias de tokens com curvas de preços algorítmicas integradas, eliminando a necessidade de formadores de mercado terceirizados caros ou pré-vendas especulativas.",
         "tag": "Liquidez algorítmica"
       },
       {
@@ -227,13 +227,13 @@ export const pt: LocaleContent = {
       {
         "num": "01",
         "name": "Pessoas",
-        "desc": "Participantes humanos verificados entram na rede a partir de dispositivos do dia a dia, sem hardware especializado ou exigência de staking.",
+        "desc": "Participantes humanos verificados entram na rede a partir de dispositivos do dia a dia, sem hardware especializado ou exigência de delegação.",
         "highlight": "Rede humana"
       },
       {
         "num": "02",
         "name": "Atividade econômica",
-        "desc": "Criadores lançam tokens e projetos; usuários negociam, transferem, curam e interagem on-chain.",
+        "desc": "Criadores lançam tokens e projetos; usuários negociam, transferem, curam e interagem na cadeia.",
         "highlight": "Utilidade real"
       },
       {
@@ -576,7 +576,7 @@ export const pt: LocaleContent = {
       "coreMessage": "As recompensas estão conectadas à atividade real da rede. O protocolo nunca emite tokens sem lastro para financiar rendimentos artificiais.",
       "dualPipelineTitle": "Dois pipelines de recompensa separados e específicos por ativo",
       "networkPipelineHeading": "1. Pipeline da economia da rede (Valor do protocolo PPL)",
-      "networkPipelineSubtitle": "Taxas de protocolo de transações, swaps e operações (denominadas em PPL)",
+      "networkPipelineSubtitle": "Taxas de protocolo de transações, trocas e operações (denominadas em PPL)",
       "feeSplitTitle": "Divisão determinística de taxas",
       "feeSplitProvisional": "Divisão de taxas aprovada",
       "feeSplit": [
@@ -630,7 +630,7 @@ export const pt: LocaleContent = {
         {
           "step": "04",
           "name": "ATIVIDADE",
-          "desc": "Swaps on-chain, transferências, emissões de NFTs e engajamentos com criadores"
+          "desc": "Trocas na cadeia, transferências, emissões de NFTs e engajamentos com criadores"
         },
         {
           "step": "05",
@@ -701,7 +701,7 @@ export const pt: LocaleContent = {
         {
           "step": "04",
           "name": "TRANSAÇÕES E ATIVIDADE",
-          "desc": "Swaps on-chain, transferências, emissões de NFTs e engajamentos com criadores"
+          "desc": "Trocas na cadeia, transferências, emissões de NFTs e engajamentos com criadores"
         },
         {
           "step": "05",
@@ -738,7 +738,7 @@ export const pt: LocaleContent = {
       "separateMechanism": "MECANISMO SEPARADO",
       "flowNotes": {
         "0": "Origem na rede",
-        "3": "Atividade on-chain",
+        "3": "Atividade na cadeia",
         "4": "Divisão determinística",
         "5": "25% pool comunitário",
         "6": "Fatia por época",
@@ -754,13 +754,13 @@ export const pt: LocaleContent = {
         {
           "type": "TOKENS",
           "title": "Tokens definidos por usuários",
-          "desc": "Lance tokens comunitários ou de projetos customizados com bonding curves determinísticas, liquidez no bloco zero, alocação obrigatória de 10% para a Community Pool e vesting forçado de criador.",
+          "desc": "Lance tokens comunitários ou de projetos customizados com curvas de preços determinísticas, liquidez no bloco zero, alocação obrigatória de 10% para a Community Pool e desbloqueio gradual obrigatório do criador.",
           "badge": "Liquidez automatizada e 10% para a Pool"
         },
         {
           "type": "NFTs",
           "title": "Colecionáveis e ativos digitais",
-          "desc": "Crie passes de membros digitais, credenciais comunitárias e ativos criativos com proveniência on-chain transparente e roteamento de royalties. (Nota: mints de NFTs padrão não alocam 10% do fornecimento para a pool comunitária).",
+          "desc": "Crie passes de membros digitais, credenciais comunitárias e ativos criativos com proveniência na cadeia transparente e roteamento de royalties. (Nota: mints de NFTs padrão não alocam 10% do fornecimento para a pool comunitária).",
           "badge": "Proveniência digital"
         },
         {
@@ -822,7 +822,7 @@ export const pt: LocaleContent = {
       "simulationNotice": {
         "badge": "STATUS DE SIMULAÇÃO — NÃO É UMA REGRA FINAL",
         "headline": "As taxas de alocação estão sendo avaliadas em simulação",
-        "body": "Na simulação do protocolo (v0.1), as alocações da Community Pool para a Dynamic Participant Pool estão sendo testadas nas proporções de 50%, 60% e 70% (com 60% como candidata central). A taxa de 60% NÃO é uma regra finalizada de protocolo. Os valores finais permanecem sujeitos a testes de estresse na testnet ativa e à governança do protocolo."
+        "body": "Na simulação do protocolo (v0.1), as alocações da Community Pool para a Dynamic Participant Pool estão sendo testadas nas proporções de 50%, 60% e 70% (com 60% como candidata central). A taxa de 60% NÃO é uma regra finalizada de protocolo. Os valores finais permanecem sujeitos a testes de estresse na rede de testes ativa e à governação do protocolo."
       }
     },
     "section7": {
@@ -950,7 +950,7 @@ export const pt: LocaleContent = {
         {
           "num": "3",
           "title": "Mais ativos e projetos",
-          "desc": "Novas economias e utilidades digitais surgem on-chain"
+          "desc": "Novas economias e utilidades digitais surgem na cadeia"
         },
         {
           "num": "4",
@@ -1030,8 +1030,8 @@ export const pt: LocaleContent = {
         "desc": "Para criadores digitais, desenvolvedores, projetos e fundadores que desejam emitir tokens comunitários sem contratos inteligentes complexos, provedores predatórios de liquidez ou lançamentos injustos.",
         "features": [
           "Criação de tokens em nível de protocolo em 1 clique",
-          "Bonding curves algorítmicas a partir do bloco zero",
-          "Vesting linear de 180 dias garantido criptograficamente",
+          "Curvas de preços algorítmicas a partir do bloco zero",
+          "Desbloqueio linear de 180 dias garantido criptograficamente",
           "Migração automática para pools AMM bloqueadas"
         ],
         "cta": "Ver Camada Econômica da Fase 2",
@@ -1043,10 +1043,10 @@ export const pt: LocaleContent = {
         "headline": "Construa participação econômica compartilhada",
         "desc": "Para comunidades descentralizadas, grupos sociais e organizações que buscam uma estrutura financeira alinhada onde o crescimento do projeto enriquece diretamente a pool comunitária compartilhada.",
         "features": [
-          "Alocação de 10% para Community Pool — Linha de base da Testnet (provisório)",
+          "Alocação de 10% para Community Pool — Linha de base da rede de testes (provisório)",
           "Entradas contínuas da taxa de negociação de protocolo de 1.00%",
           "Rastreamento de tesouraria multi-ativos em todos os tokens",
-          "Contabilidade transparente de alocações on-chain"
+          "Contabilidade transparente de alocações na cadeia"
         ],
         "cta": "Ver Infraestrutura Central da Fase 1",
         "anchor": "#phase-1",
@@ -1083,7 +1083,7 @@ export const pt: LocaleContent = {
     "phase1Title": "Fase 1 — Infraestrutura Central",
     "phase1Subtitle": "Livro-razão, registro de ativos e distribuição de taxas",
     "phase2Title": "Fase 2 — Camada Econômica",
-    "phase2Subtitle": "Emissão de tokens, bonding curves e vesting",
+    "phase2Subtitle": "Emissão de tokens, curvas de preços e desbloqueio gradual",
     "phase3Title": "Fase 3 — Rede Humana",
     "phase3Subtitle": "Participação móvel, prova de humanidade e anti-Sybil",
     "inspectorHeading": "Especificações técnicas",
@@ -1091,7 +1091,7 @@ export const pt: LocaleContent = {
     "tapToInspect": "Toque para ver a especificação técnica",
     "closeDrawer": "Fechar inspetor",
     "explorerEyebrow": "Explorador interativo de módulos",
-    "explorerLead": "Clique em qualquer módulo para inspecionar seu papel on-chain, garantias de segurança de consenso e invariantes matemáticos determinísticos.",
+    "explorerLead": "Clique em qualquer módulo para inspecionar seu papel na cadeia, garantias de segurança de consenso e invariantes matemáticos determinísticos.",
     "governsAndBuilds": "governa e constrói",
     "layerSequence": "sequência de implementação em camadas",
     "selectPrompt": "Selecione um módulo...",
@@ -1166,7 +1166,7 @@ export const pt: LocaleContent = {
   "phase2": {
     "tag": "FASE 2 // ESPECIFICAÇÃO ECONÔMICA",
     "title": "A Camada Econômica",
-    "subtitle": "Um motor econômico autônomo e descentralizado construído diretamente sobre as primitivas do livro-razão da Fase 1, fornecendo emissão de tokens sem permissão, liquidez algorítmica e vesting de criadores anti-rug.",
+    "subtitle": "Um motor econômico autônomo e descentralizado construído diretamente sobre as primitivas do livro-razão da Fase 1, fornecendo emissão de tokens sem permissão, liquidez algorítmica e desbloqueio gradual de criadores anti-rug.",
     "status": "STATUS: IMPLEMENTADO E VERIFICADO",
     "card1": {
       "tag": "01 // FÁBRICA",
@@ -1179,7 +1179,7 @@ export const pt: LocaleContent = {
     },
     "card2": {
       "tag": "02 // CURVA",
-      "title": "Bonding Curve Virtual",
+      "title": "Curva virtual de preços",
       "desc": "Pool autônomo de liquidez de produto constante fornecendo precificação algorítmica contínua a partir do bloco zero sem formadores de mercado externos.",
       "f1": "Fórmula: Invariante virtual K = X · Y com Y₀ = 60 PPL.",
       "f2": "Arredondamento para baixo determinístico: Zero arredondamento float, divisão inteira exata para baixo.",
@@ -1187,21 +1187,21 @@ export const pt: LocaleContent = {
       "code": "K = (X_virt) × (Y_virt)"
     },
     "card3": {
-      "tag": "03 // VESTING",
-      "title": "Vesting do Criador",
+      "tag": "03 // DESBLOQUEIO",
+      "title": "Desbloqueio do criador",
       "desc": "Cronograma de desbloqueio linear aplicado criptograficamente projetado para alinhar incentivos do criador com o crescimento de longo prazo do ecossistema.",
       "f1": "10% Imediato: Liquidez imediata para despesas de implantação.",
       "f2": "Desbloqueio linear de 180 dias: Parâmetro de 5.184.000 blocos a 3s/bloco.",
-      "f3": "Resgates on-chain: Transação de resgate verificável limitada pela altura decorrida.",
+      "f3": "Resgates na cadeia: transação de resgate verificável limitada pela altura decorrida.",
       "code": "10% desbloqueado • 90% em 180 dias"
     },
     "card4": {
       "tag": "04 // MIGRAÇÃO",
       "title": "Migração de Liquidez",
-      "desc": "Gatilho automático de protocolo que gradua curvas de vinculação maduras para pools de liquidez bloqueados permanentes Os swaps AMM de produto constante estão ativos.",
+      "desc": "Gatilho automático de protocolo que gradua curvas de preços maduras para pools de liquidez bloqueados permanentes. Os intercâmbios AMM de produto constante estão ativos.",
       "f1": "IMPLEMENTADO: Limiar de ativação dispara quando o inventário da curva ≤ 1/3 da alocação inicial.",
       "f2": "IMPLEMENTADO: LiquidityPoolState bloqueado criado pareando reserva nativa com tokens reservados.",
-      "f3": "IMPLEMENTADO: Continuidade do preço à vista inicial ($P_{\\text{AMM}} \\approx P_{\\text{final}}$); swaps AMM de produto constante, cotas LP e pools token/PPL estão ativos.",
+      "f3": "IMPLEMENTADO: Continuidade do preço à vista inicial ($P_{\\text{AMM}} \\approx P_{\\text{final}}$); intercâmbios AMM de produto constante, cotas LP e pools token/PPL estão ativos.",
       "code": "Gatilho: reserva ≤ 1/3 alocação"
     }
   },
@@ -1222,7 +1222,7 @@ export const pt: LocaleContent = {
       "desc": "Sessões de participação para celulares e tablets. Explicitamente NÃO são quebra-cabeças de hash Proof-of-Work e NÃO é produção de blocos de consenso (Implementação definida no design da Fase 3).",
       "f1": "Zero hardware especializado ou desperdício de energia",
       "f2": "Sessões de atividade e telemetria de conectividade (Protocolo em fase de design)",
-      "f3": "A inatividade reduz recompensas, nunca o stake do validador",
+      "f3": "A inatividade reduz recompensas, nunca a delegação do validador",
       "code": "Participação ≠ Mineração PoW (especificação de design)"
     },
     "card2": {
@@ -1231,7 +1231,7 @@ export const pt: LocaleContent = {
       "desc": "Estrutura de verificação humana baseada em múltiplos sinais. O modelo exato de identidade está sujeito a pesquisas e simulações futuras.",
       "f1": "Longevidade da conta e ritmo de interação (Sujeito a pesquisa)",
       "f2": "Continuidade do dispositivo e atestações criptográficas (TBD)",
-      "f3": "Zero PII ou dados biométricos brutos gravados on-chain",
+      "f3": "Zero PII ou dados biométricos brutos gravados na cadeia",
       "code": "Verificação que preserva a privacidade (especificação de design)"
     },
     "card3": {
@@ -1256,12 +1256,12 @@ export const pt: LocaleContent = {
   "invariants": {
     "tag": "INTEGRIDADE E DETERMINISMO DO PROTOCOLO",
     "title": "Invariantes matemáticos",
-    "subtitle": "São invariantes pretendidos de uma testnet experimental. A contabilidade totalmente inteira e a conservação da oferta precisam de mais verificação.",
+    "subtitle": "São invariantes pretendidos de uma rede de testes experimental. A contabilidade totalmente inteira e a conservação da oferta precisam de mais verificação.",
     "inv1Title": "Precisão contábil",
     "inv1Desc": "A contabilidade Growth e a divisão de taxas usam micro-PPL inteiros. Os saldos ainda usam números JavaScript; a contabilidade totalmente inteira está planejada.",
     "inv1Formula": "div(n, d) = ⌊n / d⌋; rem = n % d",
     "inv2Title": "Invariante de conservação de fornecimento",
-    "inv2Desc": "São invariantes pretendidos de uma testnet experimental. A contabilidade totalmente inteira e a conservação da oferta precisam de mais verificação.",
+    "inv2Desc": "São invariantes pretendidos de uma rede de testes experimental. A contabilidade totalmente inteira e a conservação da oferta precisam de mais verificação.",
     "inv2Formula": "∑(balances) + reserves ≡ TotalSupply",
     "inv3Title": "Invariante de consenso desacoplado",
     "inv3Desc": "O Poder de Participação é estruturalmente separado do poder de voto dos validadores. Telemetria e check-ins de participantes nunca podem comprometer a segurança do consenso BFT ou os quóruns de finalidade de bloco.",

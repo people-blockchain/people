@@ -1,10 +1,10 @@
 {
   "tag": "FUNDADORES",
   "title": "Um milhão de fundadores",
-  "lead": "Junte-se a um milhão de pessoas verificadas que construem a PEOPLE Blockchain antes da PEOPLE Mainnet Beta. O seu número de fundador e os pontos de atividade são registados hoje no testnet.",
-  "preliminaryBanner": "Preliminar — pesos de pontos, multiplicadores e limites diários podem mudar antes da PEOPLE Mainnet Beta.",
+  "lead": "Junte-se a um milhão de pessoas verificadas que construem a PEOPLE Blockchain antes da PEOPLE Rede principal Beta. O seu número de fundador e os pontos de atividade são registados hoje no rede de testes.",
+  "preliminaryBanner": "Preliminar — pesos de pontos, multiplicadores e limites diários podem mudar antes da PEOPLE Rede principal Beta.",
   "counterLabel": "Fundadores verificados",
-  "goalLabel": "Meta antes da PEOPLE Mainnet Beta",
+  "goalLabel": "Meta antes da PEOPLE Rede principal Beta",
   "yourNumber": "Fundador n.º {{n}}",
   "multiplierLabel": "Multiplicador de entrada antecipada",
   "multiplierValue": "×{{x}}",
@@ -56,13 +56,13 @@
     },
     {
       "id": "swap",
-      "label": "Troca no testnet PEOPLE Blockchain (97401), min {{swapMin}} PPL",
+      "label": "Troca no rede de testes PEOPLE Blockchain (97401), min {{trocaMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
     {
       "id": "stake",
-      "label": "Fazer stake de PPL na testnet da PEOPLE Blockchain (nova delegação), mín. {{stakeMin}} PPL",
+      "label": "Fazer delegação de PPL na rede de testes da PEOPLE Blockchain (nova delegação), mín. {{delegaçãoMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
@@ -86,7 +86,7 @@
     },
     {
       "id": "governance_vote",
-      "label": "Votar na governance",
+      "label": "Votar na governação",
       "base": "25",
       "limit": "10/day"
     },
@@ -134,36 +134,36 @@
   "visibilityError": "Não foi possível salvar.",
   "loading": "A carregar…",
   "discoverCta": "Feed de projetos",
-  "swapCta": "Trocar no testnet",
+  "swapCta": "Trocar no rede de testes",
   "createTokenCta": "Lançar um token",
   "refresh": "Atualizar",
   "live": "Ao vivo",
-  "mainnetRulesTitle": "Regras de recompensa no mainnet (preliminar)",
-  "mainnetRulesPoh": "Sem prova de humanidade nada acumula: nem pontos de fundador no testnet nem recompensas pessoais em PPL no mainnet até a conta estar verificada e a carteira ligada.",
+  "mainnetRulesTitle": "Regras de recompensa no rede principal (preliminar)",
+  "mainnetRulesPoh": "Sem prova de humanidade nada acumula: nem pontos de fundador no rede de testes nem recompensas pessoais em PPL no rede principal até a conta estar verificada e a carteira ligada.",
   "mainnetRulesVestingTitle": "Desbloqueio da recompensa pessoal",
   "mainnetRulesVestingBullets": [
-    "No primeiro dia do mainnet desbloqueia-se 10% da sua recompensa pessoal convertida (apenas fundadores verificados).",
+    "No primeiro dia do rede principal desbloqueia-se 10% da sua recompensa pessoal convertida (apenas fundadores verificados).",
     "Os 90% restantes desbloqueiam-se em fatias semanais iguais durante exatamente 12 meses.",
-    "Cada mês civil precisa de pelo menos uma ação qualificada on-chain ou no Feed de projetos. Sem atividade num mês, o desbloqueio semanal pausa até voltar; semanas perdidas não avançam.",
-    "Pontos de testnet são separados; estas regras aplicam-se ao PPL no mainnet."
+    "Cada mês civil precisa de pelo menos uma ação qualificada na cadeia ou no Feed de projetos. Sem atividade num mês, o desbloqueio semanal pausa até voltar; semanas perdidas não avançam.",
+    "Pontos de rede de testes são separados; estas regras aplicam-se ao PPL no rede principal."
   ],
-  "mainnetRulesSaleFeeTitle": "Taxa de venda antecipada (primeiros 30 dias do mainnet)",
+  "mainnetRulesSaleFeeTitle": "Taxa de venda antecipada (primeiros 30 dias do rede principal)",
   "mainnetRulesSaleFeeBody": "Ao vender PPL desbloqueado nos primeiros 30 dias após o lançamento, retém-se uma taxa em PPL: 10% no dia um, linear até 0% no dia 30. Vai para o pool da comunidade.",
-  "mainnetRulesStakingTitle": "Bónus de staking para fundadores",
+  "mainnetRulesStakingTitle": "Bónus de delegação para fundadores",
   "mainnetRulesStakingBullets": [
-    "Stake opcional acrescenta +25% à taxa de recompensa do validador — bónus na taxa, não 25% do montante, e não é promessa de um rendimento específico.",
-    "Recompensas de staking vêm do pool comunitário e desbloqueiam no mesmo calendário semanal que a recompensa pessoal.",
-    "Unstake: espera de 21 dias antes do PPL voltar à carteira."
+    "Delegação opcional acrescenta +25% à taxa de recompensa do validador — bónus na taxa, não 25% do montante, e não é promessa de um rendimento específico.",
+    "Recompensas de delegação vêm do pool comunitário e desbloqueiam no mesmo calendário semanal que a recompensa pessoal.",
+    "Undelegação: espera de 21 dias antes do PPL voltar à carteira."
   ],
   "heroEyebrow": "STAND",
-  "heroTitleWithNumber": "Seja o fundador n.º {{n}} antes da PEOPLE Mainnet Beta",
-  "heroTitleFallback": "Esteja entre os primeiros fundadores antes da PEOPLE Mainnet Beta",
-  "heroSub": "Participantes verificados recebem número, bónus de entrada antecipada e pontos de atividade no testnet PEOPLE Blockchain.",
-  "demoAirdropTitle": "Tokens de demonstração no testnet",
+  "heroTitleWithNumber": "Seja o fundador n.º {{n}} antes da PEOPLE Rede principal Beta",
+  "heroTitleFallback": "Esteja entre os primeiros fundadores antes da PEOPLE Rede principal Beta",
+  "heroSub": "Participantes verificados recebem número, bónus de entrada antecipada e pontos de atividade no rede de testes PEOPLE Blockchain.",
+  "demoAirdropTitle": "Tokens de demonstração no rede de testes",
   "demoAirdropReceived": "Recebido: 100 × 6 tokens",
   "demoAirdropPending": "Os tokens de demonstração são enviados automaticamente após a verificação de nível 1.",
   "demoAirdropClaiming": "A enviar tokens de demonstração…",
-  "demoAirdropUnavailable": "O airdrop de demonstração ainda não está configurado neste servidor.",
+  "demoAirdropUnavailable": "O lançamento aéreo de demonstração ainda não está configurado neste servidor.",
   "demoAirdropCapReached": "Os primeiros 10.000 packs de demonstração para fundadores já foram reclamados.",
   "verificationLeadSocial": "Nível 1: entre com Google ou e-mail e partilhe o telemóvel uma vez no nosso bot do Telegram (50% dos pontos base; um número por fundador). Nível 2: Human Passport (100% dos pontos base). A verificação é gratuita.",
   "verificationLeadCloud": "Nível 1: entre com e-mail e partilhe o telemóvel uma vez no nosso bot do Telegram (50% dos pontos base; um número por fundador). Nível 2: Human Passport (100% dos pontos base). A verificação é gratuita."

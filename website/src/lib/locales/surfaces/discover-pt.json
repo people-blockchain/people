@@ -77,8 +77,8 @@
   "seedCards": {
     "discover-seed-v1-roscash": {
       "title": "ROSCASH",
-      "summary": "Círculos de poupança rotativos e dinheiro de bolso comunitário on-chain.",
-      "idea": "Dinheiro comunitário on-chain: gorjetas, pagamentos pequenos e recompensas locais sem banco no meio.",
+      "summary": "Círculos de poupança rotativos e dinheiro de bolso comunitário na cadeia.",
+      "idea": "Dinheiro comunitário na cadeia: gorjetas, pagamentos pequenos e recompensas locais sem banco no meio.",
       "audience": "Grupos de vizinhança, criadores e quem move pequenas quantias entre amigos.",
       "whyToken": "Um ativo dedicado separa saldos comunitários das taxas de rede e torna as regras de partilha visíveis.",
       "tags": [
@@ -101,8 +101,8 @@
     },
     "discover-seed-v1-tmark": {
       "title": "TMARK",
-      "summary": "Distintivo on-chain para marcos que alcançam juntos em grupo.",
-      "idea": "Marquem marcos juntos — eventos, lançamentos e metas partilhadas com um token-distintivo on-chain.",
+      "summary": "Distintivo na cadeia para marcos que alcançam juntos em grupo.",
+      "idea": "Marquem marcos juntos — eventos, lançamentos e metas partilhadas com um token-distintivo na cadeia.",
       "audience": "Clubes, turmas e equipas de produto que celebram progresso em público.",
       "whyToken": "Os detentores provam que participaram desde o primeiro dia sem expor dados privados.",
       "tags": [
@@ -112,10 +112,10 @@
       ]
     },
     "discover-seed-v1-swap": {
-      "title": "PEOPLE Swap",
+      "title": "PEOPLE — Troca",
       "summary": "Troque tokens de teste da comunidade por PPL no navegador.",
       "idea": "Troque tokens demo da comunidade por PPL no navegador — sem conta de exchange separada.",
-      "audience": "Quem experimenta ativos de testnet antes de se comprometer com um projeto.",
+      "audience": "Quem experimenta ativos de rede de testes antes de se comprometer com um projeto.",
       "whyToken": "Os pares de liquidez mostram descoberta de preço real para novos lançamentos na rede.",
       "tags": [
         "Troca",
@@ -128,7 +128,7 @@
       "summary": "Lance um token comunitário justo com nome, imagem e regras integradas.",
       "idea": "Lance um token de projeto com imagem, nome e regras de lançamento justo — direto no site.",
       "audience": "Fundadores que querem um ativo comunitário sem escrever contratos inteligentes à mão.",
-      "whyToken": "A fábrica aplica vesting e divisões do pool comunitário para que todos vejam as mesmas regras.",
+      "whyToken": "A fábrica aplica desbloqueio gradual e divisões do pool comunitário para que todos vejam as mesmas regras.",
       "tags": [
         "Lançamento de token",
         "Criadores",

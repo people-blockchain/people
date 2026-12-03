@@ -134,7 +134,7 @@
   "signInFinishing": "Finalizando o login…",
   "signInSlow": "O login está demorando mais que o normal. Você pode aguardar ou tentar novamente.",
   "faucetAction": "Obter PPL de teste",
-  "faucetActionHint": "Apenas testnet · até 100 PPL por dia",
+  "faucetActionHint": "Apenas rede de testes · até 100 PPL por dia",
   "faucetRequesting": "Solicitando PPL de teste…",
   "faucetSent": "100 PPL de teste enviados para o seu endereço.",
   "faucetErrRateLimited": "Este endereço já recebeu PPL de teste nas últimas 24 horas (limite de 100 PPL por dia). Tente novamente amanhã.",

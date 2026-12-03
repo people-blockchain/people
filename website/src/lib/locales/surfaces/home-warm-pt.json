@@ -22,7 +22,7 @@
     "card": {
       "badge": "Exemplo",
       "tokenName": "O token da sua comunidade",
-      "ticker": "TICKER",
+      "ticker": "SÍMBOLO",
       "price": "$0.005"
     },
     "stages": [
@@ -34,7 +34,7 @@
       {
         "id": "token",
         "label": "Seu token no ar",
-        "sub": "Nome e ticker — a curva define o preço."
+        "sub": "Nome e símbolo — a curva define o preço."
       },
       {
         "id": "share",
@@ -44,9 +44,9 @@
     ],
     "shareBadge": "Até 10% para a comunidade",
     "peopleLine": "A sua gente, não as baleias",
-    "saleNote": "PEOPLE Mainnet Beta abre em 10 de dezembro de 2026: pague em USDC ou USDT na Base; PPL são creditados na PEOPLE Mainnet Beta.",
+    "saleNote": "PEOPLE Rede principal Beta abre em 10 de dezembro de 2026: pague em USDC ou USDT na Base; PPL são creditados na PEOPLE Rede principal Beta.",
     "subheadline": "Lance um token para a sua comunidade em um minuto — sem código. 10% de cada token vai para o seu povo, garantido.",
-    "betaBadge": "PEOPLE Mainnet Beta · lança 10 dez",
+    "betaBadge": "PEOPLE Rede principal Beta · lança 10 dez",
     "trustLine": "Somente pessoas verificadas · uma pessoa, um endereço · Construído na Base",
     "ctaWallet": "Criar uma carteira grátis",
     "countdown": {
@@ -55,7 +55,7 @@
       "minutes": "min",
       "seconds": "seg",
       "dateLabel": "Abre",
-      "open": "Mainnet Beta está no ar."
+      "open": "Rede principal Beta está no ar."
     }
   },
   "community": {
@@ -63,7 +63,7 @@
     "title": "10% de cada novo token vão para a sua gente — garantido",
     "lead": "No lançamento, o criador também pode enviar o restante não vendido da curva (até ~17 %) para o pool em vez de queimar — até 27 % no total.",
     "statLabel": "da oferta de cada token novo vai para o pool da sua comunidade",
-    "statNote": "O pool é governado pelo timelock PEOPLE e pago a pessoas verificadas ao longo do tempo, não na hora; não é promessa de rendimento.",
+    "statNote": "O pool é governado pelo bloqueio temporal PEOPLE e pago a pessoas verificadas ao longo do tempo, não na hora; não é promessa de rendimento.",
     "footnote": "As taxas da rede são divididas separadamente: {{community}}% para o pool da comunidade, {{validators}}% para os validadores.",
     "cta": "Para onde vão as taxas",
     "href": "/how-it-works#hiw-fees"
@@ -77,7 +77,7 @@
       {
         "id": "token",
         "title": "Lance o token do seu clube ou comunidade em um minuto",
-        "body": "Escolha um nome, um ticker, uma imagem e uma oferta. Pague a taxa de lançamento em PPL e o token entra no ar na sua própria curva de vinculação.",
+        "body": "Escolha um nome, um símbolo, uma imagem e uma oferta. Pague a taxa de lançamento em PPL e o token entra no ar na sua própria curva de vinculação.",
         "href": "/create/token"
       },
       {
@@ -127,7 +127,7 @@
   },
   "foundersTeaser": {
     "eyebrow": "Um milhão de fundadores",
-    "title": "As vagas Founding 1,000 estão abertas",
+    "title": "As vagas do programa fundador 1.000 estão abertas",
     "titleWithNumber": "O fundador #{{n}} é o próximo",
     "lead": "Garanta um assento fundador agora. A lista e a ordem permanecem lacradas até 1.000 carteiras verificadas entrarem.",
     "cta": "Torne-se um fundador",
@@ -153,7 +153,7 @@
     "note": "Blocos ao vivo da rede PEOPLE."
   },
   "final": {
-    "title": "A PEOPLE Mainnet Beta abre em 10 de dezembro. Garanta seu lugar no Founding 1,000.",
+    "title": "A PEOPLE Rede principal Beta abre em 10 de dezembro. Garanta seu lugar no programa fundador 1.000.",
     "body": "Cada relato de bug e cada pergunta confusa vai direto para o que construímos a seguir.",
     "ctaWallet": "Criar uma carteira grátis",
     "ctaExplore": "Veja o explorador",

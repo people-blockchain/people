@@ -8,20 +8,20 @@
     "done": "No ar",
     "in_progress": "Em curso",
     "planned_unapproved": "Planejado",
-    "live_on_testnet": "Na testnet",
+    "live_on_testnet": "Na rede de testes",
     "proposed_pending_vote": "Proposto / voto pendente"
   },
   "sectionTitles": {
     "done": "No ar",
     "in_progress": "Em curso",
     "planned_unapproved": "Planejado",
-    "live_on_testnet": "Na testnet",
+    "live_on_testnet": "Na rede de testes",
     "proposed_pending_vote": "Proposto / voto pendente"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "Testnet PEOPLE Blockchain (EVM)",
-      "summary": "Evolução do testnet PEOPLE Blockchain em EVM. Etapa 1 (chain/) em curso; o testnet público atual ainda no nó legacy people-node com RPC só leitura."
+      "title": "Rede de testes PEOPLE Blockchain (EVM)",
+      "summary": "Evolução do rede de testes PEOPLE Blockchain em EVM. Etapa 1 (chain/) em curso; o rede de testes público atual ainda no nó legacy people-node com RPC só leitura."
     },
     "genesis-snapshot-0x": {
       "title": "Estado en genesis",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: fábrica, curva, AMM, NFT",
-      "summary": "Os módulos de protocolo já funcionam no nó testnet; o alvo é Solidity auditado no testnet PEOPLE Blockchain, incluindo AMM estilo Uniswap V2."
+      "summary": "Os módulos de protocolo já funcionam no nó rede de testes; o alvo é Solidity auditado no rede de testes PEOPLE Blockchain, incluindo AMM estilo Unitroca V2."
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
@@ -37,7 +37,7 @@
     },
     "tokenomics-1b-ppl": {
       "title": "1 mil millones de PPL",
-      "summary": "1B PPL fixo: anos 1–4 com 0% inflação; pool 200M com 6/5/5/4% + 30% taxas; recompensas do 35% comunitário; do ano 5 máx. 2%/ano por voto; a venda de PPL abre em 10 de dezembro de 2026 como PEOPLE Mainnet Beta (transferências após ~1.000 participantes verificados). Taxas 30/25/20/10/15/0 em /tokenomics e /how-it-works."
+      "summary": "1B PPL fixo: anos 1–4 com 0% inflação; pool 200M com 6/5/5/4% + 30% taxas; recompensas do 35% comunitário; do ano 5 máx. 2%/ano por voto; a venda de PPL abre em 10 de dezembro de 2026 como PEOPLE Rede principal Beta (transferências após ~1.000 participantes verificados). Taxas 30/25/20/10/15/0 em /tokenomics e /how-it-works."
     },
     "discover-feed": {
       "title": "Feed de projetos",
@@ -53,7 +53,7 @@
     },
     "community-ai-agent-wallet": {
       "title": "Agentes de IA da comunidade",
-      "summary": "Tesouro multisig com limites, lista branca e mudanças só por voto — visível no explorer."
+      "summary": "Tesouro multifirma com limites, lista branca e mudanças só por voto — visível no explorador."
     },
     "oz-contract-builder": {
       "title": "Constructor de contratos",
@@ -65,7 +65,7 @@
     },
     "ai-governance-summaries": {
       "title": "Resúmenes IA de votos",
-      "summary": "Explicaciones breves y neutrales de votaciones on-chain."
+      "summary": "Explicaciones breves y neutrales de votaciones na cadeia."
     },
     "rewards-proof-of-humanity": {
       "title": "Recompensas con prueba de humanidad",
@@ -76,7 +76,7 @@
       "summary": "Registro de agentes y pagos compatibles con estándares emergentes."
     },
     "no-agent-memecoins": {
-      "title": "Sin memecoins para agentes",
+      "title": "Sin moedas meme para agentes",
       "summary": "Los agentes sirven al trabajo comunitario, no a lanzar memes — política pendiente."
     },
     "site-wide-wallet-connect-modal": {
@@ -84,7 +84,7 @@
       "summary": "Conecte ou crie uma carteira em um modal em qualquer página, sem sair da tela atual. Integração em todo o site."
     },
     "cosmos-evm-smart-accounts": {
-      "title": "Contas inteligentes no testnet",
+      "title": "Contas inteligentes no rede de testes",
       "summary": "ERC-4337 ou equivalente: login com Google, e-mail ou passkey; carteira criada automaticamente, sem frase semente (exportação opcional). No cadastro: «Criar carteira com Google/e-mail» ou «Conectar a sua». Sem gas: as primeiras N transações de novatos pagas por paymaster do fundo da comunidade ou do projeto."
     },
     "ai-monthly-community-report": {
@@ -101,15 +101,15 @@
     },
     "founders-stage2-points-antibot": {
       "title": "Um milhão de fundadores — etapa 2: pontos e anti-bot",
-      "summary": "Pontos diários por ações reais na testnet (swap, feed, token, NFT, pool, voto) e pontuação anti-Sybil; pontos de indicação só após o convidado verificar e agir."
+      "summary": "Pontos diários por ações reais na rede de testes (troca, feed, token, NFT, pool, voto) e pontuação anti-Sybil; pontos de indicação só após o convidado verificar e agir."
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Um milhão de fundadores — etapa 3: registro e parte Growth",
-      "summary": "Registro on-chain na 97401; participação vitalícia no Growth Pool (Preliminary 10% / 3%) — contratos novos, sujeito a aprovação vs Beta 70/30."
+      "summary": "Registro na cadeia na 97401; participação vitalícia no Growth Pool (Preliminary 10% / 3%) — contratos novos, sujeito a aprovação vs Beta 70/30."
     },
     "founders-stage4-grants-mainnet-conversion": {
-      "title": "Um milhão de fundadores — etapa 4: subsídios e mainnet",
-      "summary": "Subsídios do community pool a projetos com pessoas reais; marcos 10k/100k/1M; conversão de pontos em PPL (Preliminary: bucket 35%, 20% imediato, 12 meses ativos, stake +25%)."
+      "title": "Um milhão de fundadores — etapa 4: subsídios e rede principal",
+      "summary": "Subsídios do community pool a projetos com pessoas reais; marcos 10k/100k/1M; conversão de pontos em PPL (Preliminary: bucket 35%, 20% imediato, 12 meses ativos, delegação +25%)."
     },
     "founders-stage5-ambassadors-ai-bot": {
       "title": "Um milhão de fundadores — etapa 5: embaixadores e bot IA",
@@ -137,11 +137,11 @@
     },
     "token-project-pages-lightpaper": {
       "title": "Páginas de projeto de token e lightpaper",
-      "summary": "O formulário de lançamento recolhe objetivo, distribuição, vesting, equipa e ligações; o site constrói uma página de projeto com gráfico de tokenomics e lightpaper curto (extensível a white paper), descarga PDF e incorporação. Apenas planeamento."
+      "summary": "O formulário de lançamento recolhe objetivo, distribuição, desbloqueio gradual, equipa e ligações; o site constrói uma página de projeto com gráfico de tokenomics e lightpaper curto (extensível a white paper), descarga PDF e incorporação. Apenas planeamento."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Migração para mainnet via snapshot do testnet",
-      "summary": "Mover projetos para a mainnet usando um snapshot de saldos no testnet; cada projeto confirma a tokenomics antes da migração. Apenas planeamento."
+      "title": "Migração para rede principal via snapshot do rede de testes",
+      "summary": "Mover projetos para a rede principal usando um snapshot de saldos no rede de testes; cada projeto confirma a tokenomics antes da migração. Apenas planeamento."
     },
     "ambassador-promo-kit": {
       "title": "Kit promocional para embaixadores",
@@ -149,7 +149,7 @@
     },
     "app-builder-audited-templates": {
       "title": "App Builder: templates auditados para apps (clube com acesso via NFT, votação DAO, assinatura, loja USDC, sorteio), sem código",
-      "summary": "Após a mainnet: um App Builder com templates auditados sem código para apps comuns — clube com acesso via NFT, votação DAO, assinatura, loja USDC e sorteio. Apenas planejamento; não implementado."
+      "summary": "Após a rede principal: um App Builder com templates auditados sem código para apps comuns — clube com acesso via NFT, votação DAO, assinatura, loja USDC e sorteio. Apenas planejamento; não implementado."
     },
     "people-node-device": {
       "title": "PEOPLE Node",

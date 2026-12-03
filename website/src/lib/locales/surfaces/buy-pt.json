@@ -7,7 +7,7 @@
     "eyebrow": "Venda de PPL",
     "headline": "Quanto antes você comprar, menor será o preço.",
     "lead": "Cada compra sobe a curva, então quem chega depois paga mais. É por isso que a abertura importa. Você pode vender de volta após 30 dias.",
-    "subUpcoming": "A venda de PPL abre em {date} como PEOPLE Mainnet Beta.",
+    "subUpcoming": "A venda de PPL abre em {date} como PEOPLE Rede principal Beta.",
     "subWhitelist": "A venda de PPL está aberta. Só pessoas verificadas podem comprar.",
     "subOpen": "A venda de PPL está aberta. Qualquer pessoa verificada pode comprar.",
     "subEnded": "A venda de PPL terminou.",
@@ -40,7 +40,7 @@
       },
       {
         "before": "A maior parte dos tokens vai para quem está por dentro, antes de todos.",
-        "after": "{communityPct} de todo o PPL é para a comunidade. A equipe recebe {teamPct}, liberados ao longo de {teamVesting}."
+        "after": "{communityPct} de todo o PPL é para a comunidade. A equipe recebe {teamPct}, liberados ao longo de {teamDesbloqueio gradual}."
       }
     ]
   },
@@ -58,7 +58,7 @@
     "chartEnd": "{price} quando a curva fecha",
     "axisSold": "PPL vendido",
     "detailsToggle": "Detalhes: a fórmula",
-    "details": "É uma curva de preço (bonding curve): preço = {start} × e^(k·x), em que x são os milhões de PPL vendidos e k = ln(50)/100. Cada compra move o preço para cima na curva, cada revenda o move para baixo. Há {supply} PPL na curva. Ela fecha quando {graduation} forem arrecadados (a cerca de {end} por PPL) ou {term} após a abertura, o que acontecer primeiro."
+    "details": "É uma curva de preço (curva de preços): preço = {start} × e^(k·x), em que x são os milhões de PPL vendidos e k = ln(50)/100. Cada compra move o preço para cima na curva, cada revenda o move para baixo. Há {supply} PPL na curva. Ela fecha quando {graduation} forem arrecadados (a cerca de {end} por PPL) ou {term} após a abertura, o que acontecer primeiro."
   },
   "how": {
     "eyebrow": "Como comprar",
@@ -74,7 +74,7 @@
       },
       {
         "title": "PPL direto na sua carteira PEOPLE",
-        "body": "Você paga em USDC ou USDT, e o PPL é creditado na hora no seu endereço na PEOPLE Mainnet Beta."
+        "body": "Você paga em USDC ou USDT, e o PPL é creditado na hora no seu endereço na PEOPLE Rede principal Beta."
       }
     ],
     "verifyLink": "Como se verificar"
@@ -127,8 +127,8 @@
     "details": [
       "A reserva são os USDC guardados no contrato de venda. As recompras são pagas com ela, e as taxas de recompra ficam nela. Quanto menor a reserva, menor o limite diário de recompra. A recompra continua funcionando depois que a curva fecha, até a reserva ir para a liquidez.",
       "A reserva só sai do contrato como liquidez de PPL, quando a curva fecha ou quando a rede PEOPLE é lançada, e só depois de um aviso público de {releaseDays} dias. Durante o aviso, novas compras param, mas a recompra continua funcionando.",
-      "Tesouraria: uma carteira multisig ({signersM} de {signersN} assinaturas) que recebe os outros {treasuryPct} de cada compra.",
-      "O multisig pode pausar as compras e a recompra, e ajustar dentro de limites fixos, com 48 horas de atraso, a proteção contra spam: quantas compras e vendas por dia e o valor mínimo. Não pode sacar a reserva para si: a reserva só pode ir para um contrato de liquidez de PPL anunciado com 30 dias de antecedência. Não pode mudar a fórmula, os limites por endereço ou as taxas, nem prorrogar a venda.",
+      "Tesouraria: uma carteira multifirma ({signersM} de {signersN} assinaturas) que recebe os outros {treasuryPct} de cada compra.",
+      "O multifirma pode pausar as compras e a recompra, e ajustar dentro de limites fixos, com 48 horas de atraso, a proteção contra spam: quantas compras e vendas por dia e o valor mínimo. Não pode sacar a reserva para si: a reserva só pode ir para um contrato de liquidez de PPL anunciado com 30 dias de antecedência. Não pode mudar a fórmula, os limites por endereço ou as taxas, nem prorrogar a venda.",
       "A venda dura até arrecadar {graduation} ou {term} após a abertura, o que acontecer primeiro. O PPL não vendido vai para o Community Pool. As compras são definitivas.",
       "Equipe: {teamPct} de todo o PPL. Nada nos primeiros {cliff}; depois, mensalmente ao longo de {linear}, contando a partir do lançamento completo da rede."
     ]
@@ -143,7 +143,7 @@
       },
       {
         "q": "Quando posso enviar PPL para outras pessoas?",
-        "a": "O PPL é creditado na PEOPLE Mainnet Beta logo após a compra. Esta é a rede principal real da PEOPLE, em um estágio inicial que chamamos de beta, por isso alguns limites ainda se aplicam. No início a rede só recebe PPL: as transferências entre pessoas abrem após cerca de 1.000 participantes verificados. Até lá, você pode revender o PPL à reserva conforme as regras acima."
+        "a": "O PPL é creditado na PEOPLE Rede principal Beta logo após a compra. Esta é a rede principal real da PEOPLE, em um estágio inicial que chamamos de beta, por isso alguns limites ainda se aplicam. No início a rede só recebe PPL: as transferências entre pessoas abrem após cerca de 1.000 participantes verificados. Até lá, você pode revender o PPL à reserva conforme as regras acima."
       },
       {
         "q": "De quais redes posso pagar?",
@@ -178,7 +178,7 @@
       },
       {
         "marker": "***",
-        "text": "As revisões assistidas por IA citadas acima foram feitas pela equipe do projeto. Não são uma auditoria de segurança, e ainda não houve auditoria externa. Um bug bounty reduz o risco, mas não o elimina: nenhuma revisão prova que um software não tem defeitos."
+        "text": "As revisões assistidas por IA citadas acima foram feitas pela equipe do projeto. Não são uma auditoria de segurança, e ainda não houve auditoria externa. Um bug incentivo reduz o risco, mas não o elimina: nenhuma revisão prova que um software não tem defeitos."
       }
     ]
   },
@@ -225,13 +225,13 @@
     "basePayHint": "A venda é na Base. Pague com USDC ou USDT — o USDT é convertido em USDC primeiro.",
     "bridgeHint": "Escolha sua rede e seu token no widget abaixo. Eles são trocados automaticamente por USDC na Base (via LI.FI); depois confirme a compra.",
     "stableUsdtOption": "USDT (convertido em USDC)",
-    "usdtConvertHint": "Pague com USDT: primeiro converte para USDC e a compra segue em USDC. Taxa de swap pequena.",
+    "usdtConvertHint": "Pague com USDT: primeiro converte para USDC e a compra segue em USDC. Taxa de troca pequena.",
     "usdtSwapTitle": "Converter USDT em USDC",
     "usdtSwapAwaiting": "Converta seu USDT acima para liberar o botão de compra.",
     "usdtSwapReady": "Convertido. Conclua a compra em USDC abaixo.",
     "bridgePanelTitle": "Troca por USDC na Base",
     "bridgeNeedWallet": "Conecte uma carteira primeiro: os USDC chegarão ao endereço dela na Base.",
-    "bridgeReady": "Bridge concluído — finalize a compra na Base abaixo.",
+    "bridgeReady": "Ponte concluída — conclua a compra na Base abaixo.",
     "autoBuyReceived": "Pagamento recebido: confirme na carteira a compra de PPL por {amount}.",
     "autoBuyBelowMin": "Pagamento recebido ({amount}), mas abaixo da compra mínima de {min}. Adicione fundos para continuar.",
     "autoBuyCta": "Comprar na {chain}",
@@ -273,14 +273,14 @@
     "riskTitle": "Aviso de risco",
     "riskBody": "Criptoativos envolvem risco: o preço pode cair, talvez você não consiga vender de imediato e as compras não são reembolsáveis. Use apenas dinheiro que você possa perder.",
     "riskMoreToggle": "Todos os riscos",
-    "riskMore": "Além disso: o PPL é creditado na PEOPLE Mainnet Beta logo após a compra, e as transferências entre pessoas abrem após cerca de 1.000 participantes verificados. A venda de volta à reserva é só para usuários verificados, 30 dias após cada compra e dentro dos limites diários. O contrato de venda foi revisado apenas por modelos de IA; ainda não houve auditoria externa. O multisig do projeto pode pausar as compras e a venda de volta.",
+    "riskMore": "Além disso: o PPL é creditado na PEOPLE Rede principal Beta logo após a compra, e as transferências entre pessoas abrem após cerca de 1.000 participantes verificados. A venda de volta à reserva é só para usuários verificados, 30 dias após cada compra e dentro dos limites diários. O contrato de venda foi revisado apenas por modelos de IA; ainda não houve auditoria externa. O multifirma do projeto pode pausar as compras e a venda de volta.",
     "saleTermsNote": "A venda dura até esgotar (a curva fecha ao arrecadar US$ 4M) ou 24 meses após a abertura, o que ocorrer primeiro. Não há prorrogação. Os PPL não vendidos vão para o Community Pool. Não há reembolsos: toda compra é definitiva.",
     "termsAgree": "Ao comprar, você aceita os {terms}.",
     "termsLink": "Termos",
     "help": "Precisa de ajuda? {support}",
     "supportLink": "Suporte",
     "noWalletHint": "Sem carteira? Crie ou importe um PEOPLE Wallet, ou conecte MetaMask / WalletConnect. Para pagar, precisa de USDC na Base nessa carteira.",
-    "sellBackTerms": "Venda de volta à reserva apenas para usuários verificados. Cada compra pode ser vendida 30 dias depois de feita, pelo preço da curva no momento da venda. Limites: 2% da reserva em qualquer janela móvel de 24 horas para todos juntos, e US$ 2.000 por endereço numa janela móvel de 24 horas. O PPL volta para a carteira de venda na PEOPLE Mainnet Beta e não é queimado. Taxa de 1,5%; 3% só sobre a parte das vendas dessas 24 horas acima de 1% da reserva. Continua aberta depois que a curva fecha, até a reserva ir para a liquidez. Você recebe em USDC na rede Base.",
+    "sellBackTerms": "Venda de volta à reserva apenas para usuários verificados. Cada compra pode ser vendida 30 dias depois de feita, pelo preço da curva no momento da venda. Limites: 2% da reserva em qualquer janela móvel de 24 horas para todos juntos, e US$ 2.000 por endereço numa janela móvel de 24 horas. O PPL volta para a carteira de venda na PEOPLE Rede principal Beta e não é queimado. Taxa de 1,5%; 3% só sobre a parte das vendas dessas 24 horas acima de 1% da reserva. Continua aberta depois que a curva fecha, até a reserva ir para a liquidez. Você recebe em USDC na rede Base.",
     "feesTitle": "Taxas e prazos",
     "feesBody": "Taxas: a da rede Base (gas), paga em ETH — geralmente cerca de US$ 0,01; a de troca ou ponte da LI.FI — mostrada no widget antes de confirmar; a de venda de volta à reserva — 1,5%, e 3% só sobre a parte das vendas em 24 horas móveis acima de 1% da reserva.",
     "timingBody": "Uma compra na Base é confirmada em segundos. Pagamentos de outras redes costumam chegar em 1–20 minutos. Os pagamentos da venda de volta são feitos em USDC na rede Base.",
@@ -373,7 +373,7 @@
     },
     "success": {
       "title": "Compra concluída",
-      "credited": "{ppl} PPL creditados na PEOPLE Mainnet Beta em {address}",
+      "credited": "{ppl} PPL creditados na PEOPLE Rede principal Beta em {address}",
       "tx": "Ver transação",
       "unlock": "A venda de volta abre em {date}",
       "again": "Comprar mais PPL"
@@ -401,11 +401,11 @@
       "receive": "Você recebe",
       "amount": "PPL a vender",
       "max": "Máximo",
-      "burning": "Devolvendo PPL para a carteira de venda na PEOPLE Mainnet Beta…",
+      "burning": "Devolvendo PPL para a carteira de venda na PEOPLE Rede principal Beta…",
       "attesting": "Conferindo a devolução…",
       "selling": "Pagando USDC na Base…",
       "done": "Venda concluída. O USDC é pago na Base.",
-      "payoutNote": "O PPL volta para a carteira de venda na PEOPLE Mainnet Beta e você recebe USDC na rede Base.",
+      "payoutNote": "O PPL volta para a carteira de venda na PEOPLE Rede principal Beta e você recebe USDC na rede Base.",
       "error": "A venda não foi concluída. Tente de novo.",
       "rejected": "Você recusou o pedido na carteira.",
       "notConfigured": "A venda ainda não está disponível.",

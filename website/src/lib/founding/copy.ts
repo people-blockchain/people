@@ -525,7 +525,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       eyebrow: "Founding 1,000 Vault · PEOPLE Mainnet Beta (10 dez)",
       title: "Garanta um lugar grátis no Founding 1,000 Vault antes de 10 dez",
       lead: "Participe do sorteio Founding 1,000 Bounty Draw por PPL extras do pool da Temporada 1 e ative seu link de indicação de 7% em USDC.",
-      rewardNote: "Recompensa do pool de bounty, não rendimento financeiro.",
+      rewardNote: "Recompensa do fundo de incentivos, não rendimento financeiro.",
       sealedFraming:
         "A lista e a ordem permanecem seladas até que 1.000 carteiras verificadas confirmem — desbloqueando transferências e o sorteio Founding 1,000 PPL.",
       primaryTgCta: "Verificar no Telegram (20s)",
@@ -648,7 +648,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       eyebrow: "Founding 1,000 Vault · PEOPLE Mainnet Beta (10 déc)",
       title: "Réservez une place gratuite dans Founding 1,000 Vault avant le 10 déc",
       lead: "Participez au tirage Founding 1,000 Bounty Draw pour des PPL bonus de la Saison 1 et activez votre lien de parrainage à 7 % USDC.",
-      rewardNote: "Récompense du pool de bounty, pas un rendement financier.",
+      rewardNote: "Récompense du fonds d'incitation, pas un rendement financier.",
       sealedFraming:
         "La liste et l'ordre restent scellés jusqu'à ce que 1 000 portefeuilles vérifiés soient verrouillés — débloquant les transferts et le tirage Founding 1,000 PPL.",
       primaryTgCta: "Vérifier sur Telegram (20s)",
@@ -771,7 +771,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       eyebrow: "Founding 1,000 Vault · PEOPLE Mainnet Beta (10. Dez.)",
       title: "Kostenlosen Platz im Founding 1,000 Vault vor dem 10. Dez. sichern",
       lead: "Nehmen Sie am Founding 1,000 Bounty Draw für Bonus-PPL aus dem Season-1-Pool teil und aktivieren Sie Ihren 7 % USDC Empfehlungslink.",
-      rewardNote: "Bounty-Pool-Belohnung, keine finanzielle Rendite.",
+      rewardNote: "Belohnung aus dem Incentive-Pool, keine finanzielle Rendite.",
       sealedFraming:
         "Liste & Reihenfolge bleiben versiegelt, bis 1.000 verifizierte Wallets gesichert sind — das schaltet Transfers und den Founding 1,000 PPL Bounty Draw frei.",
       primaryTgCta: "In Telegram verifizieren (20s)",
@@ -894,7 +894,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       eyebrow: "Founding 1,000 Vault · PEOPLE Mainnet Beta (10° dic)",
       title: "Prenota un posto gratuito nel Founding 1,000 Vault prima del 10° dic",
       lead: "Partecipa all'estrazione Founding 1,000 Bounty Draw per PPL bonus dal pool della Stagione 1 e attiva il tuo link referral al 7% in USDC.",
-      rewardNote: "Ricompensa del pool bounty, non rendimento finanziario.",
+      rewardNote: "Ricompensa del fondo incentivi, non rendimento finanziario.",
       sealedFraming:
         "Elenco e ordine restano sigillati finché 1.000 portafogli verificati non sono bloccati — sbloccando i trasferimenti e il Founding 1,000 PPL Bounty Draw.",
       primaryTgCta: "Verifica su Telegram (20s)",

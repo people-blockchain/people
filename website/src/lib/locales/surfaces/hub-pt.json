@@ -6,7 +6,7 @@
     "headlineSecondary": "",
     "slogan": "Criado por pessoas. Para a comunidade.",
     "valueLine": "A comunidade participa no valor criado pela rede.",
-    "lead": "Construído pela comunidade. Partilhado pela comunidade. Pessoas comuns participam na emissão, no encaminhamento de taxas de rede e no Growth-referral — enquanto validadores dedicados asseguram o consenso. Os participantes não são validadores.",
+    "lead": "Construído pela comunidade. Partilhado pela comunidade. Pessoas comuns participam na emissão, no encaminhamento de taxas de rede e no Growth-indicação — enquanto validadores dedicados asseguram o consenso. Os participantes não são validadores.",
     "unlike": "Numa blockchain típica, os utilizadores sobretudo pagam taxas. Aqui, a participação da comunidade está desenhada na economia.",
     "ctaJoin": "Participar",
     "ctaHow": "Como funciona",
@@ -27,7 +27,7 @@
       {
         "id": "partner",
         "value": "70/30",
-        "title": "Growth-referral",
+        "title": "Growth-indicação",
         "note": "Duas linhas pagas: L1 70% · L2 30% do orçamento de recompensa Growth."
       }
     ],
@@ -53,7 +53,7 @@
       {
         "id": "lines",
         "label": "Duas linhas: L1 70% → L2 30%",
-        "sub": "Duas linhas pagas de Growth-referral"
+        "sub": "Duas linhas pagas de Growth-indicação"
       }
     ]
   },
@@ -61,7 +61,7 @@
     "id": "community-value",
     "tag": "PORQUE PARTICIPAR",
     "title": "Três formas distintas de a comunidade participar",
-    "subtitle": "A emissão de tokens, as taxas de rede e o Growth-referral são três mecanismos separados. Nunca se fundem num pagamento pessoal.",
+    "subtitle": "A emissão de tokens, as taxas de rede e o Growth-indicação são três mecanismos separados. Nunca se fundem num pagamento pessoal.",
     "cards": [
       {
         "id": "allocation",
@@ -81,26 +81,26 @@
       },
       {
         "id": "partner",
-        "kicker": "GROWTH-REFERRAL",
+        "kicker": "GROWTH-INDICACAO",
         "title": "L1 70% · L2 30% do orçamento de recompensa Growth",
-        "body": "O Growth Pool (15% das taxas elegíveis) financia duas linhas de referral pagas: L1 a 70% e L2 a 30% do orçamento de recompensa Growth. Distinto da oferta Token Factory e da divisão de taxas repartição de taxas do protocolo.",
+        "body": "O Growth Pool (15% das taxas elegíveis) financia duas linhas de indicação pagas: L1 a 70% e L2 a 30% do orçamento de recompensa Growth. Distinto da oferta Token Factory e da divisão de taxas repartição de taxas do protocolo.",
         "href": "#partner",
-        "cta": "Growth-referral"
+        "cta": "Growth-indicação"
       }
     ]
   },
   "partner": {
     "id": "partner",
-    "tag": "GROWTH-REFERRAL",
+    "tag": "GROWTH-INDICACAO",
     "title": "Tu → L1 → L2",
     "subtitle": "Pagamento Growth Beta ativo: L1 70% · L2 30% do orçamento de recompensa Growth. O Growth Pool é 15% das taxas elegíveis. Distinto dos destinos repartição de taxas do protocolo de taxas de rede e dos Até 27% de cada novo token que vão para o pool da comunidade.",
     "you": "Tu",
     "budgetNote": "As percentagens são quotas do orçamento de recompensa Growth depois de o repartição de taxas do protocolo encaminhar 15% das taxas elegíveis para o Growth Pool — não quotas de cada taxa de rede.",
-    "detailsTitle": "Como funciona o Growth-referral",
+    "detailsTitle": "Como funciona o Growth-indicação",
     "details": [
       {
         "title": "Duas linhas pagas",
-        "body": "L1 (referral direto) recebe 70% e L2 (segundo nível) recebe 30% do orçamento ativo de recompensa Growth."
+        "body": "L1 (indicação direto) recebe 70% e L2 (segundo nível) recebe 30% do orçamento ativo de recompensa Growth."
       },
       {
         "title": "Separado de taxas e tokens",
@@ -108,7 +108,7 @@
       },
       {
         "title": "Este sítio",
-        "body": "Não há login nem painel de referral neste sítio público. O Growth-referral vive com a participação na rede."
+        "body": "Não há login nem painel de indicação neste sítio público. O Growth-indicação vive com a participação na rede."
       }
     ]
   },
@@ -142,7 +142,7 @@
       {
         "num": "04",
         "title": "Participa na economia",
-        "body": "Paga taxas de Token Factory e de cunhagem NFT a partir da mesma carteira. A quota de Até 27% para o pool da comunidade em novos tokens, as taxas de rede e o Growth-referral continuam três mecanismos separados.",
+        "body": "Paga taxas de Token Factory e de cunhagem NFT a partir da mesma carteira. A quota de Até 27% para o pool da comunidade em novos tokens, as taxas de rede e o Growth-indicação continuam três mecanismos separados.",
         "href": "/create",
         "cta": "Criar"
       }
@@ -239,7 +239,7 @@
       {
         "id": "validator",
         "title": "VALIDATOR",
-        "summary": "Nós com stake que propõem e atestam.",
+        "summary": "Nós com delegação que propõem e atestam.",
         "detail": "Os validadores são infraestrutura dedicada. Telemóveis e navegadores não produzem blocos."
       },
       {
@@ -267,7 +267,7 @@
     "id": "ppl",
     "tag": "ATIVO NATIVO",
     "title": "People (PPL)",
-    "summary": "People é o ativo nativo de Blockchain para a comunidade. Ticker: PPL.",
+    "summary": "People é o ativo nativo de Blockchain para a comunidade. Símbolo: PPL.",
     "cards": [
       {
         "title": "UTILIDADE",
@@ -304,7 +304,7 @@
       },
       {
         "label": "Rede pública",
-        "value": "A testnet pública v2 está a correr. A PEOPLE Mainnet Beta abre em 10 de dezembro de 2026."
+        "value": "A rede de testes pública v2 está a correr. A PEOPLE Rede principal Beta abre em 10 de dezembro de 2026."
       }
     ],
     "caveat": ""
@@ -359,7 +359,7 @@
     "steps": [
       {
         "title": "Criar",
-        "body": "Usa o formulário Token Factory: imagem, nome, ticker, oferta, depois paga em PPL."
+        "body": "Usa o formulário Token Factory: imagem, nome, símbolo, oferta, depois paga em PPL."
       },
       {
         "title": "Lançar",
@@ -374,12 +374,12 @@
         "body": "Compra e vende na curva de lançamento e depois troca no pool AMM token/PPL ativo."
       }
     ],
-    "expandTitle": "Curva de lançamento, liquidez, vesting",
+    "expandTitle": "Curva de lançamento, liquidez, desbloqueio gradual",
     "expandItems": [
       "O preço de lançamento usa uma curva de produto constante com matemática inteira exata.",
       "Uma taxa de protocolo na curva é encaminhada pela economia de taxas de rede.",
       "A divisão padrão de lançamento inclui Até 27% obrigatórios da oferta desse token para o próprio pool da comunidade (não é uma taxa de rede em PPL).",
-      "O vesting do criador mantém a maior parte da sua quota a desbloquear ao longo do tempo, para a comunidade não ser despejada no primeiro dia."
+      "O desbloqueio gradual do criador mantém a maior parte da sua quota a desbloquear ao longo do tempo, para a comunidade não ser despejada no primeiro dia."
     ],
     "createCta": "Abrir Token Factory",
     "nftCta": "Criar um NFT",
@@ -431,15 +431,15 @@
         "items": [
           "Livro, contabilidade comunitária e encaminhamento de taxas de rede.",
           "Criação de tokens e mercados de curva de lançamento.",
-          "Participação da comunidade na emissão, taxas e Growth-referral."
+          "Participação da comunidade na emissão, taxas e Growth-indicação."
         ]
       },
       {
         "id": "testnet",
-        "title": "TESTNET",
+        "title": "REDE DE TESTES",
         "items": [
-          "Uma testnet pública está a correr.",
-          "A PEOPLE Mainnet Beta abre em 10 de dezembro de 2026; os tokens de teste não têm valor."
+          "Uma rede de testes pública está a correr.",
+          "A PEOPLE Rede principal Beta abre em 10 de dezembro de 2026; os tokens de teste não têm valor."
         ]
       },
       {
