@@ -1,4 +1,5 @@
 import type { Language } from "./preferences";
+import { resolveLocaleCopy } from "./locale-strict";
 
 /**
  * Public copy for /transparency ("Team & transparency").
@@ -385,6 +386,7 @@ const base: Record<string, TransparencyCopy> = { en, ru };
 export const transparencyCopy: Record<Language, TransparencyCopy> = new Proxy(
   base as unknown as Record<Language, TransparencyCopy>,
   {
-    get: (target, prop: string) => target[prop as keyof typeof target] ?? target.en,
+    get: (_target, prop: string) =>
+      resolveLocaleCopy("transparency", prop as Language, base as Record<Language, TransparencyCopy>),
   }
 );

@@ -1,4 +1,5 @@
 import type { Language } from "@/lib/preferences";
+import { resolveLocaleCopy } from "@/lib/locale-strict";
 
 export type BugReportCopy = {
   fabLabel: string;
@@ -108,6 +109,7 @@ const baseBugReportCopy: Partial<Record<Language, BugReportCopy>> = {
 export const bugReportCopy: Record<Language, BugReportCopy> = new Proxy(
   baseBugReportCopy as Record<Language, BugReportCopy>,
   {
-    get: (target, prop: string) => target[prop as Language] ?? target.en,
+    get: (_target, prop: string) =>
+      resolveLocaleCopy("bug-reports", prop as Language, baseBugReportCopy as Record<Language, BugReportCopy>),
   },
 );

@@ -11,6 +11,7 @@ import tokenomicsTr from "./locales/surfaces/tokenomics-tr.json" with { type: "j
 import tokenomicsVi from "./locales/surfaces/tokenomics-vi.json" with { type: "json" };
 import tokenomicsZh from "./locales/surfaces/tokenomics-zh.json" with { type: "json" };
 import type { AllocationId } from "./tokenomics";
+import { resolveLocaleCopy } from "./locale-strict";
 
 export type TokenomicsCopy = {
   tag: string;
@@ -312,6 +313,7 @@ const base: Record<string, TokenomicsCopy> = {
 export const tokenomicsCopy: Record<Language, TokenomicsCopy> = new Proxy(
   base as unknown as Record<Language, TokenomicsCopy>,
   {
-    get: (target, prop: string) => target[prop as keyof typeof target] ?? target.en,
+    get: (_target, prop: string) =>
+      resolveLocaleCopy("tokenomics", prop as Language, base as Record<Language, TokenomicsCopy>),
   }
 );

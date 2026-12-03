@@ -624,12 +624,12 @@ export const zh: LocaleContent = {
         },
         {
           "step": "03",
-          "name": "TOKENS / NFTs / PROJECTS",
+          "name": "代币 / NFT / 项目",
           "desc": "多元化的数字资产构成活跃的本地微观经济体"
         },
         {
           "step": "04",
-          "name": "ACTIVITY",
+          "name": "链上活动",
           "desc": "链上兑换、转账、铸造及与创作者的互动"
         },
         {
@@ -668,7 +668,7 @@ export const zh: LocaleContent = {
         },
         {
           "step": "02",
-          "name": "10% TOKEN SUPPLY",
+          "name": "10% 代币供应量",
           "desc": "强制将 10% 代币总供应量划拨用于社区分发"
         },
         {
@@ -695,12 +695,12 @@ export const zh: LocaleContent = {
         },
         {
           "step": "03",
-          "name": "TOKENS / NFTs / PROJECTS",
+          "name": "代币 / NFT / 项目",
           "desc": "多元化的数字资产构成活跃的本地微观经济"
         },
         {
           "step": "04",
-          "name": "TRANSACTIONS & ACTIVITY",
+          "name": "交易与链上活动",
           "desc": "链上兑换、转账、铸造及与创作者的互动"
         },
         {

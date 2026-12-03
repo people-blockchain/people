@@ -11,6 +11,7 @@ import swapRu from "./locales/surfaces/swap-ru.json" with { type: "json" };
 import swapTr from "./locales/surfaces/swap-tr.json" with { type: "json" };
 import swapVi from "./locales/surfaces/swap-vi.json" with { type: "json" };
 import swapZh from "./locales/surfaces/swap-zh.json" with { type: "json" };
+import { resolveLocaleCopy } from "./locale-strict";
 
 export type SwapCopyContent = typeof swapEn;
 
@@ -32,6 +33,7 @@ const baseSwapCopy: Record<string, SwapCopyContent> = {
 export const swapCopy: Record<Language, SwapCopyContent> = new Proxy(
   baseSwapCopy as unknown as Record<Language, SwapCopyContent>,
   {
-    get: (target, prop: string) => target[prop as keyof typeof target] ?? target.en,
+    get: (target, prop: string) =>
+      resolveLocaleCopy("swap", prop as Language, baseSwapCopy as Record<Language, SwapCopyContent>),
   }
 );
