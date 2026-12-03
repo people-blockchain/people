@@ -1,0 +1,109 @@
+{
+  "heroEyebrow": "Bóveda de los 1.000 · PEOPLE Mainnet Beta (10 dic.)",
+  "heroTitle": "Bóveda de los 1.000 fundadores",
+  "heroSub": "Las primeras 1.000 carteras verificadas desbloquean transferencias y el sorteo Bounty Draw de los 1.000 fundadores. El registro y el orden permanecen sellados hasta que esas carteras queden bloqueadas. Verifícate en Telegram en 20 segundos para obtener un lugar pendiente — hace falta una cartera conectada para fijar tu plaza entre los 1.000 fundadores y tu boleto del Bounty Draw. El programa Million Founders continúa después de los primeros 1.000.",
+  "heroCta": "Verificar y unirme",
+  "heroCtaHow": "Cómo funcionan los números",
+  "counterLabel": "personas verificadas",
+  "counterGoal": "meta",
+  "counterLive": "Conteo en vivo desde la verificación Human Passport en PEOPLE.",
+  "counterStub": "El registro y el orden permanecen sellados hasta que 1.000 carteras verificadas queden bloqueadas.",
+  "vaultCalloutTitle": "Las primeras 1.000 carteras verificadas desbloquean transferencias y el Bounty Draw de los 1.000 fundadores",
+  "vaultCalloutBody": "El registro y el orden permanecen sellados hasta que 1.000 carteras verificadas queden bloqueadas. No se muestra un contador de altas en vivo mientras el registro está sellado.",
+  "disclaimer": "Los detalles preliminares del programa pueden cambiar antes de PEOPLE Mainnet Beta. No es asesoramiento financiero. Sin promesa de ingresos ni de subida del precio del token.",
+  "nftEyebrow": "Founder NFT",
+  "nftTitle": "Tu Founder NFT numerado gratis",
+  "nftBody": "Cada persona verificada que se une antes de PEOPLE Mainnet Beta recibe un Founder NFT con su número público. Es gratis. El registro se escribe en el bloque génesis y permanece ahí — nunca habrá una segunda génesis.",
+  "nftBullets": [
+    "Gratis para fundadores verificados antes de PEOPLE Mainnet Beta",
+    "Tu número forma parte de la historia de la cadena desde el primer día",
+    "Los mismos derechos base para cada fundador — los números especiales añaden solo pequeñas ventajas puntuales"
+  ],
+  "tiersEyebrow": "Números de fundador",
+  "tiersTitle": "Niveles según cuándo te unes",
+  "tiersSub": "Tu nivel sigue el orden en que te verificaste. Dentro de cada nivel, tu número exacto se asigna con un sorteo público aleatorio justo cuando cierra el nivel — nadie elige su número.",
+  "tiers": [
+    {
+      "name": "Genesis",
+      "range": "1–100",
+      "note": "Los primeros cien fundadores verificados"
+    },
+    {
+      "name": "Vanguard",
+      "range": "101–1,000",
+      "note": "Constructores tempranos que dan forma a la red"
+    },
+    {
+      "name": "Builders",
+      "range": "1,001–10,000",
+      "note": "La ola central antes de la adopción masiva"
+    },
+    {
+      "name": "Settlers",
+      "range": "10,001–100,000",
+      "note": "Haciendo crecer la comunidad a escala"
+    },
+    {
+      "name": "Citizens",
+      "range": "100,001+",
+      "note": "Todos los que llegan después de los primeros cien mil"
+    }
+  ],
+  "specialEyebrow": "Números especiales",
+  "specialTitle": "Números especiales y últimos del nivel",
+  "specialBody": "Algunos números destacan: redondos o visualmente distintivos, y el último número de cada nivel. El último número de un nivel no va a quien se unió al final — se sortea de forma justa entre todos en ese nivel.",
+  "specialListTitle": "Qué números son especiales",
+  "specialList": [
+    "Del #1 al #9",
+    "Dígitos repetidos, como 77, 888 o 8888",
+    "Números redondos: 1,000, 10,000, 100,000 y 500,000",
+    "La secuencia 12345",
+    "El último número de cada nivel"
+  ],
+  "specialFixedNote": "Esta lista se publica y queda fija antes de abrir el registro. No cambiará después, para que todos puedan comprobar que el sorteo fue justo.",
+  "specialPerksTitle": "Qué obtiene un número especial — una vez",
+  "specialPerksBody": "Cada número especial recibe el mismo bono único. Es un agradecimiento, no dinero: sin pagos, sin promesas de precio ni descuentos permanentes. Los derechos base de fundador son iguales para todos.",
+  "sealEyebrow": "Ceremonia de génesis",
+  "sealTitle": "Sellado del bloque génesis",
+  "sealBody": "Cuando cierre la ventana de fundadores, PEOPLE celebrará una ceremonia pública de sellado del bloque génesis. Los nombres que opten por el mosaico público aparecerán juntos como una instantánea permanente de quienes iniciaron la red.",
+  "mosaicTitle": "Mosaico de fundadores",
+  "mosaicSub": "Un mosaico visual de nombres de fundadores estará activo en el sellado. La búsqueda por alias llegará entonces.",
+  "mosaicSearchLabel": "Buscar por alias",
+  "mosaicSearchPlaceholder": "Disponible en el sellado de génesis",
+  "mosaicSoon": "En el sellado",
+  "mosaicSearchHint": "La búsqueda por alias se abre cuando el bloque génesis queda sellado.",
+  "faqEyebrow": "FAQ",
+  "faqTitle": "Respuestas rápidas",
+  "faq": [
+    {
+      "q": "¿Es gratis?",
+      "a": "Sí. La verificación con Human Passport en PEOPLE es gratis, y tu Founder NFT es gratis antes de PEOPLE Mainnet Beta."
+    },
+    {
+      "q": "¿Puedo elegir mi número de fundador?",
+      "a": "No. Los números van ligados a tu nivel y se asignan con un sorteo aleatorio público y justo dentro del nivel. Nadie puede reservar un número favorito."
+    },
+    {
+      "q": "¿Hay pagos o recompensas garantizadas?",
+      "a": "No. Esta página trata de identidad e historia en el bloque génesis, no de pagos ni rendimientos de inversión."
+    },
+    {
+      "q": "¿Cómo me uno?",
+      "a": "Inicia sesión en PEOPLE, completa la verificación Human Passport y sigue los pasos de esta página. Usa la sección Verificar abajo cuando estés listo."
+    },
+    {
+      "q": "¿Qué es PEOPLE?",
+      "a": "PEOPLE es una blockchain comunitaria — creada por personas, para la comunidad. Los fundadores son humanos verificados que se unen antes de PEOPLE Mainnet Beta."
+    }
+  ],
+  "finalTitle": "Conviértete en fundador",
+  "finalSub": "Verifícate con Human Passport, reclama tu lugar entre los Million Founders y conserva tu número en el bloque génesis para siempre.",
+  "finalCta": "Empezar verificación",
+  "specialPerks": [
+    "Marco animado e insignia en tu Founder NFT",
+    "Tu nombre destacado en el mosaico de génesis",
+    "7 días de acceso anticipado a nuevas funciones y drops de PEOPLE",
+    "Soporte prioritario"
+  ],
+  "specialNamedBadge": "#1 y el último número de cada nivel también reciben su propia insignia con nombre."
+}
