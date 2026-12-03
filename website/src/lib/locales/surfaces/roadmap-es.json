@@ -8,20 +8,20 @@
     "done": "En vivo",
     "in_progress": "En curso",
     "planned_unapproved": "Planificado",
-    "live_on_testnet": "En testnet",
+    "live_on_testnet": "En red de prueba",
     "proposed_pending_vote": "Propuesto / pendiente de voto"
   },
   "sectionTitles": {
     "done": "En vivo",
     "in_progress": "En curso",
     "planned_unapproved": "Planificado",
-    "live_on_testnet": "En testnet",
+    "live_on_testnet": "En red de prueba",
     "proposed_pending_vote": "Propuesto / pendiente de voto"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "Testnet PEOPLE Blockchain (EVM)",
-      "summary": "Ampliación del testnet PEOPLE Blockchain en EVM. La etapa 1 (chain/) está en curso; el testnet público actual sigue en el nodo legacy people-node con RPC solo lectura."
+      "title": "Red de prueba PEOPLE Blockchain (EVM)",
+      "summary": "Ampliación de la red de prueba PEOPLE Blockchain en EVM. La etapa 1 (chain/) está en curso; la red de prueba pública actual sigue en el nodo legacy people-node con RPC solo lectura."
     },
     "genesis-snapshot-0x": {
       "title": "Estado en genesis",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: fábrica, curva, AMM, NFT",
-      "summary": "Los módulos de protocolo ya funcionan en el nodo testnet; el objetivo es Solidity auditado en el testnet PEOPLE Blockchain, con un AMM tipo Uniswap V2."
+      "summary": "Los módulos de protocolo ya funcionan en el nodo de la red de prueba; el objetivo es Solidity auditado en la red de prueba PEOPLE Blockchain, con un AMM tipo Uniswap V2."
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
@@ -53,7 +53,7 @@
     },
     "community-ai-agent-wallet": {
       "title": "Agentes IA comunitarios",
-      "summary": "Tesoro multifirma con límites, lista blanca, congelación y cambios solo por voto — visible en el explorer."
+      "summary": "Tesoro multifirma con límites, lista blanca, congelación y cambios solo por voto — todas las acciones visibles en el explorador de cadena."
     },
     "oz-contract-builder": {
       "title": "Constructor de contratos",
@@ -65,7 +65,7 @@
     },
     "ai-governance-summaries": {
       "title": "Resúmenes IA de votos",
-      "summary": "Explicaciones breves y neutrales de votaciones on-chain."
+      "summary": "Explicaciones breves y neutrales de votaciones en cadena."
     },
     "rewards-proof-of-humanity": {
       "title": "Recompensas con prueba de humanidad",
@@ -76,7 +76,7 @@
       "summary": "Registro de agentes y pagos compatibles con estándares emergentes."
     },
     "no-agent-memecoins": {
-      "title": "Sin memecoins para agentes",
+      "title": "Sin monedas meme para agentes",
       "summary": "Los agentes sirven al trabajo comunitario, no a lanzar memes — política pendiente."
     },
     "site-wide-wallet-connect-modal": {
@@ -84,7 +84,7 @@
       "summary": "Conecta o crea una cartera en un modal en cualquier página, sin ir a otra pantalla. Despliegue en todo el sitio."
     },
     "cosmos-evm-smart-accounts": {
-      "title": "Cuentas inteligentes en el testnet",
+      "title": "Cuentas inteligentes en la red de prueba",
       "summary": "ERC-4337 o equivalente: inicio con Google, correo o passkey; cartera automática sin frase semilla (exportación opcional). Al registrarte: «Crear cartera con Google/correo» o «Conectar la tuya». Sin gas: las primeras N transacciones de nuevos usuarios las paga un paymaster del fondo comunitario o del proyecto."
     },
     "ai-monthly-community-report": {
@@ -101,15 +101,15 @@
     },
     "founders-stage2-points-antibot": {
       "title": "Un millón de fundadores — etapa 2: puntos y anti-bot",
-      "summary": "Puntos diarios por acciones reales en testnet (swap, feed, token, NFT, pool, voto) y puntuación anti-Sybil; puntos de referido solo si el invitado está verificado y actúa."
+      "summary": "Puntos diarios por acciones reales en la red de prueba (intercambio, feed, token, NFT, pool, voto) y puntuación anti-Sybil; puntos de referido solo si el invitado está verificado y actúa."
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Un millón de fundadores — etapa 3: registro y parte Growth",
-      "summary": "Registro on-chain en 97401; participación vitalicia en Growth Pool (Preliminary 10% / 3%) — contratos nuevos, sujeto a aprobación frente a Beta 70/30."
+      "summary": "Registro en cadena en 97401; participación vitalicia en Growth Pool (Preliminary 10% / 3%) — contratos nuevos, sujeto a aprobación frente a Beta 70/30."
     },
     "founders-stage4-grants-mainnet-conversion": {
-      "title": "Un millón de fundadores — etapa 4: subvenciones y mainnet",
-      "summary": "Subvenciones del community pool a proyectos con personas reales; hitos 10k/100k/1M; conversión de puntos a PPL (Preliminary: 35% bucket, 20% al instante, 12 meses activos, stake +25%)."
+      "title": "Un millón de fundadores — etapa 4: subvenciones y red principal",
+      "summary": "Subvenciones del pool comunitario a proyectos con personas reales; hitos 10k/100k/1M; conversión de puntos a PPL (Preliminary: 35% bucket, 20% al instante, 12 meses activos, participación +25%)."
     },
     "founders-stage5-ambassadors-ai-bot": {
       "title": "Un millón de fundadores — etapa 5: embajadores y bot IA",
@@ -136,12 +136,12 @@
       "summary": "Más adelante: la IA negocia por un grupo de compradores — solo roadmap, sin implementación."
     },
     "token-project-pages-lightpaper": {
-      "title": "Páginas de proyecto de token y litepaper",
-      "summary": "El formulario de lanzamiento captura objetivo, distribución, vesting, equipo y enlaces; el sitio construye una página de proyecto con gráfico de tokenomics y litepaper breve (ampliable a white paper), descarga PDF e incrustación. Solo planificación."
+      "title": "Páginas de proyecto de token y documento resumido",
+      "summary": "El formulario de lanzamiento captura objetivo, distribución, liberación gradual, equipo y enlaces; el sitio construye una página de proyecto con gráfico de tokenomics y documento resumido breve (ampliable a libro blanco), descarga PDF e incrustación. Solo planificación."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Migración a mainnet vía snapshot de testnet",
-      "summary": "Mover proyectos a mainnet usando un snapshot de saldos en testnet; cada proyecto confirma su tokenomics antes de migrar. Solo planificación."
+      "title": "Migración a la red principal vía snapshot de la red de prueba",
+      "summary": "Mover proyectos a la red principal usando un snapshot de saldos en la red de prueba; cada proyecto confirma su tokenomics antes de migrar. Solo planificación."
     },
     "ambassador-promo-kit": {
       "title": "Kit promocional para embajadores",
@@ -149,7 +149,7 @@
     },
     "app-builder-audited-templates": {
       "title": "App Builder: plantillas auditadas para apps (club con acceso NFT, votación DAO, suscripción, tienda USDC, sorteo), sin código",
-      "summary": "Después de mainnet: un App Builder con plantillas auditadas sin código para apps comunes — club con acceso NFT, votación DAO, suscripción, tienda USDC y sorteo. Solo planificación; no implementado."
+      "summary": "Después de la red principal: un App Builder con plantillas auditadas sin código para apps comunes — club con acceso NFT, votación DAO, suscripción, tienda USDC y sorteo. Solo planificación; no implementado."
     },
     "people-node-device": {
       "title": "PEOPLE Node",
