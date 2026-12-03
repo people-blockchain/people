@@ -6,7 +6,7 @@
   "copy": "Copiar enlace",
   "copied": "Copiado",
   "needRegister": "Regístrate como fundador para obtener tu enlace de referido.",
-  "needSignIn": "Inicia sesión y conecta una wallet para obtener tu enlace de referido.",
+  "needSignIn": "Inicia sesión y conecta una cartera para obtener tu enlace de referido.",
   "rulesTitle": "Cómo funciona",
   "rules": [
     "L1: 100 puntos por cada invitado activo propio.",
@@ -18,7 +18,7 @@
   "activeRules": [
     "Verificado con el bot de teléfono de Telegram o Human Passport.",
     "Wallet creada.",
-    "Al menos una acción real en testnet: swap, stake, pool, NFT, lanzamiento de token o voto de governance.",
+    "Al menos una acción real en la red de prueba: intercambio, participación, fondo, NFT, lanzamiento de token o voto de gobernanza.",
     "Solo registrarse da 0 puntos."
   ],
   "extraTitle": "Puntos extra por actividad del invitado",
@@ -47,13 +47,13 @@
   "statusInactive": "Inactivo",
   "statusBot": "Excluido",
   "needsVerification": "necesita verificación",
-  "vestingTitle": "Vesting",
-  "vestingBody": "PPL por referido: 10% líquido de inmediato, 90% se desbloquea semanalmente en 12 meses (52 semanas). Cada crédito hace vesting desde el día en que se acreditó.",
+  "vestingTitle": "Desbloqueo gradual",
+  "vestingBody": "PPL por referido: 10% líquido de inmediato, 90% se desbloquea semanalmente en 12 meses (52 semanas). Cada crédito se desbloquea desde el día en que se acreditó.",
   "vestingTotal": "Acreditado",
   "vestingVested": "Desbloqueado hasta ahora",
   "vestingClaimed": "Reclamado",
   "vestingClaimable": "Disponible para reclamar",
-  "vestingNote": "Las reclamaciones se registran en el libro del programa. El pago en PPL ocurre después de que el reparto en mainnet esté activo.",
+  "vestingNote": "Las reclamaciones se registran en el libro del programa. El pago en PPL ocurre después de que el reparto en la red principal esté activo.",
   "claimButton": "Reclamar desbloqueado",
   "claiming": "Reclamando…",
   "claimedOk": "Reclamación registrada.",
@@ -63,7 +63,7 @@
   "loadError": "No se pudieron cargar los datos de referidos.",
   "launchTitle": "Programa de referidos del emisor (opcional)",
   "launchLabel": "Añadir +{{pct}}% del suministro para mi programa de referidos",
-  "launchHint": "Desactivado por defecto. Además de la parte comunitaria obligatoria del token. Se paga a quien invita por las compras de ese token de sus invitados, mismos dos niveles (L2 = 30% de L1), mismo vesting. La contabilidad es off-chain en este testnet; la parte reservada sale de tu asignación.",
+  "launchHint": "Desactivado por defecto. Además de la parte comunitaria obligatoria del token. Se paga a quien invita por las compras de ese token de sus invitados, mismos dos niveles (L2 = 30% de L1), mismo calendario de desbloqueo. La contabilidad es fuera de cadena en esta red de prueba; la parte reservada sale de tu asignación.",
   "launchRegistered": "Programa de referidos registrado para este token.",
   "launchFailed": "El token se creó, pero no se pudo registrar el programa de referidos."
 }
