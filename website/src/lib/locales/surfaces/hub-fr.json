@@ -52,7 +52,7 @@
       },
       {
         "id": "lines",
-        "label": "L1 70% → L2 30%",
+        "label": "Deux lignes : L1 70 % → L2 30 %",
         "sub": "Deux lignes Growth-referral payées"
       }
     ]
@@ -75,7 +75,7 @@
         "id": "fees",
         "kicker": "ÉCONOMIE DE RÉSEAU",
         "title": "Les frais ne disparaissent pas — ils sont acheminés",
-        "body": "Les frais de réseau éligibles suivent the fee split approuvé. C’est un acheminement d’économie de réseau, pas une promesse que chaque participant est payé de chaque frais.",
+        "body": "Les frais de réseau éligibles suivent répartition des frais du protocole approuvé. C’est un acheminement d’économie de réseau, pas une promesse que chaque participant est payé de chaque frais.",
         "href": "#economics",
         "cta": "Acheminement des frais"
       },
@@ -83,7 +83,7 @@
         "id": "partner",
         "kicker": "GROWTH REFERRAL",
         "title": "L1 70 % · L2 30 % du budget de récompense Growth",
-        "body": "Growth Pool (15 % des frais éligibles) finance deux lignes de referral payées : L1 à 70 % et L2 à 30 % du budget de récompense Growth. Distinct de l’offre Token Factory et du partage des frais the fee split.",
+        "body": "Growth Pool (15 % des frais éligibles) finance deux lignes de referral payées : L1 à 70 % et L2 à 30 % du budget de récompense Growth. Distinct de l’offre Token Factory et du partage des frais répartition des frais du protocole.",
         "href": "#partner",
         "cta": "Growth-referral"
       }
@@ -93,9 +93,9 @@
     "id": "partner",
     "tag": "GROWTH REFERRAL",
     "title": "You → L1 → L2",
-    "subtitle": "Paiement Growth Beta actif : L1 70 % · L2 30 % du budget de récompense Growth. Growth Pool est 15 % des frais éligibles. Distinct des destinations the fee split des frais de réseau et des 27 % de chaque nouveau jeton qui vont au pool communautaire.",
+    "subtitle": "Paiement Growth Beta actif : L1 70 % · L2 30 % du budget de récompense Growth. Growth Pool est 15 % des frais éligibles. Distinct des destinations répartition des frais du protocole des frais de réseau et des 27 % de chaque nouveau jeton qui vont au pool communautaire.",
     "you": "Vous",
-    "budgetNote": "Les pourcentages sont des parts du budget de récompense Growth après que the fee split achemine 15 % des frais éligibles vers le Growth Pool — pas des parts de chaque frais de réseau.",
+    "budgetNote": "Les pourcentages sont des parts du budget de récompense Growth après que répartition des frais du protocole achemine 15 % des frais éligibles vers le Growth Pool — pas des parts de chaque frais de réseau.",
     "detailsTitle": "Comment fonctionne le Growth-referral",
     "details": [
       {
@@ -104,7 +104,7 @@
       },
       {
         "title": "Séparé des frais et des jetons",
-        "body": "Les poids Growth L1/L2 ne sont pas le partage the fee split des frais de réseau ni les 27 % de chaque nouveau jeton pour le pool communautaire. Growth Pool est une destination de frais the fee split avec ses propres règles de règlement."
+        "body": "Les poids Growth L1/L2 ne sont pas le partage répartition des frais du protocole des frais de réseau ni les 27 % de chaque nouveau jeton pour le pool communautaire. Growth Pool est une destination de frais répartition des frais du protocole avec ses propres règles de règlement."
       },
       {
         "title": "Ce site",
@@ -164,7 +164,7 @@
       {
         "id": "economics",
         "title": "Économie",
-        "summary": "Les frais de réseau éligibles suivent the fee split approuvé. Les marchés de jetons utilisateur sont un canal séparé."
+        "summary": "Les frais de réseau éligibles suivent répartition des frais du protocole approuvé. Les marchés de jetons utilisateur sont un canal séparé."
       },
       {
         "id": "participation",
@@ -207,7 +207,7 @@
       {
         "id": "grow",
         "title": "GROW",
-        "summary": "Growth Pool est une destination de frais the fee split — pas un revenu garanti ni passif.",
+        "summary": "Growth Pool est une destination de frais répartition des frais du protocole — pas un revenu garanti ni passif.",
         "href": "#economics"
       },
       {
@@ -258,7 +258,7 @@
         "id": "community",
         "title": "COMMUNITY",
         "summary": "Les frais de réseau et la part communautaire de chaque jeton restent dans des canaux séparés.",
-        "detail": "Les frais de réseau en PPL suivent the fee split. Les jetons standard créés par les utilisateurs envoient 27 % de l’offre de ce jeton à son propre pool communautaire — ce n’est pas un frais de réseau."
+        "detail": "Les frais de réseau en PPL suivent répartition des frais du protocole. Les jetons standard créés par les utilisateurs envoient 27 % de l’offre de ce jeton à son propre pool communautaire — ce n’est pas un frais de réseau."
       }
     ],
     "storyCta": "Histoire visuelle complète"
@@ -275,7 +275,7 @@
       },
       {
         "title": "NETWORK",
-        "body": "Dénomine les frais de protocole éligibles que le répartiteur en direct achemine selon the fee split."
+        "body": "Dénomine les frais de protocole éligibles que le répartiteur en direct achemine selon répartition des frais du protocole."
       },
       {
         "title": "FEES",
@@ -321,7 +321,7 @@
         "tone": "brand"
       },
       {
-        "label": "Community Pool",
+        "label": "Pool communautaire",
         "pct": 25,
         "tone": "value"
       },
@@ -473,7 +473,7 @@
       {
         "href": "#economics",
         "label": "Frais de réseau",
-        "hint": "Acheminement the fee split des frais PPL éligibles"
+        "hint": "Acheminement répartition des frais du protocole des frais PPL éligibles"
       }
     ]
   }

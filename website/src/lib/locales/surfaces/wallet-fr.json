@@ -9,7 +9,7 @@
   "passwordConfirm": "Confirmer le mot de passe",
   "passwordHint": "Ce mot de passe reste sur cet appareil. Nous ne pouvons pas le récupérer.",
   "writeDown": "Écrivez ces 12 mots sur papier. Quiconque les a peut dépenser vos PPL.",
-  "wroteDown": "J’ai noté la phrase",
+  "wroteDown": "J’ai bien consigné la phrase",
   "confirmWords": "Saisissez les mots demandés pour confirmer que vous avez sauvegardé la phrase.",
   "wordN": "Mot",
   "continue": "Continuer",
@@ -50,7 +50,7 @@
   "signInGoogle": "Continuer",
   "signInMagicCta": "Continuer",
   "signInEmailLabel": "E-mail",
-  "signInEmailPlaceholder": "you@example.com",
+  "signInEmailPlaceholder": "vous@exemple.com",
   "signInDivider": "Ou utilisez un mot de passe sur cet appareil",
   "signInOpening": "Ouverture de votre PEOPLE Wallet…",
   "signInUnavailable": "La connexion au portefeuille par compte n'est pas disponible sur ce déploiement.",
@@ -65,5 +65,5 @@
   "signInHeadingCloud": "Se connecter avec par e-mail",
   "signInGoogleCloud": "Continuer avec e-mail",
   "signInMagicCtaCloud": "Send login link",
-  "faucetExternalLink": "PEOPLE Blockchain testnet · PPL · 97401 ↗"
+  "faucetExternalLink": "Testnet PEOPLE Blockchain · PPL · 97401 ↗"
 }

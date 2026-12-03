@@ -173,7 +173,7 @@ export const fr: LocaleContent = {
         "id": "peoples-blockchain",
         "title": "Blockchain pour la communauté",
         "desc": "Réseau décentralisé souverain équilibrant sécurité de l'infrastructure et gouvernance communautaire",
-        "status": "Architecture v0.1",
+        "status": "Conception v0.1",
         "badgeColor": "sky"
       }
     ],
@@ -270,7 +270,7 @@ export const fr: LocaleContent = {
           "sub": "Des humains vérifiés participent"
         },
         {
-          "label": "Participation",
+          "label": "Prise de part",
           "sub": "L'activité génère du Power"
         },
         {
@@ -299,7 +299,7 @@ export const fr: LocaleContent = {
       {
         "num": "03",
         "id": "participation-power",
-        "short": "Participation Power"
+        "short": "Puissance de participation"
       },
       {
         "num": "04",
@@ -314,7 +314,7 @@ export const fr: LocaleContent = {
       {
         "num": "06",
         "id": "community-pool",
-        "short": "Fonctionnement du Community Pool"
+        "short": "Fonctionnement du pool communautaire"
       },
       {
         "num": "07",
@@ -356,7 +356,7 @@ export const fr: LocaleContent = {
         },
         {
           "id": "participation",
-          "label": "Participation",
+          "label": "Prise de part",
           "sub": "sessions actives"
         },
         {
@@ -376,7 +376,7 @@ export const fr: LocaleContent = {
         },
         {
           "id": "pool",
-          "label": "Community Pool",
+          "label": "Pool communautaire",
           "sub": "réserve partagée"
         },
         {
@@ -392,7 +392,7 @@ export const fr: LocaleContent = {
         },
         {
           "id": "pool",
-          "label": "Community Pool"
+          "label": "Pool communautaire"
         },
         {
           "id": "treasury",
@@ -840,21 +840,21 @@ export const fr: LocaleContent = {
       "rewardLabel": "Récompense d'époque",
       "participants": [
         {
-          "name": "Participant A",
+          "name": "Participante A",
           "power": 1,
           "pct": 16.7,
           "share": "1/6 (16.7%)",
           "reward": "100 jetons"
         },
         {
-          "name": "Participant B",
+          "name": "Participante B",
           "power": 2,
           "pct": 33.3,
           "share": "2/6 (33.3%)",
           "reward": "200 jetons"
         },
         {
-          "name": "Participant C",
+          "name": "Participante C",
           "power": 3,
           "pct": 50,
           "share": "3/6 (50.0%)",

@@ -294,7 +294,7 @@
     "bridgeClosed": "Le paiement depuis d’autres réseaux ouvrira en même temps que la vente.",
     "bridgeStatus": "Échange en cours. Suivez-le sur {link}.",
     "bridgeFailed": "L’échange n’a pas abouti. Vérifiez son statut sur scan.li.fi ou réessayez.",
-    "bridgeFundsHint": "Si le widget indique « not enough funds », approvisionnez d’abord votre portefeuille sur le réseau d’origine — sinon l’échange ne peut pas aboutir.",
+    "bridgeFundsHint": "Si le widget indique « fonds insuffisants », approvisionnez d’abord le portefeuille sur le réseau d’origine — sinon l’échange ne peut pas aboutir.",
     "bridgeToAddressName": "Votre portefeuille sur Base",
     "wrongNetwork": "L’achat se fait sur le réseau Base. Votre portefeuille est sur un autre réseau.",
     "switchToBase": "Passer sur Base",
