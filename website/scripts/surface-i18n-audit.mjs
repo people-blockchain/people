@@ -3,7 +3,7 @@
  * structure matches EN, no Cyrillic leaks, no English fallbacks except allowlist).
  * Replaces the one-off audit.mjs used by cloud agents.
  */
-import { readFileSync, existsSync } from "node:fs";
+import { readFileSync, existsSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { englishWordHits } from "./legal-untranslated.mjs";
@@ -11,15 +11,22 @@ import { englishWordHits } from "./legal-untranslated.mjs";
 export const LANGS = ["en", "ru", "es", "pt", "fr", "de", "it", "tr", "vi", "id", "zh", "ar"];
 export const NON_EN = LANGS.filter((l) => l !== "en");
 
-/** Surfaces that must ship a real translation file per language (no EN proxy). */
-export const COMPLETE_SURFACES = [
-  "staking",
-  "governance",
-  "hiw-warm",
-  "founders-landing",
-  "founders-promo",
-  "founders-referral",
-];
+/** Primary locales that must be 100% localized (PR #152 gate). */
+export const STRICT_GATE_LANGS = ["ru", "zh", "es"];
+
+/** Every surface with an `*-en.json` file under locales/surfaces. */
+export function listSurfaceIds() {
+  const dir = surfacesDir();
+  return [
+    ...new Set(
+      readdirSync(dir)
+        .filter((f) => f.endsWith("-en.json"))
+        .map((f) => f.replace(/-en\.json$/, "")),
+    ),
+  ].sort();
+}
+
+export const COMPLETE_SURFACES = listSurfaceIds();
 
 const CYRILLIC = /[Ѐ-ӿ]/;
 
@@ -56,7 +63,19 @@ export const IDENTICAL_PATH_SUFFIXES = new Set([
   "totalValue",
   "eyebrow",
   "href",
+  "id",
+  "code",
 ]);
+
+const LATIN_WORD = /\b[A-Za-z]{3,}\b/g;
+const LATIN_ALLOW =
+  /^(?:PEOPLE|PPL|USDC|USDT|NFT|DAO|APR|Base|Telegram|WhatsApp|MetaMask|WalletConnect|Trust|Human|Passport|genesis|timelock|verified|mainnet|testnet|swap|mint|AMM|DEX|hex|Nonce|Email|Docker|Solidity|OpenZeppelin|Telegram|Lavka|USDT|TON|Solana|Ethereum|Polygon|Tron|Genesis|Vanguard|Builders|Coffee|Club|Pass)$/i;
+
+export function latinLeaks(value, lang) {
+  if (lang !== "ru" && lang !== "zh") return [];
+  const words = value.match(LATIN_WORD) ?? [];
+  return words.filter((w) => !LATIN_ALLOW.test(w));
+}
 
 const BRAND_ONLY = /^(?:[A-Z0-9#./·\s{}'’,\-–—:+]|PPL|PEOPLE|NFT|APR|DAO|USDC|Telegram|WhatsApp)+$/u;
 
@@ -146,6 +165,11 @@ export function findMixedStrings(surface, lang) {
     if (isIdenticalAllowed(path, value, enValue)) continue;
     if (value.trim() === enValue.trim()) {
       mixed.push({ path, reason: "identical to English" });
+      continue;
+    }
+    const latin = latinLeaks(value, lang);
+    if (latin.length > 0) {
+      mixed.push({ path, reason: `Latin in ${lang}: ${latin.slice(0, 5).join(", ")}` });
       continue;
     }
     const { hits, sample } = englishWordHits(value);
