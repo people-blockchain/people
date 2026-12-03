@@ -7,22 +7,22 @@
       "cho mọi người.",
       "Cuối cùng cũng đến."
     ],
-    "headlineMain": "Ra mắt token cho cộng đồng của bạn.",
+    "headlineMain": "Ra mắt mã thông báo cho cộng đồng của bạn.",
     "headlineMainLines": [
-      "Ra mắt token cho cộng đồng của bạn."
+      "Ra mắt mã thông báo cho cộng đồng của bạn."
     ],
     "headlineAccent": "10% về người của bạn, không về cá voi.",
     "headlineAccentLines": [
-      "10% mỗi token về cộng đồng của bạn, được đảm bảo."
+      "10% mỗi mã thông báo về cộng đồng của bạn, được đảm bảo."
     ],
     "sub": "Không cần code, không cần biết crypto. Chỉ cần điện thoại hoặc trình duyệt: tạo ví trong 30 giây.",
-    "pitchLine": "Blockchain cho người bình thường: token riêng, thẻ NFT câu lạc bộ và gọi vốn cho một ý tưởng — không cần code.",
+    "pitchLine": "Blockchain cho người bình thường: mã thông báo riêng, thẻ NFT câu lạc bộ và gọi vốn cho một ý tưởng — không cần code.",
     "ctaTestnet": "Bắt đầu tạo",
     "ctaFounder": "Giành chỗ ngồi",
     "card": {
       "badge": "Ví dụ",
-      "tokenName": "Token của cộng đồng bạn",
-      "ticker": "TICKER",
+      "tokenName": "mã thông báo của cộng đồng bạn",
+      "ticker": "mã",
       "price": "$0.005"
     },
     "stages": [
@@ -32,9 +32,9 @@
         "sub": "Khóa trên điện thoại hoặc trình duyệt."
       },
       {
-        "id": "token",
-        "label": "Token của bạn live",
-        "sub": "Tên và ticker — đường cong định giá."
+        "id": "mã thông báo",
+        "label": "mã thông báo của bạn live",
+        "sub": "Tên và mã — đường cong định giá."
       },
       {
         "id": "share",
@@ -44,9 +44,9 @@
     ],
     "shareBadge": "Lên đến 10% chia cho cộng đồng",
     "peopleLine": "Người của bạn, không phải cá voi",
-    "saleNote": "PEOPLE Mainnet Beta mở ngày 10 tháng 12 năm 2026: thanh toán USDC hoặc USDT trên Base; PPL được ghi có trên PEOPLE Mainnet Beta.",
-    "subheadline": "Ra mắt token cho cộng đồng trong một phút — không cần code. 10% mỗi token dành cho người của bạn, được đảm bảo.",
-    "betaBadge": "PEOPLE Mainnet Beta · mở 1 thg 12",
+    "saleNote": "PEOPLE mạng chính Beta mở ngày 10 tháng 12 năm 2026: thanh toán USDC hoặc USDT trên Base; PPL được ghi có trên PEOPLE mạng chính Beta.",
+    "subheadline": "Ra mắt mã thông báo cho cộng đồng trong một phút — không cần code. 10% mỗi mã thông báo dành cho người của bạn, được đảm bảo.",
+    "betaBadge": "PEOPLE mạng chính Beta · mở 1 thg 12",
     "trustLine": "Chỉ người đã xác minh · một người, một địa chỉ · Xây trên Base",
     "ctaWallet": "Tạo ví miễn phí",
     "countdown": {
@@ -55,16 +55,16 @@
       "minutes": "phút",
       "seconds": "giây",
       "dateLabel": "Mở cửa",
-      "open": "Mainnet Beta đã hoạt động."
+      "open": "mạng chính Beta đã hoạt động."
     }
   },
   "community": {
     "eyebrow": "10% đảm bảo cho cộng đồng",
-    "title": "10% mỗi token mới dành cho người của bạn — được đảm bảo",
+    "title": "10% mỗi mã thông báo mới dành cho người của bạn — được đảm bảo",
     "lead": "Khi ra mắt, người tạo cũng có thể gửi phần còn lại trên đường cong chưa bán (tới ~17%) vào quỹ thay vì đốt — tối đa 27% tổng cộng.",
-    "statLabel": "lượng cung của mỗi token mới vào pool cộng đồng của nó",
-    "statNote": "Pool do timelock PEOPLE quản lý và trả cho người đã xác minh theo thời gian, không ngay lập tức; không phải lời hứa lợi nhuận.",
-    "footnote": "Phí mạng được chia riêng: {{community}}% vào pool cộng đồng, {{validators}}% cho validator.",
+    "statLabel": "lượng cung của mỗi mã thông báo mới vào quỹ cộng đồng của nó",
+    "statNote": "quỹ do khóa thời gian PEOPLE quản lý và trả cho người đã xác minh theo thời gian, không ngay lập tức; không phải lời hứa lợi nhuận.",
+    "footnote": "Phí mạng được chia riêng: {{community}}% vào quỹ cộng đồng, {{validators}}% cho validator.",
     "cta": "Phí đi về đâu",
     "href": "/how-it-works#hiw-fees"
   },
@@ -75,10 +75,10 @@
     "cta": "Bắt đầu tạo",
     "cards": [
       {
-        "id": "token",
-        "title": "Ra mắt token câu lạc bộ hoặc cộng đồng trong một phút",
-        "body": "Chọn tên, ticker, hình ảnh và lượng cung. Trả phí ra mắt bằng PPL và token sẽ chạy trên bonding curve riêng của nó.",
-        "href": "/create/token"
+        "id": "mã thông báo",
+        "title": "Ra mắt mã thông báo câu lạc bộ hoặc cộng đồng trong một phút",
+        "body": "Chọn tên, mã, hình ảnh và lượng cung. Trả phí ra mắt bằng PPL và mã thông báo sẽ chạy trên đường cong giá riêng của nó.",
+        "href": "/create/mã thông báo"
       },
       {
         "id": "nft",
@@ -108,11 +108,11 @@
       {
         "id": "community-share",
         "stat": "10%",
-        "title": "mỗi token mới vào pool cộng đồng của token đó",
-        "body": "Khi ra mắt, người tạo cũng có thể gửi phần còn lại trên đường cong chưa bán (tới ~17%) vào quỹ thay vì đốt — tối đa 27% tổng cộng. Không về mạng, không về người tạo. Pool riêng của token, chia cho những người tham gia."
+        "title": "mỗi mã thông báo mới vào quỹ cộng đồng của mã thông báo đó",
+        "body": "Khi ra mắt, người tạo cũng có thể gửi phần còn lại trên đường cong chưa bán (tới ~17%) vào quỹ thay vì đốt — tối đa 27% tổng cộng. Không về mạng, không về người tạo. quỹ riêng của mã thông báo, chia cho những người tham gia."
       },
       {
-        "id": "vesting",
+        "id": "mở khóa dần",
         "stat": "180 ngày",
         "title": "trước khi phần của người tạo mở khóa hoàn toàn",
         "body": "Phần của người tạo mở khóa tuyến tính trong 180 ngày, nên không có bán tháo ngay ngày đầu."
@@ -121,7 +121,7 @@
         "id": "fees",
         "stat": "0%",
         "title": "phí mạng bị đốt — người dùng nhận thay vào đó",
-        "body": "Mỗi khoản phí được chia cho validator, pool cộng đồng, treasury, thanh khoản và Growth. Không có gì bị phá hủy để giả vờ khan hiếm."
+        "body": "Mỗi khoản phí được chia cho validator, quỹ cộng đồng, treasury, thanh khoản và Growth. Không có gì bị phá hủy để giả vờ khan hiếm."
       }
     ]
   },
@@ -147,16 +147,16 @@
     "title": "Mạng PEOPLE, trực tiếp",
     "blockHeight": "Chiều cao khối",
     "chainLabel": "Chuỗi",
-    "explorer": "Mở explorer",
+    "explorer": "Mở trình khám phá",
     "unavailable": "Chiều cao khối hiện không khả dụng.",
     "collecting": "Đang đọc mạng…",
     "note": "Khối trực tiếp từ mạng PEOPLE."
   },
   "final": {
-    "title": "PEOPLE Mainnet Beta mở ngày 10/12. Hãy giữ sớm vị trí Founding 1,000 của bạn.",
+    "title": "PEOPLE mạng chính Beta mở ngày 10/12. Hãy giữ sớm vị trí Founding 1,000 của bạn.",
     "body": "Mỗi báo cáo lỗi và mỗi câu hỏi khó hiểu đều đi thẳng vào thứ chúng tôi xây tiếp theo.",
     "ctaWallet": "Tạo ví miễn phí",
-    "ctaExplore": "Xem explorer",
+    "ctaExplore": "Xem trình khám phá",
     "socialLabel": "Theo dõi chúng tôi",
     "ctaFounder": "Nhận số nhà sáng lập — miễn phí"
   }

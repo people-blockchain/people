@@ -2,7 +2,7 @@ import type { LocaleContent } from "./types";
 
 export const vi: LocaleContent = {
   "nav": {
-    "statusBadge": "PEOPLE Mainnet Beta · Mở ngày 10/12",
+    "statusBadge": "PEOPLE mạng chính Beta · Mở ngày 10/12",
     "links": [
       {
         "label": "Cách hoạt động",
@@ -59,23 +59,23 @@ export const vi: LocaleContent = {
       },
       {
         "label": "Trình khám phá",
-        "href": "/explorer"
+        "href": "/trình khám phá"
       },
       {
         "label": "Đổi",
-        "href": "/swap"
+        "href": "/hoán đổi"
       },
       {
-        "label": "Staking",
-        "href": "/staking"
+        "label": "ủy thác",
+        "href": "/ủy thác"
       },
       {
         "label": "Quản trị",
-        "href": "/governance"
+        "href": "/quản trị"
       },
       {
-        "label": "Tạo token",
-        "href": "/create/token"
+        "label": "Tạo mã thông báo",
+        "href": "/create/mã thông báo"
       },
       {
         "label": "Tạo NFT",
@@ -94,8 +94,8 @@ export const vi: LocaleContent = {
         "href": "/transparency"
       },
       {
-        "label": "Litepaper",
-        "href": "/litepaper"
+        "label": "sách trắng tóm tắt",
+        "href": "/sách trắng tóm tắt"
       },
       {
         "label": "Tài liệu",
@@ -104,7 +104,7 @@ export const vi: LocaleContent = {
     ],
     "moreLabel": "Thêm",
     "ctaJoin": "Tham gia",
-    "login": "Đăng nhập đối tác",
+    "đăng nhập": "Đăng nhập đối tác",
     "signIn": "Đăng nhập",
     "becomePartner": "Trở thành đối tác",
     "logoAlt": "Blockchain dành cho cộng đồng",
@@ -113,7 +113,7 @@ export const vi: LocaleContent = {
   },
   "explainerVideo": {
     "eyebrow": "Xem",
-    "title": "Ra mắt token trong 60 giây",
+    "title": "Ra mắt mã thông báo trong 60 giây",
     "playLabel": "Phát video giới thiệu",
     "videoAria": "Video giới thiệu Blockchain dành cho cộng đồng, khoảng một phút"
   },
@@ -128,7 +128,7 @@ export const vi: LocaleContent = {
     "principles": [
       {
         "label": "Nền tảng Sổ cái",
-        "value": "Testnet đa tài sản"
+        "value": "Mạng thử nghiệm đa tài sản"
       },
       {
         "label": "Động cơ Đồng thuận",
@@ -144,21 +144,21 @@ export const vi: LocaleContent = {
       {
         "id": "creators",
         "title": "Nhà sáng tạo",
-        "desc": "Phát hành nền kinh tế token tùy chỉnh với các quy tắc và lịch trình vesting chuẩn hóa",
+        "desc": "Phát hành nền kinh tế mã thông báo tùy chỉnh với các quy tắc và lịch trình mở khóa dần chuẩn hóa",
         "status": "Đã triển khai",
         "badgeColor": "emerald"
       },
       {
-        "id": "token-economy",
-        "title": "Kinh tế Token",
-        "desc": "Đường cong bonding ảo cung cấp thanh khoản tức thì và định giá liên tục",
+        "id": "mã thông báo-economy",
+        "title": "Kinh tế mã thông báo",
+        "desc": "Đường cong định giá ảo cung cấp thanh khoản tức thì và định giá liên tục",
         "status": "Đã triển khai",
         "badgeColor": "emerald"
       },
       {
-        "id": "community-pool",
+        "id": "community-quỹ",
         "title": "Quỹ Cộng đồng",
-        "desc": "25% phí giao thức (tạm thời) và 10% nguồn cung token do người dùng tạo được chuyển vào quỹ dự trữ cộng đồng",
+        "desc": "25% phí giao thức (tạm thời) và 10% nguồn cung mã thông báo do người dùng tạo được chuyển vào quỹ dự trữ cộng đồng",
         "status": "Đã triển khai",
         "badgeColor": "emerald"
       },
@@ -193,12 +193,12 @@ export const vi: LocaleContent = {
       },
       {
         "title": "Kinh tế học Cộng đồng",
-        "desc": "Mỗi token được tạo theo khuôn mẫu testnet chuẩn mực sẽ phân bổ một cách tất định 10% nguồn cung ban đầu và một phần phí giao dịch vào Quỹ Cộng đồng (tham số tạm thời).",
+        "desc": "Mỗi mã thông báo được tạo theo khuôn mẫu mạng thử nghiệm chuẩn mực sẽ phân bổ một cách tất định 10% nguồn cung ban đầu và một phần phí giao dịch vào Quỹ Cộng đồng (tham số tạm thời).",
         "tag": "Tái chế Giá trị"
       },
       {
         "title": "Nền kinh tế của Nhà sáng tạo",
-        "desc": "Các nhà sáng tạo phát hành nền kinh tế token với các đường cong bonding theo thuật toán tích hợp sẵn, loại bỏ sự cần thiết của các nhà tạo lập thị trường bên thứ ba đắt đỏ hoặc các đợt mở bán trước mang tính đầu cơ.",
+        "desc": "Các nhà sáng tạo phát hành nền kinh tế mã thông báo với các đường cong định giá theo thuật toán tích hợp sẵn, loại bỏ sự cần thiết của các nhà tạo lập thị trường bên thứ ba đắt đỏ hoặc các đợt mở bán trước mang tính đầu cơ.",
         "tag": "Thanh khoản Thuật toán"
       },
       {
@@ -208,7 +208,7 @@ export const vi: LocaleContent = {
       },
       {
         "title": "Phân tách Vai trò",
-        "desc": "Người tham gia không phải là validator. An ninh đồng thuận của mạng lưới được duy trì bởi các nút validator Proof-of-Stake, đảm bảo hoạt động trên thiết bị di động không bao giờ ảnh hưởng đến tính quyết định cuối cùng của blockchain.",
+        "desc": "Người tham gia không phải là validator. An ninh đồng thuận của mạng lưới được duy trì bởi các nút validator Proof-of-ủy thác, đảm bảo hoạt động trên thiết bị di động không bao giờ ảnh hưởng đến tính quyết định cuối cùng của blockchain.",
         "tag": "Kiến trúc An ninh"
       },
       {
@@ -227,19 +227,19 @@ export const vi: LocaleContent = {
       {
         "num": "01",
         "name": "Con người",
-        "desc": "Những người tham gia là con người đã được xác thực gia nhập mạng lưới từ các thiết bị hàng ngày mà không cần phần cứng chuyên dụng hoặc yêu cầu staking.",
+        "desc": "Những người tham gia là con người đã được xác thực gia nhập mạng lưới từ các thiết bị hàng ngày mà không cần phần cứng chuyên dụng hoặc yêu cầu ủy thác.",
         "highlight": "Mạng lưới Con người"
       },
       {
         "num": "02",
         "name": "Hoạt động Kinh tế",
-        "desc": "Các nhà sáng tạo triển khai token & dự án; người dùng giao dịch, chuyển khoản, tuyển chọn nội dung và tương tác trên chuỗi.",
+        "desc": "Các nhà sáng tạo triển khai mã thông báo & dự án; người dùng giao dịch, chuyển khoản, tuyển chọn nội dung và tương tác trên chuỗi.",
         "highlight": "Tiện ích Thực tế"
       },
       {
         "num": "03",
         "name": "Quỹ Cộng đồng",
-        "desc": "Thu giữ 25% phí giao thức (bằng PPL, tạm thời) và 10% nguồn cung token mới tạo vào quỹ dự trữ chuyên dụng.",
+        "desc": "Thu giữ 25% phí giao thức (bằng PPL, tạm thời) và 10% nguồn cung mã thông báo mới tạo vào quỹ dự trữ chuyên dụng.",
         "highlight": "Dự trữ Chung"
       },
       {
@@ -252,7 +252,7 @@ export const vi: LocaleContent = {
     "cta": "Khám phá Cách hoạt động",
     "ctaSubtext": "Đọc bản giải thích trực quan gồm 10 phần đầy đủ bao gồm Sức mạnh Tham gia, các kênh phần thưởng kép, các biện pháp bảo vệ chống gian lận và bánh đà kinh tế.",
     "sourcesBadge": "KÊNH PHẦN THƯỞNG KÉP",
-    "sourcesText": "Kế toán tách biệt nghiêm ngặt đối với phí mạng lưới PPL (tỷ lệ 25%) và quỹ dự trữ token của người dùng (10% nguồn cung).",
+    "sourcesText": "Kế toán tách biệt nghiêm ngặt đối với phí mạng lưới PPL (tỷ lệ 25%) và quỹ dự trữ mã thông báo của người dùng (10% nguồn cung).",
     "noFaucet": "Không có vòi lạm phát"
   },
   "howItWorks": {
@@ -313,7 +313,7 @@ export const vi: LocaleContent = {
       },
       {
         "num": "06",
-        "id": "community-pool",
+        "id": "community-quỹ",
         "short": "Cách Quỹ Cộng đồng hoạt động"
       },
       {
@@ -375,7 +375,7 @@ export const vi: LocaleContent = {
           "sub": "chức năng mạng lưới"
         },
         {
-          "id": "pool",
+          "id": "quỹ",
           "label": "Quỹ Cộng đồng",
           "sub": "dự trữ chung"
         },
@@ -391,7 +391,7 @@ export const vi: LocaleContent = {
           "label": "Validator"
         },
         {
-          "id": "pool",
+          "id": "quỹ",
           "label": "Quỹ Cộng đồng"
         },
         {
@@ -436,7 +436,7 @@ export const vi: LocaleContent = {
         {
           "num": "05",
           "stations": [
-            "pool"
+            "quỹ"
           ],
           "statement": "Một phần giá trị mạng lưới chảy vào Quỹ Cộng đồng."
         },
@@ -458,9 +458,9 @@ export const vi: LocaleContent = {
       "coreMessage": "Blockchain dành cho cộng đồng là một mạng lưới nơi mọi người tham gia vào hệ sinh thái, tạo ra hoạt động kinh tế và có thể nhận được một phần phần thưởng do mạng lưới tạo ra.",
       "notPowBadge": "KHÔNG PHẢI PROOF-OF-WORK",
       "notPowTitle": "Khai thác Di động không phải là khai thác Proof-of-Work.",
-      "notPowExplanation": "Điện thoại hoặc ứng dụng máy khách nhẹ của bạn không thực hiện các phép tính đắt đỏ làm hao pin để xác thực các khối. An ninh đồng thuận của blockchain được duy trì riêng biệt bởi các nút validator Proof-of-Stake chuyên dụng.",
+      "notPowExplanation": "Điện thoại hoặc ứng dụng máy khách nhẹ của bạn không thực hiện các phép tính đắt đỏ làm hao pin để xác thực các khối. An ninh đồng thuận của blockchain được duy trì riêng biệt bởi các nút validator Proof-of-ủy thác chuyên dụng.",
       "participationTitle": "Sự tham gia thực sự có nghĩa là gì:",
-      "participationExplanation": "Sự tham gia đại diện cho sự hiện diện của con người đã được xác thực và hoạt động thực chất trên mạng lưới — tuyển chọn dự án, tham gia vào cộng đồng token và củng cố đồ thị mạng lưới con người."
+      "participationExplanation": "Sự tham gia đại diện cho sự hiện diện của con người đã được xác thực và hoạt động thực chất trên mạng lưới — tuyển chọn dự án, tham gia vào cộng đồng mã thông báo và củng cố đồ thị mạng lưới con người."
     },
     "section2": {
       "id": "how-to-participate",
@@ -489,7 +489,7 @@ export const vi: LocaleContent = {
         {
           "num": "04",
           "title": "Gắn kết với Mạng lưới",
-          "desc": "Khám phá token, ủng hộ nhà sáng tạo, tham gia các hoạt động cộng đồng và duy trì trạng thái hoạt động tích cực.",
+          "desc": "Khám phá mã thông báo, ủng hộ nhà sáng tạo, tham gia các hoạt động cộng đồng và duy trì trạng thái hoạt động tích cực.",
           "highlight": "Đóng góp cho hệ sinh thái"
         }
       ],
@@ -501,7 +501,7 @@ export const vi: LocaleContent = {
       "tag": "03 // CHỈ SỐ KẾ TOÁN",
       "title": "Sức mạnh Tham gia",
       "subtitle": "Một thước đo kế toán phi tài chính hóa phản ánh mức độ gắn kết thực sự của người dùng.",
-      "coreDefinition": "Sức mạnh Tham gia không phải là một token và không thể chuyển nhượng.",
+      "coreDefinition": "Sức mạnh Tham gia không phải là một mã thông báo và không thể chuyển nhượng.",
       "roleExplanation": "Đây là một thước đo kế toán nội bộ được giao thức sử dụng để xác định tư cách đủ điều kiện tương đối và phần chia theo tỷ lệ của người tham gia trong các phần thưởng cộng đồng áp dụng.",
       "conceptFormula": {
         "label": "Kiến trúc Khái niệm: Power ∝ Cơ sở × Hoạt động × Uy tín × Đóng góp (PowerCap, TBD)",
@@ -556,12 +556,12 @@ export const vi: LocaleContent = {
         },
         {
           "title": "Nhân tính như Tầng Điều kiện & Giới hạn",
-          "desc": "Nhân tính đóng vai trò nghiêm ngặt như một cổng điều kiện, cấp độ tin cậy và trần PowerCap — không bao giờ là một hệ số nhân token vô hướng không giới hạn."
+          "desc": "Nhân tính đóng vai trò nghiêm ngặt như một cổng điều kiện, cấp độ tin cậy và trần PowerCap — không bao giờ là một hệ số nhân mã thông báo vô hướng không giới hạn."
         }
       ],
       "techDetailsTitle": "Ghi chú Triển khai Kỹ thuật",
       "techDetailsText": "Mô hình khái niệm là Power ∝ Base × Activity × Reputation × Contribution với lợi tức giảm dần và PowerCap cứng. Trong mô phỏng, mô hình đại diện Power = min(Base × sqrt(Activity) × sqrt(Contribution) × Reputation, PowerCap) được thử nghiệm. Tất cả các số mũ chính xác, mức trần và lịch trình suy giảm vẫn là tạm thời (TBD).",
-      "notToken": "Không phải token, không để bán",
+      "notToken": "Không phải mã thông báo, không để bán",
       "notTokenDesc": "Chỉ số kế toán nội bộ không thể chuyển nhượng",
       "internalMetric": "CHỈ SỐ KẾ TOÁN NỘI BỘ",
       "participationPowerBadge": "SỨC MẠNH THAM GIA",
@@ -573,7 +573,7 @@ export const vi: LocaleContent = {
       "tag": "04 // KÊNH GIÁ TRỊ",
       "title": "Phần thưởng Đến từ Đâu?",
       "subtitle": "Trọng tâm trực quan của Blockchain dành cho cộng đồng: phần thưởng được liên kết trực tiếp với hoạt động kinh tế thực sự, hiệu quả với kế toán nghiêm ngặt theo từng loại tài sản.",
-      "coreMessage": "Phần thưởng được kết nối với hoạt động mạng lưới thực tế. Giao thức không bao giờ in các token không có bảo chứng để tạo lợi nhuận nhân tạo.",
+      "coreMessage": "Phần thưởng được kết nối với hoạt động mạng lưới thực tế. Giao thức không bao giờ in các mã thông báo không có bảo chứng để tạo lợi nhuận nhân tạo.",
       "dualPipelineTitle": "Hai Kênh Phần thưởng Tách biệt Theo Từng Tài sản",
       "networkPipelineHeading": "1. Kênh Kinh tế Mạng lưới (Giá trị Giao thức PPL)",
       "networkPipelineSubtitle": "Phí giao thức từ giao dịch, hoán đổi và hoạt động mạng (quy đổi PPL)",
@@ -586,11 +586,11 @@ export const vi: LocaleContent = {
         {
           "step": "02",
           "name": "TẠO / SỬ DỤNG",
-          "desc": "Nhà sáng tạo triển khai và người dùng giao dịch token, NFT & ứng dụng"
+          "desc": "Nhà sáng tạo triển khai và người dùng giao dịch mã thông báo, NFT & ứng dụng"
         },
         {
           "step": "03",
-          "name": "TOKEN / NFT / DỰ ÁN",
+          "name": "mã thông báo / NFT / DỰ ÁN",
           "desc": "Các tài sản kỹ thuật số đa dạng hình thành nên các nền kinh tế vi mô tích cực"
         },
         {
@@ -601,7 +601,7 @@ export const vi: LocaleContent = {
         {
           "step": "05",
           "name": "PHÍ MẠNG LƯỚI",
-          "desc": "Phí giao thức bằng PPL: 30% Validator, 25% Quỹ Cộng đồng, 20% Kho bạc, 10% Thanh khoản, 15% Growth Pool, 0% Đốt"
+          "desc": "Phí giao thức bằng PPL: 30% Validator, 25% Quỹ Cộng đồng, 20% Kho bạc, 10% Thanh khoản, 15% Growth quỹ, 0% Đốt"
         },
         {
           "step": "06",
@@ -624,23 +624,23 @@ export const vi: LocaleContent = {
           "desc": "Phân phối tất định, theo tỷ lệ bằng PPL từ phí mạng lưới"
         }
       ],
-      "tokenPipelineHeading": "2. Kênh Kinh tế Token (Phân phối Token do Người dùng Tạo)",
-      "tokenPipelineSubtitle": "Phân bổ ra mắt chuẩn bắt buộc từ các token do người dùng tạo (riêng theo tài sản)",
+      "tokenPipelineHeading": "2. Kênh Kinh tế mã thông báo (Phân phối mã thông báo do Người dùng Tạo)",
+      "tokenPipelineSubtitle": "Phân bổ ra mắt chuẩn bắt buộc từ các mã thông báo do người dùng tạo (riêng theo tài sản)",
       "tokenFlow": [
         {
           "step": "01",
-          "name": "TOKEN NGƯỜI DÙNG",
-          "desc": "Nhà sáng tạo phát hành token tùy chỉnh tiêu chuẩn thông qua Token Factory"
+          "name": "mã thông báo NGƯỜI DÙNG",
+          "desc": "Nhà sáng tạo phát hành mã thông báo tùy chỉnh tiêu chuẩn thông qua mã thông báo nhà máy"
         },
         {
           "step": "02",
-          "name": "10% NGUỒN CUNG TOKEN",
-          "desc": "Phân bổ 10% tổng cung token bắt buộc để phân phối cho cộng đồng"
+          "name": "10% NGUỒN CUNG mã thông báo",
+          "desc": "Phân bổ 10% tổng cung mã thông báo bắt buộc để phân phối cho cộng đồng"
         },
         {
           "step": "03",
-          "name": "QUỸ CỘNG ĐỒNG TOKEN",
-          "desc": "Quỹ riêng theo từng tài sản nắm giữ token này (không bao giờ bị gộp vào quỹ chung toàn cầu)"
+          "name": "QUỸ CỘNG ĐỒNG mã thông báo",
+          "desc": "Quỹ riêng theo từng tài sản nắm giữ mã thông báo này (không bao giờ bị gộp vào quỹ chung toàn cầu)"
         },
         {
           "step": "04",
@@ -657,11 +657,11 @@ export const vi: LocaleContent = {
         {
           "step": "02",
           "name": "TẠO / SỬ DỤNG",
-          "desc": "Nhà sáng tạo triển khai và người dùng giao dịch token, NFT & ứng dụng"
+          "desc": "Nhà sáng tạo triển khai và người dùng giao dịch mã thông báo, NFT & ứng dụng"
         },
         {
           "step": "03",
-          "name": "TOKEN / NFT / DỰ ÁN",
+          "name": "mã thông báo / NFT / DỰ ÁN",
           "desc": "Các tài sản kỹ thuật số đa dạng hình thành nên các nền kinh tế vi mô tích cực"
         },
         {
@@ -672,7 +672,7 @@ export const vi: LocaleContent = {
         {
           "step": "05",
           "name": "PHÍ MẠNG LƯỚI",
-          "desc": "Phí giao thức bằng PPL: 30% Validator, 25% Cộng đồng, 20% Kho bạc, 10% Thanh khoản, 15% Growth Pool, 0% Đốt"
+          "desc": "Phí giao thức bằng PPL: 30% Validator, 25% Cộng đồng, 20% Kho bạc, 10% Thanh khoản, 15% Growth quỹ, 0% Đốt"
         },
         {
           "step": "06",
@@ -696,9 +696,9 @@ export const vi: LocaleContent = {
         }
       ],
       "assetSpecificBadge": "KẾ TOÁN TÁCH BIỆT THEO TÀI SẢN",
-      "assetSpecificNotice": "Phí mạng lưới PPL và phần thưởng token của người dùng được duy trì tách biệt nghiêm ngặt theo từng tài sản. Khoản phân bổ token 10% là phân bổ nguồn cung dự án, KHÔNG PHẢI là phí mạng lưới. Các Quỹ Cộng đồng Token không bao giờ bị gộp chung, hoán đổi hay chuyển đổi thành một quỹ toàn cầu duy nhất.",
-      "nftRuleBadge": "QUY TẮC TOKEN VS. NFT",
-      "nftRuleNotice": "Chỉ các token tiêu chuẩn do người dùng tạo mới có khoản dự trữ nguồn cung 10% bắt buộc cho Quỹ Cộng đồng. NFT không tự động phân bổ 10% nguồn cung cho Quỹ Cộng đồng.",
+      "assetSpecificNotice": "Phí mạng lưới PPL và phần thưởng mã thông báo của người dùng được duy trì tách biệt nghiêm ngặt theo từng tài sản. Khoản phân bổ mã thông báo 10% là phân bổ nguồn cung dự án, KHÔNG PHẢI là phí mạng lưới. Các Quỹ Cộng đồng mã thông báo không bao giờ bị gộp chung, hoán đổi hay chuyển đổi thành một quỹ toàn cầu duy nhất.",
+      "nftRuleBadge": "QUY TẮC mã thông báo VS. NFT",
+      "nftRuleNotice": "Chỉ các mã thông báo tiêu chuẩn do người dùng tạo mới có khoản dự trữ nguồn cung 10% bắt buộc cho Quỹ Cộng đồng. NFT không tự động phân bổ 10% nguồn cung cho Quỹ Cộng đồng.",
       "zeroPoolBadge": "BẤT BIẾN QUỸ BẰNG KHÔNG",
       "zeroPoolText": "Nếu hoạt động mạng lưới trong một kỷ nguyên bằng không, dòng chảy vào quỹ người tham gia mới bằng không. Phần thưởng phản ánh doanh thu kinh tế thực, không phải lạm phát tùy tiện.",
       "separateMechanism": "CƠ CHẾ RIÊNG BIỆT",
@@ -734,7 +734,7 @@ export const vi: LocaleContent = {
           "tone": "warm"
         },
         {
-          "label": "Growth Pool",
+          "label": "Growth quỹ",
           "share": "15%",
           "tone": "brand"
         },
@@ -752,9 +752,9 @@ export const vi: LocaleContent = {
       "subtitle": "Các nguyên hàm cấp giao thức cho phép bất kỳ ai xây dựng các nền kinh tế vi mô thực sự mà không cần triển khai hợp đồng thông minh phức tạp.",
       "cards": [
         {
-          "type": "TOKENS",
-          "title": "Token do Người dùng Định nghĩa",
-          "desc": "Phát hành token cộng đồng hoặc dự án tùy chỉnh với đường cong bonding tất định, thanh khoản khối số không, phân bổ nguồn cung bắt buộc 10% cho Quỹ Cộng đồng và vesting bắt buộc cho nhà sáng tạo.",
+          "type": "mã thông báo",
+          "title": "mã thông báo do Người dùng Định nghĩa",
+          "desc": "Phát hành mã thông báo cộng đồng hoặc dự án tùy chỉnh với đường cong định giá tất định, thanh khoản khối số không, phân bổ nguồn cung bắt buộc 10% cho Quỹ Cộng đồng và mở khóa dần bắt buộc cho nhà sáng tạo.",
           "badge": "Thanh khoản Tự động & 10% Quỹ"
         },
         {
@@ -779,7 +779,7 @@ export const vi: LocaleContent = {
       ]
     },
     "section6": {
-      "id": "community-pool",
+      "id": "community-quỹ",
       "tag": "06 // KHO BẠC CHUNG",
       "title": "Cách Quỹ Cộng đồng Hoạt động",
       "subtitle": "Cầu nối cấp giao thức kết nối sự phát triển của nhà sáng tạo, phí giao dịch và những người tham gia hàng ngày.",
@@ -788,12 +788,12 @@ export const vi: LocaleContent = {
         {
           "source": "Phí Mạng lưới (PPL)",
           "share": "25% phí giao thức",
-          "desc": "Mọi giao dịch, hoán đổi và hoạt động mạng lưới đều chuyển 25% phí bằng PPL vào Quỹ Cộng đồng (phân chia đã duyệt: Validator 30%, Kho bạc 20%, Thanh khoản 10%, Growth Pool 15%, Đốt 0%)."
+          "desc": "Mọi giao dịch, hoán đổi và hoạt động mạng lưới đều chuyển 25% phí bằng PPL vào Quỹ Cộng đồng (phân chia đã duyệt: Validator 30%, Kho bạc 20%, Thanh khoản 10%, Growth quỹ 15%, Đốt 0%)."
         },
         {
-          "source": "Phân bổ Phát hành Token",
-          "share": "10% tổng cung token",
-          "desc": "Các token tiêu chuẩn do người dùng tạo tự động phân bổ 10% nguồn cung ban đầu cho quỹ token chuyên dụng của họ. Đây là quỹ dự trữ token của dự án, không phải phí mạng lưới, và được hạch toán theo từng mã tài sản."
+          "source": "Phân bổ Phát hành mã thông báo",
+          "share": "10% tổng cung mã thông báo",
+          "desc": "Các mã thông báo tiêu chuẩn do người dùng tạo tự động phân bổ 10% nguồn cung ban đầu cho quỹ mã thông báo chuyên dụng của họ. Đây là quỹ dự trữ mã thông báo của dự án, không phải phí mạng lưới, và được hạch toán theo từng mã tài sản."
         }
       ],
       "outflowsTitle": "Phân bổ Quỹ Cộng đồng",
@@ -822,7 +822,7 @@ export const vi: LocaleContent = {
       "simulationNotice": {
         "badge": "TRẠNG THÁI MÔ PHỎNG — KHÔNG PHẢI QUY TẮC CUỐI CÙNG",
         "headline": "Tỷ lệ Phân bổ Đang được Đánh giá Trong Mô phỏng",
-        "body": "Trong mô phỏng giao thức (v0.1), các phân bổ từ Quỹ Cộng đồng vào Quỹ Người tham gia Năng động đang được thử nghiệm ở các tỷ lệ 50%, 60% và 70% (với 60% là ứng viên trung tâm). Con số 60% KHÔNG PHẢI là quy tắc giao thức đã được hoàn thiện. Các giá trị cuối cùng vẫn phải trải qua thử nghiệm chịu tải trên testnet trực tiếp và quản trị giao thức."
+        "body": "Trong mô phỏng giao thức (v0.1), các phân bổ từ Quỹ Cộng đồng vào Quỹ Người tham gia Năng động đang được thử nghiệm ở các tỷ lệ 50%, 60% và 70% (với 60% là ứng viên trung tâm). Con số 60% KHÔNG PHẢI là quy tắc giao thức đã được hoàn thiện. Các giá trị cuối cùng vẫn phải trải qua thử nghiệm chịu tải trên mạng thử nghiệm trực tiếp và quản trị giao thức."
       }
     },
     "section7": {
@@ -831,10 +831,10 @@ export const vi: LocaleContent = {
       "title": "Phần thưởng Được Tính như Thế nào?",
       "subtitle": "Phân phối tỷ lệ đơn giản dựa trên tỷ lệ tương đối của từng người tham gia trong tổng Sức mạnh tích cực.",
       "exampleTitle": "Ví dụ Tính Theo Tỷ lệ Đơn giản hóa",
-      "exampleSubtitle": "Giả sử Quỹ Người tham gia Năng động có 600 token trong một kỷ nguyên, và có ba người tham gia tích cực:",
+      "exampleSubtitle": "Giả sử Quỹ Người tham gia Năng động có 600 mã thông báo trong một kỷ nguyên, và có ba người tham gia tích cực:",
       "poolLabel": "Quỹ Người tham gia Năng động",
       "poolAmount": "600",
-      "poolUnit": "token",
+      "poolUnit": "mã thông báo",
       "powerLabel": "Sức mạnh",
       "shareLabel": "Tỷ lệ trong quỹ",
       "rewardLabel": "Phần thưởng kỷ nguyên",
@@ -844,21 +844,21 @@ export const vi: LocaleContent = {
           "power": 1,
           "pct": 16.7,
           "share": "1/6 (16.7%)",
-          "reward": "100 token"
+          "reward": "100 mã thông báo"
         },
         {
           "name": "Người tham gia B",
           "power": 2,
           "pct": 33.3,
           "share": "2/6 (33.3%)",
-          "reward": "200 token"
+          "reward": "200 mã thông báo"
         },
         {
           "name": "Người tham gia C",
           "power": 3,
           "pct": 50,
           "share": "3/6 (50.0%)",
-          "reward": "300 token"
+          "reward": "300 mã thông báo"
         }
       ],
       "totalLabel": "Tổng Sức mạnh Đủ điều kiện",
@@ -867,7 +867,7 @@ export const vi: LocaleContent = {
       "techDetailsTitle": "Chi tiết Triển khai Kỹ thuật",
       "techDetails": [
         "Ảnh chụp nhanh Kỷ nguyên: Sức mạnh được đánh giá tại các ranh giới khối kỷ nguyên rời rạc, có thể xác minh để ngăn chặn các cuộc tấn công khoản vay nhanh (flash-loan) hoặc tấn công thời điểm.",
-        "Tính tách biệt tài sản nghiêm ngặt: Phần thưởng PPL chỉ bắt nguồn từ phí PPL; phần thưởng token của người dùng chỉ bắt nguồn từ quỹ của token cụ thể đó.",
+        "Tính tách biệt tài sản nghiêm ngặt: Phần thưởng PPL chỉ bắt nguồn từ phí PPL; phần thưởng mã thông báo của người dùng chỉ bắt nguồn từ quỹ của mã thông báo cụ thể đó.",
         "Số học lấy phần nguyên: Tất cả việc kế toán phần thưởng đều sử dụng toán học lấy phần nguyên 64-bit để ngăn chặn rò rỉ làm tròn phân số.",
         "Bảo vệ Chống Tập trung Phần thưởng: Các mức trần nghiêm ngặt ngăn chặn các tài khoản có sức mạnh cao rút cạn hơn một phần tỷ lệ do giao thức xác định trong quỹ của một kỷ nguyên."
       ]
@@ -945,7 +945,7 @@ export const vi: LocaleContent = {
         {
           "num": "2",
           "title": "Thêm Nhà sáng tạo",
-          "desc": "Các nhà sáng lập phát hành token, NFT và ứng dụng để tiếp cận con người thực"
+          "desc": "Các nhà sáng lập phát hành mã thông báo, NFT và ứng dụng để tiếp cận con người thực"
         },
         {
           "num": "3",
@@ -964,8 +964,8 @@ export const vi: LocaleContent = {
         },
         {
           "num": "6",
-          "title": "Phí Mạng lưới & Phân bổ Token",
-          "desc": "Phí giao thức bằng PPL và 10% dự trữ ra mắt token tập hợp vào các quỹ cộng đồng chuyên dụng"
+          "title": "Phí Mạng lưới & Phân bổ mã thông báo",
+          "desc": "Phí giao thức bằng PPL và 10% dự trữ ra mắt mã thông báo tập hợp vào các quỹ cộng đồng chuyên dụng"
         },
         {
           "num": "7",
@@ -1000,11 +1000,11 @@ export const vi: LocaleContent = {
         },
         {
           "title": "Biến động Thị trường",
-          "desc": "Giá token có thể biến động và các tài sản do người dùng tạo có thể mất giá trị hoặc mất thanh khoản. Phần thưởng tham gia bằng token cộng đồng mang các rủi ro thị trường vốn có của tài sản kỹ thuật số."
+          "desc": "Giá mã thông báo có thể biến động và các tài sản do người dùng tạo có thể mất giá trị hoặc mất thanh khoản. Phần thưởng tham gia bằng mã thông báo cộng đồng mang các rủi ro thị trường vốn có của tài sản kỹ thuật số."
         },
         {
           "title": "Hành vi Quỹ Bằng Không",
-          "desc": "Nếu hoạt động mạng lưới trong một kỷ nguyên không tạo ra phí hoặc phân bổ ra mắt nào, Quỹ Người tham gia Năng động sẽ nhận được số tài sản chuyển vào bằng không. Mạng lưới không bao giờ tạo ra các token giả mạo để mô phỏng lợi nhuận nhân tạo."
+          "desc": "Nếu hoạt động mạng lưới trong một kỷ nguyên không tạo ra phí hoặc phân bổ ra mắt nào, Quỹ Người tham gia Năng động sẽ nhận được số tài sản chuyển vào bằng không. Mạng lưới không bao giờ tạo ra các mã thông báo giả mạo để mô phỏng lợi nhuận nhân tạo."
         }
       ],
       "summary": "Tham gia là một vai trò tích cực, dựa vào cộng đồng trong một nền kinh tế phi tập trung sống động — không phải là một mô hình đầu tư lợi suất cao thụ động."
@@ -1026,12 +1026,12 @@ export const vi: LocaleContent = {
     "cards": [
       {
         "role": "Nhà sáng tạo",
-        "headline": "Phát hành & Quản lý Nền kinh tế Token",
-        "desc": "Dành cho các nhà sáng tạo nội dung số, nhà phát triển, dự án và nhà sáng lập muốn phát hành token cộng đồng mà không cần hợp đồng thông minh phức tạp, các nhà cung cấp thanh khoản trục lợi hoặc các đợt ra mắt không công bằng.",
+        "headline": "Phát hành & Quản lý Nền kinh tế mã thông báo",
+        "desc": "Dành cho các nhà sáng tạo nội dung số, nhà phát triển, dự án và nhà sáng lập muốn phát hành mã thông báo cộng đồng mà không cần hợp đồng thông minh phức tạp, các nhà cung cấp thanh khoản trục lợi hoặc các đợt ra mắt không công bằng.",
         "features": [
-          "Tạo token cấp giao thức chỉ với 1 cú nhấp chuột",
-          "Đường cong bonding theo thuật toán từ khối số không",
-          "180 ngày mở khóa vesting được thực thi bằng mật mã học",
+          "Tạo mã thông báo cấp giao thức chỉ với 1 cú nhấp chuột",
+          "Đường cong định giá theo thuật toán từ khối số không",
+          "180 ngày mở khóa mở khóa dần được thực thi bằng mật mã học",
           "Tự động chuyển đổi sang các nhóm thanh khoản AMM bị khóa"
         ],
         "cta": "Xem Lớp Kinh tế Giai đoạn 2",
@@ -1043,9 +1043,9 @@ export const vi: LocaleContent = {
         "headline": "Xây dựng Sự tham gia Kinh tế Chung",
         "desc": "Dành cho các cộng đồng phi tập trung, các nhóm xã hội và tổ chức đang tìm kiếm một cấu trúc tài chính gắn kết, nơi sự phát triển của dự án làm giàu trực tiếp cho quỹ cộng đồng chung.",
         "features": [
-          "Phân bổ 10% cho Quỹ Cộng đồng — Đường cơ sở Testnet (tạm thời)",
+          "Phân bổ 10% cho Quỹ Cộng đồng — Đường cơ sở Mạng thử nghiệm (tạm thời)",
           "Dòng tiền liên tục từ phí giao dịch giao thức 1.00%",
-          "Theo dõi kho bạc đa tài sản trên tất cả các token",
+          "Theo dõi kho bạc đa tài sản trên tất cả các mã thông báo",
           "Kế toán phân bổ trên chuỗi minh bạch"
         ],
         "cta": "Xem Cơ sở Hạ tầng Cốt lõi Giai đoạn 1",
@@ -1083,7 +1083,7 @@ export const vi: LocaleContent = {
     "phase1Title": "Giai đoạn 1 — Cơ sở hạ tầng Cốt lõi",
     "phase1Subtitle": "Sổ cái, Sổ đăng ký Tài sản & Phân bổ Phí",
     "phase2Title": "Giai đoạn 2 — Lớp Kinh tế",
-    "phase2Subtitle": "Phát hành Token, Đường cong Bonding & Vesting",
+    "phase2Subtitle": "Phát hành mã thông báo, Đường cong định giá & mở khóa dần",
     "phase3Title": "Giai đoạn 3 — Mạng lưới Con người",
     "phase3Subtitle": "Sự tham gia Di động, Proof of Humanity & Chống Sybil",
     "inspectorHeading": "Thông số Kỹ thuật",
@@ -1099,16 +1099,16 @@ export const vi: LocaleContent = {
     "hints": {
       "multi-asset-ledger": "Số dư đọc kép",
       "feesplitter": "Bảo toàn không làm tròn",
-      "community-pool": "Kế toán đa tài sản",
-      "token-factory": "Phân chia chuẩn 5 phần",
-      "bonding-curve": "K = X · Y (số nguyên)",
-      "creator-vesting": "Mở khóa tuyến tính 180 ngày",
+      "community-quỹ": "Kế toán đa tài sản",
+      "mã thông báo-nhà máy": "Phân chia chuẩn 5 phần",
+      "định giá-đường cong": "K = X · Y (số nguyên)",
+      "creator-mở khóa dần": "Mở khóa tuyến tính 180 ngày",
       "liquidity-migration": "Tốt nghiệp thanh khoản bị khóa",
       "mobile-mining": "Vòng lặp hoạt động con người",
       "proof-of-humanity": "Xác minh đa tín hiệu",
       "anti-sybil": "Phòng thủ cụm bot",
       "participation-power": "Chỉ số không thể chuyển nhượng",
-      "nft-factory": "Đúc hình ảnh + siêu dữ liệu"
+      "nft-nhà máy": "Đúc hình ảnh + siêu dữ liệu"
     },
     "targetNameSecondary": ""
   },
@@ -1148,9 +1148,9 @@ export const vi: LocaleContent = {
       "tag": "02 // ĐỊNH TUYẾN",
       "title": "Động cơ FeeSplitter",
       "desc": "Động cơ định tuyến tất định phân bổ phí giao dịch và mua bán cho validator, quỹ cộng đồng, kho bạc và cơ chế đốt giảm phát.",
-      "f1": "Không tạo/hủy token: Đảm bảo bảo toàn toán học nghiêm ngặt không sai số làm tròn.",
+      "f1": "Không tạo/hủy mã thông báo: Đảm bảo bảo toàn toán học nghiêm ngặt không sai số làm tròn.",
       "f2": "Phân bổ lấy phần nguyên: Phần dư được gán một cách tất định cho nhóm validator.",
-      "f3": "Phân chia đã duyệt: 30% Validator, 25% Cộng đồng, 20% Kho bạc, 10% Thanh khoản & Hệ sinh thái, 15% Growth Pool, 0% Đốt.",
+      "f3": "Phân chia đã duyệt: 30% Validator, 25% Cộng đồng, 20% Kho bạc, 10% Thanh khoản & Hệ sinh thái, 15% Growth quỹ, 0% Đốt.",
       "code": "∑(shares) ≡ totalFee (bảo toàn số nguyên chính xác)"
     },
     "card3": {
@@ -1158,7 +1158,7 @@ export const vi: LocaleContent = {
       "title": "Quỹ Cộng đồng",
       "desc": "Mô-đun kế toán cấp giao thức lưu trữ phần chia sẻ cộng đồng trên mọi tài sản để theo dõi dòng phí vào và các phân bổ phát hành (Phân phối cho người tham gia được Lập kế hoạch cho Giai đoạn 3).",
       "f1": "ĐÃ TRIỂN KHAI: Sổ cái trọn đời đa tài sản theo dõi số dư đã phân bổ, đã phân phối và còn lại.",
-      "f2": "ĐÃ TRIỂN KHAI: Dòng vốn tự động từ việc chia phí giao dịch và phân bổ phát hành token.",
+      "f2": "ĐÃ TRIỂN KHAI: Dòng vốn tự động từ việc chia phí giao dịch và phân bổ phát hành mã thông báo.",
       "f3": "LẬP KẾ HOẠCH (Giai đoạn 3): Cơ chế tính điểm đủ điều kiện của người tham gia và phân phối phần thưởng theo kỷ nguyên.",
       "code": "totalAllocated = totalDistributed + remaining"
     }
@@ -1166,12 +1166,12 @@ export const vi: LocaleContent = {
   "phase2": {
     "tag": "GIAI ĐOẠN 2 // ĐẶC TẢ KINH TẾ",
     "title": "Lớp Kinh tế",
-    "subtitle": "Một động cơ kinh tế phi tập trung tự trị được xây dựng trực tiếp trên các nguyên hàm sổ cái Giai đoạn 1, cung cấp khả năng phát hành token không cần cấp phép, thanh khoản thuật toán và vesting chống rug của nhà sáng tạo.",
+    "subtitle": "Một động cơ kinh tế phi tập trung tự trị được xây dựng trực tiếp trên các nguyên hàm sổ cái Giai đoạn 1, cung cấp khả năng phát hành mã thông báo không cần cấp phép, thanh khoản thuật toán và mở khóa dần chống rug của nhà sáng tạo.",
     "status": "TRẠNG THÁI: ĐÃ TRIỂN KHAI & XÁC MINH",
     "card1": {
       "tag": "01 // XƯỞNG",
-      "title": "Xưởng Tạo Token (Token Factory)",
-      "desc": "Giao dịch cấp giao thức chuẩn hóa việc tạo token với các phân bổ nguồn cung chống thao túng.",
+      "title": "Xưởng Tạo mã thông báo (mã thông báo nhà máy)",
+      "desc": "Giao dịch cấp giao thức chuẩn hóa việc tạo mã thông báo với các phân bổ nguồn cung chống thao túng.",
       "f1": "Chia 5 phần: 60% Đường cong, 10% Cộng đồng, 15% Nhà sáng tạo, 10% Thanh khoản, 5% Hệ sinh thái.",
       "f2": "Phí phát hành: Phí tối thiểu 1 PPL được chuyển trực tiếp vào các bể thu phí giao thức.",
       "f3": "Bất biến nguồn cung: Phần dư được phân bổ cho đường cong đảm bảo bảo toàn tổng chính xác.",
@@ -1179,7 +1179,7 @@ export const vi: LocaleContent = {
     },
     "card2": {
       "tag": "02 // ĐƯỜNG CONG",
-      "title": "Đường cong Bonding Ảo",
+      "title": "Đường cong định giá Ảo",
       "desc": "Bể thanh khoản tích số không đổi tự trị cung cấp định giá thuật toán liên tục từ khối số không mà không cần các nhà tạo lập thị trường bên ngoài.",
       "f1": "Công thức: Bất biến ảo K = X · Y với Y₀ = 60 PPL.",
       "f2": "Lấy phần nguyên tất định: Không làm tròn số thực, phép chia lấy phần nguyên chính xác.",
@@ -1187,8 +1187,8 @@ export const vi: LocaleContent = {
       "code": "K = (X_virt) × (Y_virt)"
     },
     "card3": {
-      "tag": "03 // VESTING",
-      "title": "Vesting Nhà sáng tạo",
+      "tag": "03 // mở khóa dần",
+      "title": "mở khóa dần Nhà sáng tạo",
       "desc": "Lịch trình mở khóa tuyến tính được thực thi bằng mật mã học nhằm gắn kết lợi ích của nhà sáng tạo với sự phát triển lâu dài của hệ sinh thái.",
       "f1": "10% ban đầu: Thanh khoản ngay lập tức cho các chi phí triển khai.",
       "f2": "Mở khóa tuyến tính 180 ngày: Chuẩn mốc 5.184.000 khối với tốc độ 3 giây/khối.",
@@ -1198,10 +1198,10 @@ export const vi: LocaleContent = {
     "card4": {
       "tag": "04 // DI CHUYỂN",
       "title": "Di chuyển Thanh khoản",
-      "desc": "Trình kích hoạt giao thức tự động chuyển tiếp các đường cong bonding đã hoàn thiện vào các nhóm thanh khoản bị khóa vĩnh viễn Hoán đổi AMM tích số không đổi đã hoạt động.",
-      "f1": "ĐÃ TRIỂN KHAI: Ngưỡng kích hoạt kích hoạt khi lượng token dự trữ trên đường cong ≤ 1/3 phân bổ ban đầu.",
-      "f2": "ĐÃ TRIỂN KHAI: Tạo LiquidityPoolState bị khóa ghép cặp dự trữ gốc với các token dự trữ.",
-      "f3": "ĐÃ TRIỂN KHAI: Tính liên tục của giá giao ngay ban đầu ($P_{\\text{AMM}} \\approx P_{\\text{final}}$); hoán đổi AMM tích số không đổi, phần LP và nhóm token/PPL đã hoạt động.",
+      "desc": "Trình kích hoạt giao thức tự động chuyển tiếp các đường cong định giá đã hoàn thiện vào các nhóm thanh khoản bị khóa vĩnh viễn Hoán đổi AMM tích số không đổi đã hoạt động.",
+      "f1": "ĐÃ TRIỂN KHAI: Ngưỡng kích hoạt kích hoạt khi lượng mã thông báo dự trữ trên đường cong ≤ 1/3 phân bổ ban đầu.",
+      "f2": "ĐÃ TRIỂN KHAI: Tạo LiquidityPoolState bị khóa ghép cặp dự trữ gốc với các mã thông báo dự trữ.",
+      "f3": "ĐÃ TRIỂN KHAI: Tính liên tục của giá giao ngay ban đầu ($P_{\\text{AMM}} \\approx P_{\\text{final}}$); hoán đổi AMM tích số không đổi, phần LP và nhóm mã thông báo/PPL đã hoạt động.",
       "code": "Kích hoạt: dự trữ ≤ 1/3 phân bổ"
     }
   },
@@ -1256,12 +1256,12 @@ export const vi: LocaleContent = {
   "invariants": {
     "tag": "TÍNH TOÀN VẸN & TẤT ĐỊNH CỦA GIAO THỨC",
     "title": "Các Bất biến Toán học",
-    "subtitle": "Đây là các bất biến mục tiêu của testnet thử nghiệm. Kế toán số nguyên hoàn toàn và bảo toàn nguồn cung cần được kiểm chứng thêm.",
+    "subtitle": "Đây là các bất biến mục tiêu của mạng thử nghiệm thử nghiệm. Kế toán số nguyên hoàn toàn và bảo toàn nguồn cung cần được kiểm chứng thêm.",
     "inv1Title": "Độ chính xác kế toán",
     "inv1Desc": "Kế toán Growth và phân chia phí sử dụng micro-PPL số nguyên. Số dư tài khoản vẫn dùng số JavaScript; kế toán hoàn toàn bằng số nguyên đã được lên kế hoạch.",
     "inv1Formula": "div(n, d) = ⌊n / d⌋; rem = n % d",
     "inv2Title": "Bất biến Bảo toàn Nguồn cung",
-    "inv2Desc": "Đây là các bất biến mục tiêu của testnet thử nghiệm. Kế toán số nguyên hoàn toàn và bảo toàn nguồn cung cần được kiểm chứng thêm.",
+    "inv2Desc": "Đây là các bất biến mục tiêu của mạng thử nghiệm thử nghiệm. Kế toán số nguyên hoàn toàn và bảo toàn nguồn cung cần được kiểm chứng thêm.",
     "inv2Formula": "∑(balances) + reserves ≡ TotalSupply",
     "inv3Title": "Bất biến Tách rời Đồng thuận",
     "inv3Desc": "Sức mạnh Tham gia được tách biệt về mặt cấu trúc khỏi quyền biểu quyết của validator. Dữ liệu đo kiểm của người tham gia và điểm danh của người dùng không bao giờ có thể ảnh hưởng đến an toàn đồng thuận BFT hoặc túc số quyết định khối.",
@@ -1286,10 +1286,10 @@ export const vi: LocaleContent = {
   },
   "networkMode": {
     "label": "Chế độ mạng",
-    "mainnet": "Mạng chính",
-    "mainnetTitle": "PEOPLE Mainnet Beta: thanh toán bằng USDC hoặc USDT trên Base; PPL được ghi có trên mạng PEOPLE.",
-    "testnet": "Mạng thử nghiệm",
-    "testnetTitle": "Mạng thử nghiệm: mạng thử nghiệm PEOPLE để tạo token và NFT"
+    "mạng chính": "Mạng chính",
+    "mainnetTitle": "PEOPLE mạng chính Beta: thanh toán bằng USDC hoặc USDT trên Base; PPL được ghi có trên mạng PEOPLE.",
+    "mạng thử nghiệm": "Mạng thử nghiệm",
+    "testnetTitle": "Mạng thử nghiệm: mạng thử nghiệm PEOPLE để tạo mã thông báo và NFT"
   },
   "a11y": {
     "skipToContent": "Chuyển đến nội dung",

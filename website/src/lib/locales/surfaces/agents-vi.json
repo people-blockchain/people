@@ -8,9 +8,9 @@
     "lead": "Agent là phần mềm có thể gửi giao dịch từ một ví chung — chỉ trong phạm vi quy tắc mà cộng đồng của bạn đặt ra và phê duyệt."
   },
   "liveAgent": {
-    "badge": "Hoạt động trên testnet",
+    "badge": "Hoạt động trên mạng thử nghiệm",
     "title": "Agent cộng đồng số 1",
-    "lead": "Một CommunityAgentWallet v2 thực sự đã chi những khoản nhỏ on-chain, trong giới hạn chặt mà ai cũng có thể kiểm tra.",
+    "lead": "Một CommunityAgentWallet v2 thực sự đã chi những khoản nhỏ trên chuỗi, trong giới hạn chặt mà ai cũng có thể kiểm tra.",
     "walletLabel": "Ví",
     "executorLabel": "Người thực thi",
     "guardianLabel": "Guardian (đóng băng ngay lập tức)",
@@ -29,7 +29,7 @@
   "sections": {
     "how": {
       "title": "Cách hoạt động",
-      "body": "Cộng đồng cấp vốn cho một ví thông minh chung. Một agent AI đề xuất các khoản chi — cho grant, công cụ hoặc dịch vụ. Mọi khoản chi phải nằm trong hạn mức ngày và tuần cùng danh sách địa chỉ được phép. Người giữ token có thể thay đổi quy tắc bằng bỏ phiếu. Không có gì diễn ra bí mật: mỗi hành động có một hash bạn có thể mở trên explorer."
+      "body": "Cộng đồng cấp vốn cho một ví thông minh chung. Một agent AI đề xuất các khoản chi — cho grant, công cụ hoặc dịch vụ. Mọi khoản chi phải nằm trong hạn mức ngày và tuần cùng danh sách địa chỉ được phép. Người giữ mã thông báo có thể thay đổi quy tắc bằng bỏ phiếu. Không có gì diễn ra bí mật: mỗi hành động có một hash bạn có thể mở trên trình khám phá."
     },
     "limits": {
       "title": "Hạn mức và bỏ phiếu",
@@ -44,7 +44,7 @@
         },
         {
           "title": "Bỏ phiếu Governor",
-          "text": "Thay đổi hạn mức, danh sách cho phép, hoặc chính agent đều cần một cuộc bỏ phiếu token on-chain."
+          "text": "Thay đổi hạn mức, danh sách cho phép, hoặc chính agent đều cần một cuộc bỏ phiếu mã thông báo trên chuỗi."
         },
         {
           "title": "Đóng băng khẩn cấp",
@@ -64,8 +64,8 @@
           "text": "Chúng tôi dự định công bố cách tính một \"agent hoạt động\" (ví dụ: một ví có ít nhất một giao dịch ra mỗi ngày) để ai cũng có thể tính lại các số liệu."
         },
         {
-          "title": "Không phải nền tảng ra mắt memecoin",
-          "text": "Agent dành cho công việc cộng đồng thực sự — không phải để tạo token đùa vui."
+          "title": "Không phải nền tảng ra mắt mã meme",
+          "text": "Agent dành cho công việc cộng đồng thực sự — không phải để tạo mã thông báo đùa vui."
         }
       ]
     },
@@ -78,12 +78,12 @@
           "body": "Cảnh báo trước giao dịch và hợp đồng rủi ro — cho người dùng thường ngày."
         },
         {
-          "title": "Tóm tắt AI về phiếu governance",
-          "body": "Giải thích ngắn, trung lập các cuộc bỏ phiếu on-chain trên site."
+          "title": "Tóm tắt AI về phiếu quản trị",
+          "body": "Giải thích ngắn, trung lập các cuộc bỏ phiếu trên chuỗi trên site."
         },
         {
           "title": "Đăng ký agent ERC-8004 / thanh toán x402",
-          "body": "Sổ đăng ký on-chain và thanh toán tương thích chuẩn agent mới."
+          "body": "Sổ đăng ký trên chuỗi và thanh toán tương thích chuẩn agent mới."
         }
       ]
     }
@@ -100,11 +100,11 @@
       },
       {
         "title": "Quy tắc bạn có thể bỏ phiếu",
-        "body": "Hạn mức, danh sách cho phép và đóng băng chỉ thay đổi qua bỏ phiếu token."
+        "body": "Hạn mức, danh sách cho phép và đóng băng chỉ thay đổi qua bỏ phiếu mã thông báo."
       },
       {
-        "title": "Hiển thị trên explorer",
-        "body": "Mọi khoản chi đều on-chain — minh bạch như mọi ví khác."
+        "title": "Hiển thị trên trình khám phá",
+        "body": "Mọi khoản chi đều trên chuỗi — minh bạch như mọi ví khác."
       },
       {
         "title": "Được xây cho các nhóm",
@@ -133,7 +133,7 @@
       {
         "id": "confirm",
         "title": "Mạng",
-        "body": "Mạng xác nhận on-chain."
+        "body": "Mạng xác nhận trên chuỗi."
       },
       {
         "id": "result",

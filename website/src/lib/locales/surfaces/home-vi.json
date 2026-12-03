@@ -1,9 +1,9 @@
 {
   "hero": {
     "brandLine": "PEOPLE — blockchain cho cộng đồng",
-    "headlineMain": "Ra mắt token cho cộng đồng của bạn.",
+    "headlineMain": "Ra mắt mã thông báo cho cộng đồng của bạn.",
     "headlineMainLines": [
-      "Ra mắt token",
+      "Ra mắt mã thông báo",
       "cho cộng đồng",
       "của bạn."
     ],
@@ -12,11 +12,11 @@
       "10% về người của bạn,",
       "không về cá voi."
     ],
-    "sub": "PEOPLE Blockchain là nơi creator ra token với giá công bằng ngay từ block đầu, và cộng đồng có phần trong mọi thứ họ giúp phát triển.",
-    "testnetBadge": "PEOPLE Mainnet Beta · Mở ngày 10 tháng 12",
-    "ctaCreate": "Tạo token",
+    "sub": "PEOPLE Blockchain là nơi creator ra mã thông báo với giá công bằng ngay từ block đầu, và cộng đồng có phần trong mọi thứ họ giúp phát triển.",
+    "testnetBadge": "PEOPLE mạng chính Beta · Mở ngày 10 tháng 12",
+    "ctaCreate": "Tạo mã thông báo",
     "ctaWallet": "Mở ví",
-    "flowAria": "Bốn bước: từ ví đến giao dịch token",
+    "flowAria": "Bốn bước: từ ví đến giao dịch mã thông báo",
     "flowPause": "Tạm dừng",
     "flowPlay": "Phát",
     "flowSteps": [
@@ -27,18 +27,18 @@
       },
       {
         "id": "launch",
-        "label": "Ra mắt token",
+        "label": "Ra mắt mã thông báo",
         "sub": "Trả phí ra mắt bằng PPL"
       },
       {
         "id": "community",
-        "label": "Lên đến 27% vào pool cộng đồng",
-        "sub": "Gắn sẵn trong mỗi token mới"
+        "label": "Lên đến 27% vào quỹ cộng đồng",
+        "sub": "Gắn sẵn trong mỗi mã thông báo mới"
       },
       {
         "id": "trade",
-        "label": "Giao dịch trong pool token/PPL",
-        "sub": "Giá công bằng từ lần swap đầu"
+        "label": "Giao dịch trong quỹ mã thông báo/PPL",
+        "sub": "Giá công bằng từ lần hoán đổi đầu"
       }
     ],
     "ctaWalletAuth": "Tạo ví",
@@ -48,7 +48,7 @@
     {
       "id": "creators",
       "title": "Cho creator",
-      "body": "Ra mắt trong một phút: tên, ticker, ảnh, xong. Đường cong tích hợp định giá từ giao dịch đầu, không cần market maker hay presale. Phần của bạn mở khóa trong 180 ngày để cộng đồng yên tâm bạn không bán tháo."
+      "body": "Ra mắt trong một phút: tên, mã, ảnh, xong. Đường cong tích hợp định giá từ giao dịch đầu, không cần market maker hay presale. Phần của bạn mở khóa trong 180 ngày để cộng đồng yên tâm bạn không bán tháo."
     },
     {
       "id": "community",
@@ -58,7 +58,7 @@
     {
       "id": "everyone",
       "title": "Cho mọi người",
-      "body": "Chỉ cần điện thoại hoặc trình duyệt. Không rig đào, không stake lớn. Tạo ví trong 30 giây và thử trên testnet."
+      "body": "Chỉ cần điện thoại hoặc trình duyệt. Không rig đào, không ủy thác lớn. Tạo ví trong 30 giây và thử trên mạng thử nghiệm."
     },
     {
       "id": "contracts",
@@ -69,23 +69,23 @@
     }
   ],
   "footerCta": {
-    "title": "PEOPLE Mainnet Beta · Mở ngày 10 tháng 12",
+    "title": "PEOPLE mạng chính Beta · Mở ngày 10 tháng 12",
     "body": "Đến sớm, phá thử, nói chúng tôi chỗ nào tệ.",
-    "cta": "Bắt đầu trên testnet"
+    "cta": "Bắt đầu trên mạng thử nghiệm"
   },
   "notInvestmentDisclaimer": "Đây là tham gia mạng, không phải đầu tư.",
   "visuals": {
-    "supply": "Nguồn cung token",
+    "supply": "Nguồn cung mã thông báo",
     "share": "Lên đến 27%",
     "toPool": "vào quỹ cộng đồng",
     "pool": "Quỹ cộng đồng",
     "poolNote": "chia cho những người tham gia",
-    "aria": "Lên đến 27% nguồn cung của mỗi token mới vào quỹ cộng đồng của nó, chia cho những người tham gia.",
-    "prompt": "Một token mà người nắm giữ bỏ phiếu cách chi tiêu ngân quỹ",
+    "aria": "Lên đến 27% nguồn cung của mỗi mã thông báo mới vào quỹ cộng đồng của nó, chia cho những người tham gia.",
+    "prompt": "Một mã thông báo mà người nắm giữ bỏ phiếu cách chi tiêu ngân quỹ",
     "step1": "Bạn viết",
     "step2": "Chúng tôi dựng",
     "step3": "Bạn khởi chạy",
-    "contractTitle": "Token bỏ phiếu",
+    "contractTitle": "mã thông báo bỏ phiếu",
     "contractLines": [
       "Người nắm giữ bỏ phiếu cho đề xuất",
       "Ngân quỹ chỉ chi khi có phiếu bầu",
@@ -106,11 +106,11 @@
       },
       {
         "title": "Quy tắc bạn có thể bỏ phiếu",
-        "body": "Hạn mức, danh sách cho phép và đóng băng chỉ thay đổi qua bỏ phiếu token."
+        "body": "Hạn mức, danh sách cho phép và đóng băng chỉ thay đổi qua bỏ phiếu mã thông báo."
       },
       {
-        "title": "Hiển thị trên explorer",
-        "body": "Mọi khoản chi đều on-chain — minh bạch như mọi ví khác."
+        "title": "Hiển thị trên trình khám phá",
+        "body": "Mọi khoản chi đều trên chuỗi — minh bạch như mọi ví khác."
       },
       {
         "title": "Được xây cho các nhóm",
@@ -121,10 +121,10 @@
   },
   "foundersTeaser": {
     "eyebrow": "Một triệu nhà sáng lập",
-    "lead": "Người tham gia đã xác minh nhận số, thưởng vào sớm và điểm hoạt động trên testnet PEOPLE Blockchain.",
+    "lead": "Người tham gia đã xác minh nhận số, thưởng vào sớm và điểm hoạt động trên mạng thử nghiệm PEOPLE Blockchain.",
     "cta": "Tham gia chương trình",
     "href": "/founders",
-    "titleWithNumber": "Trở thành nhà sáng lập số {{n}} trước PEOPLE Mainnet Beta",
-    "titleFallback": "Trở thành một trong những nhà sáng lập đầu tiên trước PEOPLE Mainnet Beta"
+    "titleWithNumber": "Trở thành nhà sáng lập số {{n}} trước PEOPLE mạng chính Beta",
+    "titleFallback": "Trở thành một trong những nhà sáng lập đầu tiên trước PEOPLE mạng chính Beta"
   }
 }

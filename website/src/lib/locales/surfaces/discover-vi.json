@@ -2,7 +2,7 @@
   "navLabel": "Bảng tin dự án",
   "tagline": "Tìm dự án mới. Giúp ý tưởng hay tiếp cận người dùng. Tham gia từ đầu.",
   "title": "Bảng tin dự án",
-  "lead": "Mỗi thẻ gồm nội dung, biểu tượng token và ảnh chụp màn hình. Video ngắn là tùy chọn và giúp thẻ nổi hơn trong bảng tin.",
+  "lead": "Mỗi thẻ gồm nội dung, biểu tượng mã thông báo và ảnh chụp màn hình. Video ngắn là tùy chọn và giúp thẻ nổi hơn trong bảng tin.",
   "createCta": "Chia sẻ dự án của bạn",
   "empty": "Chưa có nội dung. Hãy là người đầu tiên chia sẻ ý tưởng.",
   "signInHint": "Đăng nhập và liên kết ví để phản hồi hoặc đặt câu hỏi.",
@@ -24,12 +24,12 @@
   "following": "Đang theo dõi",
   "tryProduct": "Dùng thử sản phẩm",
   "readMore": "Đọc thêm",
-  "tokenLink": "Xem token",
+  "tokenLink": "Xem mã thông báo",
   "questionPlaceholder": "Bạn muốn biết gì?",
   "sendQuestion": "Gửi",
   "form": {
     "title": "Chia sẻ dự án của bạn",
-    "lead": "Mô tả dự án bằng ngôn ngữ đơn giản và chọn token. Thẻ được tạo tự động. Thêm ảnh chụp và tùy chọn video ngắn.",
+    "lead": "Mô tả dự án bằng ngôn ngữ đơn giản và chọn mã thông báo. Thẻ được tạo tự động. Thêm ảnh chụp và tùy chọn video ngắn.",
     "name": "Tên dự án",
     "screenshots": "Ảnh chụp màn hình",
     "screenshotsHint": "PNG, JPEG hoặc WebP — sản phẩm, app hoặc mockup (tối đa 8).",
@@ -37,14 +37,14 @@
     "videoTemplateTitle": "Trong video, trả lời ba câu hỏi:",
     "videoQ1": "Bạn làm gì?",
     "videoQ2": "Dành cho ai?",
-    "videoQ3": "Tại sao cần token?",
+    "videoQ3": "Tại sao cần mã thông báo?",
     "video": "Tệp video",
     "videoHint": "MP4 hoặc WebM, 30–60 giây. Hoặc dán liên kết.",
     "videoUrl": "Liên kết video",
     "idea": "Bạn làm gì",
     "audience": "Dành cho ai",
-    "whyToken": "Tại sao token",
-    "token": "Token trên mạng",
+    "whyToken": "Tại sao mã thông báo",
+    "token": "mã thông báo trên mạng",
     "productUrl": "Liên kết sản phẩm (tùy chọn)",
     "submit": "Xuất bản ở vòng đầu",
     "durationError": "Video phải từ 30 đến 60 giây.",
@@ -57,7 +57,7 @@
     "back": "Về bảng tin",
     "idea": "Bạn làm gì",
     "audience": "Dành cho ai",
-    "whyToken": "Tại sao token",
+    "whyToken": "Tại sao mã thông báo",
     "feedback": "Phản hồi phiên bản này",
     "questions": "Câu hỏi"
   },
@@ -77,8 +77,8 @@
   "seedCards": {
     "discover-seed-v1-roscash": {
       "title": "ROSCASH",
-      "summary": "Vòng tiết kiệm luân phiên và tiền tiêu vặt cộng đồng on-chain.",
-      "idea": "Tiền cộng đồng on-chain: tip, thanh toán nhỏ và phần thưởng địa phương không qua ngân hàng trung gian.",
+      "summary": "Vòng tiết kiệm luân phiên và tiền tiêu vặt cộng đồng trên chuỗi.",
+      "idea": "Tiền cộng đồng trên chuỗi: tip, thanh toán nhỏ và phần thưởng địa phương không qua ngân hàng trung gian.",
       "audience": "Nhóm hàng xóm, người sáng tạo và ai chuyển số tiền nhỏ giữa bạn bè.",
       "whyToken": "Tài sản riêng tách số dư cộng đồng khỏi phí mạng và làm quy tắc chia sẻ rõ cho mọi người.",
       "tags": [
@@ -90,7 +90,7 @@
     "discover-seed-v1-tpitp": {
       "title": "PEOPLE Tips",
       "summary": "Gửi tip cảm ơn nhỏ cho người sáng tạo và đội ngũ trên mạng PEOPLE.",
-      "idea": "Cảm ơn bằng token cho hỗ trợ vi mô — concert, stream và maintainer mã nguồn mở.",
+      "idea": "Cảm ơn bằng mã thông báo cho hỗ trợ vi mô — concert, stream và maintainer mã nguồn mở.",
       "audience": "Fan, nhà tài trợ và đội nhận nhiều lời cảm ơn nhỏ.",
       "whyToken": "Tip nằm trong sổ cái của cộng đồng thay vì số dư kín trong app.",
       "tags": [
@@ -101,8 +101,8 @@
     },
     "discover-seed-v1-tmark": {
       "title": "TMARK",
-      "summary": "Huy hiệu on-chain cho cột mốc nhóm cùng đạt.",
-      "idea": "Đánh dấu cột mốc cùng nhau — sự kiện, ra mắt và mục tiêu chung với token huy hiệu on-chain.",
+      "summary": "Huy hiệu trên chuỗi cho cột mốc nhóm cùng đạt.",
+      "idea": "Đánh dấu cột mốc cùng nhau — sự kiện, ra mắt và mục tiêu chung với mã thông báo huy hiệu trên chuỗi.",
       "audience": "Câu lạc bộ, cohort và đội sản phẩm ăn mừng tiến bộ công khai.",
       "whyToken": "Người giữ chứng minh tham gia từ ngày đầu mà không lộ dữ liệu riêng.",
       "tags": [
@@ -112,25 +112,25 @@
       ]
     },
     "discover-seed-v1-swap": {
-      "title": "PEOPLE Swap",
-      "summary": "Đổi token cộng đồng thử sang PPL ngay trên trình duyệt.",
-      "idea": "Đổi token demo cộng đồng lấy PPL trên trình duyệt — không cần tài khoản sàn riêng.",
-      "audience": "Người thử tài sản testnet trước khi gắn với một dự án.",
+      "title": "PEOPLE hoán đổi",
+      "summary": "Đổi mã thông báo cộng đồng thử sang PPL ngay trên trình duyệt.",
+      "idea": "Đổi mã thông báo demo cộng đồng lấy PPL trên trình duyệt — không cần tài khoản sàn riêng.",
+      "audience": "Người thử tài sản mạng thử nghiệm trước khi gắn với một dự án.",
       "whyToken": "Cặp thanh khoản cho thấy khám phá giá thực cho các ra mắt mới trên mạng.",
       "tags": [
         "Hoán đổi",
         "Thanh khoản",
-        "Token demo"
+        "mã thông báo demo"
       ]
     },
     "discover-seed-v1-factory": {
-      "title": "Token Factory",
-      "summary": "Ra mắt token cộng đồng công bằng với tên, ảnh và quy tắc tích hợp.",
-      "idea": "Ra mắt token dự án với ảnh, tên và quy tắc khởi động công bằng — trực tiếp từ site.",
+      "title": "mã thông báo nhà máy",
+      "summary": "Ra mắt mã thông báo cộng đồng công bằng với tên, ảnh và quy tắc tích hợp.",
+      "idea": "Ra mắt mã thông báo dự án với ảnh, tên và quy tắc khởi động công bằng — trực tiếp từ site.",
       "audience": "Người sáng lập muốn tài sản cộng đồng mà không viết smart contract thủ công.",
-      "whyToken": "Nhà máy áp vesting và chia pool cộng đồng để mọi người thấy cùng quy tắc.",
+      "whyToken": "Nhà máy áp mở khóa dần và chia quỹ cộng đồng để mọi người thấy cùng quy tắc.",
       "tags": [
-        "Ra mắt token",
+        "Ra mắt mã thông báo",
         "Người sáng tạo",
         "Quy tắc công bằng"
       ]
@@ -140,7 +140,7 @@
       "summary": "Đúc vật sưu tập hình ảnh cho drop, sự kiện hoặc thành viên.",
       "idea": "Đúc vật sưu tập hình ảnh đại diện drop, sự kiện hoặc thẻ thành viên.",
       "audience": "Nghệ sĩ và cộng đồng muốn thứ hiếm nhưng dễ chia sẻ.",
-      "whyToken": "NFT mang metadata và nguồn gốc trên cùng chuỗi với token dự án.",
+      "whyToken": "NFT mang metadata và nguồn gốc trên cùng chuỗi với mã thông báo dự án.",
       "tags": [
         "Đúc",
         "Hình ảnh",
