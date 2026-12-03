@@ -1,4 +1,5 @@
 import type { Language } from "@/lib/preferences";
+import { isStrictI18nLang, resolveLocaleCopy } from "@/lib/locale-strict";
 
 export type FoundingDrawerRouteKey =
   | "docs"
@@ -1594,7 +1595,12 @@ const PROGRESS_SHORT_DEFAULTS = {
 };
 
 export function foundingCopy(lang: Language): FoundingCopy {
-  const copy = FOUNDING_COPY[lang] ?? EN_COPY;
+  const copy = resolveLocaleCopy(
+    "founding",
+    lang,
+    FOUNDING_COPY as Record<Language, FoundingCopy> & { en: FoundingCopy },
+  );
+  if (isStrictI18nLang(lang)) return copy;
   return {
     ...copy,
     stickyBar: { ...STICKY_BAR_SHORT_DEFAULTS, ...copy.stickyBar },
