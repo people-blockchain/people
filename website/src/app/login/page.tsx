@@ -3,18 +3,16 @@ import { Suspense } from "react";
 import { LoginForm } from "./LoginForm";
 import { SignedInRedirect } from "./SignedInRedirect";
 import { isAuthConfigured, isGoogleConfigured, isResendConfigured } from "@/lib/partner/guards";
-import { SITE_NAME } from "@/lib/site";
+import { resolveRequestLang } from "@/lib/request-lang";
+import { buildDocumentTitleMetadata } from "@/lib/route-metadata";
 
-export const metadata: Metadata = {
-  title: "Sign in | PEOPLE",
-  description:
-    "Sign in with Google or an email Magic Link for your partner cabinet, or connect a wallet.",
-  robots: { index: false, follow: false },
-  openGraph: {
-    title: "Sign in | PEOPLE",
-    siteName: SITE_NAME,
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const lang = await resolveRequestLang();
+  return {
+    ...buildDocumentTitleMetadata(lang, "home", "/login"),
+    robots: { index: false, follow: false },
+  };
+}
 
 export const dynamic = "force-dynamic";
 

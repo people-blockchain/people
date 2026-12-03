@@ -14,7 +14,7 @@
         "title": "A quién se dirige esta política",
         "body": [
           "Esta política describe el sitio web www.peopleblockchain.network (el «sitio»), operado por los operadores del proyecto PEOPLE Blockchain («nosotros»). Se aplica cuando visitas las páginas públicas, usas la billetera en el navegador, exploras la red de prueba o inicias sesión en el portal de socios.",
-          "Esta política no altera el carácter público de los datos de la blockchain. La actividad on-chain en la red de prueba de PEOPLE Blockchain es visible para cualquiera y no puede hacerse privada una vez confirmada."
+          "Esta política no altera el carácter público de los datos de la blockchain. La actividad en cadena en la red de prueba de PEOPLE Blockchain es visible para cualquiera y no puede hacerse privada una vez confirmada."
         ]
       },
       {
@@ -53,7 +53,7 @@
         "title": "Blockchain y red de prueba",
         "body": [
           "PEOPLE Blockchain se ofrece como una red de prueba pública (beta). Las transacciones, direcciones y saldos de la cadena son públicos y permanentes una vez incluidos. El PPL de prueba no tiene valor monetario y no constituye una promesa de valor ni de ingresos futuros. Las compras en la venta de PPL son transacciones públicas en Base.",
-          "Eliminar tu cuenta del sitio web no borra ni modifica el historial on-chain."
+          "Eliminar tu cuenta del sitio web no borra ni modifica el historial en cadena."
         ]
       },
       {
@@ -133,7 +133,7 @@
         "title": "Sin asesoramiento financiero ni de inversión",
         "body": [
           "Nada de este sitio constituye asesoramiento de inversión, fiscal ni jurídico. No prometemos beneficios, rendimientos, precio del token, cotización ni ingresos de ningún tipo.",
-          "El PPL de prueba y otros activos de la red de prueba no tienen valor monetario. Poseer u obtener tokens de prueba no te da derecho a tokens de mainnet, dinero ni asignaciones futuras, salvo que publiquemos un programa distinto y vinculante; aquí no se promete ninguno."
+          "El PPL de prueba y otros activos de la red de prueba no tienen valor monetario. Poseer u obtener tokens de prueba no te da derecho a tokens de la red principal, dinero ni asignaciones futuras, salvo que publiquemos un programa distinto y vinculante; aquí no se promete ninguno."
         ]
       },
       {
@@ -141,7 +141,7 @@
         "body": [
           "PPL es el token de utilidad de la red PEOPLE. En la curva su precio sigue la fórmula publicada y, tras la venta, lo fija el mercado: puede subir o bajar. PPL no es un valor, una participación en una empresa, un depósito ni un producto de inversión; no se promete ni garantiza beneficio, rendimiento o retorno.",
           "La participación puede estar restringida o no disponible donde vives; comprobar las normas aplicables es tu responsabilidad. Usa solo dinero que puedas permitirte perder.",
-          "Las revisiones de seguridad asistidas por IA mencionadas en el sitio las realizó el equipo del proyecto. No son una auditoría externa; se completa una auditoría de seguridad de terceros antes del mainnet. El programa de recompensas por bugs reduce el riesgo, pero no lo elimina."
+          "Las revisiones de seguridad asistidas por IA mencionadas en el sitio las realizó el equipo del proyecto. No son una auditoría externa; se completa una auditoría de seguridad de terceros antes de la red principal. El programa de recompensas por bugs reduce el riesgo, pero no lo elimina."
         ]
       },
       {
@@ -161,8 +161,8 @@
       {
         "title": "Programa de socios y referidos",
         "body": [
-          "El portal de socios te permite iniciar sesión, recibir un código de referido y un enlace de invitación, ver en nuestra base de datos a los socios directos (L1) y de segunda línea (L2) que referiste, y vincular una dirección de billetera para consultar las cifras públicas on-chain relacionadas con Growth.",
-          "Las relaciones de referido se almacenan fuera de la cadena (off-chain) para el sitio web cuando te registras con el enlace de invitación de alguien, sujetas a límites de profundidad (no hay referidos de tercera línea en el grafo de socios). El reparto on-chain de comisiones de Growth sigue las reglas del protocolo (incluido L1 70% / L2 30% del presupuesto de recompensas de Growth cuando corresponda en la red). Los importes devengados que se muestran dependen de datos en vivo de la red y pueden no estar disponibles si no hay un nodo conectado.",
+          "El portal de socios te permite iniciar sesión, recibir un código de referido y un enlace de invitación, ver en nuestra base de datos a los socios directos (L1) y de segunda línea (L2) que referiste, y vincular una dirección de billetera para consultar las cifras públicas en cadena relacionadas con Growth.",
+          "Las relaciones de referido se almacenan fuera de la cadena para el sitio web cuando te registras con el enlace de invitación de alguien, sujetas a límites de profundidad (no hay referidos de tercera línea en el grafo de socios). El reparto en cadena de comisiones de Growth sigue las reglas del protocolo (incluido L1 70% / L2 30% del presupuesto de recompensas de Growth cuando corresponda en la red). Los importes devengados que se muestran dependen de datos en vivo de la red y pueden no estar disponibles si no hay un nodo conectado.",
           "Los mecanismos de referidos y Growth no garantizan referidos, pagos, socios ni ingresos. Los resultados dependen de la actividad real de la red, de las reglas de elegibilidad y de parámetros del protocolo que pueden cambiar."
         ]
       },

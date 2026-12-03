@@ -2,21 +2,13 @@ import type { Metadata } from "next";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { GovernanceApp } from "@/components/governance/GovernanceApp";
-import { SITE_NAME } from "@/lib/site";
+import { resolveRequestLang } from "@/lib/request-lang";
+import { buildDocumentTitleMetadata } from "@/lib/route-metadata";
 
-export const metadata: Metadata = {
-  title: "Governance | PEOPLE Blockchain",
-  description:
-    "Browse on-chain governance proposals on PEOPLE Blockchain testnet and vote with your PEOPLE Wallet.",
-  alternates: { canonical: "/governance" },
-  openGraph: {
-    title: "Governance",
-    description: "See live proposals, tallies and cast your vote on PEOPLE Blockchain testnet.",
-    type: "website",
-    siteName: SITE_NAME,
-    url: "/governance",
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const lang = await resolveRequestLang();
+  return buildDocumentTitleMetadata(lang, "home", "/governance");
+}
 
 export default function GovernancePage() {
   return (

@@ -2,20 +2,13 @@ import type { Metadata } from "next";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { EcosystemDirectory } from "@/components/ecosystem/EcosystemDirectory";
-import { SITE_NAME } from "@/lib/site";
+import { resolveRequestLang } from "@/lib/request-lang";
+import { buildDocumentTitleMetadata } from "@/lib/route-metadata";
 
-export const metadata: Metadata = {
-  title: "Ecosystem | PEOPLE Blockchain",
-  description: "Products and tools built on and for PEOPLE Blockchain.",
-  alternates: { canonical: "/ecosystem" },
-  openGraph: {
-    title: "Ecosystem",
-    description: "Products and tools built on and for PEOPLE Blockchain.",
-    type: "website",
-    siteName: SITE_NAME,
-    url: "/ecosystem",
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const lang = await resolveRequestLang();
+  return buildDocumentTitleMetadata(lang, "home", "/ecosystem");
+}
 
 export default function EcosystemPage() {
   return (

@@ -8,7 +8,7 @@
   "hub": {
     "tag": "CONSTRUCTOR SIN CÓDIGO",
     "title": "Constructor sin código",
-    "subtitle": "Token, NFT, escrow, crowdfunding, contratos en lenguaje natural y Lavka — asistentes que ya existen en la testnet pública.",
+    "subtitle": "Token, NFT, escrow, crowdfunding, contratos en lenguaje natural y Lavka — asistentes que ya existen en la red de prueba pública.",
     "tokenCta": "Lanzar un token",
     "nftCta": "Acuñar un NFT",
     "contractCta": "Crear un contrato",
@@ -19,11 +19,11 @@
     "crowdfundLead": "Plantilla de crowdfunding de ejemplo: establece una meta y recauda en PPL o una stablecoin de prueba.",
     "lavkaLead": "Pases de fidelidad y escrow para comercios locales.",
     "statusUnavailable": "Red temporalmente no disponible",
-    "statusTestnet": "Testnet"
+    "statusTestnet": "Red de prueba"
   },
   "token": {
     "title": "Crear un token",
-    "lead": "Lanzamiento estándar de Token Factory: nombre, ticker, suministro, imagen y luego pagar la comisión en PPL.",
+    "lead": "Lanzamiento estándar de Token Factory: nombre, símbolo, suministro, imagen y luego pagar la comisión en PPL.",
     "steps": [
       "Imagen",
       "Datos",
@@ -52,7 +52,7 @@
     "imageUrl": "O pega una URL de imagen",
     "name": "Nombre",
     "description": "Descripción",
-    "ticker": "Ticker",
+    "ticker": "Símbolo",
     "supply": "Suministro total",
     "decimals": "Decimales",
     "review": "Comprueba antes de pagar",
@@ -96,7 +96,7 @@
   },
   "tokenDescribe": {
     "title": "Descríbelo con tus palabras",
-    "lead": "Ayuda opcional: sugerimos nombre, ticker y suministro. Tú revisas y firmas el lanzamiento.",
+    "lead": "Ayuda opcional: sugerimos nombre, símbolo y suministro. Tú revisas y firmas el lanzamiento.",
     "placeholder": "Quiero un token para mi canal de café en Telegram, 1 millón de tokens para que los suscriptores apoyen el canal.",
     "submit": "Rellenar el formulario",
     "busy": "Leyendo…",
@@ -105,7 +105,7 @@
     "priceSpot": "≈ {{spot}} PPL por token entero",
     "priceExplain": "El protocolo fija el precio inicial con reservas virtuales: {{virtual}} PPL ÷ {{curve}} tokens en la curva al inicio. No puedes elegir un precio en dólares directamente.",
     "warnFundraising": "Ningún monto de recaudación está garantizado — solo la curva y la demanda del mercado.",
-    "warnDollar": "El precio en dólares no es configurable; ajustamos el suministro a la fórmula on-chain.",
+    "warnDollar": "El precio en dólares no es configurable; ajustamos el suministro a la fórmula en cadena.",
     "errorGeneric": "No se pudo leer la descripción. Inténtalo de nuevo o rellena los campos a mano.",
     "errorRateLimited": "Demasiados intentos. Espera un minuto.",
     "errorTooShort": "Añade un poco más de detalle (al menos una frase).",
@@ -113,7 +113,7 @@
     "nftLead": "Ayuda opcional: sugerimos nombre, descripción y modo de colección. Tú revisas y acuñas.",
     "nftPlaceholder": "Quiero un NFT de membresía para mi club de café, una pieza única llamada Coffee Club Pass.",
     "contractLead": "Ayuda opcional: sugerimos una plantilla revisada y valores del constructor. Tú compilas, revisas y despliegas.",
-    "contractPlaceholder": "Necesito vesting lineal de mi token a un socio durante un año.",
+    "contractPlaceholder": "Necesito desbloqueo lineal de mi token a un socio durante un año.",
     "contractTemplate": "Plantilla sugerida: {{template}}",
     "discoverLead": "Ayuda opcional: sugerimos título, idea, audiencia y por qué el token. Tú revisas y envías.",
     "discoverPlaceholder": "Un proyecto de recompensas de barrio para tiendas locales con un token comunitario.",

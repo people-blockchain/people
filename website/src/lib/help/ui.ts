@@ -5,7 +5,7 @@
 
 import type { Language } from "../preferences";
 
-export type HelpLang = "en" | "ru";
+export type HelpLang = "en" | "ru" | "es" | "zh";
 
 export type HelpTopicId = "ppl" | "participation" | "wallet" | "buy" | "staking" | "network" | "safety";
 
@@ -41,6 +41,46 @@ export const helpUi: Record<HelpLang, {
       safety: "Safety and support",
     },
   },
+  es: {
+    eyebrow: "AYUDA / PEOPLE",
+    title: "Ayuda",
+    lead: "Respuestas breves a las preguntas más frecuentes. Cada respuesta proviene de una página de este sitio y enlaza a ella.",
+    search: "Buscar preguntas",
+    empty: "Sin resultados. Prueba «cartera», «comisiones» o «staking».",
+    source: "Fuente",
+    verified: "Comprobado",
+    walletButton: "Ayuda",
+    more: "¿No encontraste respuesta? Consulta la documentación.",
+    topics: {
+      ppl: "PPL",
+      participation: "Participación",
+      wallet: "Cartera y transferencias",
+      staking: "Staking",
+      buy: "Comprar PPL",
+      network: "Red de prueba",
+      safety: "Seguridad y soporte",
+    },
+  },
+  zh: {
+    eyebrow: "帮助 / PEOPLE",
+    title: "帮助",
+    lead: "常见问题的简短解答。每个答案都来自本站页面并链接到该页。",
+    search: "搜索问题",
+    empty: "未找到结果。试试“钱包”、“手续费”或“质押”。",
+    source: "来源",
+    verified: "已核对",
+    walletButton: "帮助",
+    more: "没找到答案？请查看文档。",
+    topics: {
+      ppl: "PPL",
+      participation: "参与",
+      wallet: "钱包与转账",
+      staking: "质押",
+      buy: "购买 PPL",
+      network: "测试网络",
+      safety: "安全与支持",
+    },
+  },
   ru: {
     eyebrow: "ПОМОЩЬ / PEOPLE",
     title: "Помощь",
@@ -63,8 +103,8 @@ export const helpUi: Record<HelpLang, {
   },
 };
 
-/** Only EN and RU are written; every other language reads EN. */
 export function helpLang(lang: Language | string): HelpLang {
-  return lang === "ru" ? "ru" : "en";
+  if (lang === "ru" || lang === "es" || lang === "zh") return lang;
+  return "en";
 }
 

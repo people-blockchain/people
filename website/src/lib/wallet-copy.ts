@@ -11,6 +11,8 @@ import walletPt from "./locales/surfaces/wallet-pt.json" with { type: "json" };
 import walletTr from "./locales/surfaces/wallet-tr.json" with { type: "json" };
 import walletVi from "./locales/surfaces/wallet-vi.json" with { type: "json" };
 import walletZh from "./locales/surfaces/wallet-zh.json" with { type: "json" };
+import walletRu from "./locales/surfaces/wallet-ru.json" with { type: "json" };
+import { resolveLocaleCopy } from "./locale-strict";
 
 export type WalletCopyContent = {
   title: string;
@@ -60,6 +62,7 @@ export type WalletCopyContent = {
   faucet: string;
   faucetHint: string;
   faucetOk: string;
+  faucetExternalLink: string;
   createdConnected: string;
   registrationPending: string;
   signInHeading: string;
@@ -126,6 +129,7 @@ const baseWalletCopy: Record<string, WalletCopyContent> = {
     faucet: "Get testnet PPL",
     faucetHint: "Testnet faucet only — no real value. Rate-limited.",
     faucetOk: "Testnet PPL sent to this address.",
+    faucetExternalLink: "PEOPLE Blockchain testnet · PPL · 97401 ↗",
     createdConnected: "Wallet created and connected to the network.",
     registrationPending: "Connecting to the network — we will retry automatically.",
     // Social (preserved): "Sign in with Google or email" / "Continue with Google"
@@ -144,73 +148,7 @@ const baseWalletCopy: Record<string, WalletCopyContent> = {
       "Your key is stored encrypted on PEOPLE servers so you can restore it by signing in. PEOPLE's infrastructure is able to decrypt it. For full self-custody, use a browser wallet or an external wallet. Export the private key only if you need a backup outside PEOPLE.",
     cloudDisconnect: "Disconnect",
   },
-  ru: {
-    title: "PEOPLE Wallet",
-    // Social (preserved): "...Вход через Google или email создаёт..."
-    lead: "Браузерный кошелёк: некастодиальный. Ключи создаются в браузере, шифруются паролем и не уходят на наши серверы. Ключи кошелька с фразой остаются на устройстве. Облачный вход по email для новых пользователей отключён.",
-    create: "Создать кошелёк",
-    import: "Импортировать",
-    unlock: "Разблокировать",
-    lock: "Заблокировать",
-    password: "Пароль",
-    passwordConfirm: "Повторите пароль",
-    passwordHint: "Пароль остаётся на этом устройстве. Мы не можем его восстановить.",
-    writeDown: "Запишите эти 12 слов на бумагу. У кого есть фраза — может потратить PPL.",
-    wroteDown: "Я записал фразу",
-    confirmWords: "Введите указанные слова, чтобы подтвердить, что фраза сохранена.",
-    wordN: "Слово",
-    continue: "Далее",
-    back: "Назад",
-    mnemonic: "Фраза из 12 слов",
-    privateKey: "Приватный ключ (64 hex)",
-    importHint: "Вставьте фразу из 12 слов или 64-символьный hex-ключ. Оба остаются на устройстве.",
-    importAddress: "Адрес, который будет импортирован",
-    importInvalidKey: "Введите фразу из 12 слов или приватный ключ из 64 hex-символов.",
-    receive: "Получить",
-    send: "Отправить PPL",
-    amount: "Сумма",
-    to: "Адрес получателя",
-    fee: "Комиссия сети",
-    copyAddress: "Скопировать адрес",
-    copied: "Скопировано",
-    exportKey: "Показать ключ",
-    exportSeed: "Показать сид-фразу",
-    forget: "Удалить из этого браузера",
-    locked: "Разблокируйте, чтобы отправлять, выпускать токены или экспортировать ключи.",
-    noWallets: "На этом устройстве кошелька ещё нет.",
-    ppl: "PPL",
-    tokens: "Токены",
-    nfts: "NFT",
-    nonce: "Nonce",
-    explorer: "Открыть в сканере",
-    factory: "Создать токен или NFT",
-    submitted: "Нода приняла транзакцию.",
-    error: "Не удалось выполнить",
-    networkUnavailable: "Сеть временно недоступна",
-    networkChecking: "Подключение…",
-    testnet: "Testnet",
-    minPassword: "Не меньше 8 символов.",
-    faucet: "Получить testnet PPL",
-    faucetHint: "Только testnet-кран — без реальной стоимости. Есть лимит.",
-    faucetOk: "Testnet PPL отправлены на этот адрес.",
-    createdConnected: "Кошелёк создан и подключён к сети.",
-    registrationPending: "Подключаем к сети — повторим автоматически.",
-    // Social (preserved): "Войти через Google или email" / "Продолжить через Google"
-    // Cloud (preserved): signInMagicCtaCloud = "Продолжить через email"
-    signInHeading: "Открыть кошелёк",
-    signInGoogle: "Продолжить",
-    signInMagicCta: "Продолжить",
-    signInMagicCtaCloud: "Продолжить через email",
-    signInEmailLabel: "Email",
-    signInEmailPlaceholder: "you@example.com",
-    signInDivider: "Или пароль только на этом устройстве",
-    signInOpening: "Открываем PEOPLE Wallet…",
-    signInUnavailable: "Вход в кошелёк по аккаунту недоступен на этом окружении.",
-    signingIn: "Вход…",
-    cloudExportHint:
-      "Ваш ключ хранится в зашифрованном виде на серверах PEOPLE, чтобы вы могли восстановить его после входа. Инфраструктура PEOPLE способна его расшифровать. Для полной самостоятельной защиты ключа используйте браузерный кошелёк или внешний кошелёк. Экспортируйте ключ только если нужна копия вне PEOPLE.",
-    cloudDisconnect: "Отключить",
-  },
+  ru: walletRu as WalletCopyContent,
   es: walletEs as WalletCopyContent,
   pt: walletPt as WalletCopyContent,
   fr: walletFr as WalletCopyContent,
@@ -227,6 +165,6 @@ export const walletCopy: Record<Language, WalletCopyContent> = new Proxy(
   baseWalletCopy as unknown as Record<Language, WalletCopyContent>,
   {
     get: (target, prop: string) =>
-      withCloudWalletCopy(withSocialLoginCopy(target[prop as keyof typeof target] ?? target.en)),
+      withCloudWalletCopy(withSocialLoginCopy(resolveLocaleCopy("wallet", prop as Language, baseWalletCopy as Record<Language, WalletCopyContent>))),
   }
 );

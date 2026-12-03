@@ -2,24 +2,18 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { SiteChrome } from "@/components/SiteChrome";
 import { WalletApp } from "@/components/wallet/WalletApp";
-import { SITE_NAME } from "@/lib/site";
 import { resolveNodeWebSocketUrl, resolvePublicChainId } from "@/lib/node-rpc";
+import { walletCopy } from "@/lib/wallet-copy";
+import { resolveRequestLang } from "@/lib/request-lang";
+import { buildDocumentTitleMetadata } from "@/lib/route-metadata";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
-  title: "PEOPLE Wallet | PEOPLE Blockchain",
-  description: "PEOPLE Wallet — PPL in your browser: a non-custodial 12-word browser wallet (keys stay on your device) or Google sign-in for a cloud wallet (key stored encrypted on PEOPLE servers; PEOPLE can decrypt it).",
-  alternates: { canonical: "/wallet" },
-  manifest: "/people-wallet.webmanifest",
-  openGraph: {
-    title: "PEOPLE Wallet",
-    description: "Create or import PEOPLE Wallet. Pay Token Factory fees in PPL.",
-    type: "website",
-    siteName: SITE_NAME,
-    url: "/wallet",
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const lang = await resolveRequestLang();
+  const base = buildDocumentTitleMetadata(lang, "wallet", "/wallet", walletCopy[lang].lead);
+  return { ...base, manifest: "/people-wallet.webmanifest" };
+}
 
 export default function WalletPage() {
   return (

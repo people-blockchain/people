@@ -11,6 +11,7 @@ import discoverVi from "./locales/surfaces/discover-vi.json" with { type: "json"
 import discoverId from "./locales/surfaces/discover-id.json" with { type: "json" };
 import discoverZh from "./locales/surfaces/discover-zh.json" with { type: "json" };
 import discoverAr from "./locales/surfaces/discover-ar.json" with { type: "json" };
+import { resolveLocaleCopy } from "./locale-strict";
 
 export type DiscoverCopy = typeof discoverEn;
 
@@ -30,5 +31,6 @@ const base: Record<Language, DiscoverCopy> = {
 };
 
 export const discoverCopy: Record<Language, DiscoverCopy> = new Proxy(base, {
-  get: (target, prop: string) => target[prop as Language] ?? target.en,
+  get: (_target, prop: string) =>
+    resolveLocaleCopy("discover", prop as Language, base as Record<Language, DiscoverCopy>),
 });

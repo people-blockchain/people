@@ -112,7 +112,7 @@
       ]
     },
     "discover-seed-v1-swap": {
-      "title": "PEOPLE Swap",
+      "title": "PEOPLE 兑换",
       "summary": "在浏览器中将社区测试代币兑换为 PPL。",
       "idea": "在浏览器中将社区演示代币兑换为 PPL——无需单独的交易所账户。",
       "audience": "在投入项目前试用测试网资产的人。",
@@ -124,7 +124,7 @@
       ]
     },
     "discover-seed-v1-factory": {
-      "title": "Token Factory",
+      "title": "代币工厂",
       "summary": "以名称、图片和内置规则启动公平的社区代币。",
       "idea": "从网站直接启动带图片、名称和公平发行规则的项目代币。",
       "audience": "希望拥有社区资产而无需手写智能合约的创始人。",

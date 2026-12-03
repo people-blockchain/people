@@ -9,6 +9,8 @@ import explorerPt from "./locales/surfaces/explorer-pt.json" with { type: "json"
 import explorerTr from "./locales/surfaces/explorer-tr.json" with { type: "json" };
 import explorerVi from "./locales/surfaces/explorer-vi.json" with { type: "json" };
 import explorerZh from "./locales/surfaces/explorer-zh.json" with { type: "json" };
+import explorerRu from "./locales/surfaces/explorer-ru.json" with { type: "json" };
+import { resolveLocaleCopy } from "./locale-strict";
 
 export type ExplorerCopyContent = {
   title: string;
@@ -110,55 +112,7 @@ const baseExplorerCopy: Record<string, ExplorerCopyContent> = {
     technicalDetails: "Technical details",
     contractBytecode: "Bytecode",
   },
-  ru: {
-    title: "Сканер",
-    lead: "Блоки, транзакции, адреса, токены и NFT в публичном testnet.",
-    search: "Поиск",
-    searchHint: "Адрес, id транзакции или высота блока",
-    blocks: "Блоки",
-    transactions: "Транзакции",
-    recentTransactionsEmpty: "В последних 40 блоках нет транзакций.",
-    tokens: "Токены",
-    nfts: "NFT",
-    contracts: "Контракты",
-    address: "Адрес",
-    height: "Высота",
-    hash: "Хеш",
-    proposer: "Продюсер",
-    type: "Тип",
-    from: "От",
-    to: "Кому",
-    amount: "Сумма",
-    fee: "Комиссия",
-    memo: "Мемо",
-    status: "Статус",
-    time: "Время",
-    gas: "Газ",
-    messages: "Сообщения",
-    success: "Успешно",
-    failed: "Ошибка",
-    empty: "Пока нечего показать.",
-    networkUnavailable: "Сеть временно недоступна",
-    testnet: "Testnet",
-    notFound: "На этой ноде не найдено (история могла быть обрезана).",
-    owner: "Владелец",
-    creator: "Автор",
-    collection: "Коллекция",
-    tokenId: "ID токена",
-    minted: "Наминчено",
-    totalSupply: "Всего выпущено",
-    mintPrice: "Цена минта",
-    pplBalance: "Баланс PPL",
-    contractTitle: "Контракт",
-    contractCodeSize: "Код в сети, {size} байт",
-    contractSource: "Исходник из деплоя (если был передан)",
-    contractCalls: "Вызовы и события",
-    contractNotFound: "Контракт на этой ноде не найден.",
-    contractReceiptEmpty: "В локальном окне нет свежих квитанций.",
-    contractReceiptMeta: "Статус {status} · gas {gas} · {logs} записей в журнале",
-    technicalDetails: "Технические детали",
-    contractBytecode: "Байткод",
-  },
+  ru: explorerRu as ExplorerCopyContent,
   es: explorerEs as ExplorerCopyContent,
   pt: explorerPt as ExplorerCopyContent,
   fr: explorerFr as ExplorerCopyContent,
@@ -174,6 +128,7 @@ const baseExplorerCopy: Record<string, ExplorerCopyContent> = {
 export const explorerCopy: Record<Language, ExplorerCopyContent> = new Proxy(
   baseExplorerCopy as unknown as Record<Language, ExplorerCopyContent>,
   {
-    get: (target, prop: string) => target[prop as keyof typeof target] ?? target.en,
-  }
+    get: (target, prop: string) =>
+      resolveLocaleCopy("explorer", prop as Language, baseExplorerCopy as Record<Language, ExplorerCopyContent>),
+  },
 );

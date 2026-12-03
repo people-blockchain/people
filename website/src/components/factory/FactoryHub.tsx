@@ -6,6 +6,7 @@ import { ArrowRight } from "lucide-react";
 import { useEffect, useState } from "react";
 import { uxCopy } from "@/lib/ux-copy";
 import { useLanguage } from "@/context/LanguageContext";
+import { explorerCopy } from "@/lib/explorer-copy";
 import { factoryCopy } from "@/lib/factory-content";
 import type { FactoryPublicConfig } from "@/lib/factory-config";
 import { Chip, Eyebrow } from "@/components/ui/primitives";
@@ -58,6 +59,7 @@ const LAVKA_ICON = (
 export function FactoryHub() {
   const { lang } = useLanguage();
   const t = factoryCopy[lang];
+  const explorer = explorerCopy[lang];
   const [config, setConfig] = useState<FactoryPublicConfig | null>(null);
   const [failed, setFailed] = useState(false);
 
@@ -125,7 +127,7 @@ export function FactoryHub() {
           {t.form.wallet}
         </WalletGateLink>
         <Link href="/explorer" className="text-brand hover:underline">
-          Explorer
+          {explorer.title}
         </Link>
       </p>
       </div>

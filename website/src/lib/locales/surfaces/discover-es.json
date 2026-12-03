@@ -112,10 +112,10 @@
       ]
     },
     "discover-seed-v1-swap": {
-      "title": "PEOPLE Swap",
+      "title": "Intercambio PEOPLE",
       "summary": "Cambia tokens de prueba de la comunidad por PPL en el navegador.",
       "idea": "Intercambia tokens demo de la comunidad por PPL en el navegador, sin cuenta de exchange aparte.",
-      "audience": "Quienes prueban activos de testnet antes de comprometerse con un proyecto.",
+      "audience": "Quienes prueban activos en la red de prueba antes de comprometerse con un proyecto.",
       "whyToken": "Los pares de liquidez muestran descubrimiento de precio real para nuevos lanzamientos en la red.",
       "tags": [
         "Intercambio",
@@ -128,7 +128,7 @@
       "summary": "Lanza un token comunitario justo con nombre, imagen y reglas integradas.",
       "idea": "Lanza un token de proyecto con imagen, nombre y reglas de lanzamiento justo, directo desde el sitio.",
       "audience": "Fundadores que quieren un activo comunitario sin escribir contratos inteligentes a mano.",
-      "whyToken": "La fábrica aplica vesting y reparto al pool comunitario para que todos vean las mismas reglas.",
+      "whyToken": "La fábrica aplica desbloqueo gradual y reparto al pool comunitario para que todos vean las mismas reglas.",
       "tags": [
         "Lanzamiento de token",
         "Creadores",

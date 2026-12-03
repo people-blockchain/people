@@ -2,20 +2,13 @@ import type { Metadata } from "next";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { RoadmapPublic } from "@/components/roadmap/RoadmapPublic";
-import { SITE_NAME } from "@/lib/site";
+import { resolveRequestLang } from "@/lib/request-lang";
+import { buildDocumentTitleMetadata } from "@/lib/route-metadata";
 
-export const metadata: Metadata = {
-  title: "Roadmap | PEOPLE Blockchain",
-  description: "What is live, in progress, and planned on PEOPLE Blockchain.",
-  alternates: { canonical: "/roadmap" },
-  openGraph: {
-    title: "Roadmap",
-    description: "Product roadmap statuses for PEOPLE Blockchain.",
-    type: "website",
-    siteName: SITE_NAME,
-    url: "/roadmap",
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const lang = await resolveRequestLang();
+  return buildDocumentTitleMetadata(lang, "home", "/roadmap");
+}
 
 export default function RoadmapPage() {
   return (

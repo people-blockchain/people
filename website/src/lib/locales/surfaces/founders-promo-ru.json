@@ -8,8 +8,8 @@
   "stripVerified": "верифицированных основателей",
   "stripGoal": "цель",
   "cardFounder": "Основатель",
-  "cardNumberPlaceholder": "Revealed at 1,000 wallets",
-  "cardNetwork": "Тестнет PEOPLE",
+  "cardNumberPlaceholder": "Откроется при 1 000 кошельках",
+  "cardNetwork": "Тестовая сеть PEOPLE",
   "cardFlipHint": "Нажми, чтобы перевернуть",
   "cardBackTitle": "Твоя карточка основателя",
   "cardBackLines": [
@@ -22,7 +22,6 @@
   "cardPoints": "Очки",
   "hello": [
     "Hello",
-    "Привет",
     "Hola",
     "Olá",
     "Merhaba",
@@ -48,8 +47,8 @@
     {
       "title": "Создай кошелёк",
       "body": "Создайте или подключите кошелёк PEOPLE в пару касаний.",
-      "bodySocial": "Войди через Google или email и подключи кошелёк PEOPLE в пару касаний.",
-      "bodyCloud": "Войди через email и подключи кошелёк PEOPLE в пару касаний."
+      "bodySocial": "Войди через Google или почту и подключи кошелёк PEOPLE в пару касаний.",
+      "bodyCloud": "Войди по почте и подключи кошелёк PEOPLE в пару касаний."
     },
     {
       "title": "Одно действие в тестнете",
@@ -215,6 +214,6 @@
   "verifyHumanPassportLow": "Твой балл Human Passport ниже требуемого порога.",
   "verifyHumanPassportError": "Не удалось пройти Human Passport. Попробуй позже.",
   "verifyHumanPassportOff": "Human Passport на этом окружении ещё не настроен.",
-  "claimSignInLeadSocial": "Войди через Google или email, подключи кошелёк, выбери страну — и следующий номер твой.",
-  "claimSignInLeadCloud": "Войди через email, подключи кошелёк, выбери страну — и следующий номер твой."
+  "claimSignInLeadSocial": "Войди через Google или почту, подключи кошелёк, выбери страну — и следующий номер твой.",
+  "claimSignInLeadCloud": "Войди по почте, подключи кошелёк, выбери страну — и следующий номер твой."
 }

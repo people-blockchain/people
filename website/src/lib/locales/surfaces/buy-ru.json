@@ -29,10 +29,10 @@
     "afterLabel": "С PEOPLE",
     "rows": [
       {
-        "before": "Seed-фразы, газ и десяток шагов до первого действия.",
+        "before": "Сид-фразы, газ и десяток шагов до первого действия.",
         "after": "Создайте или подключите кошелёк.",
         "afterSocial": "Вход через Google или почту, как в обычном приложении.",
-        "afterCloud": "Вход через email, как в обычном приложении."
+        "afterCloud": "Вход через почту, как в обычном приложении."
       },
       {
         "before": "Боты и фейковые аккаунты рядом с живыми людьми.",
@@ -58,7 +58,7 @@
     "chartEnd": "{price} при закрытии кривой",
     "axisSold": "Продано PPL",
     "detailsToggle": "Подробнее: формула",
-    "details": "Это кривая цены (bonding curve): цена = {start} × e^(k·x), где x — миллионы проданных PPL, k = ln(50)/100. Каждая покупка сдвигает цену вверх по кривой, каждая обратная продажа — вниз. На кривой {supply} PPL. Она закрывается, когда собрано {graduation} (цена около {end} за PPL), или через {term} после открытия — что наступит раньше."
+    "details": "Это кривая цены: цена = {start} × e^(k·x), где x — миллионы проданных PPL, k = ln(50)/100. Каждая покупка сдвигает цену вверх по кривой, каждая обратная продажа — вниз. На кривой {supply} PPL. Она закрывается, когда собрано {graduation} (цена около {end} за PPL), или через {term} после открытия — что наступит раньше."
   },
   "how": {
     "eyebrow": "Как купить",
@@ -286,7 +286,7 @@
     "timingBody": "Покупка в сети Base подтверждается за секунды. Платежи из других сетей обычно доходят за 1–20 минут. Выплата при продаже обратно — в USDC в сети Base.",
     "getUsdc": "Нет USDC? Купите на бирже и выведите в сеть Base либо оплатите из другой сети ниже. Для комиссии нужно немного ETH в сети Base.",
     "glossaryBase": "Base — сеть с низкими комиссиями на базе Ethereum. USDC и USDT — стейблкоины, привязанные к доллару США. LI.FI — сервис, который обменивает токены и переводит их между сетями.",
-    "phishing": "Единственный официальный адрес продажи указан на этой странице. PEOPLE никогда не просит seed-фразу и не присылает ссылки для оплаты в личных сообщениях.",
+    "phishing": "Единственный официальный адрес продажи указан на этой странице. PEOPLE никогда не просит сид-фразу и не присылает ссылки для оплаты в личных сообщениях.",
     "stableUsdtDirectOption": "USDT в сети Base (мостовой)",
     "payFromNetworks": "Работает из EVM-сетей (Ethereum, BNB Chain, Polygon, Arbitrum, Optimism, Avalanche и другие), Tron и Solana. TON не поддерживается.",
     "bridgeSteps": "Шаг 1. Обменяйте токены на USDC в сети Base в виджете (обычно 1–20 минут). Шаг 2. Купите PPL кнопкой ниже.",
@@ -294,18 +294,18 @@
     "bridgeClosed": "Оплата из других сетей откроется вместе с продажей.",
     "bridgeStatus": "Обмен идёт. Статус — на {link}.",
     "bridgeFailed": "Обмен не завершился. Проверьте статус на scan.li.fi или попробуйте снова.",
-    "bridgeFundsHint": "Если виджет пишет «not enough funds», сначала пополните кошелёк в исходной сети — иначе обмен не пройдёт.",
+    "bridgeFundsHint": "Если виджет пишет «недостаточно средств», сначала пополните кошелёк в исходной сети — иначе обмен не пройдёт.",
     "bridgeToAddressName": "Ваш кошелёк в сети Base",
     "embeddedNoBase": "PEOPLE Wallet пока не может платить в сети Base. Для покупки подключите MetaMask, Trust Wallet или WalletConnect.",
     "wrongNetwork": "Покупка идёт в сети Base. Ваш кошелёк сейчас в другой сети.",
     "switchToBase": "Переключить на Base",
     "switchRejected": "Сеть не переключена. Для покупки нужна сеть Base — попробуйте ещё раз.",
-    "walletsSocial": "PEOPLE Wallet (вход через Google или email) · MetaMask · Trust Wallet · WalletConnect",
-    "noWalletHintSocial": "Нет кошелька? Выберите Google или email — PEOPLE Wallet создастся автоматически. Для оплаты нужны USDC в сети Base в этом или в подключённом кошельке.",
+    "walletsSocial": "PEOPLE Wallet (вход через Google или почту) · MetaMask · Trust Wallet · WalletConnect",
+    "noWalletHintSocial": "Нет кошелька? Выберите Google или почту — PEOPLE Wallet создастся автоматически. Для оплаты нужны USDC в сети Base в этом или в подключённом кошельке.",
     "solanaHintSocial": "Платите из Solana или Tron? Нужен ещё адрес в сети Base, куда придут USDC: подключите MetaMask, Trust Wallet или WalletConnect либо войдите через Google.",
-    "walletsCloud": "PEOPLE Wallet (вход через email) · MetaMask · Trust Wallet · WalletConnect",
-    "solanaHintCloud": "Платите из Solana или Tron? Нужен ещё адрес в сети Base, куда придут USDC: подключите MetaMask, Trust Wallet или WalletConnect либо войдите через email.",
-    "noWalletHintCloud": "Нет кошелька? Выберите email — PEOPLE Wallet создастся автоматически. Для оплаты нужны USDC в сети Base в этом или в подключённом кошельке."
+    "walletsCloud": "PEOPLE Wallet (вход через почту) · MetaMask · Trust Wallet · WalletConnect",
+    "solanaHintCloud": "Платите из Solana или Tron? Нужен ещё адрес в сети Base, куда придут USDC: подключите MetaMask, Trust Wallet или WalletConnect либо войдите через почту.",
+    "noWalletHintCloud": "Нет кошелька? Выберите почту — PEOPLE Wallet создастся автоматически. Для оплаты нужны USDC в сети Base в этом или в подключённом кошельке."
   },
   "v2": {
     "banner": {

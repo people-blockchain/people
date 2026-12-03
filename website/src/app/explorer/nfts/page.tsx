@@ -1,4 +1,13 @@
+import type { Metadata } from "next";
 import { SiteChrome } from "@/components/SiteChrome";
+import { explorerCopy } from "@/lib/explorer-copy";
+import { resolveRequestLang } from "@/lib/request-lang";
+import { buildDocumentTitleMetadata } from "@/lib/route-metadata";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const lang = await resolveRequestLang();
+  return buildDocumentTitleMetadata(lang, "explorer", "/explorer/nfts", explorerCopy[lang].lead);
+}
 import { NftList, type NftRow } from "@/components/explorer/ExplorerLists";
 import { isCosmosEvmChain } from "@/lib/chain-mode";
 import { handleEvmCompatGet } from "@/lib/evm/people-compat";

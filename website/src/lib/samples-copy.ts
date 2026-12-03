@@ -11,6 +11,7 @@ import samplesPt from "./locales/surfaces/samples-pt.json" with { type: "json" }
 import samplesTr from "./locales/surfaces/samples-tr.json" with { type: "json" };
 import samplesVi from "./locales/surfaces/samples-vi.json" with { type: "json" };
 import samplesZh from "./locales/surfaces/samples-zh.json" with { type: "json" };
+import { resolveLocaleCopy } from "./locale-strict";
 
 export type SamplesCopyContent = {
   title: string;
@@ -67,6 +68,7 @@ const baseSamplesCopy: Record<string, SamplesCopyContent> = {
 export const samplesCopy: Record<Language, SamplesCopyContent> = new Proxy(
   baseSamplesCopy as unknown as Record<Language, SamplesCopyContent>,
   {
-    get: (target, prop: string) => target[prop as keyof typeof target] ?? target.en,
+    get: (_target, prop: string) =>
+      resolveLocaleCopy("samples", prop as Language, baseSamplesCopy as Record<Language, SamplesCopyContent>),
   }
 );

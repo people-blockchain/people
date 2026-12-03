@@ -37,11 +37,11 @@
   "factory": "创建代币或 NFT",
   "submitted": "节点已接受该交易。",
   "error": "无法完成",
-  "testnet": "Testnet",
+  "testnet": "测试网",
   "minPassword": "至少使用 8 个字符。",
-  "faucet": "领取 testnet PPL",
-  "faucetHint": "仅 testnet 水龙头 — 无真实价值。有速率限制。",
-  "faucetOk": "Testnet PPL 已发送到此地址。",
+  "faucet": "领取测试网 PPL",
+  "faucetHint": "仅测试网水龙头 — 无真实价值。有速率限制。",
+  "faucetOk": "测试网 PPL 已发送到此地址。",
   "createdConnected": "钱包已创建并连接到网络。",
   "registrationPending": "正在连接网络 — 将自动重试。",
   "networkChecking": "连接中…",
@@ -50,7 +50,7 @@
   "signInGoogle": "继续",
   "signInMagicCta": "继续",
   "signInEmailLabel": "邮箱",
-  "signInEmailPlaceholder": "you@example.com",
+  "signInEmailPlaceholder": "你@example.com",
   "signInDivider": "或在此设备上使用密码",
   "signInOpening": "正在打开您的 PEOPLE Wallet…",
   "signInUnavailable": "此部署环境不支持账户钱包登录。",
@@ -64,5 +64,6 @@
   "signInGoogleSocial": "通过 Google 继续",
   "signInHeadingCloud": "通过邮箱登录",
   "signInGoogleCloud": "通过邮箱继续",
-  "signInMagicCtaCloud": "Send login link"
+  "signInMagicCtaCloud": "发送登录链接",
+  "faucetExternalLink": "PEOPLE Blockchain 测试网 · PPL · 97401 ↗"
 }

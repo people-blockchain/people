@@ -94,7 +94,7 @@ export const ru: LocaleContent = {
         "href": "/transparency"
       },
       {
-        "label": "Краткий whitepaper (Litepaper)",
+        "label": "Краткий обзор проекта",
         "href": "/litepaper"
       },
       {
@@ -816,7 +816,7 @@ export const ru: LocaleContent = {
         },
         {
           "label": "Протокольные цели",
-          "desc": "Резерв для будущих задач сетевой безопасности и управления (Governance)"
+          "desc": "Резерв для будущих задач сетевой безопасности и управления протоколом"
         }
       ],
       "simulationNotice": {
@@ -1179,7 +1179,7 @@ export const ru: LocaleContent = {
     },
     "card2": {
       "tag": "02 // КРИВАЯ",
-      "title": "Виртуальная Bonding Curve",
+      "title": "Виртуальная кривая цены (bonding curve)",
       "desc": "Автономный пул ликвидности постоянного произведения, обеспечивающий непрерывное алгоритмическое ценообразование без внешних маркетмейкеров.",
       "f1": "Формула: Виртуальный инвариант K = X · Y при начальном виртуальном резерве Y₀ = 60 PPL.",
       "f2": "Целочисленный floor: Полное отсутствие float, строгие целочисленные расчеты buy/sell на BigInt.",
@@ -1289,7 +1289,7 @@ export const ru: LocaleContent = {
     "mainnet": "Основная сеть",
     "mainnetTitle": "PEOPLE Mainnet Beta: оплата в USDC или USDT в сети Base; PPL зачисляются в сети PEOPLE.",
     "testnet": "Тестовая сеть",
-    "testnetTitle": "Тестовая сеть: тестовая сеть PEOPLE для создания токенов и NFT"
+    "testnetTitle": "Тестовая сеть PEOPLE: создание токенов и NFT"
   },
   "a11y": {
     "skipToContent": "К содержимому",

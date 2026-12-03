@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { MultisigPanel } from "@/components/multisig/MultisigPanel";
+import { resolveRequestLang } from "@/lib/request-lang";
+import { buildDocumentTitleMetadata } from "@/lib/route-metadata";
 
-export const metadata: Metadata = {
-  title: "Testnet multisig | PEOPLE Blockchain",
-  description: "PEOPLE's own 2-of-3 multisig on the PEOPLE testnet: owners, threshold and transactions.",
-  alternates: { canonical: "/multisig" },
-  robots: { index: false },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const lang = await resolveRequestLang();
+  return { ...buildDocumentTitleMetadata(lang, "home", "/multisig"), robots: { index: false } };
+}
 
 export default function MultisigPage() {
   return (

@@ -77,5 +77,14 @@
     "contractCall": "使用合约",
     "other": "操作"
   },
-  "supplyMinError": "请输入至少 1,000,000 个整枚代币。"
+  "supplyMinError": "请输入至少 1,000,000 个整枚代币。",
+  "errorEyebrow": "错误",
+  "errorPageTitle": "此页面无法加载",
+  "errorPageLead": "加载此页面时出错，请重试。",
+  "globalErrorTitle": "服务器出错",
+  "globalErrorLead": "我们这边出了问题。请重新加载后再试。",
+  "errorReload": "重新加载",
+  "notFoundTitle": "找不到此页面",
+  "notFoundLead": "链接可能已过期，或您无权访问此页面。",
+  "notFoundHome": "返回首页"
 }

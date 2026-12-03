@@ -2,7 +2,7 @@
   "title": "Plantillas de contratos de ejemplo",
   "lead": "Contratos de ejemplo listos para leer y desplegar. Revisa el código y despliégalo directamente desde tu wallet conectada.",
   "notDeployed": "Aún no desplegado",
-  "testnetAddress": "Dirección en testnet",
+  "testnetAddress": "Dirección en la red de prueba",
   "viewSource": "Ver código",
   "hideSource": "Ocultar código",
   "copy": "Copiar",
@@ -26,7 +26,7 @@
       "description": "Un comprador deposita PPL para un vendedor. Un árbitro neutral puede liberar los fondos al vendedor o reembolsar al comprador; el comprador también puede liberarlos antes. Admite PPL nativo o un stablecoin de prueba (tUSDC/tUSDT)."
     },
     "vesting": {
-      "title": "Bloqueo temporal con vesting",
+      "title": "Bloqueo temporal con desbloqueo gradual",
       "description": "Bloquea PPL para un único beneficiario y los libera de forma lineal entre un momento de inicio y uno de fin."
     },
     "crowdfund": {

@@ -77,5 +77,14 @@
     "contractCall": "استخدام عقد",
     "other": "عملية"
   },
-  "supplyMinError": "أدخل 1,000,000 رمزًا كاملًا على الأقل."
+  "supplyMinError": "أدخل 1,000,000 رمزًا كاملًا على الأقل.",
+  "errorEyebrow": "ERROR",
+  "errorPageTitle": "This page couldn't load",
+  "errorPageLead": "Something went wrong while loading this page. You can try again.",
+  "globalErrorTitle": "A server error occurred",
+  "globalErrorLead": "Something went wrong on our side. Reload to try again.",
+  "errorReload": "Reload",
+  "notFoundTitle": "This page could not be found",
+  "notFoundLead": "The link may be outdated or you may not have access to this page.",
+  "notFoundHome": "Back to home"
 }

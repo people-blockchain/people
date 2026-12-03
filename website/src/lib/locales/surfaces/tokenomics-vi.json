@@ -106,5 +106,7 @@
   "curveTablePrice": "Giá spot (USDC)",
   "curveTableRaised": "Đã gom (USDC)",
   "buybackNote": "Không giống bán lại: khi bán lại, chính bạn bán PPL vào quỹ dự trữ của đợt bán.",
-  "curveTableUnreachable": "Không đạt tới: đường cong đóng ở mức $4M."
+  "curveTableUnreachable": "Không đạt tới: đường cong đóng ở mức $4M.",
+  "circulatingEndCaption": "~{amount} PPL tại tháng {months}",
+  "circulatingMonthsShort": "tháng"
 }

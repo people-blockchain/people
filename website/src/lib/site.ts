@@ -21,6 +21,7 @@ export const SITE_URL =
 export const SITE_NAME = "PEOPLE";
 
 import type { Language } from "./preferences";
+import { resolveLocaleCopy } from "./locale-strict";
 
 /** Official localized network name ("blockchain for the community") per public locale. */
 export const NETWORK_NAME_BY_LANG: Record<Language, string> = {
@@ -340,7 +341,12 @@ const rawDocumentTitles = {
 export const DOCUMENT_TITLES: Record<Language, DocumentTitlesLocale> = new Proxy(
   rawDocumentTitles as unknown as Record<Language, DocumentTitlesLocale>,
   {
-    get: (target, prop: string) => (target as Record<string, DocumentTitlesLocale>)[prop] ?? target.en,
+    get: (_target, prop: string) =>
+      resolveLocaleCopy(
+        "document-titles",
+        prop as Language,
+        rawDocumentTitles as unknown as Record<Language, DocumentTitlesLocale>,
+      ),
   }
 );
 

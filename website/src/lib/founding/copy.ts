@@ -1,4 +1,5 @@
 import type { Language } from "@/lib/preferences";
+import { isStrictI18nLang, resolveLocaleCopy } from "@/lib/locale-strict";
 
 export type FoundingDrawerRouteKey =
   | "docs"
@@ -288,7 +289,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       emailPlaceholder: "ty@example.com",
       emailSubmit: "Встать в лист",
       emailSubmitting: "Сохраняю…",
-      emailError: "Введи корректный email.",
+      emailError: "Введи корректный адрес почты.",
       emailSuccessTitle: "Ты в листе ожидания первой тысячи.",
       emailSuccessBody:
         "Теперь пройди 20-секундную проверку @PeopleVerifyBot в Telegram — получишь дополнительные очки Сезона 1 и зафиксируешь место:",
@@ -347,19 +348,19 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
   },
   es: {
     stickyBar: {
-      badge: "Founding 1,000 Vault",
+      badge: "Bóveda de los primeros 1.000",
       messageFull:
-        "PEOPLE Mainnet Beta · Abre el 10 dic · Founding 1,000 Vault sellado hasta 1,000 billeteras",
-      messageCompact: "PEOPLE Mainnet Beta · 10 dic · Founding 1,000 Vault sellado hasta 1,000 billeteras",
+        "PEOPLE Mainnet Beta · Abre el 10 dic · Bóveda de los primeros 1.000 sellada hasta 1.000 billeteras",
+      messageCompact: "PEOPLE Mainnet Beta · 10 dic · Bóveda sellada hasta 1.000 billeteras",
       cta: "Reclamar asiento (60s)",
       daysShort: "d",
       hoursShort: "h",
       minutesShort: "m",
-      messageMobile: "Founding 1,000 Vault · 10 dic",
+      messageMobile: "Bóveda de los primeros 1.000 · 10 dic",
       ctaShort: "Reclamar asiento",
     },
     drawer: {
-      eyebrow: "Founding 1,000 Vault",
+      eyebrow: "Bóveda de los primeros 1.000",
       cta: "Reclamar asiento (60s)",
       dismissAria: "Cerrar aviso de Founding 1,000",
       byRoute: {
@@ -401,7 +402,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       eyebrow: "Founding 1,000 Vault · PEOPLE Mainnet Beta (10 dic)",
       title: "Reclama un asiento gratis en Founding 1,000 Vault antes del 10 dic",
       lead: "Participa en el sorteo Founding 1,000 Bounty Draw por PPL adicionales del fondo de la Temporada 1 y activa tu enlace de referido del 7% en USDC.",
-      rewardNote: "Recompensa del fondo de bounty, no rendimiento financiero.",
+      rewardNote: "Recompensa del fondo de incentivos, no rendimiento financiero.",
       sealedFraming:
         "La lista y el orden permanecen sellados hasta que 1,000 billeteras verificadas se bloqueen — desbloqueando transferencias y el sorteo Founding 1,000 PPL.",
       primaryTgCta: "Verificar en Telegram (20s)",
@@ -448,7 +449,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       vaultUnlockLead: "Las primeras 1,000 billeteras verificadas desbloquean las transferencias y el sorteo Founding 1,000.",
     },
     simulator: {
-      eyebrow: "Simulador de curva de vinculación y fondo de Temporada 1",
+      eyebrow: "Simulador de curva de precios y fondo de Temporada 1",
       title: "Calcula tu punto de entrada en la curva y tu proporción del fondo",
       slogan: "Cuanto antes compras, menor es el precio. Cada compra mueve la curva hacia arriba.",
       curveSliderLabel: "En qué punto de la curva entras",
@@ -1331,28 +1332,28 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
   },
   zh: {
     stickyBar: {
-      badge: "Founding 1,000 Vault",
+      badge: "创始千人金库",
       messageFull:
-        "PEOPLE Mainnet Beta · 12月10日开启 · Founding 1,000 Vault 满 1,000 钱包前保持密封",
-      messageCompact: "PEOPLE Mainnet Beta · 12月10日 · Founding 1,000 Vault 满 1,000 钱包前保持密封",
+        "PEOPLE Mainnet Beta · 12月10日开启 · 创始千人金库在满 1,000 钱包前保持密封",
+      messageCompact: "PEOPLE Mainnet Beta · 12月10日 · 创始千人金库满 1,000 钱包前保持密封",
       cta: "锁定席位 (60秒)",
       daysShort: "天",
       hoursShort: "时",
       minutesShort: "分",
-      messageMobile: "Founding 1,000 Vault · 12月10日",
+      messageMobile: "创始千人金库 · 12月10日",
       ctaShort: "锁定席位",
     },
     drawer: {
-      eyebrow: "Founding 1,000 Vault",
+      eyebrow: "创始千人金库",
       cta: "锁定席位 (60秒)",
-      dismissAria: "关闭 Founding 1,000 提示",
+      dismissAria: "关闭创始千人金库提示",
       byRoute: {
         docs: {
           title: "正在阅读架构文档？锁定您的 Founding 1,000 席位。",
           body: "在 Telegram 中 20 秒完成验证（暂无需钱包）。名单与顺序在 1,000 个验证钱包锁定前保持密封。",
         },
         roadmap: {
-          title: "PEOPLE Mainnet Beta 于 12 月 1 日开启 — 加入 Founding 1,000。",
+          title: "PEOPLE Mainnet Beta 于 12 月 10 日开启 — 加入 Founding 1,000。",
           body: "通过 20 秒 Telegram 验证预留待定席位，并立即激活首单即享的 7% USDC 邀请链接。",
         },
         create: {
@@ -1368,26 +1369,26 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "第 1 步在 Telegram 仅需 20 秒；第 2 步连接钱包即可在 Founding 1,000 名单中密封席位。",
         },
         bounty: {
-          title: "在 12 月 1 日前参与 Founding 1,000 PPL 奖金池抽奖。",
+          title: "在 12 月 10 日前参与 Founding 1,000 PPL 奖金池抽奖。",
           body: "无需钱包 20 秒在 Telegram 完成验证，再连接钱包锁定席位并激活第 1 季积分。",
         },
         home: {
-          title: "PEOPLE Mainnet Beta（12月10日）开启前，Founding 1,000 Vault 已开放。",
+          title: "PEOPLE Mainnet Beta（12月10日）开启前，创始千人金库已开放。",
           body: "名单与顺序在 1,000 个验证钱包锁定前保持密封。20 秒在 Telegram 完成验证。",
         },
         default: {
-          title: "在 12 月 1 日前免费领取 Founding 1,000 Vault 席位。",
+          title: "在 12 月 10 日前免费领取 Founding 1,000 Vault 席位。",
           body: "名单与顺序在 1,000 个验证钱包锁定前保持密封。20 秒在 Telegram 开始验证。",
         },
       },
     },
     modal: {
-      eyebrow: "Founding 1,000 Vault · PEOPLE Mainnet Beta (12月10日)",
-      title: "在 12 月 1 日前免费领取 Founding 1,000 Vault 席位",
-      lead: "参与 Founding 1,000 奖金池抽奖以获取第 1 季奖池的额外 PPL，并激活首单起即享的 7% USDC 邀请链接。",
+      eyebrow: "创始千人金库 · PEOPLE Mainnet Beta（12月10日）",
+      title: "在 12 月 10 日前免费领取创始千人金库席位",
+      lead: "参与创始千人赏金抽奖以获取第 1 季奖池的额外 PPL，并激活首单起即享的 7% USDC 邀请链接。",
       rewardNote: "赏金池奖励，非金融理财收益。",
       sealedFraming:
-        "名单与顺序在 1,000 个验证钱包锁定前保持密封 — 满额后解锁转账与 Founding 1,000 PPL 奖金池抽奖。",
+        "名单与顺序在 1,000 个验证钱包锁定前保持密封 — 满额后解锁转账与创始千人 PPL 赏金抽奖。",
       primaryTgCta: "在 Telegram 中验证 (20秒)",
       primaryTgSub: "通过 @PeopleVerifyBot 直接启动 — 第 1 步无需钱包（1 个手机号 = 1 位真人）。",
       orDivider: "或加入邮箱候补名单",
@@ -1407,7 +1408,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       title: "Founding 1,000 验证进度",
       sealedNote: "名单与顺序在 1,000 个验证钱包锁定前保持密封。",
       step1Title: "第 1 步 · Telegram 验证（20秒，无需钱包）",
-      step1Status: "Founding 1,000 待定席位（Pending）",
+      step1Status: "创始千人计划待定席位",
       step1Detail: "即时获得 7% USDC 邀请链接（无最低交易量要求）+ 第 1 季积分。",
       step1Cta: "在 Telegram 中验证 (20秒)",
       step2Title: "第 2 步 · 创建或连接钱包（计入 1,000 名额及抽奖券所必需）",
@@ -1594,7 +1595,12 @@ const PROGRESS_SHORT_DEFAULTS = {
 };
 
 export function foundingCopy(lang: Language): FoundingCopy {
-  const copy = FOUNDING_COPY[lang] ?? EN_COPY;
+  const copy = resolveLocaleCopy(
+    "founding",
+    lang,
+    FOUNDING_COPY as Record<Language, FoundingCopy> & { en: FoundingCopy },
+  );
+  if (isStrictI18nLang(lang)) return copy;
   return {
     ...copy,
     stickyBar: { ...STICKY_BAR_SHORT_DEFAULTS, ...copy.stickyBar },

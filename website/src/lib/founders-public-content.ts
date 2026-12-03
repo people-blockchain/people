@@ -13,6 +13,7 @@ import foundersRu from "./locales/surfaces/founders-ru.json" with { type: "json"
 import foundersTr from "./locales/surfaces/founders-tr.json" with { type: "json" };
 import foundersVi from "./locales/surfaces/founders-vi.json" with { type: "json" };
 import foundersZh from "./locales/surfaces/founders-zh.json" with { type: "json" };
+import { resolveLocaleCopy } from "./locale-strict";
 
 export type FoundersPublicCopy = typeof foundersEn;
 
@@ -31,23 +32,24 @@ const foundersPublicRaw: Record<Language, FoundersPublicCopy> = {
   ar: foundersAr,
 };
 
-export const foundersPublic: Record<Language, FoundersPublicCopy> = Object.fromEntries(
-  Object.entries(foundersPublicRaw).map(([lang, copy]) => [lang, withCloudWalletCopy(withSocialLoginCopy(copy))]),
-) as Record<Language, FoundersPublicCopy>;
-
-/**
- * Public /founders UI stays English when the site language is Russian.
- * Locale tables and JSON fixtures, including ru copies, stay on disk.
- */
+/** Resolve the locale used for public /founders copy tables. */
 export function foundersCopyLang(lang: Language | string): Language {
-  return lang === "ru" ? "en" : (lang as Language);
+  return lang as Language;
 }
 
-/**
- * /founders public register/country/visibility copy.
- * `ru` falls back to English so the public /founders route never renders Russian.
- * Locale JSON files, including founders-ru.json, stay on disk for fixtures.
- */
+/** /founders public register/country/visibility copy. */
 export function foundersPublicCopy(lang: Language): FoundersPublicCopy {
-  return foundersPublic[foundersCopyLang(lang)];
+  const raw = resolveLocaleCopy(
+    "founders",
+    lang,
+    foundersPublicRaw as Record<Language, FoundersPublicCopy> & { en: FoundersPublicCopy },
+  );
+  return withCloudWalletCopy(withSocialLoginCopy(raw));
 }
+
+export const foundersPublic: Record<Language, FoundersPublicCopy> = new Proxy(
+  {} as Record<Language, FoundersPublicCopy>,
+  {
+    get: (_target, prop: string) => foundersPublicCopy(prop as Language),
+  },
+);

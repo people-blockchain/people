@@ -6,7 +6,7 @@
     "headlineSecondary": "",
     "slogan": "Creado por personas. Para la comunidad.",
     "valueLine": "La comunidad participa en el valor que crea la red.",
-    "lead": "Construido por la comunidad. Compartido por la comunidad. Las personas corrientes participan en la emisión, el enrutado de comisiones de red y el Growth-referral — mientras validadores dedicados aseguran el consenso. Los participantes no son validadores.",
+    "lead": "Construido por la comunidad. Compartido por la comunidad. Las personas corrientes participan en la emisión, el enrutado de comisiones de red y los referidos de Growth — mientras validadores dedicados aseguran el consenso. Los participantes no son validadores.",
     "unlike": "En una cadena típica, los usuarios sobre todo pagan comisiones. Aquí, la participación de la comunidad está diseñada en la economía.",
     "ctaJoin": "Unirse",
     "ctaHow": "Cómo funciona",
@@ -27,7 +27,7 @@
       {
         "id": "partner",
         "value": "70/30",
-        "title": "Growth-referral",
+        "title": "los referidos de Growth",
         "note": "Dos líneas pagadas: L1 70% · L2 30% del presupuesto de recompensa Growth."
       }
     ],
@@ -52,8 +52,8 @@
       },
       {
         "id": "lines",
-        "label": "L1 70% → L2 30%",
-        "sub": "Dos líneas pagadas de Growth-referral"
+        "label": "Dos líneas: L1 70% → L2 30%",
+        "sub": "Dos líneas pagadas de los referidos de Growth"
       }
     ]
   },
@@ -61,7 +61,7 @@
     "id": "community-value",
     "tag": "POR QUÉ PARTICIPAR",
     "title": "Tres vías distintas en las que la comunidad toma parte",
-    "subtitle": "La emisión de tokens, las comisiones de red y el Growth-referral son tres mecanismos separados. Nunca se fusionan en un pago personal.",
+    "subtitle": "La emisión de tokens, las comisiones de red y los referidos de Growth son tres mecanismos separados. Nunca se fusionan en un pago personal.",
     "cards": [
       {
         "id": "allocation",
@@ -75,40 +75,40 @@
         "id": "fees",
         "kicker": "ECONOMÍA DE RED",
         "title": "Las comisiones no desaparecen: se enrutan",
-        "body": "Las comisiones de red elegibles siguen the fee split aprobado. Esto es enrutado de la economía de red, no una promesa de que cada participante cobre de cada comisión.",
+        "body": "Las comisiones de red elegibles siguen el reparto de comisiones aprobado. Esto es enrutado de la economía de red, no una promesa de que cada participante cobre de cada comisión.",
         "href": "#economics",
         "cta": "Enrutado de comisiones"
       },
       {
         "id": "partner",
-        "kicker": "GROWTH-REFERRAL",
+        "kicker": "REFERIDOS DE GROWTH",
         "title": "L1 70% · L2 30% del presupuesto de recompensa Growth",
-        "body": "Growth Pool (15% de las comisiones elegibles) financia dos líneas de referral pagadas: L1 al 70% y L2 al 30% del presupuesto de recompensa Growth. Distinto de la oferta de Token Factory y del reparto de comisiones the fee split.",
+        "body": "Growth Pool (15% de las comisiones elegibles) financia dos líneas de referidos pagadas: L1 al 70% y L2 al 30% del presupuesto de recompensa Growth. Distinto de la oferta de Token Factory y del reparto de comisiones el reparto de comisiones.",
         "href": "#partner",
-        "cta": "Growth-referral"
+        "cta": "los referidos de Growth"
       }
     ]
   },
   "partner": {
     "id": "partner",
-    "tag": "GROWTH-REFERRAL",
+    "tag": "REFERIDOS DE GROWTH",
     "title": "Tú → L1 → L2",
-    "subtitle": "Pago Growth Beta activo: L1 70% · L2 30% del presupuesto de recompensa Growth. Growth Pool es el 15% de las comisiones elegibles. Distinto de los destinos the fee split de comisiones de red y del Hasta un 27% de cada token nuevo que va al pool de la comunidad.",
+    "subtitle": "Pago Growth Beta activo: L1 70% · L2 30% del presupuesto de recompensa Growth. Growth Pool es el 15% de las comisiones elegibles. Distinto de los destinos el reparto de comisiones de comisiones de red y del hasta el 27% de cada token nuevo que va al pool de la comunidad.",
     "you": "Tú",
-    "budgetNote": "Los porcentajes son cuotas del presupuesto de recompensa Growth después de que the fee split enrute el 15% de las comisiones elegibles al Growth Pool — no cuotas de cada comisión de red.",
-    "detailsTitle": "Cómo funciona el Growth-referral",
+    "budgetNote": "Los porcentajes son cuotas del presupuesto de recompensa Growth después de que el reparto de comisiones enrute el 15% de las comisiones elegibles al Growth Pool — no cuotas de cada comisión de red.",
+    "detailsTitle": "Cómo funciona los referidos de Growth",
     "details": [
       {
         "title": "Dos líneas pagadas",
-        "body": "L1 (referral directo) recibe el 70% y L2 (segundo nivel) recibe el 30% del presupuesto activo de recompensa Growth."
+        "body": "L1 (referido directo) recibe el 70% y L2 (segundo nivel) recibe el 30% del presupuesto activo de recompensa Growth."
       },
       {
         "title": "Separado de comisiones y tokens",
-        "body": "Los pesos Growth L1/L2 no son el reparto the fee split de comisiones de red ni el Hasta un 27% de cada token nuevo para el pool de la comunidad. Growth Pool es un destino de comisión the fee split con sus propias reglas de liquidación."
+        "body": "Los pesos Growth L1/L2 no son el reparto el reparto de comisiones de comisiones de red ni el hasta el 27% de cada token nuevo para el pool de la comunidad. Growth Pool es un destino de comisión el reparto de comisiones con sus propias reglas de liquidación."
       },
       {
         "title": "Este sitio",
-        "body": "No hay inicio de sesión ni panel de referral en este sitio público. El Growth-referral vive con la participación en la red."
+        "body": "No hay inicio de sesión ni panel de referidos en este sitio público. El los referidos de Growth vive con la participación en la red."
       }
     ]
   },
@@ -142,7 +142,7 @@
       {
         "num": "04",
         "title": "Participa en la economía",
-        "body": "Paga las comisiones de Token Factory y de minteo NFT desde la misma cartera. La parte del Hasta un 27% al pool de la comunidad en tokens nuevos, las comisiones de red y el Growth-referral siguen siendo tres mecanismos separados.",
+        "body": "Paga las comisiones de Token Factory y de minteo NFT desde la misma cartera. La parte del hasta el 27% al pool de la comunidad en tokens nuevos, las comisiones de red y los referidos de Growth siguen siendo tres mecanismos separados.",
         "href": "/create",
         "cta": "Crear"
       }
@@ -154,7 +154,7 @@
     "id": "what-is",
     "tag": "QUÉ",
     "title": "¿Qué es Blockchain para la comunidad?",
-    "summary": "Blockchain para la comunidad es infraestructura comunitaria: dispositivos cotidianos para participar, creación de tokens y proyectos a nivel de protocolo, y validadores Proof-of-Stake para producir bloques. Los participantes no son validadores.",
+    "summary": "Blockchain para la comunidad es infraestructura comunitaria: dispositivos cotidianos para participar, creación de tokens y proyectos a nivel de protocolo, y validadores por participación para producir bloques. Los participantes no son validadores.",
     "items": [
       {
         "id": "consensus",
@@ -164,7 +164,7 @@
       {
         "id": "economics",
         "title": "Economía",
-        "summary": "Las comisiones de red elegibles siguen the fee split aprobado. Los mercados de tokens de usuario son un canal aparte."
+        "summary": "Las comisiones de red elegibles siguen el reparto de comisiones aprobado. Los mercados de tokens de usuario son un canal aparte."
       },
       {
         "id": "participation",
@@ -207,7 +207,7 @@
       {
         "id": "grow",
         "title": "GROW",
-        "summary": "Growth Pool es un destino de comisión the fee split — no es ingreso garantizado ni pasivo.",
+        "summary": "Growth Pool es un destino de comisión el reparto de comisiones — no es ingreso garantizado ni pasivo.",
         "href": "#economics"
       },
       {
@@ -239,7 +239,7 @@
       {
         "id": "validator",
         "title": "VALIDATOR",
-        "summary": "Nodos respaldados por stake que proponen y atestiguan.",
+        "summary": "Nodos respaldados por delegación que proponen y atestiguan.",
         "detail": "Los validadores son infraestructura dedicada. Los teléfonos y navegadores no producen bloques."
       },
       {
@@ -258,7 +258,7 @@
         "id": "community",
         "title": "COMMUNITY",
         "summary": "Las comisiones de red y la parte comunitaria de cada token se quedan en canales separados.",
-        "detail": "Las comisiones de red en PPL siguen the fee split. Los tokens estándar creados por usuarios envían el Hasta un 27% de la oferta de ese token a su propio pool de la comunidad — eso no es una comisión de red."
+        "detail": "Las comisiones de red en PPL siguen el reparto de comisiones. Los tokens estándar creados por usuarios envían el hasta el 27% de la oferta de ese token a su propio pool de la comunidad — eso no es una comisión de red."
       }
     ],
     "storyCta": "Historia visual completa"
@@ -267,7 +267,7 @@
     "id": "ppl",
     "tag": "ACTIVO NATIVO",
     "title": "People (PPL)",
-    "summary": "People es el activo nativo de Blockchain para la comunidad. Ticker: PPL.",
+    "summary": "People es el activo nativo de Blockchain para la comunidad. Símbolo: PPL.",
     "cards": [
       {
         "title": "UTILIDAD",
@@ -275,7 +275,7 @@
       },
       {
         "title": "NETWORK",
-        "body": "Denomina las comisiones de protocolo elegibles que el divisor en vivo enruta según the fee split."
+        "body": "Denomina las comisiones de protocolo elegibles que el divisor en vivo enruta según el reparto de comisiones."
       },
       {
         "title": "FEES",
@@ -292,7 +292,7 @@
     "id": "network",
     "tag": "NETWORK",
     "title": "Red y validadores",
-    "summary": "El consenso es Proof-of-Stake con un líder y un quórum de atestación. Los teléfonos son participantes, no validadores.",
+    "summary": "El consenso es por participación con un líder y un quórum de atestación. Los teléfonos son participantes, no validadores.",
     "facts": [
       {
         "label": "Rol",
@@ -304,7 +304,7 @@
       },
       {
         "label": "Red pública",
-        "value": "La testnet pública v2 está en marcha. PEOPLE Mainnet Beta abre el 10 de diciembre de 2026."
+        "value": "La red de prueba pública v2 está en marcha. PEOPLE Mainnet Beta abre el 10 de diciembre de 2026."
       }
     ],
     "caveat": ""
@@ -321,7 +321,7 @@
         "tone": "brand"
       },
       {
-        "label": "Community Pool",
+        "label": "Pool comunitario",
         "pct": 25,
         "tone": "value"
       },
@@ -348,7 +348,7 @@
     ],
     "growthNote": "Growth Pool recibe el 15% de las comisiones elegibles. No es ingreso garantizado, ni un retorno pasivo, ni un producto de inversión.",
     "detailsTitle": "Cómo funciona el enrutado de comisiones",
-    "detailsBody": "Cada comisión del protocolo se reparte: 30% validadores, 25% comunidad, 20% tesorería, 10% liquidez, 15% Growth, 0% quemado — también las fraccionarias. Tras la división en números enteros, cualquier resto permanece con los validadores. Hasta un 27% de cada token nuevo que va al fondo comunitario es un camino distinto — no es una comisión de red.",
+    "detailsBody": "Cada comisión del protocolo se reparte: 30% validadores, 25% comunidad, 20% tesorería, 10% liquidez, 15% Growth, 0% quemado — también las fraccionarias. Tras la división en números enteros, cualquier resto permanece con los validadores. hasta el 27% de cada token nuevo que va al fondo comunitario es un camino distinto — no es una comisión de red.",
     "storyLink": "Cómo se explican las recompensas"
   },
   "tokenMarket": {
@@ -359,7 +359,7 @@
     "steps": [
       {
         "title": "Crear",
-        "body": "Usa el formulario de Token Factory: imagen, nombre, ticker, oferta, luego paga en PPL."
+        "body": "Usa el formulario de Token Factory: imagen, nombre, símbolo, oferta, luego paga en PPL."
       },
       {
         "title": "Lanzar",
@@ -374,12 +374,12 @@
         "body": "Compra y vende en la curva de lanzamiento y luego intercambia en el pool AMM token/PPL en vivo."
       }
     ],
-    "expandTitle": "Curva de lanzamiento, liquidez, vesting",
+    "expandTitle": "Curva de lanzamiento, liquidez, desbloqueo gradual",
     "expandItems": [
       "El precio de lanzamiento usa una curva de producto constante con matemática entera exacta.",
       "Una comisión de protocolo en la curva se enruta por la economía de comisiones de red.",
-      "El reparto estándar de lanzamiento incluye un Hasta un 27% obligatorio de la oferta de ese token a su propio pool de la comunidad (no es una comisión de red en PPL).",
-      "El vesting del creador mantiene la mayor parte de su cuota desbloqueándose con el tiempo, para que la comunidad no reciba una descarga el primer día."
+      "El reparto estándar de lanzamiento incluye un hasta el 27% obligatorio de la oferta de ese token a su propio pool de la comunidad (no es una comisión de red en PPL).",
+      "El desbloqueo gradual del creador mantiene la mayor parte de su cuota liberándose con el tiempo, para que la comunidad no reciba una descarga el primer día."
     ],
     "createCta": "Abrir Token Factory",
     "nftCta": "Crear un NFT",
@@ -393,7 +393,7 @@
     "cards": [
       {
         "title": "Consenso",
-        "summary": "Los validadores Proof-of-Stake proponen y atestiguan bloques. Los teléfonos no votan."
+        "summary": "Los validadores por participación proponen y atestiguan bloques. Los teléfonos no votan."
       },
       {
         "title": "Estado",
@@ -431,14 +431,14 @@
         "items": [
           "Libro, contabilidad comunitaria y enrutado de comisiones de red.",
           "Creación de tokens y mercados de curva de lanzamiento.",
-          "Participación de la comunidad en emisión, comisiones y Growth-referral."
+          "Participación de la comunidad en emisión, comisiones y los referidos de Growth."
         ]
       },
       {
         "id": "testnet",
-        "title": "TESTNET",
+        "title": "RED DE PRUEBA",
         "items": [
-          "Una testnet pública está en marcha.",
+          "Una red de prueba pública está en marcha.",
           "PEOPLE Mainnet Beta abre el 10 de diciembre de 2026; los tokens de prueba no tienen valor."
         ]
       },
@@ -473,7 +473,7 @@
       {
         "href": "#economics",
         "label": "Comisiones de red",
-        "hint": "Enrutado the fee split de comisiones PPL elegibles"
+        "hint": "Enrutado el reparto de comisiones de comisiones PPL elegibles"
       }
     ]
   }

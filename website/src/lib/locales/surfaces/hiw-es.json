@@ -5,17 +5,17 @@
   "blocks": [
     {
       "id": "live",
-      "title": "Ya en testnet",
+      "title": "Ya en red de prueba",
       "items": [
         {
           "title": "Cartera",
           "text": "Crea una cartera en el móvil o en el navegador. Una cartera de navegador con 12 palabras es no custodial: las claves no salen de tu dispositivo. Una cartera en la nube se guarda cifrada en los servidores de PEOPLE, y la infraestructura de PEOPLE puede descifrarla.",
-          "textSocial": "Crea una cartera en el móvil o en el navegador. Una cartera de navegador con 12 palabras es no custodial: las claves no salen de tu dispositivo. Una cartera en la nube (inicio de sesión con Google o email) se guarda cifrada en los servidores de PEOPLE, y la infraestructura de PEOPLE puede descifrarla.",
-          "textCloud": "Crea una cartera en el móvil o en el navegador. Una cartera de navegador con 12 palabras es no custodial: las claves no salen de tu dispositivo. Una cartera en la nube (inicio de sesión con email) se guarda cifrada en los servidores de PEOPLE, y la infraestructura de PEOPLE puede descifrarla."
+          "textSocial": "Crea una cartera en el móvil o en el navegador. Una cartera de navegador con 12 palabras es no custodial: las claves no salen de tu dispositivo. Una cartera en la nube (inicio de sesión con Google o correo) se guarda cifrada en los servidores de PEOPLE, y la infraestructura de PEOPLE puede descifrarla.",
+          "textCloud": "Crea una cartera en el móvil o en el navegador. Una cartera de navegador con 12 palabras es no custodial: las claves no salen de tu dispositivo. Una cartera en la nube (inicio de sesión con correo) se guarda cifrada en los servidores de PEOPLE, y la infraestructura de PEOPLE puede descifrarla."
         },
         {
           "title": "Crear un token",
-          "text": "Elige nombre, ticker, imagen y suministro, paga en PPL. Precio en curva desde la primera operación."
+          "text": "Elige nombre, símbolo, imagen y suministro, paga en PPL. Precio en curva desde la primera operación."
         },
         {
           "title": "Operar",
@@ -34,7 +34,7 @@
           "text": "Al lanzar, un creador puede optar por un programa de referidos del emisor: por defecto, el 5% del suministro (máximo 10%) puede reservarse para recompensas por invitación, con una recompensa por invitación predeterminada del 5% de la compra del invitado. Desactivado hasta que el creador opte por participar."
         },
         {
-          "title": "Vesting del creador",
+          "title": "Desbloqueo del creador",
           "text": "La parte del creador se desbloquea en 180 días, sin dump el día uno."
         }
       ]
@@ -64,9 +64,9 @@
       "bullets": [
         "Años 1–4: 0% inflación — 1B PPL.",
         "Validadores: 200M PPL, 6% / 5% / 5% / 4% del supply anual (60M, 50M, 50M, 40M) + 30% comisiones.",
-        "Fundadores, recompensas, embajadores y airdrops: solo fondo comunitario 35%.",
+        "Fundadores, recompensas, embajadores y repartos promocionales: solo fondo comunitario 35%.",
         "Desde año 5: máx. 2% emisión nueva/año, solo voto comunitario.",
-        "Airdrop a fundadores primero; la venta de PPL abre el 10 de diciembre de 2026 como PEOPLE Mainnet Beta (pago con USDC o USDT en Base; los PPL se acreditan en PEOPLE Mainnet Beta).",
+        "Reparto a fundadores primero; la venta de PPL abre el 10 de diciembre de 2026 como PEOPLE Mainnet Beta (pago con USDC o USDT en Base; los PPL se acreditan en PEOPLE Mainnet Beta).",
         "Cada comisión: 30% validadores, 25% comunidad, 20% tesorería, 10% liquidez, 15% Growth, 0% quema."
       ]
     },
@@ -102,7 +102,7 @@
       ],
       "communityPoolExample": "El pool comunitario se reparte entre participantes activos según sus puntos. Ejemplo: 600 tokens en el pool, tres personas con 1, 2 y 3 puntos reciben 100, 200 y 300.",
       "tokenPoolNote": "Por separado, el 10% comunitario de cada token permanece en su propio pool. No se mezcla con comisiones en PPL.",
-      "buybackNote": "100% de las tarifas de lanzamiento de tokens y NFT (USDC/USDT) se destinan a recompras públicas de PPL. 30% de las tarifas de red se destinan a recompras públicas de PPL (tesorería 20% + liquidez 10%). El 70% restante se destina a validadores (30%), el fondo comunitario (25%) y el Growth Pool (15%). Todo vuelve finalmente a los participantes — las recompras se ejecutan a través del multisig publicado y son visibles en el explorador.",
+      "buybackNote": "100% de las tarifas de lanzamiento de tokens y NFT (USDC/USDT) se destinan a recompras públicas de PPL. 30% de las tarifas de red se destinan a recompras públicas de PPL (tesorería 20% + liquidez 10%). El 70% restante se destina a validadores (30%), el fondo comunitario (25%) y el Growth Pool (15%). Todo vuelve finalmente a los participantes — las recompras se ejecutan a través de la multifirma publicada y son visibles en el explorador.",
       "launchFeeNote": "Lanzar un token o NFT cuesta una comisión de protocolo, pagable en PPL o en una stablecoin admitida (USDC/USDT), a tu elección. El gas siempre se paga en PPL."
     },
     {

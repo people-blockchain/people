@@ -2,26 +2,19 @@ import type { Metadata } from "next";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { SwapApp } from "@/components/swap/SwapApp";
-import { SITE_NAME } from "@/lib/site";
+import { swapCopy } from "@/lib/swap-content";
+import { resolveRequestLang } from "@/lib/request-lang";
+import { buildDocumentTitleMetadata } from "@/lib/route-metadata";
 import { isCosmosEvmChain } from "@/lib/chain-mode";
 import { handleEvmCompatGet } from "@/lib/evm/people-compat";
 import { SSR_PREFETCH_BUDGET_MS, withTimeout } from "@/lib/ssr-prefetch";
 import type { PoolRow } from "@/components/swap/EvmSwapApp";
 import type { AssetInfo } from "@/lib/asset-amounts";
 
-export const metadata: Metadata = {
-  title: "Swap | PEOPLE Blockchain",
-  description:
-    "Swap tokens for PPL, or PPL for tokens, and add liquidity to earn from trades. Each swap pays a 0.30% fee that stays with liquidity providers.",
-  alternates: { canonical: "/swap" },
-  openGraph: {
-    title: "Swap tokens",
-    description: "Swap tokens for PPL and add liquidity to token/PPL pools.",
-    type: "website",
-    siteName: SITE_NAME,
-    url: "/swap",
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const lang = await resolveRequestLang();
+  return buildDocumentTitleMetadata(lang, "swap", "/swap", swapCopy[lang].lead);
+}
 
 /**
  * Pools and the asset registry come from the same cached, batched on-chain scan the

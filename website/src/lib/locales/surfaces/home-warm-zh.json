@@ -13,8 +13,7 @@
     ],
     "headlineAccent": "10% 给你的用户，而不是巨鲸。",
     "headlineAccentLines": [
-      "10% 给你的用户，",
-      "而不是巨鲸。"
+      "10% 给你的用户，而不是巨鲸。"
     ],
     "sub": "无需代码，无需加密知识。只要一台手机或一个浏览器：30 秒创建钱包，直接在测试网上体验。",
     "pitchLine": "面向普通人的区块链：自己的代币、俱乐部 NFT 卡，以及为一个想法筹资——全部无需代码。",
@@ -35,7 +34,7 @@
       {
         "id": "token",
         "label": "代币上线",
-        "sub": "名称和 ticker — 曲线定价。"
+        "sub": "名称和代号 — 曲线定价。"
       },
       {
         "id": "share",
@@ -45,9 +44,9 @@
     ],
     "shareBadge": "最高10% 社区份额",
     "peopleLine": "你的用户，而不是巨鲸",
-    "saleNote": "PEOPLE 主网 Beta 于 2026 年 12 月 1 日开启：在 Base 上用 USDC 或 USDT 支付；PPL 记入 PEOPLE 主网 Beta。",
+    "saleNote": "PEOPLE 主网 Beta 于 2026 年 12 月 10 日开启：在 Base 上用 USDC 或 USDT 支付；PPL 记入 PEOPLE 主网 Beta。",
     "subheadline": "一分钟为社区发行代币，无需代码。每个代币的 10% 归你的人，有保障。",
-    "betaBadge": "PEOPLE 主网 Beta · 12 月 1 日开启",
+    "betaBadge": "PEOPLE 主网 Beta · 12 月 10 日开启",
     "trustLine": "仅经核验真人 · 一人一号 · 基于 Base",
     "ctaWallet": "创建免费钱包",
     "countdown": {
@@ -64,7 +63,7 @@
     "title": "每个新代币的 10% 归你的人 — 有保证",
     "lead": "发布时，创建者也可将曲线上未售出部分（最多约 17%）送入社区池而非销毁 — 合计最高 27%。",
     "statLabel": "每个新代币的供应量进入其社区池",
-    "statNote": "池由 PEOPLE timelock 治理，向已验证参与者随时间支付，非即时到账；这不是收益承诺。",
+    "statNote": "池由 PEOPLE 时间锁治理，向已验证参与者随时间支付，非即时到账；这不是收益承诺。",
     "footnote": "网络手续费单独分配：{{community}}% 进入社区池，{{validators}}% 给验证者。",
     "cta": "手续费去哪了",
     "href": "/how-it-works#hiw-fees"
@@ -128,7 +127,7 @@
   },
   "foundersTeaser": {
     "eyebrow": "百万创始人",
-    "title": "Founding 1,000 席位现已开放",
+    "title": "创始千人席位现已开放",
     "titleWithNumber": "下一个是创始人 #{{n}}",
     "lead": "立即领取创始席位。名册与序号将保密，直至 1,000 个已验证钱包锁定。",
     "cta": "成为创始人",
@@ -154,7 +153,7 @@
     "note": "来自 PEOPLE 网络的实时区块。"
   },
   "final": {
-    "title": "PEOPLE Mainnet Beta 于 12 月 1 日开启。提早锁定您的 Founding 1,000 席位。",
+    "title": "PEOPLE Mainnet Beta 于 12 月 10 日开启。提早锁定您的创始千人席位。",
     "body": "每一份错误报告和每一个令人困惑的问题，都会直接影响我们接下来要做的事。",
     "ctaWallet": "创建免费钱包",
     "ctaExplore": "查看浏览器",

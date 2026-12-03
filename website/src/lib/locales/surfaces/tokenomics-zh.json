@@ -5,7 +5,7 @@
   "banner": "初步方案 — 待社区治理投票。",
   "supplyTitle": "固定供应",
   "supplyBody": "总供应固定为 1,000,000,000 PPL（十亿）。第 1–4 年：0% 通胀——除计划解锁外不增发。第 5 年起额外发行每年最多 2%，且须社区治理投票。",
-  "testnetNote": "内部测试网曾用 1M PPL 预挖做实验，不结转 — Mainnet Beta 从零记账。",
+  "testnetNote": "内部测试网曾用 1M PPL 预挖做实验，不结转 — 主网 Beta 从零记账。",
   "allocationTitle": "创世分配",
   "allocationLead": "上线时六个桶。点按或悬停查看占比、数量与解锁路径。",
   "bucketLabels": {
@@ -31,6 +31,8 @@
   "circulatingTitle": "流通供应",
   "circulatingLead": "按月估算流通 PPL（0–120）。DAO 金库投票前不计入；流动性在 2 年锁定期后计入。",
   "monthAxis": "创世后月数",
+  "circulatingEndCaption": "约 {amount} PPL（第 {months} 个月）",
+  "circulatingMonthsShort": "月",
   "saleTitle": "社区销售",
   "saleLead": "曲线上最多有 1 亿 PPL（固定供应量的 10%）。曲线在募集 400 万美元时关闭——约售出 8883 万 PPL，价格约每 PPL 0.1615 美元。表中 400 万美元之后的行无法达到。",
   "salePayTitle": "你将如何支付",
@@ -62,7 +64,7 @@
       "status": "在网络全面上线时公布"
     },
     {
-      "name": "Vesting 控制器",
+      "name": "归属释放控制器",
       "status": "在网络全面上线时公布"
     },
     {
@@ -88,7 +90,7 @@
     "第 5 年起，新发行每年最多 2%，且须社区治理投票。"
   ],
   "launchOrderTitle": "启动顺序",
-  "launchOrderBody": "PPL 销售将于 2026 年 12 月 1 日作为 PEOPLE Mainnet Beta 开启。人与人之间的转账将在约 1,000 名已验证参与者后启用。",
+  "launchOrderBody": "PPL 销售将于 2026 年 12 月 10 日作为 PEOPLE Mainnet Beta 开启。人与人之间的转账将在约 1,000 名已验证参与者后启用。",
   "pplFeeTariffsLink": "PPL 费率",
   "explorerLink": "浏览器",
   "backToDocsLink": "返回文档",

@@ -21,10 +21,13 @@ import { fetchAccountView, fetchGrowthClaims } from "@/lib/partner/protocol";
 import { partnerSharePath, REFERRAL_COOKIE } from "@/lib/partner/referral";
 import { SITE_URL } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Partner cabinet | PEOPLE",
-  robots: { index: false, follow: false },
-};
+import { resolveRequestLang } from "@/lib/request-lang";
+import { buildDocumentTitleMetadata } from "@/lib/route-metadata";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const lang = await resolveRequestLang();
+  return { ...buildDocumentTitleMetadata(lang, "home", "/partner"), robots: { index: false, follow: false } };
+}
 
 export const dynamic = "force-dynamic";
 

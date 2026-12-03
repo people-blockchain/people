@@ -1,4 +1,7 @@
 import type { Language } from "./preferences";
+import transparencyEs from "./locales/surfaces/transparency-es.json" with { type: "json" };
+import transparencyZh from "./locales/surfaces/transparency-zh.json" with { type: "json" };
+import { resolveLocaleCopy } from "./locale-strict";
 
 /**
  * Public copy for /transparency ("Team & transparency").
@@ -6,7 +9,7 @@ import type { Language } from "./preferences";
  * Deliberately contains no team names, faces or invented partners: the page is
  * built on facts a visitor can verify (fixed supply, genesis split, onboarding
  * sequence). Only EN and RU are authored; every other locale falls back to EN
- * through the proxy below, the same way the referral surfaces do.
+ * through the proxy below. Spanish and Chinese are fully authored in locale JSON.
  */
 export type TransparencyCopy = {
   meta: { title: string; description: string };
@@ -308,7 +311,7 @@ const ru: TransparencyCopy = {
   },
   launch: {
     eyebrow: "ПЛАН ЗАПУСКА",
-    title: "Миллион основателей, testnet, PEOPLE Mainnet Beta",
+    title: "Миллион основателей, тестнет, PEOPLE Mainnet Beta",
     lead: "Порядок фиксирован, и каждый шаг открывается только после предыдущего.",
     steps: [
       {
@@ -316,7 +319,7 @@ const ru: TransparencyCopy = {
         body: "Сеть уже открыта для всех. Основатели получают номер, приглашают людей и зарабатывают баллы за реальные действия в тестовой сети.",
       },
       {
-        title: "1 000 verified people",
+        title: "1 000 подтверждённых участников",
         body: "Переводы между людьми в PEOPLE Mainnet Beta открываются после примерно 1 000 подтверждённых участников.",
       },
       {
@@ -333,7 +336,7 @@ const ru: TransparencyCopy = {
     eyebrow: "СООБЩЕСТВО",
     title: "Счётчики сообщества",
     lead: "Живые числа, прочитанные из сети и базы основателей. Счётчик скрывается, пока его источник недоступен — на этой странице нет заглушек.",
-    verified: "Verified people",
+    verified: "Подтверждённые участники",
     countries: "Стран",
     tokens: "Создано токенов",
     nfts: "Создано NFT",
@@ -342,12 +345,12 @@ const ru: TransparencyCopy = {
   ambassadors: {
     eyebrow: "АМБАССАДОРЫ",
     title: "Топ амбассадоров",
-    lead: "Основатели по числу приглашённых verified people. Имя и аватар показываются только тем, кто сам это включил.",
+    lead: "Основатели по числу приглашённых подтверждённых участников. Имя и аватар показываются только тем, кто сам это включил.",
     empty: "Подтверждённых приглашений пока нет — список появится с первыми данными.",
     rank: "Место",
     founder: "Основатель",
     wallet: "Кошелёк",
-    invites: "Приглашено verified",
+    invites: "Приглашено подтверждённых",
     ambassadorBadge: "Амбассадор",
   },
   search: {
@@ -372,19 +375,25 @@ const ru: TransparencyCopy = {
     growthLabel: "Рост",
     countriesLabel: "Топ стран",
     launchedLabel: "Что запустилось",
-    newPeople: "новых verified people",
+    newPeople: "новых подтверждённых участников",
     launches: "запусков за месяц",
     nothing: "За этот месяц записей пока нет.",
     error: "Отчёт сейчас недоступен.",
   },
 };
 
-const base: Record<string, TransparencyCopy> = { en, ru };
+const base: Record<string, TransparencyCopy> = {
+  en,
+  ru,
+  es: transparencyEs as TransparencyCopy,
+  zh: transparencyZh as TransparencyCopy,
+};
 
 /** Other locales read the English page rather than a half-translated one. */
 export const transparencyCopy: Record<Language, TransparencyCopy> = new Proxy(
   base as unknown as Record<Language, TransparencyCopy>,
   {
-    get: (target, prop: string) => target[prop as keyof typeof target] ?? target.en,
+    get: (_target, prop: string) =>
+      resolveLocaleCopy("transparency", prop as Language, base as Record<Language, TransparencyCopy>),
   }
 );

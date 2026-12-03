@@ -18,7 +18,7 @@ import { V2_SALE } from "../src/lib/sale/v2/constants.ts";
 import { SITE_ROUTES } from "../src/lib/site.ts";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const LANGS = ["en", "ru"];
+const LANGS = ["en", "ru", "es", "zh"];
 const published = HELP_ENTRIES.filter((e) => e.status === "published");
 
 test("entry ids are unique and every entry belongs to a known topic", () => {
@@ -26,10 +26,13 @@ test("entry ids are unique and every entry belongs to a known topic", () => {
   for (const e of HELP_ENTRIES) assert.ok(HELP_TOPICS.includes(e.topic), e.id);
 });
 
-test("every published entry has an RU and EN question and a non-empty answer", () => {
+test("every published entry has localized questions (en, ru, es, zh) and a non-empty answer", () => {
   for (const e of published) {
-    assert.ok(e.q.en && e.q.ru && e.q.en !== e.q.ru, e.id);
-    for (const lang of LANGS) assert.ok(answerFor(e.source, lang)?.trim(), `${e.id} ${lang}`);
+    for (const lang of LANGS) assert.ok(e.q[lang]?.trim(), `${e.id} missing q.${lang}`);
+    assert.notEqual(e.q.en, e.q.ru, e.id);
+    assert.notEqual(e.q.en, e.q.es, e.id);
+    assert.notEqual(e.q.en, e.q.zh, e.id);
+    for (const lang of ["en", "ru"]) assert.ok(answerFor(e.source, lang)?.trim(), `${e.id} ${lang}`);
   }
 });
 
@@ -88,13 +91,29 @@ test("sale answers fill every placeholder from the live sale config", () => {
   }
 });
 
-test("other languages keep EN questions but may use localized answers", () => {
+test("helpLang maps site locales; zh and es use localized questions", () => {
   assert.equal(helpLang("ru"), "ru");
+  assert.equal(helpLang("es"), "es");
+  assert.equal(helpLang("zh"), "zh");
   assert.equal(helpLang("de"), "en");
   const en = resolveHelpFaq("en").flatMap((t) => t.entries);
   const zh = resolveHelpFaq("zh").flatMap((t) => t.entries);
+  const es = resolveHelpFaq("es").flatMap((t) => t.entries);
   assert.equal(zh.length, en.length);
-  assert.deepEqual(zh.map((e) => e.q), en.map((e) => e.q));
+  assert.equal(es.length, en.length);
+  for (let i = 0; i < en.length; i++) {
+    assert.notEqual(zh[i].q, en[i].q, zh[i].id);
+    assert.notEqual(es[i].q, en[i].q, es[i].id);
+  }
+});
+
+test("every help entry defines zh and es questions", () => {
+  for (const e of HELP_ENTRIES) {
+    assert.ok(e.q.zh?.trim(), `${e.id} missing q.zh`);
+    assert.ok(e.q.es?.trim(), `${e.id} missing q.es`);
+    assert.notEqual(e.q.zh, e.q.en, `${e.id}: zh should differ from en`);
+    assert.notEqual(e.q.es, e.q.en, `${e.id}: es should differ from en`);
+  }
 });
 
 test("search matches questions and answers and recovers from empty queries", () => {

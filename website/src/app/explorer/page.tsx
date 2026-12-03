@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { SiteChrome } from "@/components/SiteChrome";
 import { ExplorerHome, type BlockRow, type TxRow } from "@/components/explorer/ExplorerHome";
-import { SITE_NAME } from "@/lib/site";
+import { explorerCopy } from "@/lib/explorer-copy";
+import { resolveRequestLang } from "@/lib/request-lang";
+import { buildDocumentTitleMetadata } from "@/lib/route-metadata";
 import { isCosmosEvmChain } from "@/lib/chain-mode";
 import { handleEvmCompatGet } from "@/lib/evm/people-compat";
 import { SSR_PREFETCH_BUDGET_MS, withTimeout } from "@/lib/ssr-prefetch";
@@ -9,18 +11,10 @@ import { resolveNodeWebSocketUrl, resolvePublicChainId } from "@/lib/node-rpc";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
-  title: "Explorer | PEOPLE Blockchain",
-  description: "Blocks, transactions, addresses, tokens, and NFTs.",
-  alternates: { canonical: "/explorer" },
-  openGraph: {
-    title: "Explorer",
-    description: "Search the PEOPLE Blockchain node for blocks, transactions, and addresses.",
-    type: "website",
-    siteName: SITE_NAME,
-    url: "/explorer",
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const lang = await resolveRequestLang();
+  return buildDocumentTitleMetadata(lang, "explorer", "/explorer", explorerCopy[lang].lead);
+}
 
 /**
  * On EVM chains the home feed arrives over the explorer websocket (~3-4.5 s on prod), so the page

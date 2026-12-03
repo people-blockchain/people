@@ -1,4 +1,4 @@
-import { ArchitectureNodeContent } from "./content";
+import type { ArchitectureNodeContent } from "./content";
 import type { Language } from "./preferences";
 
 export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, ArchitectureNodeContent>> = {
@@ -280,7 +280,7 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
     },
     "bonding-curve": {
       "id": "bonding-curve",
-      "name": "Виртуальная Bonding Curve",
+      "name": "Виртуальная кривая цены",
       "phase": "Фаза 2: Экономический слой",
       "status": "IMPLEMENTED",
       "summary": "Автономный ончейн-маркетмейкер постоянного произведения (K = X * Y), обеспечивающий алгоритмическую ликвидность и торги с первого блока.",
@@ -446,9 +446,9 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
       "name": "Fábrica de Tokens (Token Factory)",
       "phase": "Fase 2: Capa Económica",
       "status": "IMPLEMENTED",
-      "summary": "Primitiva de protocolo que permite a los creadores lanzar tokens comunitarios con asignaciones de suministro estandarizadas y cronogramas de vesting anti-rug.",
+      "summary": "Primitiva de protocolo que permite a los creadores lanzar tokens comunitarios con asignaciones de suministro estandarizadas y cronogramas de desbloqueo gradual anti-rug.",
       "technicalDetails": [
-        "División determinista de suministro en 5 vías: 60% Curva de Vinculación (Bonding Curve), 10% Community Pool, 15% Creador, 10% Reserva de Liquidez, 5% Reserva del Ecosistema",
+        "División determinista de suministro en 5 vías: 60% curva de precios, 10% Community Pool, 15% Creador, 10% Reserva de Liquidez, 5% Reserva del Ecosistema",
         "Tarifa mínima obligatoria de lanzamiento (1 PPL) dirigida a los sumideros de tarifas del protocolo para prevenir spam",
         "Delimitación exacta del suministro: los residuos de división entera se asignan a la curva para garantizar que sum(allocations) === totalSupply"
       ],
@@ -491,10 +491,10 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
     },
     "creator-vesting": {
       "id": "creator-vesting",
-      "name": "Cronograma de Vesting del Creador",
+      "name": "Cronograma de desbloqueo del creador",
       "phase": "Fase 2: Capa Económica",
       "status": "IMPLEMENTED",
-      "summary": "Motor de vesting en cadena que garantiza la alineación del creador y mitiga ventas masivas repentinas de liquidez tras el lanzamiento del token.",
+      "summary": "Motor de desbloqueo gradual en cadena que garantiza la alineación del creador y mitiga ventas masivas repentinas de liquidez tras el lanzamiento del token.",
       "technicalDetails": [
         "Asignación inicial del 10% desbloqueada de inmediato al crear el token para la configuración inicial",
         "El 90% restante de la asignación se consolida linealmente durante 180 días (5,184,000 bloques a 3 s/bloque)",
@@ -502,7 +502,7 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
       ],
       "invariants": [
         "Límite de Reclamo: totalClaimed <= upfrontUnlocked + floor((blocksElapsed * 0.9 * totalAllocation) / durationBlocks)",
-        "Los reclamos de vesting disminuyen estrictamente el fondo de vesting y aumentan el saldo líquido del creador en una cantidad idéntica"
+        "Los reclamos de desbloqueo disminuyen estrictamente el fondo de desbloqueo y aumentan el saldo líquido del creador en una cantidad idéntica"
       ]
     },
     "liquidity-migration": {
@@ -510,12 +510,12 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
       "name": "Migración de Liquidez AMM",
       "phase": "Fase 2: Capa Económica",
       "status": "IMPLEMENTED",
-      "summary": "Disparador automático de protocolo que gradúa una curva de vinculación madura a un fondo de liquidez AMM bloqueado Los swaps AMM de producto constante están en funcionamiento.",
+      "summary": "Disparador automático de protocolo que gradúa una curva de precios madura a un fondo de liquidez AMM bloqueado. Los intercambios AMM de producto constante están en funcionamiento.",
       "technicalDetails": [
         "IMPLEMENTADO: La condición de activación se dispara cuando la reserva de tokens de la curva cae a <= 1/3 de la asignación inicial de la curva",
         "IMPLEMENTADO: Migra la reserva nativa real acumulada y los tokens de liquidez reservados a un par AMM bloqueado",
         "IMPLEMENTADO: Garantiza la continuidad de precios: el precio spot inicial del AMM coincide con el precio spot final de la curva",
-        "IMPLEMENTADO: Swaps AMM de producto constante, tokens LP y pools token/PPL"
+        "IMPLEMENTADO: Intercambios AMM de producto constante, tokens LP y pools token/PPL"
       ],
       "invariants": [
         "Transición atómica: la curva cambia permanentemente su estado a 'migrated' y desactiva transacciones adicionales de compra/venta en la curva",
@@ -535,7 +535,7 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
       ],
       "invariants": [
         "Separación de Roles: El estado del participante no puede comprometer directamente la seguridad del consenso de validadores",
-        "La inactividad penaliza la acumulación de recompensas de la sesión pero nunca recorta (slash) la garantía de staking de los validadores"
+        "La inactividad penaliza la acumulación de recompensas de la sesión pero nunca recorta (slash) la garantía de delegación de los validadores"
       ]
     },
     "proof-of-humanity": {
@@ -2008,7 +2008,7 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
       "status": "IMPLEMENTED",
       "summary": "协议基础原语，允许创作者发行具备标准化供应分配与防跑路（anti-rug）归属时间表的社区代币。",
       "technicalDetails": [
-        "确定性五路供应分配：60% 联合曲线（Bonding Curve）、10% 社区资金池、15% 创作者、10% 流动性储备、5% 生态储备",
+        "确定性五路供应分配：60% 价格曲线、10% 社区资金池、15% 创作者、10% 流动性储备、5% 生态储备",
         "强制最低发行费（1 PPL）直接注入协议费用池，有效防范垃圾交易",
         "严格供应量约束：整数除法余数分配至联合曲线，确保 sum(allocations) === totalSupply"
       ],
@@ -2121,7 +2121,7 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
       "status": "DESIGN",
       "summary": "行为异常检测与基于图拓扑的集群分析 — 概念阶段。",
       "technicalDetails": [
-        "网络图聚类分析，精准识别协同推荐环（referral rings）与虚假合成节点集群",
+        "网络图聚类分析，精准识别协同推荐环与虚假合成节点集群",
         "针对网络参与模式的统计学行为异常检测（概念阶段）",
         "经济博弈反制：设计攻击成本以使其显著超出预期奖励收益（需经模拟验证）"
       ],

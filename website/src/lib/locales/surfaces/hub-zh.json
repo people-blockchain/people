@@ -52,7 +52,7 @@
       },
       {
         "id": "lines",
-        "label": "L1 70% → L2 30%",
+        "label": "两条线：L1 70% → L2 30%",
         "sub": "两条付费 Growth 推荐线"
       }
     ]
@@ -65,9 +65,9 @@
     "cards": [
       {
         "id": "allocation",
-        "kicker": "TOKEN FACTORY",
+        "kicker": "代币工厂",
         "title": "每个新代币的 10% 进入社区池",
-        "body": "发布时，创建者也可将曲线上未售出部分（最多约 17%）送入社区池而非销毁 — 合计最高 27%。 每个新代币发行时有 10% 保证进入其社区池。曲线剩余（约 17%）进入社区池或被销毁——创建者在发行时选择一次。 池由 PEOPLE timelock 治理，向已验证参与者随时间支付，非即时到账；这不是收益承诺。 Not a personal payout, and not 10% of every fee..",
+        "body": "发布时，创建者也可将曲线上未售出部分（最多约 17%）送入社区池而非销毁 — 合计最高 27%。每个新代币发行时有 10% 保证进入其社区池。曲线剩余（约 17%）进入社区池或被销毁——创建者在发行时选择一次。池由 PEOPLE 时间锁治理，向已验证参与者随时间支付，非即时到账；这不是收益承诺，也不是个人付款，更不是每笔手续费的 10%。",
         "href": "/create/token",
         "cta": "创建代币"
       },
@@ -75,15 +75,15 @@
         "id": "fees",
         "kicker": "网络经济",
         "title": "手续费不会消失——会被路由",
-        "body": "符合条件的网络手续费遵循已批准的 the fee split。这是网络经济路由，不是承诺每位参与者都能从每笔手续费中获得支付。",
+        "body": "符合条件的网络手续费遵循已批准的手续费拆分。这是网络经济路由，不是承诺每位参与者都能从每笔手续费中获得支付。",
         "href": "#economics",
         "cta": "手续费路由"
       },
       {
         "id": "partner",
-        "kicker": "GROWTH REFERRAL",
+        "kicker": "增长推荐",
         "title": "Growth 奖励预算的 L1 70% · L2 30%",
-        "body": "Growth Pool（符合条件手续费的 15%）资助两条付费推荐线：Growth 奖励预算的 L1 70% 与 L2 30%。有别于 Token Factory 供给和 the fee split 手续费拆分。",
+        "body": "Growth Pool（符合条件手续费的 15%）资助两条付费推荐线：Growth 奖励预算的 L1 70% 与 L2 30%。有别于代币工厂供给和网络手续费拆分。",
         "href": "#partner",
         "cta": "Growth 推荐"
       }
@@ -91,11 +91,11 @@
   },
   "partner": {
     "id": "partner",
-    "tag": "GROWTH REFERRAL",
+    "tag": "增长推荐",
     "title": "You → L1 → L2",
-    "subtitle": "现行 Beta Growth 兑付：Growth 奖励预算的 L1 70% · L2 30%。Growth Pool 为符合条件手续费的 15%。有别于网络手续费的 the fee split 去向，也有别于每个新代币进入社区池的 最高27%。",
+    "subtitle": "现行 Beta Growth 兑付：Growth 奖励预算的 L1 70% · L2 30%。Growth Pool 为符合条件手续费的 15%。有别于网络手续费去向，也有别于每个新代币进入社区池的最高 27%。",
     "you": "你",
-    "budgetNote": "百分比是 the fee split 把符合条件手续费的 15% 路由进 Growth Pool 之后，Growth 奖励预算的份额——不是每笔网络手续费的份额。",
+    "budgetNote": "百分比是手续费拆分把符合条件手续费的 15% 路由进 Growth Pool 之后，Growth 奖励预算的份额——不是每笔网络手续费的份额。",
     "detailsTitle": "Growth 推荐如何运作",
     "details": [
       {
@@ -104,7 +104,7 @@
       },
       {
         "title": "与手续费和代币分开",
-        "body": "L1/L2 的 Growth 权重不是 the fee split 网络手续费拆分，也不是每个新代币进入社区池的 最高27%。Growth Pool 是带有自身结算规则的 the fee split 手续费去向。"
+        "body": "L1/L2 的 Growth 权重不是网络手续费拆分，也不是每个新代币进入社区池的最高 27%。Growth Pool 是带有自身结算规则的手续费去向。"
       },
       {
         "title": "本站",
@@ -142,7 +142,7 @@
       {
         "num": "04",
         "title": "参与经济",
-        "body": "用同一钱包支付 Token Factory 与 NFT 铸造手续费。新代币进入社区池的 最高27%、网络手续费和 Growth 推荐仍是三种独立机制。",
+        "body": "用同一钱包支付代币工厂与 NFT 铸造手续费。新代币进入社区池的 最高27%、网络手续费和 Growth 推荐仍是三种独立机制。",
         "href": "/create",
         "cta": "创建"
       }
@@ -154,7 +154,7 @@
     "id": "what-is",
     "tag": "WHAT",
     "title": "什么是社区区块链？",
-    "summary": "社区区块链 是社区基础设施：日常设备用于参与，协议层创建代币与项目，Proof-of-Stake 验证者生产区块。参与者不是验证者。",
+    "summary": "社区区块链 是社区基础设施：日常设备用于参与，协议层创建代币与项目，权益证明（PoS）验证者生产区块。参与者不是验证者。",
     "items": [
       {
         "id": "consensus",
@@ -164,7 +164,7 @@
       {
         "id": "economics",
         "title": "经济",
-        "summary": "符合条件的网络手续费遵循已批准的 the fee split。用户代币市场是另一条通道。"
+        "summary": "符合条件的网络手续费遵循已批准的 手续费拆分。用户代币市场是另一条通道。"
       },
       {
         "id": "participation",
@@ -207,7 +207,7 @@
       {
         "id": "grow",
         "title": "GROW",
-        "summary": "Growth Pool 是 the fee split 手续费去向 — 不是保证或被动收入。",
+        "summary": "Growth Pool 是 手续费拆分 手续费去向 — 不是保证或被动收入。",
         "href": "#economics"
       },
       {
@@ -258,7 +258,7 @@
         "id": "community",
         "title": "COMMUNITY",
         "summary": "网络手续费与每个代币的社区份额留在独立通道中。",
-        "detail": "以 PPL 计价的网络手续费遵循 the fee split。标准用户创建代币将该代币供给的 最高27% 送入其自身社区池 — 那不是网络手续费。"
+        "detail": "以 PPL 计价的网络手续费遵循 手续费拆分。标准用户创建代币将该代币供给的 最高27% 送入其自身社区池 — 那不是网络手续费。"
       }
     ],
     "storyCta": "完整可视化故事"
@@ -275,10 +275,10 @@
       },
       {
         "title": "NETWORK",
-        "body": "计量实时手续费拆分器按 the fee split 路由的符合条件协议手续费。"
+        "body": "计量实时手续费拆分器按 手续费拆分 路由的符合条件协议手续费。"
       },
       {
-        "title": "FEES",
+        "title": "手续费",
         "body": "在符合条件的操作上以 PPL 支付。确切费率仍属协议/配置 — 本页不编造费率。"
       },
       {
@@ -292,7 +292,7 @@
     "id": "network",
     "tag": "NETWORK",
     "title": "网络与验证者",
-    "summary": "共识是带有领导者和证明法定人数的 Proof-of-Stake。手机是参与者，不是验证者。",
+    "summary": "共识是带有领导者和证明法定人数的权益证明（PoS）。手机是参与者，不是验证者。",
     "facts": [
       {
         "label": "角色",
@@ -304,14 +304,14 @@
       },
       {
         "label": "公开网络",
-        "value": "公开测试网 v2 正在运行。PEOPLE Mainnet Beta 将于 2026 年 12 月 1 日开启。"
+        "value": "公开测试网 v2 正在运行。PEOPLE Mainnet Beta 将于 2026 年 12 月 10 日开启。"
       }
     ],
     "caveat": ""
   },
   "economics": {
     "id": "economics",
-    "tag": "NETWORK FEES",
+    "tag": "网络手续费",
     "title": "网络手续费经济",
     "summary": "每笔协议手续费：30% 验证者、25% 社区、20% 国库、10% 流动性、15% Growth、0% 销毁 — 包括小数手续费。",
     "splits": [
@@ -321,7 +321,7 @@
         "tone": "brand"
       },
       {
-        "label": "Community Pool",
+        "label": "社区池",
         "pct": 25,
         "tone": "value"
       },
@@ -353,17 +353,17 @@
   },
   "tokenMarket": {
     "id": "token-market",
-    "tag": "TOKEN MARKET",
+    "tag": "代币市场",
     "title": "创建 → 发行 → 发现 → 交易",
     "subtitle": "创建代币，用内置定价发行，让他人发现，并在发行曲线上交易。",
     "steps": [
       {
         "title": "创建",
-        "body": "使用 Token Factory 表单：图片、名称、代码、供给，然后用 PPL 支付。"
+        "body": "使用代币工厂表单：图片、名称、代码、供给，然后用 PPL 支付。"
       },
       {
         "title": "发行",
-        "body": "虚拟 bonding curve 从第一个区块起提供连续定价。"
+        "body": "虚拟价格曲线从第一个区块起提供连续定价。"
       },
       {
         "title": "项目动态",
@@ -381,7 +381,7 @@
       "标准发行拆分强制将该代币供给的 最高27% 放入其自身社区池（不是 PPL 网络手续费）。",
       "创建者归属使创建者份额大部分随时间解锁，以免社区在第一天被抛售。"
     ],
-    "createCta": "打开 Token Factory",
+    "createCta": "打开代币工厂",
     "nftCta": "创建 NFT",
     "swapCta": "打开兑换"
   },
@@ -393,7 +393,7 @@
     "cards": [
       {
         "title": "共识",
-        "summary": "Proof-of-Stake 验证者提议并证明区块。手机不投票。"
+        "summary": "权益证明（PoS）验证者提议并证明区块。手机不投票。"
       },
       {
         "title": "状态",
@@ -436,10 +436,10 @@
       },
       {
         "id": "testnet",
-        "title": "TESTNET",
+        "title": "测试网",
         "items": [
           "公开测试网正在运行。",
-          "PEOPLE Mainnet Beta 将于 2026 年 12 月 1 日开启；测试代币没有价值。"
+          "PEOPLE Mainnet Beta 将于 2026 年 12 月 10 日开启；测试代币没有价值。"
         ]
       },
       {
@@ -473,7 +473,7 @@
       {
         "href": "#economics",
         "label": "网络手续费",
-        "hint": "符合条件的 PPL 手续费的 the fee split 路由"
+        "hint": "符合条件的 PPL 手续费的 手续费拆分 路由"
       }
     ]
   }
