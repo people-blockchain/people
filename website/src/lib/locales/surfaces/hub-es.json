@@ -6,7 +6,7 @@
     "headlineSecondary": "",
     "slogan": "Creado por personas. Para la comunidad.",
     "valueLine": "La comunidad participa en el valor que crea la red.",
-    "lead": "Construido por la comunidad. Compartido por la comunidad. Las personas corrientes participan en la emisión, el enrutado de comisiones de red y el los referidos de Growth — mientras validadores dedicados aseguran el consenso. Los participantes no son validadores.",
+    "lead": "Construido por la comunidad. Compartido por la comunidad. Las personas corrientes participan en la emisión, el enrutado de comisiones de red y los referidos de Growth — mientras validadores dedicados aseguran el consenso. Los participantes no son validadores.",
     "unlike": "En una cadena típica, los usuarios sobre todo pagan comisiones. Aquí, la participación de la comunidad está diseñada en la economía.",
     "ctaJoin": "Unirse",
     "ctaHow": "Cómo funciona",
@@ -61,7 +61,7 @@
     "id": "community-value",
     "tag": "POR QUÉ PARTICIPAR",
     "title": "Tres vías distintas en las que la comunidad toma parte",
-    "subtitle": "La emisión de tokens, las comisiones de red y el los referidos de Growth son tres mecanismos separados. Nunca se fusionan en un pago personal.",
+    "subtitle": "La emisión de tokens, las comisiones de red y los referidos de Growth son tres mecanismos separados. Nunca se fusionan en un pago personal.",
     "cards": [
       {
         "id": "allocation",
@@ -96,7 +96,7 @@
     "subtitle": "Pago Growth Beta activo: L1 70% · L2 30% del presupuesto de recompensa Growth. Growth Pool es el 15% de las comisiones elegibles. Distinto de los destinos el reparto de comisiones de comisiones de red y del hasta el 27% de cada token nuevo que va al pool de la comunidad.",
     "you": "Tú",
     "budgetNote": "Los porcentajes son cuotas del presupuesto de recompensa Growth después de que el reparto de comisiones enrute el 15% de las comisiones elegibles al Growth Pool — no cuotas de cada comisión de red.",
-    "detailsTitle": "Cómo funciona el los referidos de Growth",
+    "detailsTitle": "Cómo funciona los referidos de Growth",
     "details": [
       {
         "title": "Dos líneas pagadas",
@@ -142,7 +142,7 @@
       {
         "num": "04",
         "title": "Participa en la economía",
-        "body": "Paga las comisiones de Token Factory y de minteo NFT desde la misma cartera. La parte del hasta el 27% al pool de la comunidad en tokens nuevos, las comisiones de red y el los referidos de Growth siguen siendo tres mecanismos separados.",
+        "body": "Paga las comisiones de Token Factory y de minteo NFT desde la misma cartera. La parte del hasta el 27% al pool de la comunidad en tokens nuevos, las comisiones de red y los referidos de Growth siguen siendo tres mecanismos separados.",
         "href": "/create",
         "cta": "Crear"
       }
