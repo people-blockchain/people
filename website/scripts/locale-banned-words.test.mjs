@@ -29,6 +29,7 @@ const REGRESSION = [
   "PEOPLE Blockchain testnet · chain 97401",
   "Bounty Draw",
   "Million Founders",
+  "Founding 1,000 Vault",
   "Las plazas Founding 1,000",
   "Founding 1,000.",
   '"ticker": "TICKER"',

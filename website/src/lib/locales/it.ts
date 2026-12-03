@@ -1014,7 +1014,7 @@ export const it: LocaleContent = {
       "title": "Pronto a esaminare l'architettura?",
       "desc": "Esplora la sequenza di implementazione a livelli, dalle regole del registro sicuro su interi al framework multi-segnale design di Proof of Humanity.",
       "primaryCta": "Roadmap tecnica",
-      "secondaryCta": "Panoramica home"
+      "secondaryCta": "Panoramica iniziale"
     },
     "storyActiveHumanity": "UMANITÀ ATTIVA",
     "storyFeePipeline": "CIRCUITO DI INSTRADAMENTO COMMISSIONI"
@@ -1274,7 +1274,7 @@ export const it: LocaleContent = {
     "desc": "PEOPLE è una blockchain per le comunità. Le commissioni si pagano in PPL e una parte di ogni commissione torna a chi partecipa.",
     "architectureCol": "Architettura",
     "protocolCol": "Protocollo",
-    "homeCta": "Torna alla home",
+    "homeCta": "Torna all'inizio",
     "baselineNote": "Base deterministica del protocollo v0.1",
     "allRights": "Tutti i diritti riservati.",
     "partnerCol": "Partner",

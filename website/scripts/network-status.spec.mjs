@@ -32,6 +32,6 @@ test("wallet network status starts neutral then reaches testnet without unavaila
   const firstText = (await chip.textContent())?.trim() ?? "";
   expect(firstText).not.toMatch(/временно недоступна/i);
 
-  await expect(chip).toHaveText(/Testnet/i, { timeout: 15_000 });
+  await expect(chip).toHaveText(/Testnet|Тестовая сеть/i, { timeout: 15_000 });
   expect([...seen].some((t) => /временно недоступна/i.test(t))).toBe(false);
 });
