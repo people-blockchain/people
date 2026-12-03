@@ -8,12 +8,14 @@ export function isStrictI18nLang(lang: Language): boolean {
 }
 
 export class MissingLocaleError extends Error {
-  constructor(
-    readonly surface: string,
-    readonly lang: Language,
-  ) {
+  surface: string;
+  lang: Language;
+
+  constructor(surface: string, lang: Language) {
     super(`Missing ${surface} copy for locale ${lang}`);
     this.name = "MissingLocaleError";
+    this.surface = surface;
+    this.lang = lang;
   }
 }
 

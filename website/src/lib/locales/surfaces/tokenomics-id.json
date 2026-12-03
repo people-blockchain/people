@@ -106,5 +106,7 @@
   "curveTablePrice": "Harga spot (USDC)",
   "curveTableRaised": "Terkumpul (USDC)",
   "buybackNote": "Berbeda dengan penjualan kembali: di sana Anda sendiri yang menjual PPL ke cadangan penjualan.",
-  "curveTableUnreachable": "Tidak tercapai: kurva ditutup di $4M."
+  "curveTableUnreachable": "Tidak tercapai: kurva ditutup di $4M.",
+  "circulatingEndCaption": "~{amount} PPL pada bulan {months}",
+  "circulatingMonthsShort": "bln"
 }

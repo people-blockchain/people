@@ -106,5 +106,7 @@
   "curveTablePrice": "Prezzo spot (USDC)",
   "curveTableRaised": "Raccolto (USDC)",
   "buybackNote": "Da non confondere con la rivendita: lì sei tu a vendere PPL alla riserva della vendita.",
-  "curveTableUnreachable": "Non raggiungibile: la curva si chiude a $4M."
+  "curveTableUnreachable": "Non raggiungibile: la curva si chiude a $4M.",
+  "circulatingEndCaption": "~{amount} PPL al mese {months}",
+  "circulatingMonthsShort": "mesi"
 }

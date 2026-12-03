@@ -77,5 +77,14 @@
     "contractCall": "Vertrag genutzt",
     "other": "Vorgang"
   },
-  "supplyMinError": "Mindestens 1.000.000 ganze Token."
+  "supplyMinError": "Mindestens 1.000.000 ganze Token.",
+  "errorEyebrow": "ERROR",
+  "errorPageTitle": "This page couldn't load",
+  "errorPageLead": "Something went wrong while loading this page. You can try again.",
+  "globalErrorTitle": "A server error occurred",
+  "globalErrorLead": "Something went wrong on our side. Reload to try again.",
+  "errorReload": "Reload",
+  "notFoundTitle": "This page could not be found",
+  "notFoundLead": "The link may be outdated or you may not have access to this page.",
+  "notFoundHome": "Back to home"
 }

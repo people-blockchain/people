@@ -106,5 +106,7 @@
   "curveTablePrice": "Spot fiyat (USDC)",
   "curveTableRaised": "Toplanan (USDC)",
   "buybackNote": "Geri satışla karıştırmayın: geri satışta PPL'i satış rezervine siz satarsınız.",
-  "curveTableUnreachable": "Ulaşılamaz: eğri $4M'de kapanır."
+  "curveTableUnreachable": "Ulaşılamaz: eğri $4M'de kapanır.",
+  "circulatingEndCaption": "~{amount} PPL, {months}. ay",
+  "circulatingMonthsShort": "ay"
 }

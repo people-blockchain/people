@@ -106,5 +106,7 @@
   "curveTablePrice": "Spotpreis (USDC)",
   "curveTableRaised": "Eingenommen (USDC)",
   "buybackNote": "Nicht zu verwechseln mit dem Rückverkauf: Dabei verkaufen Sie PPL an die Verkaufsreserve.",
-  "curveTableUnreachable": "Nicht erreichbar: Die Kurve schließt bei 4 Mio. $."
+  "curveTableUnreachable": "Nicht erreichbar: Die Kurve schließt bei 4 Mio. $.",
+  "circulatingEndCaption": "~{amount} PPL im Monat {months}",
+  "circulatingMonthsShort": "Mon."
 }

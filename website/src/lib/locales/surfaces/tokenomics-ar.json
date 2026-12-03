@@ -106,5 +106,7 @@
   "curveTablePrice": "السعر الفوري (USDC)",
   "curveTableRaised": "المجموع (USDC)",
   "buybackNote": "لا تخلط بينها وبين البيع للاحتياطي: فيه تبيع أنت PPL إلى احتياطي البيع.",
-  "curveTableUnreachable": "غير قابل للبلوغ: يُغلق المنحنى عند 4 ملايين دولار."
+  "curveTableUnreachable": "غير قابل للبلوغ: يُغلق المنحنى عند 4 ملايين دولار.",
+  "circulatingEndCaption": "~{amount} PPL عند الشهر {months}",
+  "circulatingMonthsShort": "ش"
 }

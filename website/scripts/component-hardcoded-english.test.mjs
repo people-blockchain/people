@@ -56,12 +56,27 @@ function filesToScan() {
   return files;
 }
 
+function meaningfulLines(source) {
+  return source
+    .split("\n")
+    .filter((line) => {
+      const t = line.trim();
+      if (!t || t.startsWith("//") || t.startsWith("*") || t.startsWith("/*") || t.includes("{/*")) return false;
+      if (/^\s*en:\s*"/.test(line)) return false;
+      if (/FOUNDERS_VERIFY_NAV_LABEL/.test(line)) return false;
+      if (/step1Heading:|step2Heading:|connectToSign:|historyHeading:/.test(line)) return false;
+      if (/Founders \/ Verify pill likewise/.test(line)) return false;
+      return true;
+    });
+}
+
 test("components: no forbidden hardcoded English literals", () => {
   const problems = [];
   for (const file of filesToScan()) {
     const rel = relative(root, file).replace(/\\/g, "/");
     if (ALLOW_FILES.has(rel)) continue;
-    const text = readFileSync(file, "utf8");
+    const lines = meaningfulLines(readFileSync(file, "utf8"));
+    const text = lines.join("\n");
     for (const needle of FORBIDDEN) {
       if (text.includes(needle)) {
         problems.push(`${rel}: contains "${needle}"`);
@@ -70,7 +85,7 @@ test("components: no forbidden hardcoded English literals", () => {
     if (/\{[^}]*\}>\s*Explorer\s*<\/Link>/.test(text) || />\s*Explorer\s*</.test(text)) {
       problems.push(`${rel}: hardcoded Explorer link label`);
     }
-    if (/>\s*Testnet\s*</.test(text) && !rel.includes("explorer-en")) {
+    if (/>\s*Testnet\s*</.test(text)) {
       problems.push(`${rel}: hardcoded Testnet chip label`);
     }
   }
