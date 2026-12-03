@@ -7,19 +7,30 @@
       "para todos.",
       "Por fin."
     ],
+    "subheadline": "Lanza un token para tu comunidad en un minuto, sin código. El 10% de cada token va a tu gente, garantizado.",
     "headlineMain": "Lanza un token para tu comunidad.",
     "headlineMainLines": [
       "Lanza un token para tu comunidad."
     ],
     "headlineAccent": "El 10% va a tu gente, no a las ballenas.",
     "headlineAccentLines": [
-      "El 10% va a tu gente,",
-      "no a las ballenas."
+      "El 10% va a tu gente, no a las ballenas."
     ],
     "sub": "Sin código, sin saber de cripto. Basta un teléfono o un navegador: crea una cartera en 30 segundos.",
     "pitchLine": "Un blockchain para gente normal: tu propio token, tarjetas NFT de club y recaudar dinero para una idea — sin código.",
+    "betaBadge": "PEOPLE Mainnet Beta · lanzamiento 10 dic",
+    "countdown": {
+      "days": "días",
+      "hours": "h",
+      "minutes": "min",
+      "seconds": "seg",
+      "dateLabel": "Abre",
+      "open": "Mainnet Beta está activa."
+    },
+    "trustLine": "Solo personas verificadas · una persona, una dirección · Construido en Base",
     "ctaTestnet": "Empezar a crear",
     "ctaFounder": "Reclama tu asiento",
+    "ctaWallet": "Crear una wallet gratis",
     "card": {
       "badge": "Ejemplo",
       "tokenName": "El token de tu comunidad",
@@ -45,19 +56,7 @@
     ],
     "shareBadge": "Hasta un 10% para la comunidad",
     "peopleLine": "Tu gente, no las ballenas",
-    "saleNote": "PEOPLE Mainnet Beta abre el 10 de diciembre de 2026: paga en USDC o USDT en Base; los PPL se acreditan en PEOPLE Mainnet Beta.",
-    "subheadline": "Lanza un token para tu comunidad en un minuto, sin código. El 10% de cada token va a tu gente, garantizado.",
-    "betaBadge": "PEOPLE Mainnet Beta · lanzamiento 10 dic",
-    "trustLine": "Solo personas verificadas · una persona, una dirección · Construido en Base",
-    "ctaWallet": "Crear una wallet gratis",
-    "countdown": {
-      "days": "días",
-      "hours": "h",
-      "minutes": "min",
-      "seconds": "seg",
-      "dateLabel": "Abre",
-      "open": "Mainnet Beta está activa."
-    }
+    "saleNote": "PEOPLE Mainnet Beta abre el 10 de diciembre de 2026: paga en USDC o USDT en Base; los PPL se acreditan en PEOPLE Mainnet Beta."
   },
   "community": {
     "eyebrow": "10 % garantizado para la comunidad",
@@ -156,9 +155,9 @@
   "final": {
     "title": "PEOPLE Mainnet Beta abre el 10 de diciembre. Asegura tu lugar en Founding 1,000.",
     "body": "Cada reporte de error y cada pregunta confundida va directo a lo que construimos después.",
+    "ctaFounder": "Obtener mi número de fundador — gratis",
     "ctaWallet": "Crear una wallet gratis",
     "ctaExplore": "Mira el explorador",
-    "socialLabel": "Síguenos",
-    "ctaFounder": "Obtener mi número de fundador — gratis"
+    "socialLabel": "Síguenos"
   }
 }
