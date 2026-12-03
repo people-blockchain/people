@@ -202,6 +202,64 @@ const COPY = {
     sent: "Транзакция отправлена",
     loading: "Загрузка…",
   },
+  es: {
+    pick: "Elegir cartera",
+    switchWallet: "Cambiar cartera",
+    expected: "Direcciones de propietarios esperadas:",
+    searching: "Buscando carteras…",
+    title: "Multisig de testnet",
+    lead: "Multisig 2-de-3 de PEOPLE en la testnet. Los propietarios pueden enviar, confirmar y ejecutar transacciones aquí.",
+    connect: "Conectar cartera",
+    openInApp: "Abrir en la app MetaMask",
+    connected: "Conectada",
+    noWallet: "No se encontró cartera en el navegador. Instala MetaMask (u otra extensión) y recarga.",
+    owners: "Propietarios",
+    threshold: "Confirmaciones necesarias",
+    txs: "Transacciones",
+    none: "Aún no hay transacciones.",
+    to: "Para",
+    data: "Datos",
+    confirmations: "Confirmaciones",
+    executed: "Ejecutada",
+    executedAt: "Ejecutada a las",
+    created: "Creada",
+    pending: "Pendiente",
+    submitAccept: "Enviar: aceptar propiedad del fee gateway",
+    confirm: "Confirmar",
+    execute: "Ejecutar",
+    notOwner: "Esta dirección no es propietaria del multisig; las acciones están ocultas.",
+    sent: "Transacción enviada",
+    loading: "Cargando…",
+  },
+  zh: {
+    pick: "选择钱包",
+    switchWallet: "切换钱包",
+    expected: "预期的所有者地址：",
+    searching: "正在查找钱包…",
+    title: "测试网多签",
+    lead: "PEOPLE 测试网上的 2/3 多签合约。所有者可在此提交、确认并执行交易。",
+    connect: "连接钱包",
+    openInApp: "在 MetaMask 应用中打开",
+    connected: "已连接",
+    noWallet: "未找到浏览器钱包。请安装 MetaMask（或其他扩展）并刷新页面。",
+    owners: "所有者",
+    threshold: "所需确认数",
+    txs: "交易",
+    none: "尚无交易。",
+    to: "转至",
+    data: "数据",
+    confirmations: "确认",
+    executed: "已执行",
+    executedAt: "执行时间",
+    created: "已创建",
+    pending: "待处理",
+    submitAccept: "提交：接受 fee gateway 所有权",
+    confirm: "确认",
+    execute: "执行",
+    notOwner: "此地址不是多签所有者，操作已隐藏。",
+    sent: "交易已发送",
+    loading: "加载中…",
+  },
 } as const;
 
 type Tx = {
@@ -302,7 +360,10 @@ async function loadTimes(
 
 export function MultisigPanel() {
   const { lang } = useLanguage();
-  const t = lang === "ru" ? COPY.ru : COPY.en;
+  const t =
+    lang === "ru" || lang === "es" || lang === "zh"
+      ? COPY[lang]
+      : COPY.en;
   const [owners, setOwners] = useState<Address[]>([]);
   const [threshold, setThreshold] = useState<bigint | null>(null);
   const [txs, setTxs] = useState<Tx[]>([]);
