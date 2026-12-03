@@ -136,16 +136,16 @@
       "summary": "Sonra: yapay zekâ alıcı grubu için müzakere eder — yalnızca roadmap, henüz uygulama yok."
     },
     "token-project-pages-lightpaper": {
-      "title": "Token project pages & lightpaper",
-      "summary": "Launch form captures goal, distribution, vesting, team and links; the site builds a project page with a tokenomics chart and short lightpaper (extendable to a white paper), PDF download and embed. Planning only."
+      "title": "Token proje sayfaları ve litepaper",
+      "summary": "Lansman formu hedef, dağıtım, vesting, ekip ve bağlantıları toplar; site tokenomics grafiği ve kısa litepaper ile proje sayfası oluşturur (whitepaper’a genişletilebilir), PDF indirme ve gömme. Yalnızca planlama."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Mainnet migration via testnet snapshot",
-      "summary": "Move projects to mainnet using a testnet balance snapshot; each project confirms its tokenomics before migration. Planning only."
+      "title": "Testnet snapshot ile mainnet geçişi",
+      "summary": "Testnet bakiye snapshot’ı ile projeleri mainnet’e taşıyın; her proje geçişten önce tokenomics’ini onaylar. Yalnızca planlama."
     },
     "ambassador-promo-kit": {
-      "title": "Ambassador promo kit",
-      "summary": "Promo materials for ambassadors and active founders after the Million Founders launch. Planning only."
+      "title": "Elçi promo kiti",
+      "summary": "Milyon Kurucu lansmanından sonra elçiler ve aktif kurucular için promo materyaller. Yalnızca planlama."
     },
     "app-builder-audited-templates": {
       "title": "App Builder: uygulamalar için denetlenmiş şablonlar (NFT-gated kulüp, DAO oylaması, abonelik, USDC mağazası, çekiliş), kod yok",
@@ -153,7 +153,7 @@
     },
     "people-node-device": {
       "title": "PEOPLE Node",
-      "summary": "PEOPLE Node — tek tıkla kurulan bir yazılım düğümü, ardından ağı desteklemek isteyen herkes için hazır bir plug-and-play cihaz."
+      "summary": "PEOPLE Node — tek tıkla yazılım düğümü, ardından ağı desteklemek isteyenler için tak-çalıştır hazır cihaz."
     }
   }
 }

@@ -38,6 +38,6 @@
   "growthReferralBody": "Uygun protokol ücretlerinin %15'i Growth Pool'u besler. Ödeme sırasında iki ücretli referans hattı bütçeyi paylaşır: L1 %70, L2 %30. Token'ın kendi community payından ve olağan yönlendirmeden ayrıdır.",
   "tableColOperation": "İşlem",
   "tableColTariff": "Tarife",
-  "tableColNote": "Not",
+  "tableColNote": "Açıklama",
   "createContractLink": "Sözleşme oluştur"
 }

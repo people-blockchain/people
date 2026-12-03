@@ -294,7 +294,7 @@
     "bridgeClosed": "Diğer ağlardan ödeme, satışla birlikte açılacak.",
     "bridgeStatus": "Takas sürüyor. Durumu {link} üzerinden izleyin.",
     "bridgeFailed": "Takas tamamlanmadı. Durumu scan.li.fi üzerinden kontrol edin veya tekrar deneyin.",
-    "bridgeFundsHint": "Widget “not enough funds” diyorsa önce kaynak ağdaki cüzdanınıza bakiye yükleyin; aksi hâlde takas gerçekleşemez.",
+    "bridgeFundsHint": "Widget «yetersiz bakiye» gösterirse önce kaynak ağda cüzdanı doldurun — aksi halde takas tamamlanamaz.",
     "bridgeToAddressName": "Base'deki cüzdanınız",
     "wrongNetwork": "Satın alma Base ağında yapılır. Cüzdanınız başka bir ağda.",
     "switchToBase": "Base'e geç",

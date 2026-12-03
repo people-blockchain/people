@@ -5,6 +5,7 @@
   "searchHint": "Adres, işlem kimliği veya blok yüksekliği",
   "blocks": "Bloklar",
   "transactions": "İşlemler",
+  "recentTransactionsEmpty": "Son 40 blokta işlem yok.",
   "tokens": "Tokenlar",
   "nfts": "NFT’ler",
   "contracts": "Sözleşmeler",
@@ -44,5 +45,5 @@
   "totalSupply": "Toplam arz",
   "mintPrice": "Basım fiyatı",
   "pplBalance": "PPL bakiyesi",
-  "memo": "Not"
+  "memo": "İşlem notu"
 }

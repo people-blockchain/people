@@ -52,7 +52,7 @@
       },
       {
         "id": "lines",
-        "label": "L1 70% → L2 30%",
+        "label": "İki hat: L1 %70 → L2 %30",
         "sub": "İki ücretli Growth-referral hattı"
       }
     ]
@@ -75,7 +75,7 @@
         "id": "fees",
         "kicker": "AĞ EKONOMİSİ",
         "title": "Ücretler yok olmaz — yönlendirilir",
-        "body": "Uygun ağ ücretleri onaylı the fee split’yı izler. Bu ağ ekonomisi yönlendirmesidir; her katılımcının her ücretten ödeneceği sözü değildir.",
+        "body": "Uygun ağ ücretleri onaylı protokol ücret paylaşımı’yı izler. Bu ağ ekonomisi yönlendirmesidir; her katılımcının her ücretten ödeneceği sözü değildir.",
         "href": "#economics",
         "cta": "Ücret yönlendirme"
       },
@@ -83,7 +83,7 @@
         "id": "partner",
         "kicker": "GROWTH REFERRAL",
         "title": "Growth ödül bütçesinin L1 %70 · L2 %30’u",
-        "body": "Growth Pool (uygun ücretlerin %15’i) iki ücretli referral hattını finanse eder: Growth ödül bütçesinin L1 %70 ve L2 %30’u. Token Factory arzından ve the fee split ücret bölüşümünden ayrıdır.",
+        "body": "Growth Pool (uygun ücretlerin %15’i) iki ücretli referral hattını finanse eder: Growth ödül bütçesinin L1 %70 ve L2 %30’u. Token Factory arzından ve protokol ücret paylaşımı ücret bölüşümünden ayrıdır.",
         "href": "#partner",
         "cta": "Growth-referral"
       }
@@ -93,9 +93,9 @@
     "id": "partner",
     "tag": "GROWTH REFERRAL",
     "title": "You → L1 → L2",
-    "subtitle": "Aktif Beta Growth ödemesi: Growth ödül bütçesinin L1 %70 · L2 %30’u. Growth Pool, uygun ücretlerin %15’idir. Ağ ücreti the fee split hedeflerinden ve her yeni tokenin topluluk havuzuna giden %27'ye kadarından ayrıdır.",
+    "subtitle": "Aktif Beta Growth ödemesi: Growth ödül bütçesinin L1 %70 · L2 %30’u. Growth Pool, uygun ücretlerin %15’idir. Ağ ücreti protokol ücret paylaşımı hedeflerinden ve her yeni tokenin topluluk havuzuna giden %27'ye kadarından ayrıdır.",
     "you": "Sen",
-    "budgetNote": "Yüzdeler, the fee split uygun ücretlerin %15’ini Growth Pool’a yönlendirdikten sonra Growth ödül bütçesinin paylarıdır — her ağ ücretinin payı değildir.",
+    "budgetNote": "Yüzdeler, protokol ücret paylaşımı uygun ücretlerin %15’ini Growth Pool’a yönlendirdikten sonra Growth ödül bütçesinin paylarıdır — her ağ ücretinin payı değildir.",
     "detailsTitle": "Growth-referral nasıl çalışır",
     "details": [
       {
@@ -104,7 +104,7 @@
       },
       {
         "title": "Ücretlerden ve tokenlardan ayrı",
-        "body": "L1/L2 Growth ağırlıkları the fee split ağ ücreti bölüşümü değildir ve her yeni tokenin topluluk havuzu için %27'ye kadarı da değildir. Growth Pool, kendi mutabakat kuralları olan bir the fee split ücret hedefidir."
+        "body": "L1/L2 Growth ağırlıkları protokol ücret paylaşımı ağ ücreti bölüşümü değildir ve her yeni tokenin topluluk havuzu için %27'ye kadarı da değildir. Growth Pool, kendi mutabakat kuralları olan bir protokol ücret paylaşımı ücret hedefidir."
       },
       {
         "title": "Bu site",
@@ -164,7 +164,7 @@
       {
         "id": "economics",
         "title": "Ekonomi",
-        "summary": "Uygun ağ ücretleri onaylı the fee split’yı izler. Kullanıcı token piyasaları ayrı bir kanaldır."
+        "summary": "Uygun ağ ücretleri onaylı protokol ücret paylaşımı’yı izler. Kullanıcı token piyasaları ayrı bir kanaldır."
       },
       {
         "id": "participation",
@@ -207,7 +207,7 @@
       {
         "id": "grow",
         "title": "GROW",
-        "summary": "Growth Pool bir the fee split ücret hedefidir — garantili veya pasif gelir değildir.",
+        "summary": "Growth Pool bir protokol ücret paylaşımı ücret hedefidir — garantili veya pasif gelir değildir.",
         "href": "#economics"
       },
       {
@@ -258,7 +258,7 @@
         "id": "community",
         "title": "COMMUNITY",
         "summary": "Ağ ücretleri ve her tokenin topluluk payı ayrı kanallarda kalır.",
-        "detail": "PPL cinsinden ağ ücretleri the fee split’yı izler. Standart kullanıcı tokenleri o tokenin arzının %27'ye kadarını kendi topluluk havuzuna gönderir — bu bir ağ ücreti değildir."
+        "detail": "PPL cinsinden ağ ücretleri protokol ücret paylaşımı’yı izler. Standart kullanıcı tokenleri o tokenin arzının %27'ye kadarını kendi topluluk havuzuna gönderir — bu bir ağ ücreti değildir."
       }
     ],
     "storyCta": "Tam görsel hikâye"
@@ -275,7 +275,7 @@
       },
       {
         "title": "NETWORK",
-        "body": "Canlı ücret ayırıcının the fee split’ya göre yönlendirdiği uygun protokol ücretlerini ifade eder."
+        "body": "Canlı ücret ayırıcının protokol ücret paylaşımı’ya göre yönlendirdiği uygun protokol ücretlerini ifade eder."
       },
       {
         "title": "FEES",
@@ -321,7 +321,7 @@
         "tone": "brand"
       },
       {
-        "label": "Community Pool",
+        "label": "Topluluk havuzu",
         "pct": 25,
         "tone": "value"
       },
@@ -473,7 +473,7 @@
       {
         "href": "#economics",
         "label": "Ağ ücretleri",
-        "hint": "Uygun PPL ücretlerinin the fee split yönlendirmesi"
+        "hint": "Uygun PPL ücretlerinin protokol ücret paylaşımı yönlendirmesi"
       }
     ]
   }

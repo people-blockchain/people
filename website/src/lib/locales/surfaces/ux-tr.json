@@ -79,12 +79,12 @@
   },
   "supplyMinError": "En az 1.000.000 tam token girin.",
   "errorEyebrow": "ERROR",
-  "errorPageTitle": "This page couldn't load",
-  "errorPageLead": "Something went wrong while loading this page. You can try again.",
-  "globalErrorTitle": "A server error occurred",
-  "globalErrorLead": "Something went wrong on our side. Reload to try again.",
-  "errorReload": "Reload",
-  "notFoundTitle": "This page could not be found",
-  "notFoundLead": "The link may be outdated or you may not have access to this page.",
-  "notFoundHome": "Back to home"
+  "errorPageTitle": "Bu sayfa yüklenemedi",
+  "errorPageLead": "Sayfa yüklenirken bir sorun oluştu. Tekrar deneyebilirsiniz.",
+  "globalErrorTitle": "Sunucu hatası",
+  "globalErrorLead": "Bizden kaynaklanan bir sorun oluştu. Yenileyip tekrar deneyin.",
+  "errorReload": "Yenile",
+  "notFoundTitle": "Sayfa bulunamadı",
+  "notFoundLead": "Bağlantı güncel olmayabilir veya bu sayfaya erişiminiz olmayabilir.",
+  "notFoundHome": "Ana sayfaya dön"
 }
