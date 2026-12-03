@@ -38,7 +38,7 @@
       {
         "id": "trade",
         "label": "Opera en el pool token/PPL",
-        "sub": "Precio justo desde el primer swap"
+        "sub": "Precio justo desde la primera operación"
       }
     ],
     "ctaWalletAuth": "Crear cartera",
@@ -48,7 +48,7 @@
     {
       "id": "creators",
       "title": "Para creadores",
-      "body": "Lanza en un minuto: nombre, ticker, imagen, listo. Una curva integrada fija el precio desde la primera operación, sin market makers ni preventa. Tu parte se desbloquea en 180 días, para que la comunidad sepa que no venderás de golpe."
+      "body": "Lanza en un minuto: nombre, símbolo, imagen, listo. Una curva integrada fija el precio desde la primera operación, sin market makers ni preventa. Tu parte se desbloquea en 180 días, para que la comunidad sepa que no venderás de golpe."
     },
     {
       "id": "community",
@@ -58,7 +58,7 @@
     {
       "id": "everyone",
       "title": "Para todos",
-      "body": "Solo necesitas un móvil o un navegador. Sin rigs de minería ni gran stake. Crea una cartera en 30 segundos y pruébalo en el testnet."
+      "body": "Solo necesitas un móvil o un navegador. Sin rigs de minería ni gran delegación. Crea una cartera en 30 segundos y pruébalo en la red de prueba."
     },
     {
       "id": "contracts",
@@ -71,7 +71,7 @@
   "footerCta": {
     "title": "PEOPLE Mainnet Beta · Abre el 10 de diciembre",
     "body": "Sé de los primeros, rompe cosas, cuéntanos qué falla.",
-    "cta": "Empezar en testnet"
+    "cta": "Empezar en la red de prueba"
   },
   "notInvestmentDisclaimer": "Es participación en una red, no una inversión.",
   "visuals": {
@@ -109,8 +109,8 @@
         "body": "Los topes, las listas permitidas y las congelaciones solo cambian por votación del token."
       },
       {
-        "title": "Visible en el explorer",
-        "body": "Cada pago es on-chain — la misma transparencia que cualquier otra billetera."
+        "title": "Visible en el explorador",
+        "body": "Cada pago queda en cadena — la misma transparencia que cualquier otra billetera."
       },
       {
         "title": "Pensado para grupos",
@@ -121,7 +121,7 @@
   },
   "foundersTeaser": {
     "eyebrow": "Un millón de fundadores",
-    "lead": "Las personas verificadas obtienen su número, bonificación por entrada temprana y puntos de actividad en el testnet de PEOPLE Blockchain.",
+    "lead": "Las personas verificadas obtienen su número, bonificación por entrada temprana y puntos de actividad en la red de prueba de PEOPLE Blockchain.",
     "cta": "Unirse a fundadores",
     "href": "/founders",
     "titleWithNumber": "Sé fundador n.º {{n}} antes de PEOPLE Mainnet Beta",
