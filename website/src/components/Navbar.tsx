@@ -19,7 +19,7 @@ import { useLanguage } from "@/context/LanguageContext";
 import { useTheme } from "@/context/ThemeContext";
 import { content } from "@/lib/content";
 import { bountyCopy } from "@/lib/bounty-content";
-import { BRAND_TAGLINE } from "@/lib/site";
+import { NETWORK_NAME_BY_LANG } from "@/lib/site";
 import { bugReportCopy } from "@/lib/bug-reports/copy";
 import type { Language } from "@/lib/preferences";
 
@@ -308,7 +308,7 @@ export function Navbar() {
               </div>
               <div className="header-brand-lines">
                 <span className="header-brand-tagline" data-testid="header-brand-tagline">
-                  {BRAND_TAGLINE}
+                  {NETWORK_NAME_BY_LANG[lang]}
                 </span>
               </div>
             </div>
