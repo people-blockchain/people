@@ -20,7 +20,7 @@
   "registered": "Sie sind im Programm.",
   "pointsTitle": "Aktivitätspunkte",
   "pointsTotal": "Punkte gesamt",
-  "pointsTodayHint": "Tageslimits pro Aktion und insgesamt (UTC).",
+  "pointsTodayHint": "Tagesobergrenze von {{dailyCap}} Basispunkten (vor dem Einstiegsmultiplikator). Zuerst gilt die Verifizierungsstufe.",
   "dailyCapValue": "1000",
   "poolTitle": "Saison-Belohnungspool",
   "poolProgramLine": "Programm-Pool: {{program}} PPL (5 % der Emission aus Community & Belohnungen).",

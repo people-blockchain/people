@@ -20,7 +20,7 @@
   "registered": "أنت ضمن البرنامج.",
   "pointsTitle": "نقاط النشاط",
   "pointsTotal": "إجمالي النقاط",
-  "pointsTodayHint": "حدود يومية لكل إجراء وإجمالي (UTC).",
+  "pointsTodayHint": "حد يومي {{dailyCap}} نقطة أساسية (قبل مضاعف الدخول المبكر). يُطبَّق مستوى التحقق أولًا.",
   "dailyCapValue": "1000",
   "poolTitle": "مجمع مكافآت الموسم",
   "poolProgramLine": "مجمع البرنامج: {{program}} PPL (5% من الإصدار من Community والمكافآت).",

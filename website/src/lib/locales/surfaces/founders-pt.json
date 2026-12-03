@@ -20,7 +20,7 @@
   "registered": "Está no programa.",
   "pointsTitle": "Pontos de atividade",
   "pointsTotal": "Pontos totais",
-  "pointsTodayHint": "Limites diários por ação e total (UTC).",
+  "pointsTodayHint": "Limite diário de {{dailyCap}} pontos base (antes do multiplicador de entrada). Primeiro aplica-se o nível de verificação.",
   "dailyCapValue": "1000",
   "poolTitle": "Pool de recompensas da temporada",
   "poolProgramLine": "Pool do programa: {{program}} PPL (5% da emissão de Community e recompensas).",

@@ -20,7 +20,7 @@
   "registered": "Programdasınız.",
   "pointsTitle": "Aktivite puanları",
   "pointsTotal": "Toplam puan",
-  "pointsTodayHint": "Eylem bazında ve toplam günlük limitler (UTC).",
+  "pointsTodayHint": "Günlük üst sınır {{dailyCap}} temel puan (giriş çarpanından önce). Önce doğrulama seviyesi uygulanır.",
   "dailyCapValue": "1000",
   "poolTitle": "Sezon ödül havuzu",
   "poolProgramLine": "Program havuzu: {{program}} PPL (Community ve ödüllerden emisyonun %5’i).",

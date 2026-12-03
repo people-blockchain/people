@@ -20,7 +20,7 @@
   "registered": "Bạn đã trong chương trình.",
   "pointsTitle": "Điểm hoạt động",
   "pointsTotal": "Tổng điểm",
-  "pointsTodayHint": "Giới hạn ngày theo hành động và tổng (UTC).",
+  "pointsTodayHint": "Giới hạn ngày {{dailyCap}} điểm cơ bản (trước hệ số nhập sớm). Cấp xác minh được áp dụng trước.",
   "dailyCapValue": "1000",
   "poolTitle": "Pool phần thưởng mùa",
   "poolProgramLine": "Pool chương trình: {{program}} PPL (5% phát hành từ Community & phần thưởng).",

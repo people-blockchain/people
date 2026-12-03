@@ -20,7 +20,7 @@
   "registered": "Anda sudah dalam program.",
   "pointsTitle": "Poin aktivitas",
   "pointsTotal": "Total poin",
-  "pointsTodayHint": "Batas harian per aksi dan total (UTC).",
+  "pointsTodayHint": "Batas harian {{dailyCap}} poin dasar (sebelum pengali masuk awal). Level verifikasi diterapkan lebih dulu.",
   "dailyCapValue": "1000",
   "poolTitle": "Pool hadiah musim",
   "poolProgramLine": "Pool program: {{program}} PPL (5% emisi dari Community & hadiah).",

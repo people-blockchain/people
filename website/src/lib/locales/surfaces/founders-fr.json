@@ -20,7 +20,7 @@
   "registered": "Vous êtes inscrit au programme.",
   "pointsTitle": "Points d'activité",
   "pointsTotal": "Points totaux",
-  "pointsTodayHint": "Plafonds journaliers par action et au total (UTC).",
+  "pointsTodayHint": "Plafond journalier de {{dailyCap}} points de base (avant le multiplicateur d’entrée). Le niveau de vérification s’applique d’abord.",
   "dailyCapValue": "1000",
   "poolTitle": "Pool de récompenses de saison",
   "poolProgramLine": "Pool du programme : {{program}} PPL (5 % de l’émission Community et récompenses).",
