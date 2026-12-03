@@ -171,13 +171,17 @@ const COPY = {
     notOwner: "This address is not a multisig owner, so actions are hidden.",
     sent: "Transaction sent",
     loading: "Loading…",
+    step1Heading: "Step 1 · Connect wallet",
+    step2Heading: "Step 2 · Pending transactions",
+    connectToSign: "Connect a wallet (Step 1) to sign.",
+    historyHeading: "History",
   },
   ru: {
     pick: "Выберите кошелёк",
     switchWallet: "Сменить кошелёк",
     expected: "Ожидаемые адреса владельцев:",
     searching: "Ищем кошельки…",
-    title: "Мультисиг тестнета",
+    title: "Мультисиг тестовой сети",
     lead: "Собственный мультисиг-контракт PEOPLE 2-из-3 в тестнете PEOPLE. Владельцы могут здесь создавать, подтверждать и исполнять транзакции.",
     connect: "Подключить кошелёк",
     openInApp: "Открыть в приложении MetaMask",
@@ -201,6 +205,10 @@ const COPY = {
     notOwner: "Этот адрес не владелец мультисига, поэтому действия скрыты.",
     sent: "Транзакция отправлена",
     loading: "Загрузка…",
+    step1Heading: "Шаг 1 · Подключить кошелёк",
+    step2Heading: "Шаг 2 · Ожидающие транзакции",
+    connectToSign: "Подключите кошелёк (шаг 1), чтобы подписать.",
+    historyHeading: "История",
   },
   es: {
     pick: "Elegir cartera",
@@ -230,6 +238,10 @@ const COPY = {
     notOwner: "Esta dirección no es propietaria del multisig; las acciones están ocultas.",
     sent: "Transacción enviada",
     loading: "Cargando…",
+    step1Heading: "Paso 1 · Conectar cartera",
+    step2Heading: "Paso 2 · Transacciones pendientes",
+    connectToSign: "Conecta una cartera (paso 1) para firmar.",
+    historyHeading: "Historial",
   },
   zh: {
     pick: "选择钱包",
@@ -259,6 +271,10 @@ const COPY = {
     notOwner: "此地址不是多签所有者，操作已隐藏。",
     sent: "交易已发送",
     loading: "加载中…",
+    step1Heading: "第 1 步 · 连接钱包",
+    step2Heading: "第 2 步 · 待处理交易",
+    connectToSign: "请先连接钱包（第 1 步）再签名。",
+    historyHeading: "历史",
   },
 } as const;
 
@@ -606,7 +622,7 @@ export function MultisigPanel() {
   return (
     <section className="mx-auto max-w-3xl px-4 py-6 sm:px-6 sm:py-12">
       <h1 className="text-2xl font-semibold">{t.title}</h1>
-      <h2 className="mt-6 font-semibold">Step 1 · Connect wallet</h2>
+      <h2 className="mt-6 font-semibold">{t.step1Heading}</h2>
       <div className="mt-4" data-testid="multisig-actions">
         <div>
           {account ? (
@@ -715,8 +731,8 @@ export function MultisigPanel() {
       <p className="mt-2 text-sm text-ink-2">{t.lead}</p>
       <p className="mt-2 break-all font-mono text-xs text-ink-3">{MULTISIG}</p>
 
-      <h2 className="mt-8 font-semibold">Step 2 · Pending transactions</h2>
-      {!account ? <p className="mt-2 text-sm text-ink-3">Connect a wallet (Step 1) to sign.</p> : null}
+      <h2 className="mt-8 font-semibold">{t.step2Heading}</h2>
+      {!account ? <p className="mt-2 text-sm text-ink-3">{t.connectToSign}</p> : null}
       {pending.length === 0 ? (
         <p className="mt-3 text-sm text-ink-3">{t.none}</p>
       ) : (
@@ -724,7 +740,9 @@ export function MultisigPanel() {
       )}
 
       <details className="mt-6">
-        <summary className="cursor-pointer font-semibold">History ({history.length})</summary>
+        <summary className="cursor-pointer font-semibold">
+          {t.historyHeading} ({history.length})
+        </summary>
         <ul className="mt-3 space-y-3">{history.map(card)}</ul>
       </details>
 
