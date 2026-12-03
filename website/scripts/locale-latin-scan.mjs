@@ -1,0 +1,205 @@
+/** Shared gate-locale Latin / English leak scanner. */
+import { readFileSync, readdirSync, existsSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const surfaces = join(root, "src/lib/locales/surfaces");
+const litepaper = join(root, "src/content/litepaper");
+export const GATE = ["ru", "zh", "es"];
+
+/** Brand tickers allowed as bare Latin tokens (case-insensitive). */
+export const BRAND_WORDS = new Set(["people", "ppl", "usdc", "usdt", "telegram", "blockchain"]);
+
+const LATIN = /\b[A-Za-z]{3,}\b/g;
+
+/** Phrases stripped before scan (multi-word brands, providers, code names). */
+const ALLOWED_PHRASES = [
+  "PEOPLE Blockchain",
+  "PEOPLE Mainnet Beta",
+  "people_partner_ref",
+  "CommunityAgentWallet",
+  "StableFeeGateway",
+  "PplCurveHub",
+  "OpenZeppelin",
+  "WalletConnect",
+  "MetaMask",
+  "Neon Postgres",
+  "Auth.js / NextAuth",
+  "Base mainnet",
+  "Human Passport",
+  "Proof of Humanity",
+  "Terms of Service",
+  "Privacy Policy",
+  "Continue with Google",
+  "Community Pool",
+  "CoinDesk",
+  "YouTube",
+  "Argon",
+  "Labs",
+  "Claude",
+  "Gemini",
+  "Fable",
+  "Opus",
+  "GPT",
+  "Astra",
+];
+
+/** English UI/crypto roots — grep gate for all locales. */
+const EN_DENY =
+  /\b(?:testnets?|mainnets?|chain\s*id|cliff|tickers?|bonding|magic\s*links?|founding|bount(?:y|ies)|million\s+founders?|changelogs?|(?:un)?bonding|whitelists?|blacklists?|memecoins?|leaderboards?|whitepapers?|litepapers?|airdrops?|timelocks?|off[\s-]chains?|on[\s-]chains?|magic|dashboards?|referrals?|invites?|governances?|swaps?|stakings?|stake|vestings?|multisigs?|explorers?|factories?|human\s+passports?)\b/gi;
+
+const EN_WORD_DENY = new Set(
+  [
+    "testnet",
+    "mainnet",
+    "cliff",
+    "ticker",
+    "bonding",
+    "founding",
+    "bounty",
+    "changelog",
+    "pending",
+    "unbonding",
+    "whitelist",
+    "blacklist",
+    "memecoin",
+    "leaderboard",
+    "whitepaper",
+    "litepaper",
+    "airdrop",
+    "timelock",
+    "dashboard",
+    "referral",
+    "invite",
+    "governance",
+    "swap",
+    "staking",
+    "stake",
+    "vesting",
+    "multisig",
+    "explorer",
+    "factory",
+    "magic",
+    "link",
+    "million",
+    "founders",
+    "holder",
+    "cookie",
+    "mint",
+    "burn",
+    "yield",
+    "fees",
+    "hold",
+    "signup",
+    "login",
+    "email",
+    "wallet",
+    "token",
+    "tokens",
+    "pool",
+    "curve",
+    "human",
+    "passport",
+  ].map((w) => w.toLowerCase()),
+);
+
+export function flattenStrings(value, prefix = "", out = new Map()) {
+  if (typeof value === "string") out.set(prefix, value);
+  else if (Array.isArray(value)) value.forEach((item, i) => flattenStrings(item, `${prefix}[${i}]`, out));
+  else if (value && typeof value === "object") {
+    for (const [key, item] of Object.entries(value)) {
+      flattenStrings(item, prefix ? `${prefix}.${key}` : key, out);
+    }
+  }
+  return out;
+}
+
+export function stripForScan(s) {
+  let out = s;
+  for (const phrase of ALLOWED_PHRASES) out = out.split(phrase).join(" ");
+  return out
+    .replace(/https?:\/\/[^\s)\]"']+/gi, " ")
+    .replace(/`[^`]*`/g, " ")
+    .replace(/\{\{[^}]+\}\}/g, " ")
+    .replace(/\{[a-zA-Z_][a-zA-Z0-9_]*\}/g, " ")
+    .replace(/<\/?code>/gi, " ")
+    .replace(/people_[a-z0-9-]+/gi, " ")
+    .replace(/0x[a-fA-F0-9]+/g, " ")
+    .replace(/[a-z0-9]+\.(network|io|com|org)/gi, " ")
+    .replace(/\bPEOPLE\s+Mainnet\s+Beta\b/gi, " ")
+    .replace(/\bchainId\b/g, " ")
+    .replace(/\bgenesisHash\b/g, " ");
+}
+
+function denyListHits(stripped) {
+  const hits = [];
+  for (const m of stripped.matchAll(EN_DENY)) hits.push(m[0].toLowerCase().replace(/\s+/g, " ").trim());
+  return [...new Set(hits)];
+}
+
+/** ru/zh/es: banned English roots (grep) plus en-deny Latin tokens in ru/zh. */
+export function latinViolationsInValue(value, lang) {
+  const stripped = stripForScan(value);
+  if (!stripped.trim()) return [];
+
+  const hits = denyListHits(stripped);
+  if (lang === "es") return hits;
+
+  const words = stripped.match(LATIN) ?? [];
+  for (const w of words) {
+    const low = w.toLowerCase();
+    if (BRAND_WORDS.has(low)) continue;
+    if (EN_WORD_DENY.has(low)) hits.push(low);
+  }
+  return [...new Set(hits)];
+}
+
+/** Strict: Latin 3+ outside brand allowlist (diagnostics). */
+export function strictLatinViolationsInValue(value, lang) {
+  if (lang === "es") return [];
+  const stripped = stripForScan(value);
+  const words = stripped.match(LATIN) ?? [];
+  return [...new Set(words.filter((w) => !BRAND_WORDS.has(w.toLowerCase())))];
+}
+
+export function scanAll() {
+  const problems = [];
+  for (const f of readdirSync(surfaces)) {
+    for (const lg of GATE) {
+      if (!f.endsWith(`-${lg}.json`)) continue;
+      const rel = `src/lib/locales/surfaces/${f}`;
+      const data = JSON.parse(readFileSync(join(surfaces, f), "utf8"));
+      for (const [path, value] of flattenStrings(data)) {
+        for (const w of latinViolationsInValue(value, lg)) {
+          problems.push({ rel, path, word: w, sample: value.slice(0, 72) });
+        }
+      }
+    }
+  }
+  for (const lg of GATE) {
+    const md = join(litepaper, `${lg}.md`);
+    if (!existsSync(md)) continue;
+    const rel = `src/content/litepaper/${lg}.md`;
+    const lines = readFileSync(md, "utf8").split("\n");
+    lines.forEach((line, i) => {
+      for (const w of latinViolationsInValue(line, lg)) {
+        problems.push({ rel, path: `L${i + 1}`, word: w, sample: line.slice(0, 72) });
+      }
+    });
+  }
+  return problems;
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const p = scanAll();
+  const byFile = new Map();
+  for (const item of p) {
+    if (!byFile.has(item.rel)) byFile.set(item.rel, []);
+    byFile.get(item.rel).push(item);
+  }
+  console.log("violations", p.length, "files", byFile.size);
+  for (const [rel, items] of [...byFile.entries()].sort().slice(0, 40)) {
+    console.log(`\n${rel} (${items.length})`, [...new Set(items.map((i) => i.word))].join(", "));
+  }
+}
