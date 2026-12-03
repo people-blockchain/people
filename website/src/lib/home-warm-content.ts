@@ -11,6 +11,7 @@ import warmVi from "./locales/surfaces/home-warm-vi.json" with { type: "json" };
 import warmId from "./locales/surfaces/home-warm-id.json" with { type: "json" };
 import warmZh from "./locales/surfaces/home-warm-zh.json" with { type: "json" };
 import warmAr from "./locales/surfaces/home-warm-ar.json" with { type: "json" };
+import { isStrictI18nLang, MissingLocaleError } from "./locale-strict";
 
 export type HomeWarmCopy = typeof warmEn;
 
@@ -63,6 +64,16 @@ const MERGED_BY_LANG = new Map<Language, HomeWarmCopy>();
 /** Homepage sections in the /founders visual language, merged with English fallback per key. */
 export function homeWarmCopy(lang: Language): HomeWarmCopy {
   if (lang === "en") return warmEn;
+  if (isStrictI18nLang(lang)) {
+    const raw = RAW_BY_LANG[lang];
+    if (!raw || typeof raw !== "object") {
+      if (process.env.NODE_ENV === "test" || process.env.PEOPLE_I18N_STRICT === "1") {
+        throw new MissingLocaleError("home-warm", lang);
+      }
+      return warmEn;
+    }
+    return raw as HomeWarmCopy;
+  }
   const cached = MERGED_BY_LANG.get(lang);
   if (cached) return cached;
   const merged = mergeWithEnglishFallback(warmEn, RAW_BY_LANG[lang] ?? {});
