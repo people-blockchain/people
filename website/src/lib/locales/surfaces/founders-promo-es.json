@@ -8,7 +8,7 @@
   "stripVerified": "fundadores verificados",
   "stripGoal": "objetivo",
   "cardFounder": "Fundador",
-  "cardNumberPlaceholder": "Se revela con 1.000 wallets",
+  "cardNumberPlaceholder": "Se revela con 1.000 carteras",
   "cardNetwork": "Red de prueba PEOPLE",
   "cardFlipHint": "Toca para girar",
   "cardBackTitle": "Tu tarjeta de fundador",
@@ -46,9 +46,9 @@
     },
     {
       "title": "Crear una cartera",
-      "body": "Crea o conecta una wallet y vincula tu wallet PEOPLE en unos toques.",
-      "bodySocial": "Inicia sesión con Google o email y vincula tu wallet PEOPLE en unos toques.",
-      "bodyCloud": "Inicia sesión con email y vincula tu wallet PEOPLE en unos toques."
+      "body": "Crea o conecta una cartera y vincula tu PEOPLE Wallet en unos toques.",
+      "bodySocial": "Inicia sesión con Google o correo y vincula tu PEOPLE Wallet en unos toques.",
+      "bodyCloud": "Inicia sesión con correo y vincula tu PEOPLE Wallet en unos toques."
     },
     {
       "title": "Haz una acción en la red de prueba",
@@ -162,7 +162,7 @@
     },
     {
       "q": "¿Quién cuenta como activo?",
-      "a": "Quien verificó (teléfono en Telegram o Human Passport), tiene wallet e hizo al menos una acción real en la red de prueba: intercambio, delegación, pool, NFT, lanzamiento de token o voto de gobernanza. Solo registrarse no da nada."
+      "a": "Quien verificó (teléfono en Telegram o Human Passport), tiene cartera e hizo al menos una acción real en la red de prueba: intercambio, delegación, pool, NFT, lanzamiento de token o voto de gobernanza. Solo registrarse no da nada."
     },
     {
       "q": "¿Cuándo puedo vender?",
@@ -174,7 +174,7 @@
     },
     {
       "q": "¿Necesito conocimientos de cripto?",
-      "a": "No. Entras, vinculas una wallet y verificas una vez. Lanzar un token o mint de NFT es un formulario, no código."
+      "a": "No. Entras, vinculas una cartera y verificas una vez. Lanzar un token o acuñar un NFT es un formulario, no código."
     }
   ],
   "rulesDetails": "Reglas completas del programa (preliminar)",
@@ -190,7 +190,7 @@
   "shareX": "X",
   "claimEyebrow": "Reclamar",
   "claimTitle": "Obtén tu número de fundador",
-  "claimSignInLead": "Crea o conecta una wallet, vincúlala, elige tu país — y el siguiente número es tuyo.",
+  "claimSignInLead": "Crea o conecta una cartera, vincúlala, elige tu país — y el siguiente número es tuyo.",
   "personalEyebrow": "Tu espacio de fundador",
   "personalTitle": "Bienvenido, Fundador #{{n}}",
   "downloadCard": "Descargar tarjeta (PNG)",
@@ -214,6 +214,6 @@
   "verifyHumanPassportLow": "Tu puntuación Human Passport está por debajo del umbral requerido.",
   "verifyHumanPassportError": "Falló la verificación Human Passport. Inténtalo más tarde.",
   "verifyHumanPassportOff": "Human Passport aún no está configurado en este entorno.",
-  "claimSignInLeadSocial": "Inicia sesión con Google o email, vincula una wallet, elige tu país — y el siguiente número es tuyo.",
-  "claimSignInLeadCloud": "Inicia sesión con email, vincula una wallet, elige tu país — y el siguiente número es tuyo."
+  "claimSignInLeadSocial": "Inicia sesión con Google o correo, vincula una cartera, elige tu país — y el siguiente número es tuyo.",
+  "claimSignInLeadCloud": "Inicia sesión con correo, vincula una cartera, elige tu país — y el siguiente número es tuyo."
 }

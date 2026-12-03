@@ -402,7 +402,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       eyebrow: "Founding 1,000 Vault · PEOPLE Mainnet Beta (10 dic)",
       title: "Reclama un asiento gratis en Founding 1,000 Vault antes del 10 dic",
       lead: "Participa en el sorteo Founding 1,000 Bounty Draw por PPL adicionales del fondo de la Temporada 1 y activa tu enlace de referido del 7% en USDC.",
-      rewardNote: "Recompensa del fondo de bounty, no rendimiento financiero.",
+      rewardNote: "Recompensa del fondo de incentivos, no rendimiento financiero.",
       sealedFraming:
         "La lista y el orden permanecen sellados hasta que 1,000 billeteras verificadas se bloqueen — desbloqueando transferencias y el sorteo Founding 1,000 PPL.",
       primaryTgCta: "Verificar en Telegram (20s)",
@@ -449,7 +449,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       vaultUnlockLead: "Las primeras 1,000 billeteras verificadas desbloquean las transferencias y el sorteo Founding 1,000.",
     },
     simulator: {
-      eyebrow: "Simulador de curva de vinculación y fondo de Temporada 1",
+      eyebrow: "Simulador de curva de precios y fondo de Temporada 1",
       title: "Calcula tu punto de entrada en la curva y tu proporción del fondo",
       slogan: "Cuanto antes compras, menor es el precio. Cada compra mueve la curva hacia arriba.",
       curveSliderLabel: "En qué punto de la curva entras",

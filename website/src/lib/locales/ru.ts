@@ -94,7 +94,7 @@ export const ru: LocaleContent = {
         "href": "/transparency"
       },
       {
-        "label": "Краткий whitepaper (Litepaper)",
+        "label": "Краткий обзор проекта",
         "href": "/litepaper"
       },
       {
@@ -816,7 +816,7 @@ export const ru: LocaleContent = {
         },
         {
           "label": "Протокольные цели",
-          "desc": "Резерв для будущих задач сетевой безопасности и управления (Governance)"
+          "desc": "Резерв для будущих задач сетевой безопасности и управления протоколом"
         }
       ],
       "simulationNotice": {

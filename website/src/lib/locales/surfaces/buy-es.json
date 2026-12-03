@@ -300,12 +300,12 @@
     "switchToBase": "Cambiar a Base",
     "switchRejected": "No se cambió la red. La compra requiere Base: inténtalo de nuevo.",
     "embeddedNoBase": "PEOPLE Wallet todavía no puede pagar en la red Base. Para comprar, conecta MetaMask, Trust Wallet o WalletConnect.",
-    "walletsSocial": "PEOPLE Wallet (acceso con Google o email) · MetaMask · Trust Wallet · WalletConnect",
-    "noWalletHintSocial": "¿No tienes cartera? Elige Google o email y se creará una PEOPLE Wallet para ti. Para pagar necesitas USDC en Base en esa cartera o en una que conectes.",
+    "walletsSocial": "PEOPLE Wallet (acceso con Google o correo) · MetaMask · Trust Wallet · WalletConnect",
+    "noWalletHintSocial": "¿No tienes cartera? Elige Google o correo y se creará una PEOPLE Wallet para ti. Para pagar necesitas USDC en Base en esa cartera o en una que conectes.",
     "solanaHintSocial": "¿Pagas desde Solana o Tron? También necesitas una dirección en Base para recibir los USDC: conecta MetaMask, Trust Wallet o WalletConnect, o entra con Google.",
-    "walletsCloud": "PEOPLE Wallet (acceso con email) · MetaMask · Trust Wallet · WalletConnect",
-    "solanaHintCloud": "¿Pagas desde Solana o Tron? También necesitas una dirección en Base para recibir los USDC: conecta MetaMask, Trust Wallet o WalletConnect, o entra con email.",
-    "noWalletHintCloud": "¿No tienes cartera? Elige email o email y se creará una PEOPLE Wallet para ti. Para pagar necesitas USDC en Base en esa cartera o en una que conectes."
+    "walletsCloud": "PEOPLE Wallet (acceso con correo) · MetaMask · Trust Wallet · WalletConnect",
+    "solanaHintCloud": "¿Pagas desde Solana o Tron? También necesitas una dirección en Base para recibir los USDC: conecta MetaMask, Trust Wallet o WalletConnect, o entra con correo.",
+    "noWalletHintCloud": "¿No tienes cartera? Elige correo y se creará una PEOPLE Wallet para ti. Para pagar necesitas USDC en Base en esa cartera o en una que conectes."
   },
   "v2": {
     "banner": {

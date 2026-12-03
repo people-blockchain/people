@@ -48,6 +48,26 @@ const ALLOWED_PHRASES = [
   "Opus",
   "GPT",
   "Astra",
+  "Founding 1,000",
+  "Founding 1,000 Vault",
+  "Founding 1,000 PPL",
+  "Founding 1,000 Bounty",
+  "Bounty Draw",
+  "(bonding curve)",
+  "bonding curve",
+  "Token Factory",
+  "FeeSplitter",
+  "Community Pool",
+  "Growth Pool",
+  "Human Passport",
+  "Litepaper",
+  "Whitepaper",
+  "Proof-of-Stake",
+  "Proof-of-Work",
+  "(Bonding Curve)",
+  "(Creator Vesting)",
+  "(Governance)",
+  "(Litepaper)",
 ];
 
 /** English UI/crypto roots — grep gate for all locales. */
@@ -122,7 +142,9 @@ const EN_WORD_DENY = new Set(
 const CALQUE_PATTERNS = [
   { re: /绑定曲线/g, tag: "绑定曲线" },
   { re: /curva de vinculación/gi, tag: "curva de vinculación" },
-  { re: /кривая привязки/gi, tag: "кривая привязки" },
+  { re: /крив(?:ая|ой)\s+привязки/gi, tag: "кривая привязки" },
+  { re: /вестируется/gi, tag: "вестируется" },
+  { re: /email o email/gi, tag: "email o email" },
   { re: /\bthe fee split\b/gi, tag: "the fee split" },
   { re: /\bverified-/gi, tag: "verified-" },
   { re: /\bGrowth claim\b/gi, tag: "Growth claim" },
@@ -172,6 +194,13 @@ function calqueHits(value) {
   return [...new Set(hits)];
 }
 
+/** Gate TS copy modules: calques and regex deny (no ru/zh Latin token sweep). */
+export function latinViolationsInExtendedCopy(value) {
+  const stripped = stripForScan(value);
+  if (!stripped.trim()) return [];
+  return [...new Set([...calqueHits(value), ...denyListHits(stripped)])];
+}
+
 /** ru/zh/es: banned English roots (grep) plus en-deny Latin tokens in ru/zh. */
 export function latinViolationsInValue(value, lang) {
   const stripped = stripForScan(value);
@@ -211,6 +240,23 @@ export function skipValuePath(path) {
   );
 }
 
+function litepaperBody(mdPath) {
+  const raw = readFileSync(mdPath, "utf8");
+  return raw.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, "");
+}
+
+export function scanFlattenedObject(rel, lang, data, { extended = false } = {}) {
+  const scan = extended ? latinViolationsInExtendedCopy : latinViolationsInValue;
+  const problems = [];
+  for (const [path, value] of flattenStrings(data)) {
+    if (skipValuePath(path)) continue;
+    for (const w of (extended ? scan(value) : scan(value, lang))) {
+      problems.push({ rel, path, word: w, sample: value.slice(0, 72) });
+    }
+  }
+  return problems;
+}
+
 export function scanAll() {
   const problems = [];
   for (const f of readdirSync(surfaces)) {
@@ -230,7 +276,7 @@ export function scanAll() {
     const md = join(litepaper, `${lg}.md`);
     if (!existsSync(md)) continue;
     const rel = `src/content/litepaper/${lg}.md`;
-    const lines = readFileSync(md, "utf8").split("\n");
+    const lines = litepaperBody(md).split("\n");
     lines.forEach((line, i) => {
       for (const w of latinViolationsInValue(line, lg)) {
         problems.push({ rel, path: `L${i + 1}`, word: w, sample: line.slice(0, 72) });
@@ -240,8 +286,35 @@ export function scanAll() {
   return problems;
 }
 
+/** Surfaces JSON + litepaper + gate copy objects in TS (ru/zh/es only). */
+export async function scanAllExtended() {
+  const problems = [...scanAll()];
+  const { ru } = await import("../src/lib/locales/ru.ts");
+  const { zh } = await import("../src/lib/locales/zh.ts");
+  const { es } = await import("../src/lib/locales/es.ts");
+  const { marketPanelCopy } = await import("../src/lib/market-panel-copy.ts");
+  const { ARCHITECTURE_NODES_DATA } = await import("../src/lib/nodes.ts");
+  const { FOUNDING_COPY } = await import("../src/lib/founding/copy.ts");
+  const localeRoots = { ru, zh, es };
+  for (const lang of GATE) {
+    problems.push(
+      ...scanFlattenedObject(`src/lib/locales/${lang}.ts`, lang, localeRoots[lang], { extended: true }),
+    );
+    problems.push(
+      ...scanFlattenedObject(`src/lib/market-panel-copy.ts`, lang, marketPanelCopy[lang], { extended: true }),
+    );
+    problems.push(
+      ...scanFlattenedObject(`src/lib/nodes.ts`, lang, ARCHITECTURE_NODES_DATA[lang], { extended: true }),
+    );
+    problems.push(
+      ...scanFlattenedObject(`src/lib/founding/copy.ts`, lang, FOUNDING_COPY[lang], { extended: true }),
+    );
+  }
+  return problems;
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const p = scanAll();
+  const p = await scanAllExtended();
   const byFile = new Map();
   for (const item of p) {
     if (!byFile.has(item.rel)) byFile.set(item.rel, []);

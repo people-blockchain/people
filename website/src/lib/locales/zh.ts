@@ -464,7 +464,7 @@ export const zh: LocaleContent = {
     },
     "section2": {
       "id": "how-to-participate",
-      "tag": "02 // ONBOARDING FLOW",
+      "tag": "02 // 入门流程",
       "title": "普通人如何参与？",
       "subtitle": "开启参与之旅无需任何专用专业硬件，亦无前期质押资本门槛。",
       "steps": [
@@ -1179,7 +1179,7 @@ export const zh: LocaleContent = {
     },
     "card2": {
       "tag": "02 // CURVE",
-      "title": "虚拟联合曲线 (Bonding Curve)",
+      "title": "虚拟价格曲线（bonding curve）",
       "desc": "自主恒定乘积流动性池，从创世区块起提供连续算法定价，无需依赖外部造市商或做市资本。",
       "f1": "数学公式：虚拟恒定乘积不变量 K = X · Y，初始原生储备参数 Y₀ = 60 PPL。",
       "f2": "确定性向下取整：严禁浮点数舍入，全流程采用精确的整数向下取整算术。",
@@ -1187,8 +1187,8 @@ export const zh: LocaleContent = {
       "code": "K = (X_virt) × (Y_virt)"
     },
     "card3": {
-      "tag": "03 // VESTING",
-      "title": "创作者归属 (Creator Vesting)",
+      "tag": "03 // 解锁",
+      "title": "创作者线性解锁",
       "desc": "密码学强制执行的线性解锁时间表，促使创作者长远利益与生态系统的繁荣深度绑定。",
       "f1": "10% 初始即时解锁：用于覆盖早期合约部署与初始化运营支出。",
       "f2": "180 天线性解锁：以基准每块 3 秒计算，锁定周期为 5,184,000 个区块。",

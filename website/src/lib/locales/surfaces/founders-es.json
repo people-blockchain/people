@@ -30,7 +30,7 @@
   "poolEstimateValue": "Ahora 1 punto ≈ {{ppl}} PPL",
   "poolEstimatePending": "La estimación aparece cuando los fundadores ganan puntos.",
   "verificationTitle": "Niveles de verificación (gratis)",
-  "verificationLead": "Nivel 1: crea o conecta una wallet, luego comparte tu teléfono una vez en nuestro bot de Telegram (50% de los puntos base; un número por fundador). Nivel 2: Human Passport (100% de los puntos base). La verificación es gratis.",
+  "verificationLead": "Nivel 1: crea o conecta una cartera, luego comparte tu teléfono una vez en nuestro bot de Telegram (50% de los puntos base; un número por fundador). Nivel 2: Human Passport (100% de los puntos base). La verificación es gratis.",
   "verificationLevelLabel": "Tu nivel",
   "verificationLevel0": "Nivel 0 — completa el nivel 1 para ganar puntos",
   "verificationLevel1": "Nivel 1 — 50% de los puntos base",
