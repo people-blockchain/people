@@ -1064,7 +1064,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       vaultUnlockLead: "İlk 1.000 doğrulanmış cüzdan transferleri ve Founding 1,000 çekilişini açar.",
     },
     simulator: {
-      eyebrow: "Bonding Eğrisi ve Sezon 1 Havuz Payı Simülatörü",
+      eyebrow: "Fiyat Eğrisi ve Sezon 1 Havuz Payı Simülatörü",
       title: "Eğriye giriş noktasının ve Sezon 1 puanlarının nasıl çalıştığını görün",
       slogan: "Ne kadar erken alırsanız, fiyat o kadar düşük olur. Her alım eğriyi yukarı taşır.",
       curveSliderLabel: "Eğrinin hangi noktasında giriş yapıyorsunuz",
@@ -1139,8 +1139,8 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     modal: {
       eyebrow: "Founding 1,000 Vault · PEOPLE Mainnet Beta (10/12)",
       title: "Giữ vị trí miễn phí trong Founding 1,000 Vault trước ngày 10/12",
-      lead: "Tham gia Quay thưởng Founding 1,000 Bounty Draw để nhận PPL thưởng từ quỹ Mùa 1 và kích hoạt liên kết giới thiệu 7% USDC ngay từ giao dịch đầu tiên.",
-      rewardNote: "Phần thưởng từ quỹ bounty, không phải lợi tức tài chính.",
+      lead: "Tham gia quay thưởng Founding 1,000 để nhận PPL thưởng từ quỹ Mùa 1 và kích hoạt liên kết giới thiệu 7% USDC ngay từ giao dịch đầu tiên.",
+      rewardNote: "Phần thưởng từ quỹ thưởng, không phải lợi tức tài chính.",
       sealedFraming:
         "Danh sách & thứ tự được niêm phong cho đến khi đủ 1.000 ví xác minh — mở khóa chuyển khoản và Quay thưởng Founding 1,000 PPL.",
       primaryTgCta: "Xác minh qua Telegram (20 giây)",
@@ -1231,11 +1231,11 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
         },
         roadmap: {
           title: "PEOPLE Mainnet Beta dibuka 10 Desember — bergabunglah di Founding 1,000.",
-          body: "Mulai dengan verifikasi 20 detik di Telegram untuk mengamankan kursi tertunda dan tautan referral 7% USDC Anda.",
+          body: "Mulai dengan verifikasi 20 detik di Telegram untuk mengamankan kursi tertunda dan tautan undangan 7% USDC Anda.",
         },
         create: {
           title: "Ingin meluncurkan token atau NFT? Klaim kursi Founding 1,000 Anda.",
-          body: "Kreator yang terverifikasi sebelum 1.000 dompet terkunci masuk ke Undian Bounty Founding 1,000 PPL dan mengaktifkan komisi 7% USDC sejak pembelian pertama.",
+          body: "Kreator yang terverifikasi sebelum 1.000 dompet terkunci masuk ke undian pendiri 1.000 PPL dan mengaktifkan komisi 7% USDC sejak pembelian pertama.",
         },
         explorer: {
           title: "Menjelajahi jaringan? Amankan kursi di Founding 1,000 Vault.",
@@ -1246,7 +1246,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "Langkah 1 hanya 20 detik di Telegram; Langkah 2 menyegel dompet Anda ke dalam daftar Founding 1,000.",
         },
         bounty: {
-          title: "Ikuti Undian Bounty Founding 1,000 PPL sebelum 10 Des.",
+          title: "Ikuti undian pendiri 1.000 PPL sebelum 10 Des.",
           body: "Verifikasi di Telegram dalam 20 detik tanpa dompet, lalu hubungkan dompet Anda untuk menyegel kursi.",
         },
         home: {
@@ -1262,10 +1262,10 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     modal: {
       eyebrow: "Founding 1,000 Vault · PEOPLE Mainnet Beta (10 Des)",
       title: "Klaim kursi gratis di Founding 1,000 Vault sebelum 10 Des",
-      lead: "Ikuti Undian Bounty Founding 1,000 untuk bonus PPL dari pool Musim 1 dan aktifkan tautan referral 7% USDC Anda sejak pembelian pertama.",
-      rewardNote: "Hadiah pool bounty, bukan imbal hasil finansial.",
+      lead: "Ikuti undian pendiri 1.000 untuk bonus PPL dari kolam Musim 1 dan aktifkan tautan undangan 7% USDC Anda sejak pembelian pertama.",
+      rewardNote: "Hadiah dari kolam hadiah, bukan imbal hasil finansial.",
       sealedFraming:
-        "Daftar & urutan tetap tersegel hingga 1.000 dompet terverifikasi terkunci — membuka transfer dan Undian Bounty Founding 1,000 PPL.",
+        "Daftar & urutan tetap tersegel hingga 1.000 dompet terverifikasi terkunci — membuka transfer dan undian pendiri 1.000 PPL.",
       primaryTgCta: "Verifikasi di Telegram (20d)",
       primaryTgSub: "Mulai instan lewat @PeopleVerifyBot — belum perlu dompet untuk Langkah 1 (1 telepon = 1 manusia).",
       orDivider: "atau masuk daftar tunggu email",
@@ -1286,7 +1286,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       sealedNote: "Daftar & urutan tetap tersegel hingga 1.000 dompet terverifikasi terkunci.",
       step1Title: "Langkah 1 · Verifikasi Telegram (20d, tanpa dompet)",
       step1Status: "Tertunda di Founding 1,000",
-      step1Detail: "Tautan referral 7% USDC instan (tanpa volume minimum) + poin Musim 1.",
+      step1Detail: "Tautan undangan 7% USDC instan (tanpa volume minimum) + poin Musim 1.",
       step1Cta: "Verifikasi di Telegram (20d)",
       step2Title: "Langkah 2 · Buat atau Hubungkan Dompet (wajib untuk hitungan 1.000 + tiket undian)",
       step2Status: "Tersegel di Founding 1,000 · Tiket Undian Aktif (50% poin Musim 1)",
@@ -1296,7 +1296,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       step3Status: "100% poin Musim 1 + Founder NFT Gratis + bobot undian ekstra",
       step3Detail: "Selesaikan bukti kemanusiaan di /founders#verify untuk bobot penuh Musim 1.",
       step3Cta: "Buka Human Passport",
-      referralReadyLabel: "Tautan referral 7% USDC Anda:",
+      referralReadyLabel: "Tautan undangan 7% USDC Anda:",
       copyReferral: "Salin tautan",
       copiedReferral: "Tersalin",
       expandAria: "Buka progres Pendiri",
@@ -1310,7 +1310,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       vaultUnlockLead: "1.000 dompet terverifikasi pertama membuka transfer dan undian Founding 1,000.",
     },
     simulator: {
-      eyebrow: "Simulator Kurva Bonding & Bagian Pool Musim 1",
+      eyebrow: "Simulator Kurva Harga & Bagian Kolam Musim 1",
       title: "Lihat cara kerja posisi masuk kurva dan poin Musim 1",
       slogan: "Semakin awal Anda membeli, semakin rendah harganya. Setiap pembelian menggerakkan kurva ke atas.",
       curveSliderLabel: "Pada titik kurva mana Anda masuk",
@@ -1492,7 +1492,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "الخطوة 1 تستغرق 20 ثانية في Telegram؛ الخطوة 2 تختم محفظتك في قائمة Founding 1,000.",
         },
         bounty: {
-          title: "ادخل سحب Founding 1,000 PPL Bounty Draw قبل 10 ديسمبر.",
+          title: "ادخل سحب مؤسسي 1,000 PPL قبل 10 ديسمبر.",
           body: "تحقق في Telegram خلال 20 ثانية دون محفظة، ثم اربط محفظتك لختم مقعدك.",
         },
         home: {
@@ -1508,7 +1508,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     modal: {
       eyebrow: "Founding 1,000 Vault · PEOPLE Mainnet Beta (10 ديسمبر)",
       title: "احجز مقعداً مجانياً في Founding 1,000 Vault قبل 10 ديسمبر",
-      lead: "ادخل سحب Founding 1,000 Bounty Draw للحصول على PPL إضافية من مجمع الموسم 1 وفعّل رابط الإحالة الخاص بك بنسبة 7% USDC من أول عملية شراء.",
+      lead: "ادخل سحب المؤسسين 1,000 للحصول على PPL إضافية من مجمع الموسم 1 وفعّل رابط الدعوة الخاص بك بنسبة 7% USDC من أول عملية شراء.",
       rewardNote: "مكافأة من مجمع الجوائز وليست عائداً مالياً.",
       sealedFraming:
         "تظل القائمة والترتيب مختومين حتى يتم قفل 1,000 محفظة موثقة — مما يفتح التحويلات وسحب Founding 1,000 PPL.",

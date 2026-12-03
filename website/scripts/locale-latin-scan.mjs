@@ -6,7 +6,9 @@ import { fileURLToPath } from "node:url";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const surfaces = join(root, "src/lib/locales/surfaces");
 const litepaper = join(root, "src/content/litepaper");
-export const GATE = ["ru", "zh", "es"];
+export const GATE = ["ru", "zh", "es", "pt", "fr", "de", "it", "tr", "vi", "id", "ar"];
+
+const REGEX_ONLY_LATIN_GATE = new Set(["es", "pt", "fr", "de", "it"]);
 
 /** Brand tickers allowed as bare Latin tokens (case-insensitive). */
 export const BRAND_WORDS = new Set(["people", "ppl", "usdc", "usdt", "telegram", "blockchain"]);
@@ -210,7 +212,7 @@ export function latinViolationsInValue(value, lang) {
   if (!stripped.trim()) return [];
 
   const hits = [...calqueHits(value, lang), ...denyListHits(stripped)];
-  if (lang === "es") return [...new Set(hits)];
+  if (REGEX_ONLY_LATIN_GATE.has(lang)) return [...new Set(hits)];
 
   const words = stripped.match(LATIN) ?? [];
   for (const w of words) {
@@ -291,13 +293,13 @@ export function scanAll() {
 /** Surfaces JSON + litepaper + gate copy objects in TS (ru/zh/es only). */
 export async function scanAllExtended() {
   const problems = [...scanAll()];
-  const { ru } = await import("../src/lib/locales/ru.ts");
-  const { zh } = await import("../src/lib/locales/zh.ts");
-  const { es } = await import("../src/lib/locales/es.ts");
   const { marketPanelCopy } = await import("../src/lib/market-panel-copy.ts");
   const { ARCHITECTURE_NODES_DATA } = await import("../src/lib/nodes.ts");
   const { FOUNDING_COPY } = await import("../src/lib/founding/copy.ts");
-  const localeRoots = { ru, zh, es };
+  const localeRoots = {};
+  for (const lang of GATE) {
+    localeRoots[lang] = (await import(`../src/lib/locales/${lang}.ts`))[lang];
+  }
   for (const lang of GATE) {
     problems.push(
       ...scanFlattenedObject(`src/lib/locales/${lang}.ts`, lang, localeRoots[lang], { extended: true }),

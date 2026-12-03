@@ -7,22 +7,22 @@
       "untuk semua",
       "orang. Akhirnya."
     ],
-    "headlineMain": "Luncurkan token untuk komunitas Anda.",
+    "headlineMain": "Luncurkan aset untuk komunitas Anda.",
     "headlineMainLines": [
-      "Luncurkan token untuk komunitas Anda."
+      "Luncurkan aset untuk komunitas Anda."
     ],
     "headlineAccent": "10% untuk orang Anda, bukan untuk paus.",
     "headlineAccentLines": [
-      "10% setiap token untuk komunitas Anda, dijamin."
+      "10% setiap aset untuk komunitas Anda, dijamin."
     ],
     "sub": "Tanpa kode, tanpa keahlian kripto. Cukup ponsel atau browser: buat dompet dalam 30 detik.",
-    "pitchLine": "Blockchain untuk orang biasa: token sendiri, kartu NFT klub, dan mengumpulkan dana untuk sebuah ide — tanpa kode.",
+    "pitchLine": "Blockchain untuk orang biasa: aset sendiri, kartu NFT klub, dan mengumpulkan dana untuk sebuah ide — tanpa kode.",
     "ctaTestnet": "Mulai membuat",
     "ctaFounder": "Klaim kursi",
     "card": {
       "badge": "Contoh",
-      "tokenName": "Token komunitas Anda",
-      "ticker": "TICKER",
+      "tokenName": "aset komunitas Anda",
+      "ticker": "kode",
       "price": "$0.005"
     },
     "stages": [
@@ -32,9 +32,9 @@
         "sub": "Kunci di ponsel atau browser."
       },
       {
-        "id": "token",
-        "label": "Token Anda live",
-        "sub": "Nama dan ticker — kurva menetapkan harga."
+        "id": "aset",
+        "label": "aset Anda live",
+        "sub": "Nama dan kode — kurva menetapkan harga."
       },
       {
         "id": "share",
@@ -44,9 +44,9 @@
     ],
     "shareBadge": "Hingga 10% bagian komunitas",
     "peopleLine": "Orang Anda, bukan paus",
-    "saleNote": "PEOPLE Mainnet Beta dibuka 10 Desember 2026: bayar dengan USDC atau USDT di Base; PPL dikreditkan di PEOPLE Mainnet Beta.",
-    "subheadline": "Luncurkan token untuk komunitas Anda dalam satu menit — tanpa kode. 10% setiap token untuk orang-orang Anda, dijamin.",
-    "betaBadge": "PEOPLE Mainnet Beta · buka 10 Des",
+    "saleNote": "PEOPLE jaringan utama Beta dibuka 10 Desember 2026: bayar dengan USDC atau USDT di Base; PPL dikreditkan di PEOPLE jaringan utama Beta.",
+    "subheadline": "Luncurkan aset untuk komunitas Anda dalam satu menit — tanpa kode. 10% setiap aset untuk orang-orang Anda, dijamin.",
+    "betaBadge": "PEOPLE jaringan utama Beta · buka 10 Des",
     "trustLine": "Hanya orang terverifikasi · satu orang, satu alamat · Dibangun di Base",
     "ctaWallet": "Buat dompet gratis",
     "countdown": {
@@ -55,16 +55,16 @@
       "minutes": "mnt",
       "seconds": "dtk",
       "dateLabel": "Buka",
-      "open": "Mainnet Beta sudah aktif."
+      "open": "jaringan utama Beta sudah aktif."
     }
   },
   "community": {
     "eyebrow": "10% dijamin untuk komunitas",
-    "title": "10% setiap token baru untuk orang Anda — dijamin",
-    "lead": "Saat peluncuran, kreator juga dapat mengirim sisa kurva yang belum terjual (hingga ~17%) ke pool alih-alih membakar — hingga 27% total.",
-    "statLabel": "dari pasokan setiap token baru masuk ke pool komunitasnya",
-    "statNote": "Pool diatur timelock PEOPLE dan dibayar ke orang terverifikasi seiring waktu, bukan instan; bukan janji yield.",
-    "footnote": "Biaya jaringan dibagi secara terpisah: {{community}}% ke pool komunitas, {{validators}}% ke validator.",
+    "title": "10% setiap aset baru untuk orang Anda — dijamin",
+    "lead": "Saat peluncuran, kreator juga dapat mengirim sisa kurva yang belum terjual (hingga ~17%) ke kolam alih-alih membakar — hingga 27% total.",
+    "statLabel": "dari pasokan setiap aset baru masuk ke kolam komunitasnya",
+    "statNote": "kolam diatur kunci waktu PEOPLE dan dibayar ke orang terverifikasi seiring waktu, bukan instan; bukan janji imbal hasil.",
+    "footnote": "Biaya jaringan dibagi secara terpisah: {{community}}% ke kolam komunitas, {{validators}}% ke validator.",
     "cta": "Ke mana biaya pergi",
     "href": "/how-it-works#hiw-fees"
   },
@@ -75,10 +75,10 @@
     "cta": "Mulai membuat",
     "cards": [
       {
-        "id": "token",
-        "title": "Luncurkan token klub atau komunitas dalam satu menit",
-        "body": "Pilih nama, ticker, gambar, dan pasokan. Bayar biaya peluncuran dengan PPL dan token langsung live di bonding curve-nya sendiri.",
-        "href": "/create/token"
+        "id": "aset",
+        "title": "Luncurkan aset klub atau komunitas dalam satu menit",
+        "body": "Pilih nama, kode, gambar, dan pasokan. Bayar biaya peluncuran dengan PPL dan aset langsung live di kurva harga-nya sendiri.",
+        "href": "/create/aset"
       },
       {
         "id": "nft",
@@ -89,7 +89,7 @@
       {
         "id": "funding",
         "title": "Kumpulkan dana untuk ide Anda",
-        "body": "Komunitas Anda membeli di curve sejak transaksi pertama, sehingga harga ditentukan oleh permintaan nyata, bukan oleh ronde privat.",
+        "body": "Komunitas Anda membeli di kurva sejak transaksi pertama, sehingga harga ditentukan oleh permintaan nyata, bukan oleh ronde privat.",
         "href": "/create"
       },
       {
@@ -108,11 +108,11 @@
       {
         "id": "community-share",
         "stat": "10%",
-        "title": "dari setiap token baru masuk ke pool komunitas token itu",
-        "body": "Saat peluncuran, kreator juga dapat mengirim sisa kurva yang belum terjual (hingga ~17%) ke pool alih-alih membakar — hingga 27% total. Bukan ke jaringan, bukan ke pencipta. Pool milik token itu sendiri, dibagi dengan orang-orang yang berpartisipasi."
+        "title": "dari setiap aset baru masuk ke kolam komunitas aset itu",
+        "body": "Saat peluncuran, kreator juga dapat mengirim sisa kurva yang belum terjual (hingga ~17%) ke kolam alih-alih membakar — hingga 27% total. Bukan ke jaringan, bukan ke pencipta. kolam milik aset itu sendiri, dibagi dengan orang-orang yang berpartisipasi."
       },
       {
-        "id": "vesting",
+        "id": "pembukaan bertahap",
         "stat": "180 hari",
         "title": "sebelum bagian pencipta terbuka sepenuhnya",
         "body": "Alokasi pencipta terbuka secara linear selama 180 hari, jadi tidak ada dump di hari pertama."
@@ -121,7 +121,7 @@
         "id": "fees",
         "stat": "0%",
         "title": "biaya jaringan dibakar — orang-orang menerimanya sebagai gantinya",
-        "body": "Setiap biaya dibagi antara validator, pool komunitas, treasury, likuiditas, dan Growth. Tidak ada yang dihancurkan untuk berpura-pura langka."
+        "body": "Setiap biaya dibagi antara validator, kolam komunitas, treasury, likuiditas, dan Growth. Tidak ada yang dihancurkan untuk berpura-pura langka."
       }
     ]
   },
@@ -147,16 +147,16 @@
     "title": "Jaringan PEOPLE, live",
     "blockHeight": "Tinggi blok",
     "chainLabel": "Chain",
-    "explorer": "Buka explorer",
+    "explorer": "Buka penjelajah",
     "unavailable": "Tinggi blok sedang tidak tersedia.",
     "collecting": "Membaca jaringan…",
     "note": "Blok live dari jaringan PEOPLE."
   },
   "final": {
-    "title": "PEOPLE Mainnet Beta dibuka 10 Desember. Kunci kursi Founding 1,000 Anda lebih awal.",
+    "title": "PEOPLE jaringan utama Beta dibuka 10 Desember. Kunci kursi Founding 1,000 Anda lebih awal.",
     "body": "Setiap laporan bug dan setiap pertanyaan yang membingungkan langsung masuk ke apa yang kami bangun selanjutnya.",
     "ctaWallet": "Buat dompet gratis",
-    "ctaExplore": "Lihat explorer",
+    "ctaExplore": "Lihat penjelajah",
     "socialLabel": "Ikuti kami",
     "ctaFounder": "Dapatkan nomor pendiri saya — gratis"
   }

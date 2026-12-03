@@ -35,14 +35,14 @@
     },
     "people-wallet": {
       "summary": "Dompet PPL non-kustodial di browser.",
-      "summarySocial": "Dompet PPL non-kustodial di browser, dengan login Google opsional.",
-      "summaryCloud": "Dompet PPL non-kustodial di browser, dengan login email opsional."
+      "summarySocial": "Dompet PPL non-kustodial di browser, dengan masuk Google opsional.",
+      "summaryCloud": "Dompet PPL non-kustodial di browser, dengan masuk surel opsional."
     },
     "people-explorer": {
-      "summary": "Blok, transaksi, alamat, token, dan NFT di jaringan uji publik."
+      "summary": "Blok, transaksi, alamat, aset, dan NFT di jaringan uji publik."
     },
     "people-peoplescan": {
-      "summary": "Penjelajah blok PEOPLE independen buatan komunitas: telusuri blok, transaksi, token, NFT, dan kontrak di jaringan uji."
+      "summary": "Penjelajah blok PEOPLE independen buatan komunitas: telusuri blok, transaksi, aset, NFT, dan kontrak di jaringan uji."
     }
   }
 }

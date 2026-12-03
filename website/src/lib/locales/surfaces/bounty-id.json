@@ -4,15 +4,15 @@
   "hero": {
     "eyebrow": "DAPATKAN PPL",
     "title": "Dapatkan PPL bersama PEOPLE",
-    "lead": "Satu tempat untuk nomor pendiri, poin, tautan rujukan pribadi, bounty, dan kumpulan hadiah komunitas.",
+    "lead": "Satu tempat untuk nomor pendiri, poin, tautan rujukan pribadi, hadiah, dan kumpulan hadiah komunitas.",
     "ctaEarn": "Mulai dapatkan",
     "ctaSale": "Buka penjualan PPL",
-    "disclaimer": "PEOPLE Mainnet Beta. Poin dan hadiah bersifat sementara, memerlukan verifikasi manusia, dan bukan janji pendapatan."
+    "disclaimer": "PEOPLE jaringan utama Beta. Poin dan hadiah bersifat sementara, memerlukan verifikasi manusia, dan bukan janji pendapatan."
   },
   "countdown": {
     "eyebrow": "PENJUALAN PPL · 1 DESEMBER 2026",
     "title": "Hitung mundur penjualan PPL",
-    "lead": "Penjualan PPL publik dibuka pada 10 Desember 2026 sebagai PEOPLE Mainnet Beta. Anda membayar dengan USDC atau USDT di Base, dan PPL langsung dikreditkan ke alamat Anda di PEOPLE Mainnet Beta.",
+    "lead": "Penjualan PPL publik dibuka pada 10 Desember 2026 sebagai PEOPLE jaringan utama Beta. Anda membayar dengan USDC atau USDT di Base, dan PPL langsung dikreditkan ke alamat Anda di PEOPLE jaringan utama Beta.",
     "days": "hari",
     "hours": "jam",
     "minutes": "menit",
@@ -43,7 +43,7 @@
   "tasks": {
     "eyebrow": "POIN",
     "title": "Poin dan tugas Anda",
-    "lead": "Poin diberikan untuk tindakan nyata setelah verifikasi manusia. Membeli PPL dan mengikuti airdrop tidak diberi hadiah.",
+    "lead": "Poin diberikan untuk tindakan nyata setelah verifikasi manusia. Membeli PPL dan mengikuti bagi-bagi tidak diberi hadiah.",
     "yourPoints": "Poin Anda",
     "yourNumber": "Nomor pendiri",
     "notFounder": "Masuk dan klaim nomor pendiri untuk mulai mendapatkan poin.",
@@ -57,19 +57,19 @@
   },
   "taskItems": [
     {
-      "id": "swap",
+      "id": "tukar",
       "label": "Tukar PPL",
-      "href": "/swap"
+      "href": "/tukar"
     },
     {
-      "id": "stake",
-      "label": "Stake PPL",
-      "href": "/staking"
+      "id": "simpan",
+      "label": "simpan PPL",
+      "href": "/penyimpanan"
     },
     {
       "id": "token_launch",
-      "label": "Luncurkan token",
-      "href": "/create/token"
+      "label": "Luncurkan aset",
+      "href": "/create/aset"
     },
     {
       "id": "nft_mint",
@@ -79,7 +79,7 @@
     {
       "id": "governance_vote",
       "label": "Voting di tata kelola",
-      "href": "/governance"
+      "href": "/tata kelola"
     },
     {
       "id": "discover_reaction",
@@ -94,12 +94,12 @@
     {
       "id": "invite",
       "label": "Undang orang terverifikasi",
-      "href": "#referral"
+      "href": "#undangan"
     }
   ],
   "referral": {
     "eyebrow": "RUJUKAN",
-    "title": "Undang orang dan dapatkan dari Growth Pool",
+    "title": "Undang orang dan dapatkan dari Growth kolam",
     "lead": "Dua level: L1 untuk undangan langsung dan L2 untuk undangan mereka. Poin hanya dikreditkan untuk undangan terverifikasi yang melakukan tindakan nyata.",
     "l1": "L1 · undangan langsung",
     "points": "poin",
@@ -107,25 +107,25 @@
     "l2Value": "{{percent}} dari poin rujukan undangan L1 (L2)",
     "poolLabel": "Kumpulan rujukan musim 1",
     "poolValue": "6M PPL",
-    "vestingLabel": "Vesting",
+    "vestingLabel": "pembukaan bertahap",
     "vestingValue": "10% langsung, sisanya selama 52 minggu, dengan syarat aktivitas.",
     "yourLink": "Tautan rujukan pribadi Anda",
     "signIn": "Masuk dan klaim nomor pendiri untuk mendapatkan tautan pribadi.",
     "cabinet": "Buka kabinet mitra",
-    "growthNote": "Pembayaran rujukan Growth berasal dari Growth Pool: 15% biaya jaringan yang memenuhi syarat. Bobot L1 dan L2 adalah 70/30 dari anggaran itu."
+    "growthNote": "Pembayaran rujukan Growth berasal dari Growth kolam: 15% biaya jaringan yang memenuhi syarat. Bobot L1 dan L2 adalah 70/30 dari anggaran itu."
   },
   "bounties": {
-    "eyebrow": "BOUNTY",
-    "title": "Bounty",
+    "eyebrow": "hadiah",
+    "title": "hadiah",
     "lead": "Cara tambahan untuk mendapatkan PPL dari kumpulan Komunitas dan hadiah.",
-    "bugTitle": "Bounty bug",
+    "bugTitle": "hadiah bug",
     "bugBody": "Laporkan kerentanan atau bug produk dengan tombol bug di halaman mana pun. Laporan yang diterima diberi hadiah poin pendiri.",
     "bugCta": "Laporkan bug",
-    "creatorTitle": "Bounty rujukan pembuat token",
-    "creatorBody": "Penerbit dapat secara opsional menyisihkan 5% pasokan (maksimum 10%) untuk hadiah undangan, dengan bounty undangan default 5% dari pembelian undangan.",
-    "creatorCta": "Luncurkan token",
-    "contentTitle": "Bounty konten dan komunitas",
-    "contentBody": "Ikuti papan tugas dan pengumuman. Bounty baru hanya ditambahkan jika memiliki anggaran dan aturan nyata."
+    "creatorTitle": "hadiah rujukan pembuat aset",
+    "creatorBody": "Penerbit dapat secara opsional menyisihkan 5% pasokan (maksimum 10%) untuk hadiah undangan, dengan hadiah undangan default 5% dari pembelian undangan.",
+    "creatorCta": "Luncurkan aset",
+    "contentTitle": "hadiah konten dan komunitas",
+    "contentBody": "Ikuti papan tugas dan pengumuman. hadiah baru hanya ditambahkan jika memiliki anggaran dan aturan nyata."
   },
   "tokenomics": {
     "eyebrow": "PENDANAAN",
@@ -136,9 +136,9 @@
     "communityNote": "Dirilis selama 6 tahun.",
     "seasonLabel": "Musim 1 (usulan)",
     "seasonValue": "20M PPL selama 3 bulan",
-    "vestingLabel": "Vesting",
+    "vestingLabel": "pembukaan bertahap",
     "vestingValue": "10% langsung, sisanya selama 12 bulan, dengan syarat aktivitas.",
-    "growthLabel": "Growth Pool",
+    "growthLabel": "Growth kolam",
     "growthValue": "15% biaya jaringan yang memenuhi syarat",
     "sourceCta": "Baca tokenomi"
   },

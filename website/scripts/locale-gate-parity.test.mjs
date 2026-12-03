@@ -7,16 +7,12 @@ import assert from "node:assert/strict";
 import { existsSync, readdirSync, statSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { listSurfaceIds, loadSurface, flattenStrings } from "./surface-i18n-audit.mjs";
+import { listSurfaceIds, loadSurface, flattenStrings, STRICT_GATE_LANGS } from "./surface-i18n-audit.mjs";
 import { en } from "../src/lib/locales/en.ts";
-import { ru } from "../src/lib/locales/ru.ts";
-import { es } from "../src/lib/locales/es.ts";
-import { zh } from "../src/lib/locales/zh.ts";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const appDir = join(root, "src/app");
-const GATE = ["ru", "zh", "es"];
-const TS = { en, ru, es, zh };
+const GATE = STRICT_GATE_LANGS;
 
 function extractPlaceholders(s) {
   const out = new Set();
@@ -64,7 +60,11 @@ function hrefResolves(href) {
   return false;
 }
 
-function iterateSources() {
+async function localeTable(lang) {
+  return (await import(`../src/lib/locales/${lang}.ts`))[lang];
+}
+
+async function iterateSources() {
   const sources = [];
   for (const surface of listSurfaceIds()) {
     for (const lang of GATE) {
@@ -75,14 +75,14 @@ function iterateSources() {
     }
   }
   for (const lang of GATE) {
-    sources.push({ rel: `locales/${lang}.ts`, data: TS[lang], en: TS.en });
+    sources.push({ rel: `locales/${lang}.ts`, data: await localeTable(lang), en: en });
   }
   return sources;
 }
 
-test("gate locales: href and path values match English", () => {
+test("gate locales: href and path values match English", async () => {
   const problems = [];
-  for (const { rel, data, en: enData } of iterateSources()) {
+  for (const { rel, data, en: enData } of await iterateSources()) {
     const enMap = flattenStrings(enData);
     for (const [path, value] of flattenStrings(data)) {
       if (!isHrefLike(path, value)) continue;
@@ -96,9 +96,9 @@ test("gate locales: href and path values match English", () => {
   assert.deepEqual(problems, [], problems.slice(0, 30).join("\n"));
 });
 
-test("gate locales: placeholder sets match English", () => {
+test("gate locales: placeholder sets match English", async () => {
   const problems = [];
-  for (const { rel, data, en: enData } of iterateSources()) {
+  for (const { rel, data, en: enData } of await iterateSources()) {
     const enMap = flattenStrings(enData);
     for (const [path, value] of flattenStrings(data)) {
       const enValue = enMap.get(path);
@@ -111,10 +111,10 @@ test("gate locales: placeholder sets match English", () => {
   assert.deepEqual(problems, [], problems.slice(0, 30).join("\n"));
 });
 
-test("gate locales: internal hrefs resolve to app routes", () => {
+test("gate locales: internal hrefs resolve to app routes", async () => {
   const problems = [];
   const seen = new Set();
-  for (const { rel, data } of iterateSources()) {
+  for (const { rel, data } of await iterateSources()) {
     for (const [, value] of flattenStrings(data)) {
       if (!isHrefLike("", value)) continue;
       const v = value.trim();

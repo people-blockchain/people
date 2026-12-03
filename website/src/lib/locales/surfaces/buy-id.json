@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Beli PPL",
-    "description": "PPL adalah token jaringan PEOPLE. Harganya mengikuti rumus yang dipublikasikan sebelumnya dan naik seiring PPL terjual. Hanya orang terverifikasi yang bisa membeli. Pembelian bersifat final."
+    "description": "PPL adalah aset jaringan PEOPLE. Harganya mengikuti rumus yang dipublikasikan sebelumnya dan naik seiring PPL terjual. Hanya orang terverifikasi yang bisa membeli. Pembelian bersifat final."
   },
   "hero": {
     "eyebrow": "Penjualan PPL",
     "headline": "Semakin awal Anda membeli, semakin rendah harganya.",
     "lead": "Setiap pembelian menaikkan kurva, jadi pembeli berikutnya membayar lebih mahal. Itulah mengapa pembukaan penting. Anda dapat jual kembali setelah 30 hari.",
-    "subUpcoming": "Penjualan PPL dibuka pada {date} sebagai PEOPLE Mainnet Beta.",
+    "subUpcoming": "Penjualan PPL dibuka pada {date} sebagai PEOPLE jaringan utama Beta.",
     "subWhitelist": "Penjualan PPL sudah dibuka. Hanya orang terverifikasi yang bisa membeli.",
     "subOpen": "Penjualan PPL sudah dibuka. Siapa pun yang terverifikasi bisa membeli.",
     "subEnded": "Penjualan PPL telah berakhir.",
@@ -31,15 +31,15 @@
       {
         "before": "Frasa pemulihan, gas, dan selusin langkah sebelum tindakan pertama.",
         "after": "Buat atau hubungkan dompet.",
-        "afterSocial": "Masuk dengan Google atau email, seperti aplikasi biasa.",
-        "afterCloud": "Masuk dengan email, seperti aplikasi biasa."
+        "afterSocial": "Masuk dengan Google atau surel, seperti aplikasi biasa.",
+        "afterCloud": "Masuk dengan surel, seperti aplikasi biasa."
       },
       {
         "before": "Bot dan akun palsu di samping orang sungguhan.",
         "after": "Hanya orang terverifikasi: satu orang, satu alamat."
       },
       {
-        "before": "Sebagian besar token jatuh ke orang dalam sebelum yang lain.",
+        "before": "Sebagian besar aset jatuh ke orang dalam sebelum yang lain.",
         "after": "{communityPct} dari seluruh PPL untuk komunitas. Tim mendapat {teamPct}, dibuka bertahap selama {teamVesting}."
       }
     ]
@@ -48,7 +48,7 @@
     "eyebrow": "Apa itu PPL",
     "title": "PPL dalam tiga baris",
     "lines": [
-      "PPL adalah token jaringan PEOPLE.",
+      "PPL adalah aset jaringan PEOPLE.",
       "Harganya mengikuti formula yang dipublikasikan sejak awal: naik saat PPL dibeli dan turun saat PPL dijual kembali.",
       "PEOPLE tidak menetapkan atau menaikkan harga. Tidak ada yang menggesernya secara manual."
     ],
@@ -58,7 +58,7 @@
     "chartEnd": "{price} saat kurva ditutup",
     "axisSold": "PPL terjual",
     "detailsToggle": "Detail: formulanya",
-    "details": "Ini adalah kurva harga (bonding curve): harga = {start} × e^(k·x), dengan x = jutaan PPL yang terjual dan k = ln(50)/100. Setiap pembelian menggeser harga naik di sepanjang kurva, setiap penjualan kembali menggesernya turun. Ada {supply} PPL di kurva. Kurva ditutup saat {graduation} sudah terkumpul (sekitar {end} per PPL) atau {term} setelah pembukaan, mana yang lebih dulu."
+    "details": "Ini adalah kurva harga (kurva harga): harga = {start} × e^(k·x), dengan x = jutaan PPL yang terjual dan k = ln(50)/100. Setiap pembelian menggeser harga naik di sepanjang kurva, setiap penjualan kembali menggesernya turun. Ada {supply} PPL di kurva. Kurva ditutup saat {batas kelulusan} sudah terkumpul (sekitar {end} per PPL) atau {term} setelah pembukaan, mana yang lebih dulu."
   },
   "how": {
     "eyebrow": "Cara membeli",
@@ -74,7 +74,7 @@
       },
       {
         "title": "PPL langsung ke dompet PEOPLE Anda",
-        "body": "Anda membayar dengan USDC atau USDT, dan PPL langsung dikreditkan ke alamat Anda di PEOPLE Mainnet Beta."
+        "body": "Anda membayar dengan USDC atau USDT, dan PPL langsung dikreditkan ke alamat Anda di PEOPLE jaringan utama Beta."
       }
     ],
     "verifyLink": "Cara verifikasi"
@@ -127,10 +127,10 @@
     "details": [
       "Cadangan adalah USDC yang disimpan di kontrak penjualan. Penjualan kembali dibayar dari sini, dan biayanya tetap di sini. Makin kecil cadangan, makin kecil batas harian penjualan kembali. Setelah kurva ditutup, penjualan kembali tetap berjalan sampai cadangan dipindahkan ke likuiditas.",
       "Cadangan hanya keluar dari kontrak sebagai likuiditas PPL, saat kurva ditutup atau saat jaringan PEOPLE diluncurkan, dan hanya setelah pemberitahuan publik {releaseDays} hari. Selama masa pemberitahuan, pembelian baru berhenti, tetapi penjualan kembali tetap berjalan.",
-      "Kas: dompet multisig ({signersM} dari {signersN} tanda tangan) yang menerima {treasuryPct} sisa dari setiap pembelian.",
-      "Multisig dapat menjeda pembelian dan penjualan kembali serta mengatur perlindungan spam dalam batas tetap dengan jeda 48 jam: jumlah pembelian dan penjualan kembali per hari dan jumlah minimum. Multisig tidak dapat menarik cadangan untuk dirinya sendiri: cadangan hanya bisa dipindahkan ke kontrak likuiditas PPL yang diumumkan 30 hari sebelumnya. Multisig tidak dapat mengubah rumus, batas per alamat, atau biaya, maupun memperpanjang penjualan.",
-      "Penjualan berlangsung sampai {graduation} terkumpul atau {term} setelah pembukaan, mana yang lebih dulu. PPL yang tidak terjual masuk ke Community Pool. Pembelian bersifat final.",
-      "Tim: {teamPct} dari seluruh PPL. Tidak ada selama {cliff} pertama, lalu bulanan selama {linear}, dihitung sejak peluncuran jaringan penuh."
+      "Kas: dompet multi-tanda tangan ({signersM} dari {signersN} tanda tangan) yang menerima {treasuryPct} sisa dari setiap pembelian.",
+      "multi-tanda tangan dapat menjeda pembelian dan penjualan kembali serta mengatur perlindungan spam dalam batas tetap dengan jeda 48 jam: jumlah pembelian dan penjualan kembali per hari dan jumlah minimum. multi-tanda tangan tidak dapat menarik cadangan untuk dirinya sendiri: cadangan hanya bisa dipindahkan ke kontrak likuiditas PPL yang diumumkan 30 hari sebelumnya. multi-tanda tangan tidak dapat mengubah rumus, batas per alamat, atau biaya, maupun memperpanjang penjualan.",
+      "Penjualan berlangsung sampai {batas kelulusan} terkumpul atau {term} setelah pembukaan, mana yang lebih dulu. PPL yang tidak terjual masuk ke Community kolam. Pembelian bersifat final.",
+      "Tim: {teamPct} dari seluruh PPL. Tidak ada selama {waktu tunggu} pertama, lalu bulanan selama {linear}, dihitung sejak peluncuran jaringan penuh."
     ]
   },
   "faq": {
@@ -143,7 +143,7 @@
       },
       {
         "q": "Kapan saya bisa mengirim PPL ke orang lain?",
-        "a": "PPL dikreditkan di PEOPLE Mainnet Beta tepat setelah pembelian Anda. Ini adalah mainnet PEOPLE yang sesungguhnya pada tahap awal yang kami sebut beta, sehingga beberapa batas masih berlaku. Pada awalnya jaringan hanya menerima PPL: transfer antar orang dibuka setelah sekitar 1.000 peserta terverifikasi. Sampai saat itu Anda dapat menjual PPL kembali ke cadangan sesuai aturan di atas."
+        "a": "PPL dikreditkan di PEOPLE jaringan utama Beta tepat setelah pembelian Anda. Ini adalah jaringan utama PEOPLE yang sesungguhnya pada tahap awal yang kami sebut beta, sehingga beberapa batas masih berlaku. Pada awalnya jaringan hanya menerima PPL: transfer antar orang dibuka setelah sekitar 1.000 peserta terverifikasi. Sampai saat itu Anda dapat menjual PPL kembali ke cadangan sesuai aturan di atas."
       },
       {
         "q": "Dari jaringan mana saya bisa membayar?",
@@ -170,7 +170,7 @@
     "notes": [
       {
         "marker": "*",
-        "text": "PPL adalah token utilitas jaringan PEOPLE. Selama penjualan, harganya mengikuti formula yang dipublikasikan; setelah itu pasar yang menentukan, dan harga bisa turun maupun naik. PPL bukan efek, bukan saham perusahaan, bukan simpanan, dan bukan produk investasi. Tidak ada keuntungan, imbal hasil, atau pengembalian apa pun yang dijanjikan atau dijamin. Angka yang ditampilkan sebelum pembelian adalah perkiraan; jumlah pastinya dikonfirmasi on-chain sebelum Anda menandatangani. Tidak ada isi halaman ini yang merupakan nasihat investasi, hukum, atau pajak."
+        "text": "PPL adalah aset utilitas jaringan PEOPLE. Selama penjualan, harganya mengikuti formula yang dipublikasikan; setelah itu pasar yang menentukan, dan harga bisa turun maupun naik. PPL bukan efek, bukan saham perusahaan, bukan simpanan, dan bukan produk investasi. Tidak ada keuntungan, imbal hasil, atau pengembalian apa pun yang dijanjikan atau dijamin. Angka yang ditampilkan sebelum pembelian adalah perkiraan; jumlah pastinya dikonfirmasi di rantai sebelum Anda menandatangani. Tidak ada isi halaman ini yang merupakan nasihat investasi, hukum, atau pajak."
       },
       {
         "marker": "**",
@@ -178,7 +178,7 @@
       },
       {
         "marker": "***",
-        "text": "Peninjauan berbantuan AI yang disebut di atas dijalankan oleh tim proyek. Itu bukan audit keamanan, dan belum ada audit eksternal. Program bug bounty mengurangi risiko tetapi tidak menghilangkannya: tidak ada peninjauan yang bisa membuktikan perangkat lunak bebas cacat."
+        "text": "Peninjauan berbantuan AI yang disebut di atas dijalankan oleh tim proyek. Itu bukan audit keamanan, dan belum ada audit eksternal. Program bug hadiah mengurangi risiko tetapi tidak menghilangkannya: tidak ada peninjauan yang bisa membuktikan perangkat lunak bebas cacat."
       }
     ]
   },
@@ -186,13 +186,13 @@
     "price": "Harga saat ini",
     "priceStartHint": "Mulai dari {start}",
     "raised": "Terkumpul",
-    "raisedTarget": "dari {target} menuju graduation",
+    "raisedTarget": "dari {target} menuju batas kelulusan",
     "sold": "PPL terjual",
     "soldTarget": "dari {supply} di kurva",
     "buyers": "Pembeli",
     "none": "—",
     "notOpenYet": "Belum dibuka",
-    "progressLabel": "Progres menuju graduation di {target}",
+    "progressLabel": "Progres menuju batas kelulusan di {target}",
     "saleStatus": "Status penjualan",
     "whitelistStatus": "Daftar putih: hanya pengguna terverifikasi",
     "openStatus": "Terbuka",
@@ -210,7 +210,7 @@
     "stableLabel": "Anda membayar dengan",
     "avgPrice": "Harga rata-rata",
     "priceAfter": "Harga setelah pembelian Anda",
-    "estimate": "Ini perkiraan. Jumlah pastinya dikonfirmasi on-chain sebelum Anda menandatangani.",
+    "estimate": "Ini perkiraan. Jumlah pastinya dikonfirmasi di rantai sebelum Anda menandatangani.",
     "limitPerBuy": "{min}–{max} per pembelian",
     "limitPerDay": "Hingga {amount} per alamat dalam jendela geser 24 jam",
     "cooldown": "Jeda {seconds} detik antarpembelian",
@@ -223,9 +223,9 @@
     "payOnBase": "Bayar di Base",
     "payFromOther": "Bayar dari jaringan lain",
     "basePayHint": "Penjualan di Base. Bayar dengan USDC atau USDT — USDT dikonversi ke USDC dulu.",
-    "bridgeHint": "Pilih jaringan dan token Anda di widget di bawah. Token ditukar otomatis menjadi USDC di Base (melalui LI.FI); lalu konfirmasi pembelian.",
+    "bridgeHint": "Pilih jaringan dan aset Anda di widget di bawah. aset ditukar otomatis menjadi USDC di Base (melalui LI.FI); lalu konfirmasi pembelian.",
     "stableUsdtOption": "USDT (dikonversi ke USDC)",
-    "usdtConvertHint": "Bayar dengan USDT: dikonversi ke USDC dulu, pembelian memakai USDC. Biaya swap kecil.",
+    "usdtConvertHint": "Bayar dengan USDT: dikonversi ke USDC dulu, pembelian memakai USDC. Biaya tukar kecil.",
     "usdtSwapTitle": "Konversi USDT ke USDC",
     "usdtSwapAwaiting": "Konversi USDT di atas untuk membuka tombol beli.",
     "usdtSwapReady": "Terkonversi. Selesaikan pembelian dalam USDC di bawah.",
@@ -235,8 +235,8 @@
     "autoBuyReceived": "Pembayaran diterima — konfirmasikan pembelian PPL senilai {amount} di dompet Anda.",
     "autoBuyBelowMin": "Pembayaran diterima ({amount}), tetapi di bawah pembelian minimum {min}. Tambahkan dana untuk melanjutkan.",
     "autoBuyCta": "Beli di {chain}",
-    "testnetNote": "Mode uji: jaringan Base Sepolia, token uji tanpa nilai nyata.",
-    "testModeNote": "Mode uji: token TEST USDC / TEST USDT tidak bernilai.",
+    "testnetNote": "Mode uji: jaringan Base Sepolia, aset uji tanpa nilai nyata.",
+    "testModeNote": "Mode uji: aset TEST USDC / TEST USDT tidak bernilai.",
     "faucetButton": "Dapatkan USDC uji",
     "faucetSwitching": "Konfirmasi pergantian jaringan di dompet Anda…",
     "faucetMinting": "Konfirmasi pencetakan di dompet Anda…",
@@ -257,7 +257,7 @@
     "closedNoteAddress": "Alamat kontrak akan dipublikasikan lebih dulu di sini — beli hanya melalui alamat itu.",
     "notifyMe": "Dapatkan pengumuman pembukaan di Telegram",
     "stepSwitch": "Alihkan dompet Anda ke jaringan Base…",
-    "stepApprove": "Langkah 1 dari 2: izinkan {amount} {token} di dompet Anda.",
+    "stepApprove": "Langkah 1 dari 2: izinkan {amount} {aset} di dompet Anda.",
     "stepBuy": "Langkah 2 dari 2: konfirmasi pembelian di dompet Anda.",
     "stepPending": "Menunggu konfirmasi jaringan Base…",
     "success": "Selesai. Anda membeli {ppl} PPL.",
@@ -267,45 +267,45 @@
     "limitHit": "Batas penjualan menghentikan pembelian ini (per pembelian, per hari, atau jeda antarpembelian). Tidak ada yang dibeli.",
     "txFailed": "Transaksi gagal: {reason}. Tidak ada PPL yang dibeli.",
     "tryAgain": "Coba lagi",
-    "balanceLine": "Di dompet Anda di Base: {balance} {token} · {eth} ETH",
-    "notEnoughToken": "{token} di Base tidak cukup: Anda punya {have}, perlu {need}.",
+    "balanceLine": "Di dompet Anda di Base: {balance} {aset} · {eth} ETH",
+    "notEnoughToken": "{aset} di Base tidak cukup: Anda punya {have}, perlu {need}.",
     "needGas": "Anda perlu sedikit ETH di Base untuk membayar biaya jaringan (biasanya sekitar US$0,01).",
     "riskTitle": "Peringatan risiko",
     "riskBody": "Kripto berisiko: harga bisa turun, Anda mungkin tidak bisa langsung menjual, dan pembelian tidak dapat dikembalikan. Gunakan hanya uang yang sanggup Anda rugikan.",
     "riskMoreToggle": "Semua risiko",
-    "riskMore": "Selain itu: PPL dikreditkan di PEOPLE Mainnet Beta tepat setelah pembelian, dan transfer antar orang dibuka setelah sekitar 1.000 peserta terverifikasi. Penjualan kembali ke cadangan hanya untuk pengguna terverifikasi, 30 hari setelah setiap pembelian dan dalam batas harian. Kontrak penjualan baru ditinjau oleh model AI; belum ada audit eksternal. Multisig proyek dapat menjeda pembelian dan penjualan kembali.",
-    "saleTermsNote": "Penjualan berlangsung hingga habis terjual (kurva tutup saat $4M terkumpul) atau 24 bulan sejak dibuka, mana yang lebih dulu. Tidak ada perpanjangan. PPL yang tidak terjual masuk ke Community Pool. Tidak ada pengembalian dana: setiap pembelian bersifat final.",
+    "riskMore": "Selain itu: PPL dikreditkan di PEOPLE jaringan utama Beta tepat setelah pembelian, dan transfer antar orang dibuka setelah sekitar 1.000 peserta terverifikasi. Penjualan kembali ke cadangan hanya untuk pengguna terverifikasi, 30 hari setelah setiap pembelian dan dalam batas harian. Kontrak penjualan baru ditinjau oleh model AI; belum ada audit eksternal. multi-tanda tangan proyek dapat menjeda pembelian dan penjualan kembali.",
+    "saleTermsNote": "Penjualan berlangsung hingga habis terjual (kurva tutup saat $4M terkumpul) atau 24 bulan sejak dibuka, mana yang lebih dulu. Tidak ada perpanjangan. PPL yang tidak terjual masuk ke Community kolam. Tidak ada pengembalian dana: setiap pembelian bersifat final.",
     "termsAgree": "Dengan membeli, Anda menyetujui {terms}.",
     "termsLink": "Ketentuan",
     "help": "Butuh bantuan? {support}",
     "supportLink": "Dukungan",
     "noWalletHint": "Belum punya dompet? Buat atau impor PEOPLE Wallet, atau hubungkan MetaMask / WalletConnect. Untuk membayar, Anda perlu USDC di Base di dompet itu.",
-    "sellBackTerms": "Penjualan kembali ke cadangan hanya untuk pengguna terverifikasi. Setiap pembelian dapat dijual kembali 30 hari setelahnya, dengan harga kurva pada saat penjualan. Batas: 2% dari cadangan dalam setiap jendela geser 24 jam untuk semua orang bersama, dan $2.000 per alamat dalam jendela geser 24 jam. PPL kembali ke dompet penjualan di PEOPLE Mainnet Beta dan tidak dibakar. Biaya 1,5%; 3% hanya untuk bagian penjualan kembali dalam 24 jam itu yang melebihi 1% cadangan. Tetap buka setelah kurva ditutup, sampai cadangan dipindahkan ke likuiditas. Dana diterima dalam USDC di jaringan Base.",
+    "sellBackTerms": "Penjualan kembali ke cadangan hanya untuk pengguna terverifikasi. Setiap pembelian dapat dijual kembali 30 hari setelahnya, dengan harga kurva pada saat penjualan. Batas: 2% dari cadangan dalam setiap jendela geser 24 jam untuk semua orang bersama, dan $2.000 per alamat dalam jendela geser 24 jam. PPL kembali ke dompet penjualan di PEOPLE jaringan utama Beta dan tidak dibakar. Biaya 1,5%; 3% hanya untuk bagian penjualan kembali dalam 24 jam itu yang melebihi 1% cadangan. Tetap buka setelah kurva ditutup, sampai cadangan dipindahkan ke likuiditas. Dana diterima dalam USDC di jaringan Base.",
     "feesTitle": "Biaya dan waktu",
-    "feesBody": "Biaya: biaya jaringan Base (gas), dibayar dengan ETH — biasanya sekitar $0,01; biaya swap atau bridge LI.FI — ditampilkan di widget sebelum konfirmasi; biaya penjualan kembali ke cadangan — 1,5%, dan 3% hanya untuk bagian penjualan kembali dalam jendela geser 24 jam yang melebihi 1% cadangan.",
+    "feesBody": "Biaya: biaya jaringan Base (gas), dibayar dengan ETH — biasanya sekitar $0,01; biaya tukar atau bridge LI.FI — ditampilkan di widget sebelum konfirmasi; biaya penjualan kembali ke cadangan — 1,5%, dan 3% hanya untuk bagian penjualan kembali dalam jendela geser 24 jam yang melebihi 1% cadangan.",
     "timingBody": "Pembelian di Base dikonfirmasi dalam hitungan detik. Pembayaran dari jaringan lain biasanya tiba dalam 1–20 menit. Pembayaran penjualan kembali dikirim dalam USDC di jaringan Base.",
     "getUsdc": "Belum punya USDC? Beli di bursa lalu tarik ke jaringan Base, atau bayar dari jaringan lain di bawah. Anda juga perlu sedikit ETH di Base untuk biaya.",
-    "glossaryBase": "Base adalah jaringan berbiaya rendah yang dibangun di atas Ethereum. USDC dan USDT adalah stablecoin yang dipatok ke dolar AS. LI.FI adalah layanan yang menukar token dan memindahkannya antarjaringan.",
-    "phishing": "Satu-satunya alamat resmi penjualan ditampilkan di halaman ini. PEOPLE tidak pernah meminta frasa pemulihan (seed phrase) Anda dan tidak pernah mengirim tautan pembayaran lewat pesan pribadi.",
+    "glossaryBase": "Base adalah jaringan berbiaya rendah yang dibangun di atas Ethereum. USDC dan USDT adalah stablecoin yang dipatok ke dolar AS. LI.FI adalah layanan yang menukar aset dan memindahkannya antarjaringan.",
+    "phishing": "Satu-satunya alamat resmi penjualan ditampilkan di halaman ini. PEOPLE tidak pernah meminta frasa pemulihan (pemulihan phrase) Anda dan tidak pernah mengirim tautan pembayaran lewat pesan pribadi.",
     "stableUsdtDirectOption": "USDT di Base (bridged)",
     "payFromNetworks": "Berfungsi dari jaringan EVM (Ethereum, BNB Chain, Polygon, Arbitrum, Optimism, Avalanche, dan lainnya), Tron, dan Solana. TON tidak didukung.",
-    "bridgeSteps": "Langkah 1. Tukar token Anda menjadi USDC di Base di widget (biasanya 1–20 menit). Langkah 2. Beli PPL dengan tombol di bawah.",
+    "bridgeSteps": "Langkah 1. Tukar aset Anda menjadi USDC di Base di widget (biasanya 1–20 menit). Langkah 2. Beli PPL dengan tombol di bawah.",
     "solanaHint": "Membayar dari Solana atau Tron? Anda juga perlu alamat di Base untuk menerima USDC: hubungkan MetaMask, Trust Wallet, atau WalletConnect, atau buat/hubungkan dompet.",
     "bridgeClosed": "Pembayaran dari jaringan lain dibuka bersamaan dengan penjualan.",
-    "bridgeStatus": "Penukaran sedang berlangsung. Pantau di {link}.",
+    "bridgeStatus": "Penukaran sedang berlangsung. Pantau di {tautan}.",
     "bridgeFailed": "Penukaran tidak selesai. Periksa statusnya di scan.li.fi atau coba lagi.",
-    "bridgeFundsHint": "Jika widget menampilkan «dana tidak cukup», isi dompet di jaringan sumber dulu — jika tidak, swap tidak dapat dilanjutkan.",
+    "bridgeFundsHint": "Jika widget menampilkan «dana tidak cukup», isi dompet di jaringan sumber dulu — jika tidak, tukar tidak dapat dilanjutkan.",
     "bridgeToAddressName": "Dompet Anda di Base",
     "wrongNetwork": "Pembelian berlangsung di jaringan Base. Dompet Anda ada di jaringan lain.",
     "switchToBase": "Beralih ke Base",
     "switchRejected": "Jaringan tidak dialihkan. Pembelian memerlukan Base — coba lagi.",
     "embeddedNoBase": "PEOPLE Wallet belum bisa membayar di jaringan Base. Untuk membeli, hubungkan MetaMask, Trust Wallet, atau WalletConnect.",
-    "walletsSocial": "PEOPLE Wallet (masuk dengan Google atau email) · MetaMask · Trust Wallet · WalletConnect",
-    "noWalletHintSocial": "Belum punya dompet? Pilih Google atau email — PEOPLE Wallet akan dibuat untuk Anda. Untuk membayar, Anda memerlukan USDC di Base di dompet itu atau di dompet yang Anda hubungkan.",
+    "walletsSocial": "PEOPLE Wallet (masuk dengan Google atau surel) · MetaMask · Trust Wallet · WalletConnect",
+    "noWalletHintSocial": "Belum punya dompet? Pilih Google atau surel — PEOPLE Wallet akan dibuat untuk Anda. Untuk membayar, Anda memerlukan USDC di Base di dompet itu atau di dompet yang Anda hubungkan.",
     "solanaHintSocial": "Membayar dari Solana atau Tron? Anda juga memerlukan alamat di Base untuk menerima USDC: hubungkan MetaMask, Trust Wallet, atau WalletConnect, atau masuk dengan Google.",
-    "walletsCloud": "PEOPLE Wallet (masuk dengan email) · MetaMask · Trust Wallet · WalletConnect",
-    "solanaHintCloud": "Membayar dari Solana atau Tron? Anda juga memerlukan alamat di Base untuk menerima USDC: hubungkan MetaMask, Trust Wallet, atau WalletConnect, atau masuk dengan email.",
-    "noWalletHintCloud": "Belum punya dompet? Pilih email atau email — PEOPLE Wallet akan dibuat untuk Anda. Untuk membayar, Anda memerlukan USDC di Base di dompet itu atau di dompet yang Anda hubungkan."
+    "walletsCloud": "PEOPLE Wallet (masuk dengan surel) · MetaMask · Trust Wallet · WalletConnect",
+    "solanaHintCloud": "Membayar dari Solana atau Tron? Anda juga memerlukan alamat di Base untuk menerima USDC: hubungkan MetaMask, Trust Wallet, atau WalletConnect, atau masuk dengan surel.",
+    "noWalletHintCloud": "Belum punya dompet? Pilih surel atau surel — PEOPLE Wallet akan dibuat untuk Anda. Untuk membayar, Anda memerlukan USDC di Base di dompet itu atau di dompet yang Anda hubungkan."
   },
   "v2": {
     "banner": {
@@ -325,20 +325,20 @@
       "body": "Verifikasi via Telegram (nomor telepon) atau Human Passport untuk ikut serta.",
       "ctaVerify": "Verifikasi sekarang",
       "ctaSignIn": "Masuk untuk memverifikasi",
-      "confirmTitle": "Tersisa satu langkah on-chain",
+      "confirmTitle": "Tersisa satu langkah di rantai",
       "confirmBody": "Konfirmasi identitas terverifikasi Anda di Base untuk membuka pembelian.",
-      "ctaConfirm": "Konfirmasi on-chain",
-      "confirming": "Mengonfirmasi on-chain…",
-      "confirmed": "Terkonfirmasi on-chain. Anda bisa membeli.",
-      "error": "Tidak dapat mengonfirmasi on-chain. Coba lagi.",
+      "ctaConfirm": "Konfirmasi di rantai",
+      "confirming": "Mengonfirmasi di rantai…",
+      "confirmed": "Terkonfirmasi di rantai. Anda bisa membeli.",
+      "error": "Tidak dapat mengonfirmasi di rantai. Coba lagi.",
       "notEligible": "Akun ini belum memenuhi syarat verifikasi untuk membeli.",
       "connectWallet": "Hubungkan dompet untuk melanjutkan.",
-      "alreadyVerified": "Sudah terkonfirmasi on-chain."
+      "alreadyVerified": "Sudah terkonfirmasi di rantai."
     },
     "form": {
       "title": "Beli PPL",
       "network": "Jaringan",
-      "token": "Token",
+      "token": "aset",
       "amount": "Jumlah",
       "networkBase": "Base",
       "networkOther": "Jaringan lain",
@@ -373,7 +373,7 @@
     },
     "success": {
       "title": "Pembelian selesai",
-      "credited": "{ppl} PPL dikreditkan di PEOPLE Mainnet Beta ke {address}",
+      "credited": "{ppl} PPL dikreditkan di PEOPLE jaringan utama Beta ke {address}",
       "tx": "Lihat transaksi",
       "unlock": "Jual kembali terbuka pada {date}",
       "again": "Beli PPL lagi"
@@ -401,11 +401,11 @@
       "receive": "Anda menerima",
       "amount": "PPL yang dijual",
       "max": "Maksimum",
-      "burning": "Mengembalikan PPL ke dompet penjualan di PEOPLE Mainnet Beta…",
+      "burning": "Mengembalikan PPL ke dompet penjualan di PEOPLE jaringan utama Beta…",
       "attesting": "Memeriksa pengembalian…",
       "selling": "Membayar USDC di Base…",
       "done": "Penjualan selesai. USDC dibayar di Base.",
-      "payoutNote": "PPL kembali ke dompet penjualan di PEOPLE Mainnet Beta dan Anda menerima USDC di jaringan Base.",
+      "payoutNote": "PPL kembali ke dompet penjualan di PEOPLE jaringan utama Beta dan Anda menerima USDC di jaringan Base.",
       "error": "Penjualan tidak selesai. Coba lagi.",
       "rejected": "Anda menolak permintaan di dompet.",
       "notConfigured": "Penjualan belum tersedia.",

@@ -1,28 +1,28 @@
 {
   "tag": "TOKENOMIK",
   "title": "Pasokan PPL dan rencana peluncuran",
-  "lead": "Bagaimana satu miliar PPL tetap dialokasikan, dibuka, dan dijual sebelum dan sesudah PEOPLE Mainnet Beta. Angka sementara, tunduk pada tata kelola komunitas.",
+  "lead": "Bagaimana satu miliar PPL tetap dialokasikan, dibuka, dan dijual sebelum dan sesudah PEOPLE jaringan utama Beta. Angka sementara, tunduk pada tata kelola komunitas.",
   "banner": "Sementara — menunggu voting tata kelola komunitas.",
   "supplyTitle": "Pasokan tetap",
   "supplyBody": "Pasokan tetap 1.000.000.000 PPL (satu miliar). Tahun 1–4: inflasi 0% — tidak ada koin baru di luar jadwal buka. Dari tahun 5, emisi tambahan maks. 2% per tahun hanya lewat voting komunitas.",
-  "testnetNote": "Testnet internal memakai premine 1M PPL untuk eksperimen. Tidak dibawa — pencatatan Mainnet Beta mulai dari nol.",
+  "testnetNote": "Jaringan uji internal memakai premine 1M PPL untuk eksperimen. Tidak dibawa — pencatatan jaringan utama Beta mulai dari nol.",
   "allocationTitle": "Alokasi genesis",
   "allocationLead": "Enam bucket saat peluncuran. Ketuk atau arahkan kursor untuk melihat bagian, jumlah, dan jadwal buka.",
   "bucketLabels": {
     "community": "Komunitas & hadiah",
-    "validators": "Validator & staking",
+    "validators": "Validator & penyimpanan",
     "team": "Tim & pendiri",
     "treasury": "Perbendaharaan ekosistem (DAO)",
     "sale": "Penjualan komunitas",
     "liquidity": "Likuiditas"
   },
   "bucketNotes": {
-    "community": "35% genesis — pendiri, hadiah, duta dan airdrop hanya dari kolam ini (6 tahun).",
+    "community": "35% genesis — pendiri, hadiah, duta dan bagi-bagi hanya dari kolam ini (6 tahun).",
     "validators": "200M PPL (20%): tahun 1–4 membayar 6%, 5%, 5%, 4% dari total pasokan per tahun (60M / 50M / 50M / 40M PPL) plus 30% biaya jaringan.",
-    "team": "15% dari suplai: 0% saat peluncuran, cliff 6 bulan, lalu 18 bulan pembukaan bulanan linear (total 24 bulan).",
-    "treasury": "Hanya setelah vote DAO; di multisig.",
-    "sale": "Dijual di kurva publik di Base (PplCurveHub). PPL dikreditkan di PEOPLE Mainnet Beta segera setelah pembelian; transfer antar orang dibuka setelah sekitar 1.000 peserta terverifikasi.",
-    "liquidity": "Pool PPL/USDC saat graduation; token LP dikunci selama 24 bulan."
+    "team": "15% dari suplai: 0% saat peluncuran, waktu tunggu 6 bulan, lalu 18 bulan pembukaan bulanan linear (total 24 bulan).",
+    "treasury": "Hanya setelah vote DAO; di multi-tanda tangan.",
+    "sale": "Dijual di kurva publik di Base (PplCurveHub). PPL dikreditkan di PEOPLE jaringan utama Beta segera setelah pembelian; transfer antar orang dibuka setelah sekitar 1.000 peserta terverifikasi.",
+    "liquidity": "kolam PPL/USDC saat batas kelulusan; aset LP dikunci selama 24 bulan."
   },
   "donutTitle": "Alokasi",
   "shareLabel": "Bagian",
@@ -36,16 +36,16 @@
   "salePayTitle": "Cara Anda akan membayar",
   "salePayBody": "Di Base — dengan USDC atau USDT. Dari jaringan lain — melalui penukaran otomatis bawaan (LI.FI): jaringan EVM (Ethereum, BNB Chain, Polygon, Arbitrum, Optimism, Avalanche, dan lainnya), Tron, dan Solana berfungsi. TON tidak didukung. Dana diterima dalam USDC di jaringan Base.",
   "saleDeliveryTitle": "Cara menerima PPL",
-  "saleDeliveryBody": "PPL langsung dikreditkan ke alamat Anda di PEOPLE Mainnet Beta, tetapi Anda baru bisa mengirimkannya ke orang lain setelah sekitar 1.000 peserta terverifikasi. Hanya pengguna terverifikasi yang bisa menjual kembali, 30 hari setelah setiap pembelian.",
-  "curveTitle": "Kurva bonding",
-  "curveLead": "Kurva eksponensial: harga mulai $0,005 per PPL dan naik setiap pembelian, hingga batas $0,25 selama kurva terbuka. Graduation menutup kurva saat terkumpul $4M.",
-  "unsoldTitle": "Token tidak terjual",
-  "unsoldBody": "Penjualan berlangsung hingga habis terjual (kurva tutup saat $4M terkumpul) atau 24 bulan sejak dibuka, mana yang lebih dulu. Tidak ada perpanjangan. PPL yang tidak terjual masuk ke Community Pool. Tidak ada pengembalian dana: setiap pembelian bersifat final.",
+  "saleDeliveryBody": "PPL langsung dikreditkan ke alamat Anda di PEOPLE jaringan utama Beta, tetapi Anda baru bisa mengirimkannya ke orang lain setelah sekitar 1.000 peserta terverifikasi. Hanya pengguna terverifikasi yang bisa menjual kembali, 30 hari setelah setiap pembelian.",
+  "curveTitle": "Kurva harga",
+  "curveLead": "Kurva eksponensial: harga mulai $0,005 per PPL dan naik setiap pembelian, hingga batas $0,25 selama kurva terbuka. batas kelulusan menutup kurva saat terkumpul $4M.",
+  "unsoldTitle": "aset tidak terjual",
+  "unsoldBody": "Penjualan berlangsung hingga habis terjual (kurva tutup saat $4M terkumpul) atau 24 bulan sejak dibuka, mana yang lebih dulu. Tidak ada perpanjangan. PPL yang tidak terjual masuk ke Community kolam. Tidak ada pengembalian dana: setiap pembelian bersifat final.",
   "feeTitle": "Pembagian biaya jaringan",
   "feeLead": "Setiap biaya protokol di PEOPLE mengikuti Model A yang disetujui:",
-  "feeNote": "Setiap biaya protokol: 30% validator, 25% pool komunitas, 20% perbendaharaan, 10% likuiditas, 15% Growth, 0% dibakar.",
+  "feeNote": "Setiap biaya protokol: 30% validator, 25% kolam komunitas, 20% perbendaharaan, 10% likuiditas, 15% Growth, 0% dibakar.",
   "buybackTitle": "Buyback",
-  "buybackBody": "100% dari biaya peluncuran token dan NFT (USDC/USDT) masuk ke pembelian kembali PPL publik. Kontrak StableFeeGateway telah diimplementasikan dan di-deploy di testnet: setiap biaya peluncuran stablecoin masuk ke penerima pembelian kembali publik. 30% dari biaya jaringan masuk ke pembelian kembali PPL publik (treasury 20% + likuiditas 10%). Sisa 70% dari biaya jaringan masuk ke validator (30%), community pool (25%) dan Growth Pool (15%) — dan semuanya pada akhirnya kembali ke peserta. PPL yang dibeli kembali kemudian dibagi 30/25/20/10/15 oleh multisig treasury 2-of-3 — pembagian itu adalah kebijakan multisig yang dipublikasikan, bukan aturan yang diberlakukan on-chain.",
+  "buybackBody": "100% dari biaya peluncuran aset dan NFT (USDC/USDT) masuk ke pembelian kembali PPL publik. Kontrak StableFeeGateway telah diimplementasikan dan di-deploy di jaringan uji: setiap biaya peluncuran stablecoin masuk ke penerima pembelian kembali publik. 30% dari biaya jaringan masuk ke pembelian kembali PPL publik (treasury 20% + likuiditas 10%). Sisa 70% dari biaya jaringan masuk ke validator (30%), community kolam (25%) dan Growth kolam (15%) — dan semuanya pada akhirnya kembali ke peserta. PPL yang dibeli kembali kemudian dibagi 30/25/20/10/15 oleh multi-tanda tangan treasury 2-of-3 — pembagian itu adalah kebijakan multi-tanda tangan yang dipublikasikan, bukan aturan yang diberlakukan di rantai.",
   "contractsTitle": "Alamat kontrak",
   "contractsLead": "Setiap alamat dipublikasikan di sini begitu kontraknya ada — tanpa placeholder.",
   "contractRows": [
@@ -54,15 +54,15 @@
       "status": "Dipublikasikan sebelum penjualan dibuka"
     },
     {
-      "name": "Multisig penerima (multisig proyek)",
+      "name": "multi-tanda tangan penerima (multi-tanda tangan proyek)",
       "status": "Dipublikasikan sebelum penjualan dibuka"
     },
     {
-      "name": "Multisig treasury (2-dari-3)",
+      "name": "multi-tanda tangan treasury (2-dari-3)",
       "status": "Dipublikasikan saat peluncuran jaringan penuh"
     },
     {
-      "name": "Pengontrol vesting",
+      "name": "Pengontrol pembukaan bertahap",
       "status": "Dipublikasikan saat peluncuran jaringan penuh"
     },
     {
@@ -73,22 +73,22 @@
   "legendHint": "Klik item legenda untuk fokus pada irisan.",
   "feeSliceLabels": {
     "validators": "Validator",
-    "community": "Pool komunitas",
+    "community": "kolam komunitas",
     "treasury": "Perbendaharaan",
     "liquidity": "Likuiditas & ekosistem",
-    "growth": "Growth Pool",
+    "growth": "Growth kolam",
     "burn": "Bakar"
   },
   "emissionTitle": "Emisi dan hadiah validator",
-  "emissionLead": "Keamanan dibayar dari kolam validator dan biaya — tanpa mint baru di tahun 1–4.",
+  "emissionLead": "Keamanan dibayar dari kolam validator dan biaya — tanpa cetak baru di tahun 1–4.",
   "emissionBullets": [
     "Tahun 1–4: inflasi 0% — batas satu miliar tidak naik.",
     "Kolam validator: 200M PPL jadwal 6% / 5% / 5% / 4% pasokan (60M, 50M, 50M, 40M PPL di tahun 1–4) plus 30% setiap biaya protokol.",
-    "Pendiri, hadiah, duta dan airdrop hanya dari kolam komunitas 35%.",
+    "Pendiri, hadiah, duta dan bagi-bagi hanya dari kolam komunitas 35%.",
     "Dari tahun 5, emisi baru maks. 2% per tahun dan hanya lewat voting komunitas."
   ],
   "launchOrderTitle": "Urutan peluncuran",
-  "launchOrderBody": "Penjualan PPL dibuka pada 10 Desember 2026 sebagai PEOPLE Mainnet Beta. Transfer antar orang diaktifkan setelah sekitar 1.000 peserta terverifikasi.",
+  "launchOrderBody": "Penjualan PPL dibuka pada 10 Desember 2026 sebagai PEOPLE jaringan utama Beta. Transfer antar orang diaktifkan setelah sekitar 1.000 peserta terverifikasi.",
   "pplFeeTariffsLink": "Tarif biaya PPL",
   "explorerLink": "Penjelajah",
   "backToDocsLink": "Kembali ke dokumentasi",
@@ -97,9 +97,9 @@
   "salePublicCta": "Buka halaman /buy",
   "saleCurveBullets": [
     "100.000.000 PPL di kurva (10% pasokan); awal $0,005, kenaikan eksponensial, batas $0,25 hanya di kurva.",
-    "Penjualan berlangsung hingga habis terjual (kurva tutup saat $4M terkumpul) atau 24 bulan sejak dibuka, mana yang lebih dulu. Tidak ada perpanjangan. PPL yang tidak terjual masuk ke Community Pool. Tidak ada pengembalian dana: setiap pembelian bersifat final.",
-    "Dana 50% likuiditas terkunci / 50% multisig proyek; token LP terkunci 24 bulan.",
-    "Penjualan kembali ke cadangan hanya untuk pengguna terverifikasi. Setiap lot dapat dijual kembali setelah masa tunggu 30 hari, dengan harga kurva pada saat penjualan. Batas total: 2% dari cadangan dalam setiap jendela geser 24 jam untuk semua orang dan $2.000 per alamat dalam jendela geser 24 jam. Biaya 1,5% (3% hanya untuk bagian penjualan kembali dalam 24 jam itu yang melebihi 1% cadangan). Tetap buka setelah kurva ditutup, sampai cadangan dipindahkan ke likuiditas. Dana diterima dalam USDC di jaringan Base. PPL kembali ke dompet penjualan di PEOPLE Mainnet Beta; tidak ada yang dibakar.",
+    "Penjualan berlangsung hingga habis terjual (kurva tutup saat $4M terkumpul) atau 24 bulan sejak dibuka, mana yang lebih dulu. Tidak ada perpanjangan. PPL yang tidak terjual masuk ke Community kolam. Tidak ada pengembalian dana: setiap pembelian bersifat final.",
+    "Dana 50% likuiditas terkunci / 50% multi-tanda tangan proyek; aset LP terkunci 24 bulan.",
+    "Penjualan kembali ke cadangan hanya untuk pengguna terverifikasi. Setiap lot dapat dijual kembali setelah masa tunggu 30 hari, dengan harga kurva pada saat penjualan. Batas total: 2% dari cadangan dalam setiap jendela geser 24 jam untuk semua orang dan $2.000 per alamat dalam jendela geser 24 jam. Biaya 1,5% (3% hanya untuk bagian penjualan kembali dalam 24 jam itu yang melebihi 1% cadangan). Tetap buka setelah kurva ditutup, sampai cadangan dipindahkan ke likuiditas. Dana diterima dalam USDC di jaringan Base. PPL kembali ke dompet penjualan di PEOPLE jaringan utama Beta; tidak ada yang dibakar.",
     "$10–$500 per pembelian; Hingga $2,000 per orang dalam jendela geser 24 jam; Jeda 60 detik antarpembelian"
   ],
   "curveTableSold": "% terjual",

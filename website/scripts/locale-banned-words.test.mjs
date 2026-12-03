@@ -6,11 +6,12 @@ import assert from "node:assert/strict";
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { STRICT_GATE_LANGS } from "./surface-i18n-audit.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const surfaces = join(root, "src/lib/locales/surfaces");
 const litepaper = join(root, "src/content/litepaper");
-const GATE = ["ru", "zh", "es"];
+const GATE = STRICT_GATE_LANGS;
 
 /** Substrings that must not appear in gate locale copy (URLs/backticks stripped first). */
 const REGRESSION = [

@@ -2,7 +2,7 @@
   "title": "Templat kontrak contoh",
   "lead": "Contoh kontrak yang siap dibaca dan di-deploy. Tinjau kode sumbernya, lalu deploy langsung dari dompet Anda yang terhubung.",
   "notDeployed": "Belum di-deploy",
-  "testnetAddress": "Alamat di testnet",
+  "testnetAddress": "Alamat di jaringan uji",
   "viewSource": "Lihat kode sumber",
   "hideSource": "Sembunyikan kode sumber",
   "copy": "Salin",
@@ -26,7 +26,7 @@
       "description": "Pembeli menyetor PPL untuk penjual. Arbiter netral dapat melepaskan dana ke penjual atau mengembalikannya ke pembeli; pembeli juga dapat melepaskannya lebih awal. Mendukung PPL asli maupun stablecoin uji (tUSDC/tUSDT)."
     },
     "vesting": {
-      "title": "Timelock vesting",
+      "title": "kunci waktu pembukaan bertahap",
       "description": "Mengunci PPL untuk satu penerima manfaat dan melepaskannya secara linear antara waktu mulai dan waktu akhir."
     },
     "crowdfund": {
@@ -34,8 +34,8 @@
       "description": "Mengumpulkan PPL menuju suatu target sebelum tenggat waktu. Pemilik dapat mengambil dana jika target tercapai; jika tidak, kontributor mendapat pengembalian dana. Mendukung PPL asli maupun stablecoin uji (tUSDC/tUSDT)."
     },
     "erc20": {
-      "title": "Token suplai tetap",
-      "description": "Token ERC-20 sederhana dengan suplai tetap, seluruhnya dicetak untuk yang men-deploy kontrak."
+      "title": "aset suplai tetap",
+      "description": "aset ERC-20 sederhana dengan suplai tetap, seluruhnya dicetak untuk yang men-deploy kontrak."
     }
   },
   "fields": {
@@ -47,10 +47,10 @@
     "duration": "Durasi (hari)",
     "goal": "Target ({symbol})",
     "durationSeconds": "Durasi (detik)",
-    "name": "Nama token",
-    "symbol": "Simbol token",
-    "supply": "Total suplai (dalam token)",
-    "token": "Alamat token pembayaran",
+    "name": "Nama aset",
+    "symbol": "Simbol aset",
+    "supply": "Total suplai (dalam aset)",
+    "token": "Alamat aset pembayaran",
     "amount": "Jumlah yang disetor ({symbol})",
     "payIn": "Bayar dengan"
   },
@@ -58,9 +58,9 @@
   "faucetMinting": "Sedang mencetak…",
   "faucetDone": "Tercetak",
   "faucetBalance": "Saldo: {amount} {symbol}",
-  "faucetLimitHint": "Batas: hingga 1000 token per 24 jam.",
+  "faucetLimitHint": "Batas: hingga 1000 aset per 24 jam.",
   "faucetCooldown": "Anda telah mencapai batas faucet 24 jam. Coba lagi nanti.",
-  "approveDepositLead": "Dua transaksi dompet: setujui (approve) token lebih dulu, lalu deposit.",
+  "approveDepositLead": "Dua transaksi dompet: setujui (approve) aset lebih dulu, lalu deposit.",
   "approveAndDeposit": "Setujui & deposit",
   "approving": "Menyetujui…",
   "depositing": "Menyetor…",

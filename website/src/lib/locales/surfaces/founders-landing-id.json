@@ -1,21 +1,21 @@
 {
-  "heroEyebrow": "Vault 1.000 Pendiri · PEOPLE Mainnet Beta (1 Des)",
+  "heroEyebrow": "Vault 1.000 Pendiri · PEOPLE jaringan utama Beta (1 Des)",
   "heroTitle": "Vault 1.000 Pendiri",
-  "heroSub": "1.000 dompet terverifikasi pertama membuka transfer dan Bounty Draw 1.000 Pendiri. Daftar dan urutan tetap tertutup sampai dompet itu terkunci. Verifikasi di Telegram dalam 20 detik untuk memulai kursi tertunda — dompet terhubung diperlukan untuk mengunci kursi 1.000 Pendiri dan tiket Bounty Draw. Program Million Founders berlanjut setelah 1.000 pertama.",
+  "heroSub": "1.000 dompet terverifikasi pertama membuka transfer dan Undian hadiah 1.000 Pendiri. Daftar dan urutan tetap tertutup sampai dompet itu terkunci. Verifikasi di Telegram dalam 20 detik untuk memulai kursi tertunda — dompet terhubung diperlukan untuk mengunci kursi 1.000 Pendiri dan tiket Undian hadiah. Program Sejuta Pendiri berlanjut setelah 1.000 pertama.",
   "heroCta": "Verifikasi dan gabung",
   "heroCtaHow": "Cara kerja nomor",
   "counterLabel": "orang terverifikasi",
   "counterGoal": "target",
   "counterLive": "Hitungan langsung dari verifikasi Human Passport di PEOPLE.",
   "counterStub": "Daftar dan urutan tetap tertutup sampai 1.000 dompet terverifikasi terkunci.",
-  "vaultCalloutTitle": "1.000 dompet terverifikasi pertama membuka transfer dan Bounty Draw 1.000 Pendiri",
+  "vaultCalloutTitle": "1.000 dompet terverifikasi pertama membuka transfer dan Undian hadiah 1.000 Pendiri",
   "vaultCalloutBody": "Daftar dan urutan tetap tertutup sampai 1.000 dompet terverifikasi terkunci. Tidak ada hitungan pendaftaran langsung saat daftar tertutup.",
-  "disclaimer": "Detail program awal dapat berubah sebelum PEOPLE Mainnet Beta. Bukan saran keuangan. Tanpa janji pendapatan atau kenaikan harga token.",
+  "disclaimer": "Detail program awal dapat berubah sebelum PEOPLE jaringan utama Beta. Bukan saran keuangan. Tanpa janji pendapatan atau kenaikan harga aset.",
   "nftEyebrow": "Founder NFT",
   "nftTitle": "Founder NFT bernomor gratis Anda",
-  "nftBody": "Setiap orang terverifikasi yang bergabung sebelum PEOPLE Mainnet Beta menerima Founder NFT dengan nomor publik mereka. Gratis. Rekamannya ditulis ke blok genesis dan tetap di sana — tidak akan ada genesis kedua.",
+  "nftBody": "Setiap orang terverifikasi yang bergabung sebelum PEOPLE jaringan utama Beta menerima Founder NFT dengan nomor publik mereka. Gratis. Rekamannya ditulis ke blok genesis dan tetap di sana — tidak akan ada genesis kedua.",
   "nftBullets": [
-    "Gratis untuk pendiri terverifikasi sebelum PEOPLE Mainnet Beta",
+    "Gratis untuk pendiri terverifikasi sebelum PEOPLE jaringan utama Beta",
     "Nomor Anda bagian dari sejarah chain sejak hari pertama",
     "Hak dasar sama untuk setiap pendiri — nomor spesial hanya menambah keuntungan sekali pakai kecil"
   ],
@@ -77,7 +77,7 @@
   "faq": [
     {
       "q": "Apakah gratis?",
-      "a": "Ya. Verifikasi dengan Human Passport di PEOPLE gratis, dan Founder NFT Anda gratis sebelum PEOPLE Mainnet Beta."
+      "a": "Ya. Verifikasi dengan Human Passport di PEOPLE gratis, dan Founder NFT Anda gratis sebelum PEOPLE jaringan utama Beta."
     },
     {
       "q": "Bisakah saya memilih nomor pendiri?",
@@ -93,11 +93,11 @@
     },
     {
       "q": "Apa itu PEOPLE?",
-      "a": "PEOPLE adalah blockchain komunitas — dibuat oleh orang-orang, untuk komunitas. Pendiri adalah manusia terverifikasi yang bergabung sebelum PEOPLE Mainnet Beta."
+      "a": "PEOPLE adalah blockchain komunitas — dibuat oleh orang-orang, untuk komunitas. Pendiri adalah manusia terverifikasi yang bergabung sebelum PEOPLE jaringan utama Beta."
     }
   ],
   "finalTitle": "Jadilah pendiri",
-  "finalSub": "Verifikasi dengan Human Passport, klaim tempat Anda di Million Founders, dan simpan nomor Anda di blok genesis selamanya.",
+  "finalSub": "Verifikasi dengan Human Passport, klaim tempat Anda di Sejuta Pendiri, dan simpan nomor Anda di blok genesis selamanya.",
   "finalCta": "Mulai verifikasi",
   "specialPerks": [
     "Bingkai animasi dan lencana di Founder NFT Anda",

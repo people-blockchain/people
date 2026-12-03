@@ -1,9 +1,9 @@
 {
   "hero": {
     "brandLine": "PEOPLE — blockchain untuk komunitas",
-    "headlineMain": "Luncurkan token untuk komunitas Anda.",
+    "headlineMain": "Luncurkan aset untuk komunitas Anda.",
     "headlineMainLines": [
-      "Luncurkan token",
+      "Luncurkan aset",
       "untuk komunitas",
       "Anda."
     ],
@@ -12,11 +12,11 @@
       "10% untuk orang Anda,",
       "bukan untuk paus."
     ],
-    "sub": "PEOPLE Blockchain tempat kreator meluncurkan token dengan harga adil sejak blok pertama, dan komunitas mendapat bagian dari semua yang mereka bantu tumbuh.",
-    "testnetBadge": "PEOPLE Mainnet Beta · Dibuka 10 Desember",
-    "ctaCreate": "Buat token",
+    "sub": "PEOPLE Blockchain tempat kreator meluncurkan aset dengan harga adil sejak blok pertama, dan komunitas mendapat bagian dari semua yang mereka bantu tumbuh.",
+    "testnetBadge": "PEOPLE jaringan utama Beta · Dibuka 10 Desember",
+    "ctaCreate": "Buat aset",
     "ctaWallet": "Buka dompet",
-    "flowAria": "Empat langkah: dari dompet ke perdagangan token",
+    "flowAria": "Empat langkah: dari dompet ke perdagangan aset",
     "flowPause": "Jeda",
     "flowPlay": "Putar",
     "flowSteps": [
@@ -27,18 +27,18 @@
       },
       {
         "id": "launch",
-        "label": "Luncurkan token Anda",
+        "label": "Luncurkan aset Anda",
         "sub": "Bayar biaya peluncuran dengan PPL"
       },
       {
         "id": "community",
-        "label": "Hingga 27% ke pool komunitas",
-        "sub": "Tertanam di setiap token baru"
+        "label": "Hingga 27% ke kolam komunitas",
+        "sub": "Tertanam di setiap aset baru"
       },
       {
         "id": "trade",
-        "label": "Perdagangkan di pool token/PPL",
-        "sub": "Harga adil sejak swap pertama"
+        "label": "Perdagangkan di kolam aset/PPL",
+        "sub": "Harga adil sejak tukar pertama"
       }
     ],
     "ctaWalletAuth": "Buat dompet",
@@ -48,17 +48,17 @@
     {
       "id": "creators",
       "title": "Untuk kreator",
-      "body": "Luncur dalam satu menit: nama, ticker, gambar, selesai. Kurva bawaan menetapkan harga dari perdagangan pertama, tanpa market maker atau presale. Bagian Anda terbuka selama 180 hari agar komunitas tahu Anda tidak dump sekaligus."
+      "body": "Luncur dalam satu menit: nama, kode, gambar, selesai. Kurva bawaan menetapkan harga dari perdagangan pertama, tanpa market maker atau presale. Bagian Anda terbuka selama 180 hari agar komunitas tahu Anda tidak dump sekaligus."
     },
     {
       "id": "community",
       "title": "Untuk komunitas",
-      "body": "Saat peluncuran, kreator juga dapat mengirim sisa kurva yang belum terjual (hingga ~17%) ke pool alih-alih membakar — hingga 27% total. "
+      "body": "Saat peluncuran, kreator juga dapat mengirim sisa kurva yang belum terjual (hingga ~17%) ke kolam alih-alih membakar — hingga 27% total. "
     },
     {
       "id": "everyone",
       "title": "Untuk semua orang",
-      "body": "Cukup ponsel atau browser. Tanpa rig mining dan stake besar. Buat dompet dalam 30 detik dan coba di testnet."
+      "body": "Cukup ponsel atau browser. Tanpa rig mining dan simpan besar. Buat dompet dalam 30 detik dan coba di jaringan uji."
     },
     {
       "id": "contracts",
@@ -69,23 +69,23 @@
     }
   ],
   "footerCta": {
-    "title": "PEOPLE Mainnet Beta · Dibuka 10 Desember",
+    "title": "PEOPLE jaringan utama Beta · Dibuka 10 Desember",
     "body": "Datang lebih awal, rusakkan hal-hal, beri tahu apa yang jelek.",
-    "cta": "Mulai di testnet"
+    "cta": "Mulai di jaringan uji"
   },
   "notInvestmentDisclaimer": "Ini partisipasi di jaringan, bukan investasi.",
   "visuals": {
-    "supply": "Pasokan token",
+    "supply": "Pasokan aset",
     "share": "Hingga 27%",
     "toPool": "masuk ke dana komunitas",
     "pool": "Dana komunitas",
     "poolNote": "dibagi di antara yang ikut serta",
-    "aria": "Hingga 27% pasokan setiap token baru masuk ke dana komunitasnya, dibagi di antara yang ikut serta.",
-    "prompt": "Token yang pemegangnya memilih cara memakai kas",
+    "aria": "Hingga 27% pasokan setiap aset baru masuk ke dana komunitasnya, dibagi di antara yang ikut serta.",
+    "prompt": "aset yang pemegangnya memilih cara memakai kas",
     "step1": "Anda menulis",
     "step2": "Kami menyusun",
     "step3": "Anda meluncurkan",
-    "contractTitle": "Token voting",
+    "contractTitle": "aset voting",
     "contractLines": [
       "Pemegang memilih usulan",
       "Kas hanya dipakai lewat voting",
@@ -106,11 +106,11 @@
       },
       {
         "title": "Aturan yang bisa Anda voting",
-        "body": "Batas, daftar izin, dan pembekuan hanya berubah lewat voting token."
+        "body": "Batas, daftar izin, dan pembekuan hanya berubah lewat voting aset."
       },
       {
-        "title": "Terlihat di explorer",
-        "body": "Setiap pembayaran on-chain — transparansi yang sama seperti dompet lainnya."
+        "title": "Terlihat di penjelajah",
+        "body": "Setiap pembayaran di rantai — transparansi yang sama seperti dompet lainnya."
       },
       {
         "title": "Dibuat untuk kelompok",
@@ -121,10 +121,10 @@
   },
   "foundersTeaser": {
     "eyebrow": "Sejuta pendiri",
-    "lead": "Peserta terverifikasi mendapat nomor, bonus masuk awal, dan poin aktivitas di testnet PEOPLE Blockchain.",
+    "lead": "Peserta terverifikasi mendapat nomor, bonus masuk awal, dan poin aktivitas di jaringan uji PEOPLE Blockchain.",
     "cta": "Gabung pendiri",
     "href": "/founders",
-    "titleWithNumber": "Jadilah pendiri #{{n}} sebelum PEOPLE Mainnet Beta",
-    "titleFallback": "Jadilah salah satu pendiri pertama sebelum PEOPLE Mainnet Beta"
+    "titleWithNumber": "Jadilah pendiri #{{n}} sebelum PEOPLE jaringan utama Beta",
+    "titleFallback": "Jadilah salah satu pendiri pertama sebelum PEOPLE jaringan utama Beta"
   }
 }

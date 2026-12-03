@@ -1613,12 +1613,12 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
     },
     "token-factory": {
       "id": "token-factory",
-      "name": "Xưởng Tạo Token (Token Factory)",
+      "name": "Xưởng tạo mã thông báo",
       "phase": "Giai đoạn 2: Lớp Kinh tế",
       "status": "IMPLEMENTED",
-      "summary": "Nguyên hàm giao thức cho phép các nhà sáng tạo phát hành token cộng đồng với các phân bổ nguồn cung chuẩn hóa và lịch trình vesting chống xả hàng (anti-rug).",
+      "summary": "Nguyên hàm giao thức cho phép các nhà sáng tạo phát hành mã cộng đồng với các phân bổ nguồn cung chuẩn hóa và lịch trình mở khóa dần chống xả hàng.",
       "technicalDetails": [
-        "Chia nguồn cung tất định theo 5 phần: 60% Đường cong Bonding, 10% Quỹ cộng đồng, 15% Nhà sáng tạo, 10% Dự trữ thanh khoản, 5% Dự trữ hệ sinh thái",
+        "Chia nguồn cung tất định theo 5 phần: 60% đường cong giá, 10% quỹ cộng đồng, 15% nhà sáng tạo, 10% dự trữ thanh khoản, 5% dự trữ hệ sinh thái",
         "Phí phát hành tối thiểu bắt buộc (1 PPL) được chuyển trực tiếp vào các bể thu phí giao thức để chống spam",
         "Ràng buộc nguồn cung chính xác: phần dư của phép chia số nguyên được phân bổ vào đường cong để đảm bảo sum(allocations) === totalSupply"
       ],
@@ -1661,18 +1661,18 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
     },
     "creator-vesting": {
       "id": "creator-vesting",
-      "name": "Lịch trình Vesting của Nhà sáng tạo",
+      "name": "Lịch trình mở khóa dần của nhà sáng tạo",
       "phase": "Giai đoạn 2: Lớp Kinh tế",
       "status": "IMPLEMENTED",
-      "summary": "Động cơ vesting trên chuỗi ràng buộc lợi ích lâu dài của nhà sáng tạo và giảm thiểu rủi ro bán tháo đột ngột thanh khoản sau khi ra mắt token.",
+      "summary": "Động cơ mở khóa dần trên chuỗi ràng buộc lợi ích lâu dài của nhà sáng tạo và giảm thiểu rủi ro bán tháo đột ngột thanh khoản sau khi ra mắt mã.",
       "technicalDetails": [
-        "10% phân bổ ban đầu được mở khóa ngay khi tạo token để phục vụ thiết lập ban đầu",
+        "10% phân bổ ban đầu được mở khóa ngay khi tạo mã để phục vụ thiết lập ban đầu",
         "90% phân bổ còn lại được mở khóa tuyến tính trong 180 ngày (5.184.000 khối với chuẩn 3 giây/khối)",
-        "Có thể nhận theo yêu cầu qua giao dịch creatorClaim ở cấp giao thức với việc theo dõi chiều cao khối đã được xác minh"
+        "Có thể nhận theo yêu cầu qua giao dịch nhận nhà sáng tạo ở cấp giao thức với việc theo dõi chiều cao khối đã được xác minh"
       ],
       "invariants": [
-        "Giới hạn nhận token: totalClaimed <= upfrontUnlocked + floor((blocksElapsed * 0.9 * totalAllocation) / durationBlocks)",
-        "Lệnh nhận vesting giảm nghiêm ngặt số dư quỹ vesting và tăng số dư khả dụng của nhà sáng tạo đúng bằng lượng đó"
+        "Giới hạn nhận mã: totalClaimed <= upfrontUnlocked + floor((blocksElapsed * 0.9 * totalAllocation) / durationBlocks)",
+        "Lệnh nhận mở khóa dần giảm nghiêm ngặt số dư quỹ mở khóa và tăng số dư khả dụng của nhà sáng tạo đúng bằng lượng đó"
       ]
     },
     "liquidity-migration": {
@@ -1680,7 +1680,7 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
       "name": "Di chuyển Thanh khoản AMM",
       "phase": "Giai đoạn 2: Lớp Kinh tế",
       "status": "IMPLEMENTED",
-      "summary": "Bộ kích hoạt giao thức tự động chuyển đổi một đường cong bonding hoàn thiện sang nhóm thanh khoản AMM bị khóa Hoán đổi AMM tích số không đổi đã hoạt động.",
+      "summary": "Bộ kích hoạt giao thức tự động chuyển đổi một đường cong giá hoàn thiện sang nhóm thanh khoản AMM bị khóa. Hoán đổi AMM tích số không đổi đã hoạt động.",
       "technicalDetails": [
         "ĐÃ TRIỂN KHAI: Điều kiện kích hoạt khi lượng token dự trữ trên đường cong giảm xuống <= 1/3 phân bổ đường cong ban đầu",
         "ĐÃ TRIỂN KHAI: Chuyển toàn bộ dự trữ PPL thực tế tích lũy và lượng token thanh khoản dự trữ vào một cặp AMM bị khóa",
@@ -1808,12 +1808,12 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
     },
     "token-factory": {
       "id": "token-factory",
-      "name": "Pabrik Token (Token Factory)",
+      "name": "Pabrik Aset",
       "phase": "Fase 2: Lapisan Ekonomi",
       "status": "IMPLEMENTED",
-      "summary": "Primitif protokol yang memungkinkan kreator meluncurkan token komunitas dengan alokasi pasokan terstandarisasi dan jadwal vesting pencegah penipuan (anti-rug).",
+      "summary": "Primitif protokol yang memungkinkan kreator meluncurkan aset komunitas dengan alokasi pasokan terstandarisasi dan jadwal pembukaan bertahap pencegah penipuan.",
       "technicalDetails": [
-        "Pembagian pasokan 5 arah yang deterministik: 60% Kurva Ikatan (Bonding Curve), 10% Kolam Komunitas, 15% Kreator, 10% Cadangan Likuiditas, 5% Cadangan Ekosistem",
+        "Pembagian pasokan 5 arah yang deterministik: 60% kurva harga, 10% kolam komunitas, 15% kreator, 10% cadangan likuiditas, 5% cadangan ekosistem",
         "Biaya peluncuran minimum wajib (1 PPL) yang diarahkan ke penampung biaya protokol untuk mencegah spam",
         "Pembatasan pasokan eksak: sisa pembagian bilangan bulat dialokasikan ke porsi kurva untuk menjamin sum(allocations) === totalSupply"
       ],
@@ -1843,7 +1843,7 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
       "name": "Kurva Produk-Konstan Virtual",
       "phase": "Fase 2: Lapisan Ekonomi",
       "status": "IMPLEMENTED",
-      "summary": "Market maker on-chain otonom yang beroperasi dengan formula produk konstan virtual (K = X * Y) untuk menyediakan likuiditas algoritmik instan sejak blok nol.",
+      "summary": "Pembuat pasar otonom di rantai yang beroperasi dengan formula produk konstan virtual (K = X * Y) untuk menyediakan likuiditas algoritmik instan sejak blok nol.",
       "technicalDetails": [
         "Invarian produk konstan virtual K = X * Y dengan cadangan native virtual awal Y0 = 60 PPL",
         "Aritmetika floor BigInt yang aman tanpa kalkulasi floating-point untuk eksekusi beli dan jual",
@@ -1856,18 +1856,18 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
     },
     "creator-vesting": {
       "id": "creator-vesting",
-      "name": "Jadwal Vesting Kreator",
+      "name": "Jadwal Pembukaan Bertahap Kreator",
       "phase": "Fase 2: Lapisan Ekonomi",
       "status": "IMPLEMENTED",
-      "summary": "Mesin vesting on-chain yang menegakkan keselarasan kreator dan mencegah pelepasan likuiditas mendadak (dump) setelah peluncuran token.",
+      "summary": "Mesin pembukaan bertahap di rantai yang menegakkan keselarasan kreator dan mencegah pelepasan likuiditas mendadak setelah peluncuran aset.",
       "technicalDetails": [
-        "Alokasi awal 10% langsung dibuka saat pembuatan token untuk penyiapan awal",
-        "90% sisa alokasi di-vesting secara linear selama 180 hari (5.184.000 blok dengan durasi 3 detik/blok)",
-        "Dapat diklaim sesuai permintaan melalui transaksi creatorClaim tingkat protokol dengan pelacakan tinggi blok terverifikasi"
+        "Alokasi awal 10% langsung dibuka saat pembuatan aset untuk penyiapan awal",
+        "90% sisa alokasi dibuka secara linear selama 180 hari (5.184.000 blok dengan durasi 3 detik/blok)",
+        "Dapat diklaim sesuai permintaan melalui transaksi klaim kreator tingkat protokol dengan pelacakan tinggi blok terverifikasi"
       ],
       "invariants": [
         "Batas Klaim: totalClaimed <= upfrontUnlocked + floor((blocksElapsed * 0.9 * totalAllocation) / durationBlocks)",
-        "Klaim vesting secara ketat mengurangi kolam vesting dan meningkatkan saldo likuid kreator dalam jumlah yang sama persis"
+        "Klaim pembukaan bertahap secara ketat mengurangi kolam pembukaan dan meningkatkan saldo likuid kreator dalam jumlah yang sama persis"
       ]
     },
     "liquidity-migration": {
@@ -1875,12 +1875,12 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
       "name": "Migrasi Likuiditas AMM",
       "phase": "Fase 2: Lapisan Ekonomi",
       "status": "IMPLEMENTED",
-      "summary": "Pemicu protokol otomatis yang meluluskan bonding curve matang ke kolam likuiditas AMM terkunci Swap AMM hasil kali konstan sudah aktif.",
+      "summary": "Pemicu protokol otomatis yang meluluskan kurva harga matang ke kolam likuiditas AMM terkunci. Tukar AMM hasil kali konstan sudah aktif.",
       "technicalDetails": [
-        "TERIMPLEMENTASI (IMPLEMENTED): Kondisi pemicu aktif saat cadangan token kurva turun menjadi <= 1/3 dari alokasi kurva awal",
-        "TERIMPLEMENTASI (IMPLEMENTED): Memigrasikan akumulasi cadangan native riil dan token likuiditas cadangan ke pasangan AMM terkunci",
+        "TERIMPLEMENTASI (IMPLEMENTED): Kondisi pemicu aktif saat cadangan aset kurva turun menjadi <= 1/3 dari alokasi kurva awal",
+        "TERIMPLEMENTASI (IMPLEMENTED): Memigrasikan akumulasi cadangan native riil dan aset likuiditas cadangan ke pasangan AMM terkunci",
         "TERIMPLEMENTASI (IMPLEMENTED): Menjamin kontinuitas harga: harga spot AMM awal sama persis dengan harga spot kurva akhir",
-        "TERIMPLEMENTASI: Swap AMM hasil kali konstan, token LP, dan kolam token/PPL"
+        "TERIMPLEMENTASI: Tukar AMM hasil kali konstan, aset LP, dan kolam aset/PPL"
       ],
       "invariants": [
         "Transisi atomik: kurva beralih secara permanen ke status 'migrated' dan menonaktifkan transaksi beli/jual kurva lebih lanjut",
@@ -1900,7 +1900,7 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
       ],
       "invariants": [
         "Pemisahan Peran: Status peserta tidak dapat secara langsung membahayakan keamanan konsensus validator",
-        "Ketidakaktifan mengurangi akrual imbalan sesi tetapi tidak pernah memotong (slash) agunan staking validator"
+        "Ketidakaktifan mengurangi akrual imbalan sesi tetapi tidak pernah memotong (slash) agunan penyimpanan validator"
       ]
     },
     "proof-of-humanity": {
@@ -2198,12 +2198,12 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
     },
     "token-factory": {
       "id": "token-factory",
-      "name": "مصنع الرموز المميزة (Token Factory)",
+      "name": "مصنع الرموز المميزة",
       "phase": "المرحلة 2: الطبقة الاقتصادية",
       "status": "IMPLEMENTED",
-      "summary": "أداة بروتوكولية بدائية تمكّن المبتكرين من إطلاق رموز المجتمع بتوزيعات إمداد موحدة وجداول استحقاق تمنع عمليات الاحتيال والسحب المفاجئ (anti-rug).",
+      "summary": "أداة بروتوكولية بدائية تمكّن المبتكرين من إطلاق رموز المجتمع بتوزيعات إمداد موحدة وجداول إطلاق تدريجي تمنع الاحتيال والسحب المفاجئ.",
       "technicalDetails": [
-        "تقسيم إمداد خماسي حتمي: 60% لمنحنى الربط (Bonding Curve)، 10% لمجمع المجتمع، 15% للمبتكر، 10% لاحتياطي السيولة، 5% لاحتياطي النظام البيئي",
+        "تقسيم إمداد خماسي حتمي: 60% لمنحنى الربط، 10% لمجمع المجتمع، 15% للمبتكر، 10% لاحتياطي السيولة، 5% لاحتياطي النظام البيئي",
         "رسوم إطلاق إلزامية كحد أدنى (1 PPL) يتم توجيهها إلى مصارف رسوم البروتوكول لمنع الرسائل غير المرغوب فيها (spam)",
         "تحديد دقيق للإمداد: يتم تخصيص بواقي القسمة الصحيحة لحصة المنحنى لضمان تحقيق المعادلة sum(allocations) === totalSupply"
       ],
@@ -2230,7 +2230,7 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
     },
     "bonding-curve": {
       "id": "bonding-curve",
-      "name": "منحنى الجداء الثابت الافتراضي (Bonding Curve)",
+      "name": "منحنى الجداء الثابت الافتراضي",
       "phase": "المرحلة 2: الطبقة الاقتصادية",
       "status": "IMPLEMENTED",
       "summary": "صانع سوق ذاتي على السلسلة يعمل بصيغة الجداء الثابت الافتراضي (K = X * Y) ليوفر سيولة خوارزمية فورية بدءاً من الكتلة صفر.",
@@ -2246,18 +2246,18 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
     },
     "creator-vesting": {
       "id": "creator-vesting",
-      "name": "جدول استحقاق المبتكر (Creator Vesting)",
+      "name": "جدول إطلاق تدريجي للمبتكر",
       "phase": "المرحلة 2: الطبقة الاقتصادية",
       "status": "IMPLEMENTED",
-      "summary": "محرك استحقاق على السلسلة يضمن توافق مصالح المبتكر مع المجتمع ويمنع التخلص المفاجئ من السيولة بعد إطلاق الرمز.",
+      "summary": "محرك إطلاق تدريجي على السلسلة يضمن توافق مصالح المبتكر مع المجتمع ويمنع التخلص المفاجئ من السيولة بعد إطلاق الرمز.",
       "technicalDetails": [
         "فتح فوري لنسبة 10% كحصة مسبقة عند إنشاء الرمز لتغطية الإعداد الأولي",
-        "استحقاق خطي لنسبة 90% المتبقية على مدار 180 يوماً (5,184,000 كتلة بمعدل 3 ثوانٍ/كتلة)",
-        "إمكانية المطالبة عند الطلب عبر معاملة creatorClaim على مستوى البروتوكول مع تتبع موثق لارتفاع الكتلة"
+        "إطلاق خطي لنسبة 90% المتبقية على مدار 180 يوماً (5,184,000 كتلة بمعدل 3 ثوانٍ/كتلة)",
+        "إمكانية المطالبة عند الطلب عبر معاملة مطالبة المبتكر على مستوى البروتوكول مع تتبع موثق لارتفاع الكتلة"
       ],
       "invariants": [
         "حد المطالبة: totalClaimed <= upfrontUnlocked + floor((blocksElapsed * 0.9 * totalAllocation) / durationBlocks)",
-        "مطالبات الاستحقاق تخصم بدقة من مجمع الاستحقاق وتزيد الرصيد السائل للمبتكر بنفس المقدار تماماً"
+        "مطالبات الإطلاق التدريجي تخصم بدقة من مجمع الإطلاق وتزيد الرصيد السائل للمبتكر بنفس المقدار تماماً"
       ]
     },
     "liquidity-migration": {

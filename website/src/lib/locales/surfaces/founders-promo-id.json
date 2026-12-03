@@ -1,15 +1,15 @@
 {
-  "eyebrow": "Million Founders · Musim 1",
+  "eyebrow": "Sejuta Pendiri · Musim 1",
   "heroTitle": "Jadilah salah satu dari sejuta orang pertama yang membangun blockchain untuk semua orang.",
-  "heroSub": "Tanpa kode, tanpa keahlian kripto. Dapatkan nomor founder Anda, undang teman, dan dapatkan poin saat mereka meluncurkan token, NFT, dan kartu klub di testnet PEOPLE.",
+  "heroSub": "Tanpa kode, tanpa keahlian kripto. Dapatkan nomor founder Anda, undang teman, dan dapatkan poin saat mereka meluncurkan aset, NFT, dan kartu klub di jaringan uji PEOPLE.",
   "ctaClaim": "Klaim nomor founder saya",
   "ctaHow": "Cara kerjanya",
-  "disclaimer": "Sementara. Poin, tarif, dan anggaran musim dapat berubah sebelum PEOPLE Mainnet Beta. Bukan janji pendapatan.",
+  "disclaimer": "Sementara. Poin, tarif, dan anggaran musim dapat berubah sebelum PEOPLE jaringan utama Beta. Bukan janji pendapatan.",
   "stripVerified": "founder terverifikasi",
   "stripGoal": "target",
   "cardFounder": "Founder",
   "cardNumberPlaceholder": "Terungkap pada 1.000 dompet",
-  "cardNetwork": "testnet PEOPLE",
+  "cardNetwork": "jaringan uji PEOPLE",
   "cardFlipHint": "Ketuk untuk membalik",
   "cardBackTitle": "Kartu founder Anda",
   "cardBackLines": [
@@ -31,12 +31,12 @@
     "Bonjour",
     "Halo"
   ],
-  "poolEyebrow": "Pool referral musim 1",
-  "poolNoNewCoins": "Dibayar dari pool Million Founders. Tanpa koin baru.",
+  "poolEyebrow": "kolam undangan musim 1",
+  "poolNoNewCoins": "Dibayar dari kolam Sejuta Pendiri. Tanpa koin baru.",
   "poolSpent": "Terpakai",
   "poolRemaining": "Tersisa",
   "poolLiveHint": "Saldo terpakai/tersisa langsung ditampilkan kepada founder terdaftar.",
-  "poolEmpty": "Pool referral Musim 1 kosong. Poin referral baru tidak dikreditkan.",
+  "poolEmpty": "kolam undangan Musim 1 kosong. Poin undangan baru tidak dikreditkan.",
   "howEyebrow": "Cara kerjanya",
   "howTitle": "Tiga langkah menjadi founder aktif",
   "steps": [
@@ -47,12 +47,12 @@
     {
       "title": "Buat dompet",
       "body": "Buat atau hubungkan dompet dan tautkan dompet PEOPLE Anda dalam beberapa ketukan.",
-      "bodySocial": "Masuk dengan Google atau email dan tautkan dompet PEOPLE Anda dalam beberapa ketukan.",
-      "bodyCloud": "Masuk dengan email dan tautkan dompet PEOPLE Anda dalam beberapa ketukan."
+      "bodySocial": "Masuk dengan Google atau surel dan tautkan dompet PEOPLE Anda dalam beberapa ketukan.",
+      "bodyCloud": "Masuk dengan surel dan tautkan dompet PEOPLE Anda dalam beberapa ketukan."
     },
     {
-      "title": "Lakukan satu aksi testnet",
-      "body": "Swap, mint NFT, atau peluncuran token di testnet PEOPLE."
+      "title": "Lakukan satu aksi jaringan uji",
+      "body": "tukar, cetak NFT, atau peluncuran aset di jaringan uji PEOPLE."
     }
   ],
   "inviteLine": "Undang teman: Anda dapat poin saat MEREKA melakukan langkah 3.",
@@ -64,35 +64,35 @@
   "levelL1": "{{pts}} poin per teman aktif",
   "levelL2": "+{{pct}}% dari L1 teman Anda — tidak diambil dari mereka",
   "levelsTagline": "Hanya 2 level. Hanya orang nyata dan aktif.",
-  "gpplEyebrow": "Governance",
-  "gpplTitle": "gPPL — suara governance",
+  "gpplEyebrow": "tata kelola",
+  "gpplTitle": "gPPL — suara tata kelola",
   "gppl": [
     {
-      "title": "Token governance PEOPLE",
-      "body": "gPPL adalah token governance PEOPLE. Pemegang memilih proposal DAO."
+      "title": "aset tata kelola PEOPLE",
+      "body": "gPPL adalah aset tata kelola PEOPLE. Pemegang memilih proposal DAO."
     },
     {
       "title": "1.000.000 gPPL, dipegang DAO",
-      "body": "Seluruh pasokan ada di timelock DAO — kontrak on-chain, bukan orang."
+      "body": "Seluruh pasokan ada di kunci waktu DAO — kontrak di rantai, bukan orang."
     },
     {
       "title": "Bagian sama per founder terverifikasi",
-      "body": "Setiap founder terverifikasi mendapat bagian gPPL yang sama. Distribusi berjalan batch dari treasury multisig 2-dari-3."
+      "body": "Setiap founder terverifikasi mendapat bagian gPPL yang sama. Distribusi berjalan batch dari treasury multi-tanda tangan 2-dari-3."
     },
     {
-      "title": "Multisig sekarang, pemungutan suara DAO nanti",
-      "body": "Sampai cukup founder terverifikasi, multisig 2-dari-3 memutuskan batch dan waktu. Setelah itu, keputusan beralih ke pemungutan suara DAO oleh pemegang gPPL."
+      "title": "multi-tanda tangan sekarang, pemungutan suara DAO nanti",
+      "body": "Sampai cukup founder terverifikasi, multi-tanda tangan 2-dari-3 memutuskan batch dan waktu. Setelah itu, keputusan beralih ke pemungutan suara DAO oleh pemegang gPPL."
     }
   ],
-  "gpplNote": "Testnet: gPPL tidak punya harga dan bukan pendapatan. Jumlah per founder diumumkan per batch.",
+  "gpplNote": "Jaringan uji: gPPL tidak punya harga dan bukan pendapatan. Jumlah per founder diumumkan per batch.",
   "activeEyebrow": "Siapa yang dihitung aktif",
   "activeTitle": "Ketiganya, atau tidak dihitung",
   "activeChecklist": [
     "Terverifikasi (telepon Telegram atau Human Passport)",
     "Dompet dibuat",
-    "Minimal 1 aksi testnet nyata"
+    "Minimal 1 aksi jaringan uji nyata"
   ],
-  "activeActionsHint": "Aksi nyata: swap, stake, pool likuiditas, mint NFT, peluncuran token, suara governance. Suka dan follow tidak dihitung.",
+  "activeActionsHint": "Aksi nyata: tukar, simpan, kolam likuiditas, cetak NFT, peluncuran aset, suara tata kelola. Suka dan follow tidak dihitung.",
   "signupZero": "Hanya daftar = 0",
   "bonusTitle": "Poin bonus dari teman aktif Anda",
   "bonusStay": "+{{pts}} · masih aktif setelah {{days}} hari",
@@ -100,25 +100,25 @@
   "buildTitle": "Apa yang bisa dibangun teman Anda",
   "build": [
     {
-      "title": "Luncurkan token",
-      "body": "Nama, ticker, pasokan — formulir singkat, tanpa kode. Langsung live di testnet.",
-      "href": "/create/token",
-      "cta": "Luncurkan token"
+      "title": "Luncurkan aset",
+      "body": "Nama, kode, pasokan — formulir singkat, tanpa kode. Langsung live di jaringan uji.",
+      "href": "/create/aset",
+      "cta": "Luncurkan aset"
     },
     {
-      "title": "Mint kartu klub dan NFT",
+      "title": "cetak kartu klub dan NFT",
       "body": "Kartu keanggotaan untuk klub, kafe, atau komunitas — sebagai NFT atau pass loyalitas.",
       "href": "/create/nft",
-      "cta": "Mint NFT"
+      "cta": "cetak NFT"
     },
     {
       "title": "Galang dana",
-      "body": "Kumpulkan dukungan untuk proyek dengan templat kontrak yang ditinjau — escrow, vesting, pemungutan suara berbobot token.",
+      "body": "Kumpulkan dukungan untuk proyek dengan templat kontrak yang ditinjau — escrow, pembukaan bertahap, pemungutan suara berbobot aset.",
       "href": "/create/contract",
       "cta": "Buka templat"
     }
   ],
-  "buildTestnet": "Buka testnet PEOPLE",
+  "buildTestnet": "Buka jaringan uji PEOPLE",
   "ranksEyebrow": "Masuk awal",
   "ranksTitle": "Founder lebih awal mendapat pengali lebih besar",
   "ranksHint": "Berlaku untuk poin aktivitas pemegang nomor founder. Sementara.",
@@ -135,12 +135,12 @@
       "body": "Per orang per musim. Lebih hanya dengan persetujuan duta."
     },
     {
-      "title": "0% burn, biaya dibagi",
-      "body": "Biaya jaringan dibagi sesuai pembagian biaya yang dipublikasikan. Burn 0%."
+      "title": "0% bakar, biaya dibagi",
+      "body": "Biaya jaringan dibagi sesuai pembagian biaya yang dipublikasikan. bakar 0%."
     },
     {
       "title": "Tanpa koin baru",
-      "body": "Dibayar dari pool yang ada. Saat pool musim habis, program berhenti."
+      "body": "Dibayar dari kolam yang ada. Saat kolam musim habis, program berhenti."
     }
   ],
   "countriesEyebrow": "Di seluruh dunia",
@@ -154,7 +154,7 @@
   "faq": [
     {
       "q": "Apakah ini janji pendapatan?",
-      "a": "Tidak. Semua di sini sementara: poin, tarif PPL per poin, dan anggaran musim dapat berubah sebelum PEOPLE Mainnet Beta. Poin adalah catatan aktivitas nyata di testnet, bukan jaminan pembayaran."
+      "a": "Tidak. Semua di sini sementara: poin, tarif PPL per poin, dan anggaran musim dapat berubah sebelum PEOPLE jaringan utama Beta. Poin adalah catatan aktivitas nyata di jaringan uji, bukan jaminan pembayaran."
     },
     {
       "q": "Mengapa hanya 2 level?",
@@ -162,26 +162,26 @@
     },
     {
       "q": "Siapa yang dihitung aktif?",
-      "a": "Seseorang yang terverifikasi (telepon Telegram atau Human Passport), punya dompet, dan melakukan minimal satu aksi testnet nyata: swap, stake, pool, NFT, peluncuran token, atau suara governance. Hanya daftar tidak dapat apa-apa."
+      "a": "Seseorang yang terverifikasi (telepon Telegram atau Human Passport), punya dompet, dan melakukan minimal satu aksi jaringan uji nyata: tukar, simpan, kolam, NFT, peluncuran aset, atau suara tata kelola. Hanya daftar tidak dapat apa-apa."
     },
     {
       "q": "Kapan saya bisa menjual?",
-      "a": "Tidak di testnet. Setelah distribusi mainnet live, 10% PPL yang dikreditkan likuid segera dan 90% terbuka mingguan selama 52 minggu. Selama 30 hari mainnet pertama berlaku biaya jual awal, turun dari 10% ke 0%."
+      "a": "Tidak di jaringan uji. Setelah distribusi jaringan utama live, 10% PPL yang dikreditkan likuid segera dan 90% terbuka mingguan selama 52 minggu. Selama 30 hari jaringan utama pertama berlaku biaya jual awal, turun dari 10% ke 0%."
     },
     {
-      "q": "Bagaimana jika pool habis?",
-      "a": "Program berhenti. Kredit terakhir dipotong sesuai sisa, dan tidak ada yang baru di-mint untuk melanjutkan."
+      "q": "Bagaimana jika kolam habis?",
+      "a": "Program berhenti. Kredit terakhir dipotong sesuai sisa, dan tidak ada yang baru di-cetak untuk melanjutkan."
     },
     {
       "q": "Apakah saya perlu keahlian kripto?",
-      "a": "Tidak. Anda masuk, tautkan dompet, dan verifikasi sekali. Meluncurkan token atau mint NFT itu formulir, bukan kode."
+      "a": "Tidak. Anda masuk, tautkan dompet, dan verifikasi sekali. Meluncurkan aset atau cetak NFT itu formulir, bukan kode."
     }
   ],
   "rulesDetails": "Aturan program lengkap (sementara)",
   "finalTitle": "Nomor Anda menunggu.",
   "finalSub": "Klaim, lalu bagikan dengan orang yang ingin Anda bangun bersama.",
   "shareTitle": "Bagikan program",
-  "shareText": "Saya bergabung Million Founders di PEOPLE Blockchain — blockchain untuk semua orang, tanpa kode.",
+  "shareText": "Saya bergabung Sejuta Pendiri di PEOPLE Blockchain — blockchain untuk semua orang, tanpa kode.",
   "shareMine": "Saya Founder #{{n}} di PEOPLE Blockchain. Dapatkan nomor founder Anda:",
   "shareCopy": "Salin",
   "shareCopied": "Disalin",
@@ -214,6 +214,6 @@
   "verifyHumanPassportLow": "Skor Human Passport Anda di bawah ambang yang diperlukan.",
   "verifyHumanPassportError": "Verifikasi Human Passport gagal. Coba lagi nanti.",
   "verifyHumanPassportOff": "Human Passport belum dikonfigurasi di lingkungan ini.",
-  "claimSignInLeadSocial": "Masuk dengan Google atau email, tautkan dompet, pilih negara — nomor berikutnya milik Anda.",
-  "claimSignInLeadCloud": "Masuk dengan email, tautkan dompet, pilih negara — nomor berikutnya milik Anda."
+  "claimSignInLeadSocial": "Masuk dengan Google atau surel, tautkan dompet, pilih negara — nomor berikutnya milik Anda.",
+  "claimSignInLeadCloud": "Masuk dengan surel, tautkan dompet, pilih negara — nomor berikutnya milik Anda."
 }
