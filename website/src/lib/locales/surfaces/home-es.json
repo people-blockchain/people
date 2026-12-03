@@ -32,7 +32,7 @@
       },
       {
         "id": "community",
-        "label": "Hasta un 27% al pool de la comunidad",
+        "label": "hasta el 27% al pool de la comunidad",
         "sub": "Integrado en cada token nuevo"
       },
       {
@@ -76,11 +76,11 @@
   "notInvestmentDisclaimer": "Es participación en una red, no una inversión.",
   "visuals": {
     "supply": "Suministro del token",
-    "share": "Hasta un 27%",
+    "share": "hasta el 27%",
     "toPool": "va al fondo de la comunidad",
     "pool": "Fondo de la comunidad",
     "poolNote": "repartido entre quienes participan",
-    "aria": "El Hasta un 27% del suministro de cada token nuevo va a su fondo de la comunidad, repartido entre quienes participan.",
+    "aria": "Hasta el 27% del suministro de cada token nuevo va a su fondo de la comunidad, repartido entre quienes participan.",
     "prompt": "Un token cuyos titulares votan en qué se gasta la tesorería",
     "step1": "Tú escribes",
     "step2": "Nosotros lo construimos",

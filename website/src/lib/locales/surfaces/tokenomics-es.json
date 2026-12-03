@@ -39,7 +39,7 @@
   "salePayBody": "En Base, con USDC o USDT. Desde otras redes, mediante el intercambio automático integrado (LI.FI): funcionan las redes EVM (Ethereum, BNB Chain, Polygon, Arbitrum, Optimism, Avalanche y otras), Tron y Solana. TON no es compatible. Recibes el dinero en USDC en la red Base.",
   "saleDeliveryTitle": "Cómo recibes PPL",
   "saleDeliveryBody": "Los PPL se acreditan en tu dirección de PEOPLE Mainnet Beta al instante, pero no puedes enviarlos a otras personas hasta que haya unos 1.000 participantes verificados. Solo los usuarios verificados pueden venderlos de vuelta, 30 días después de cada compra.",
-  "curveTitle": "Curva de vinculación",
+  "curveTitle": "Curva de precios",
   "curveLead": "Curva exponencial: el precio empieza en $0,005 por PPL y sube con cada compra, hasta un tope de $0,25 mientras la curva esté abierta. La graduación cierra la curva al reunir $4M.",
   "unsoldTitle": "Tokens no vendidos",
   "unsoldBody": "La venta dura hasta agotarse (la curva se cierra al reunir $4M) o 24 meses desde su apertura, lo que ocurra primero. No hay prórrogas. Los PPL no vendidos pasan al Community Pool. No hay reembolsos: cada compra es definitiva.",

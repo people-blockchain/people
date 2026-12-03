@@ -1,6 +1,6 @@
 {
   "title": "Cartera",
-  "lead": "Cartera del navegador: no custodial. Las claves se crean en este navegador, se cifran con tu contraseña y nunca se envían a nuestros servidores. Iniciar sesión con email crea en cambio una cartera en la nube: PEOPLE guarda tu clave cifrada y su infraestructura puede descifrarla.",
+  "lead": "Cartera del navegador: no custodial. Las claves se crean en este navegador, se cifran con tu contraseña y nunca se envían a nuestros servidores. Iniciar sesión con correo crea en cambio una cartera en la nube: PEOPLE guarda tu clave cifrada y su infraestructura puede descifrarla.",
   "create": "Crear una cartera nueva",
   "import": "Importar cartera",
   "unlock": "Desbloquear",
@@ -59,11 +59,11 @@
   "cloudDisconnect": "Desconectar",
   "importAddress": "Dirección que controla esta clave",
   "importInvalidKey": "Introduce una frase de 12 palabras o una clave privada hexadecimal de 64 caracteres.",
-  "leadSocial": "Cartera del navegador: no custodial. Las claves se crean en este navegador, se cifran con tu contraseña y nunca se envían a nuestros servidores. Iniciar sesión con Google o email crea en cambio una cartera en la nube: PEOPLE guarda tu clave cifrada y su infraestructura puede descifrarla.",
+  "leadSocial": "Cartera del navegador: no custodial. Las claves se crean en este navegador, se cifran con tu contraseña y nunca se envían a nuestros servidores. Iniciar sesión con Google o correo crea en cambio una cartera en la nube: PEOPLE guarda tu clave cifrada y su infraestructura puede descifrarla.",
   "signInHeadingSocial": "Iniciar sesión con Google o correo",
   "signInGoogleSocial": "Continuar con Google",
-  "signInHeadingCloud": "Iniciar sesión con email o correo",
-  "signInGoogleCloud": "Continuar con email",
+  "signInHeadingCloud": "Iniciar sesión con correo",
+  "signInGoogleCloud": "Continuar con correo",
   "signInMagicCtaCloud": "Send login link",
   "faucetExternalLink": "Red de prueba PEOPLE Blockchain · PPL · 97401 ↗"
 }

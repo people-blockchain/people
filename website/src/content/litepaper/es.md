@@ -32,7 +32,7 @@ status: public-draft
 
 **Las criptomonedas fueron construidas para privilegiados.** La mayoría de blockchains asumen que puedes leer código, gestionar frases de recuperación e identificar estafas por tu cuenta.
 
-**Los bots obtienen las recompensas.** Los repartos masivos y programas de recompensas son explotados por scripts y cuentas falsas. Las personas reales obtienen una migaja.
+**Los bots obtienen las recompensas.** Los airdrops y programas de recompensas son explotados por scripts y cuentas falsas. Las personas reales obtienen una migaja.
 
 **Los lanzamientos favorecen a las ballenas.** Las rondas privadas y asignaciones de privilegiados significan que la comunidad a menudo llega al final y paga el precio más alto.
 
@@ -52,7 +52,7 @@ Lo que puedes hacer sin código:
 
 | Herramienta | Qué hace | Estado |
 |---|---|---|
-| **Tokens sin código** | Nombre, símbolo, imagen, suministro. El token se activa en su propia curva de vinculación; la primera transacción establece el precio. El 10% del suministro va al fondo comunitario del token en el lanzamiento (hasta ~17% más de sobrantes no vendidos en la curva si el creador lo elige); la participación del creador se devenga durante 180 días. | Activo en red de prueba |
+| **Tokens sin código** | Nombre, símbolo, imagen, suministro. El token se activa en su propia curva de precios; la primera transacción establece el precio. El 10% del suministro va al fondo comunitario del token en el lanzamiento (hasta ~17% más de sobrantes no vendidos en la curva si el creador lo elige); la participación del creador se devenga durante 180 días. | Activo en red de prueba |
 | **Tarjetas de club NFT** | Tarjetas de membresía para un club, una cafetería o una comunidad — una por miembro, con una imagen que cargas o generas. | Activo en red de prueba |
 | **Recaudación de fondos** | Recopila apoyo para un proyecto con plantillas de contrato revisadas: depósito en garantía, devengo, voto ponderado por token. Tu comunidad compra en la curva, por lo que la demanda establece el precio — no una ronda privada. | Activo en red de prueba |
 | **Contratos AI** | Describe un contrato inteligente en palabras simples. Se ensambla a partir de plantillas de OpenZeppelin y ves el resultado antes de implementar. | Activo en red de prueba |
@@ -99,7 +99,7 @@ Lo que puedes hacer sin código:
 
 - **Devengo de equipo y fundadores (15% del suministro):** 0% en el lanzamiento, acantilado de 6 meses, luego 18 meses lineales (24 meses en total).
 - **Sin categoría de inversores.** No hay asignación de capitales de riesgo o ronda privada.
-- **Las recompensas provienen de fondos existentes.** Los fundadores, recompensas, embajadores y repartos masivos se pagan solo desde el fondo de Comunidad y recompensas. No se acuñan nuevas monedas para ellos.
+- **Las recompensas provienen de fondos existentes.** Los fundadores, recompensas, embajadores y airdrops se pagan solo desde el fondo de Comunidad y recompensas. No se acuñan nuevas monedas para ellos.
 
 ### División de comisiones de red
 
