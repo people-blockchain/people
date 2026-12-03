@@ -5,7 +5,7 @@
   "blocks": [
     {
       "id": "live",
-      "title": "Déjà sur le testnet",
+      "title": "Déjà sur le réseau de test",
       "items": [
         {
           "title": "Portefeuille",
@@ -15,7 +15,7 @@
         },
         {
           "title": "Créer un token",
-          "text": "Nom, ticker, image et offre, payez en PPL. Prix sur courbe dès le premier échange."
+          "text": "Nom, symbole, image et offre, payez en PPL. Prix sur courbe dès le premier échange."
         },
         {
           "title": "Échanger",
@@ -26,7 +26,7 @@
           "text": "Chaque token standard envoie 10 % de son offre à son pool communautaire."
         },
         {
-          "title": "Vesting créateur",
+          "title": "Déblocage progressif créateur",
           "text": "La part du créateur se débloque sur 180 jours, pas de dump le jour un."
         },
         {
@@ -64,9 +64,9 @@
       "bullets": [
         "Années 1–4 : 0 % inflation — 1B PPL.",
         "Validateurs : 200M PPL, 6 % / 5 % / 5 % / 4 % du supply (60M, 50M, 50M, 40M) + 30 % frais.",
-        "Fondateurs, primes, ambassadeurs, airdrops : fonds 35 % seulement.",
+        "Fondateurs, primes, ambassadeurs, largages aériens : fonds 35 % seulement.",
         "À partir de l’an 5 : max 2 % émission/an, vote communautaire.",
-        "Airdrop fondateurs d’abord ; la vente de PPL ouvre le 10 décembre 2026 en tant que PEOPLE Mainnet Beta (paiement en USDC ou USDT sur Base ; les PPL sont crédités sur PEOPLE Mainnet Beta).",
+        "Distribution aux fondateurs d’abord ; la vente de PPL ouvre le 10 décembre 2026 en tant que PEOPLE Mainnet Beta (paiement en USDC ou USDT sur Base ; les PPL sont crédités sur PEOPLE Mainnet Beta).",
         "Chaque frais : 30 % validateurs, 25 % communauté, 20 % trésorerie, 10 % liquidité, 15 % Growth, 0 % burn."
       ]
     },
@@ -102,7 +102,7 @@
       ],
       "communityPoolExample": "Le pool communautaire est partagé entre participants actifs selon leurs points. Exemple : 600 tokens dans le pool, trois personnes avec 1, 2 et 3 points reçoivent 100, 200 et 300.",
       "tokenPoolNote": "Séparément, les 10% communautaires de chaque token restent dans le pool de ce token. Jamais mélangés aux frais PPL.",
-      "buybackNote": "100% des frais de lancement de tokens et NFT (USDC/USDT) vont aux rachats publics de PPL. 30% des frais de réseau vont aux rachats publics de PPL (trésorerie 20% + liquidité 10%). Les 70% restants vont aux validateurs (30%), au pool communautaire (25%) et au Growth Pool (15%). Tout cela revient finalement aux participants — les rachats passent par le multisig publié et sont visibles dans l'explorateur.",
+      "buybackNote": "100% des frais de lancement de tokens et NFT (USDC/USDT) vont aux rachats publics de PPL. 30% des frais de réseau vont aux rachats publics de PPL (trésorerie 20% + liquidité 10%). Les 70% restants vont aux validateurs (30%), au pool communautaire (25%) et au Growth Pool (15%). Tout cela revient finalement aux participants — les rachats passent par le multisignature publié et sont visibles dans l'explorateur.",
       "launchFeeNote": "Lancer un jeton ou un NFT coûte des frais de protocole, payables en PPL ou dans un stablecoin pris en charge (USDC/USDT), à votre choix. Le gaz est toujours payé en PPL."
     },
     {

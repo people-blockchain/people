@@ -6,7 +6,7 @@
     "headlineSecondary": "",
     "slogan": "Créé par des personnes. Pour la communauté.",
     "valueLine": "La communauté participe à la valeur créée par le réseau.",
-    "lead": "Bâti par la communauté. Partagé par la communauté. Les personnes ordinaires prennent part à l’émission, à l’acheminement des frais de réseau et au Growth-referral — tandis que des validateurs dédiés sécurisent le consensus. Les participants ne sont pas des validateurs.",
+    "lead": "Bâti par la communauté. Partagé par la communauté. Les personnes ordinaires prennent part à l’émission, à l’acheminement des frais de réseau et au Growth-parrainage — tandis que des validateurs dédiés sécurisent le consensus. Les participants ne sont pas des validateurs.",
     "unlike": "Sur une blockchain typique, les utilisateurs paient surtout des frais. Ici, la participation de la communauté est conçue dans l’économie.",
     "ctaJoin": "Rejoindre",
     "ctaHow": "Comment ça marche",
@@ -27,7 +27,7 @@
       {
         "id": "partner",
         "value": "70/30",
-        "title": "Growth-referral",
+        "title": "Growth-parrainage",
         "note": "Deux lignes payées : L1 70 % · L2 30 % du budget de récompense Growth."
       }
     ],
@@ -53,7 +53,7 @@
       {
         "id": "lines",
         "label": "Deux lignes : L1 70 % → L2 30 %",
-        "sub": "Deux lignes Growth-referral payées"
+        "sub": "Deux lignes Growth-parrainage payées"
       }
     ]
   },
@@ -61,7 +61,7 @@
     "id": "community-value",
     "tag": "POURQUOI PARTICIPER",
     "title": "Trois façons distinctes dont la communauté prend part",
-    "subtitle": "L’émission de jetons, les frais de réseau et le Growth-referral sont trois mécanismes séparés. Ils ne sont jamais fusionnés en un paiement personnel.",
+    "subtitle": "L’émission de jetons, les frais de réseau et le Growth-parrainage sont trois mécanismes séparés. Ils ne sont jamais fusionnés en un paiement personnel.",
     "cards": [
       {
         "id": "allocation",
@@ -81,26 +81,26 @@
       },
       {
         "id": "partner",
-        "kicker": "GROWTH REFERRAL",
+        "kicker": "GROWTH PARRAINAGE",
         "title": "L1 70 % · L2 30 % du budget de récompense Growth",
-        "body": "Growth Pool (15 % des frais éligibles) finance deux lignes de referral payées : L1 à 70 % et L2 à 30 % du budget de récompense Growth. Distinct de l’offre Token Factory et du partage des frais répartition des frais du protocole.",
+        "body": "Growth Pool (15 % des frais éligibles) finance deux lignes de parrainage payées : L1 à 70 % et L2 à 30 % du budget de récompense Growth. Distinct de l’offre Token Factory et du partage des frais répartition des frais du protocole.",
         "href": "#partner",
-        "cta": "Growth-referral"
+        "cta": "Growth-parrainage"
       }
     ]
   },
   "partner": {
     "id": "partner",
-    "tag": "GROWTH REFERRAL",
+    "tag": "GROWTH PARRAINAGE",
     "title": "You → L1 → L2",
     "subtitle": "Paiement Growth Beta actif : L1 70 % · L2 30 % du budget de récompense Growth. Growth Pool est 15 % des frais éligibles. Distinct des destinations répartition des frais du protocole des frais de réseau et des 27 % de chaque nouveau jeton qui vont au pool communautaire.",
     "you": "Vous",
     "budgetNote": "Les pourcentages sont des parts du budget de récompense Growth après que répartition des frais du protocole achemine 15 % des frais éligibles vers le Growth Pool — pas des parts de chaque frais de réseau.",
-    "detailsTitle": "Comment fonctionne le Growth-referral",
+    "detailsTitle": "Comment fonctionne le Growth-parrainage",
     "details": [
       {
         "title": "Deux lignes payées",
-        "body": "L1 (referral direct) reçoit 70 % et L2 (deuxième niveau) reçoit 30 % du budget actif de récompense Growth."
+        "body": "L1 (parrainage direct) reçoit 70 % et L2 (deuxième niveau) reçoit 30 % du budget actif de récompense Growth."
       },
       {
         "title": "Séparé des frais et des jetons",
@@ -108,7 +108,7 @@
       },
       {
         "title": "Ce site",
-        "body": "Il n’y a pas de connexion ni de tableau de bord de referral sur ce site public. Le Growth-referral vit avec la participation au réseau."
+        "body": "Il n’y a pas de connexion ni de tableau de bord de parrainage sur ce site public. Le Growth-parrainage vit avec la participation au réseau."
       }
     ]
   },
@@ -142,7 +142,7 @@
       {
         "num": "04",
         "title": "Prendre part à l’économie",
-        "body": "Payez les frais Token Factory et de mint NFT depuis le même portefeuille. La part de 27 % au pool communautaire sur les nouveaux jetons, les frais de réseau et le Growth-referral restent trois mécanismes séparés.",
+        "body": "Payez les frais Token Factory et de mint NFT depuis le même portefeuille. La part de 27 % au pool communautaire sur les nouveaux jetons, les frais de réseau et le Growth-parrainage restent trois mécanismes séparés.",
         "href": "/create",
         "cta": "Créer"
       }
@@ -174,7 +174,7 @@
       {
         "id": "technology",
         "title": "Technologie",
-        "summary": "Registre multi-actifs sûr pour les entiers, un réseau de pairs et des outils pour explorer la chaîne."
+        "summary": "Registre multi-actifs sûr pour les entiers, un réseau de pairs et des outils pour explorateur la chaîne."
       }
     ],
     "whyTitle": "Pourquoi cela existe",
@@ -239,7 +239,7 @@
       {
         "id": "validator",
         "title": "VALIDATOR",
-        "summary": "Nœuds adossés au stake qui proposent et attestent.",
+        "summary": "Nœuds adossés au délégation qui proposent et attestent.",
         "detail": "Les validateurs sont une infrastructure dédiée. Téléphones et navigateurs ne produisent pas de blocs."
       },
       {
@@ -267,7 +267,7 @@
     "id": "ppl",
     "tag": "NATIVE ASSET",
     "title": "People (PPL)",
-    "summary": "People est l’actif natif de Blockchain pour la communauté. Ticker : PPL.",
+    "summary": "People est l’actif natif de Blockchain pour la communauté. Symbole : PPL.",
     "cards": [
       {
         "title": "UTILITY",
@@ -304,7 +304,7 @@
       },
       {
         "label": "Réseau public",
-        "value": "Le testnet public v2 tourne. PEOPLE Mainnet Beta ouvre le 10 décembre 2026."
+        "value": "Le réseau de test public v2 tourne. PEOPLE Mainnet Beta ouvre le 10 décembre 2026."
       }
     ],
     "caveat": ""
@@ -359,7 +359,7 @@
     "steps": [
       {
         "title": "Créer",
-        "body": "Utilisez le formulaire Token Factory : image, nom, ticker, offre, puis payez en PPL."
+        "body": "Utilisez le formulaire Token Factory : image, nom, symbole, offre, puis payez en PPL."
       },
       {
         "title": "Lancer",
@@ -374,12 +374,12 @@
         "body": "Achetez et vendez sur la courbe de lancement, puis échangez dans le pool AMM jeton/PPL en service."
       }
     ],
-    "expandTitle": "Courbe de lancement, liquidité, vesting",
+    "expandTitle": "Courbe de lancement, liquidité, déblocage progressif",
     "expandItems": [
       "Le prix de lancement utilise une courbe à produit constant avec une mathématique entière exacte.",
       "Un frais de protocole sur la courbe est acheminé par l’économie des frais de réseau.",
       "Le partage standard de lancement inclut 27 % obligatoires de l’offre de ce jeton vers son propre pool communautaire (pas un frais de réseau en PPL).",
-      "Le vesting du créateur garde la plus grande part de sa quote-part qui se débloque dans le temps, pour que la communauté ne soit pas déversée dès le premier jour."
+      "Le déblocage progressif du créateur garde la plus grande part de sa quote-part qui se débloque dans le temps, pour que la communauté ne soit pas déversée dès le premier jour."
     ],
     "createCta": "Ouvrir Token Factory",
     "nftCta": "Créer un NFT",
@@ -431,14 +431,14 @@
         "items": [
           "Registre, comptabilité communautaire et acheminement des frais de réseau.",
           "Création de jetons et marchés de courbe de lancement.",
-          "Participation de la communauté à l’émission, aux frais et au Growth-referral."
+          "Participation de la communauté à l’émission, aux frais et au Growth-parrainage."
         ]
       },
       {
         "id": "testnet",
-        "title": "TESTNET",
+        "title": "RÉSEAU DE TEST",
         "items": [
-          "Un testnet public tourne.",
+          "Un réseau de test public tourne.",
           "PEOPLE Mainnet Beta ouvre le 10 décembre 2026 ; les jetons de test n’ont aucune valeur."
         ]
       },

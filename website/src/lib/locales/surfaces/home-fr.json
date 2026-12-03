@@ -38,7 +38,7 @@
       {
         "id": "trade",
         "label": "Échangez dans le pool token/PPL",
-        "sub": "Prix équitable dès le premier swap"
+        "sub": "Prix équitable dès le premier échange"
       }
     ],
     "ctaWalletAuth": "Créer un portefeuille",
@@ -48,7 +48,7 @@
     {
       "id": "creators",
       "title": "Pour les créateurs",
-      "body": "Lancement en une minute : nom, ticker, image, c'est fait. Une courbe intégrée fixe le prix dès le premier échange, sans market makers ni prévente. Votre part se débloque sur 180 jours, pour rassurer la communauté."
+      "body": "Lancement en une minute : nom, symbole, image, c'est fait. Une courbe intégrée fixe le prix dès le premier échange, sans market makers ni prévente. Votre part se débloque sur 180 jours, pour rassurer la communauté."
     },
     {
       "id": "community",
@@ -58,7 +58,7 @@
     {
       "id": "everyone",
       "title": "Pour tous",
-      "body": "Il suffit d'un téléphone ou d'un navigateur. Pas de rigs ni de gros stake. Créez un portefeuille en 30 secondes et essayez sur le testnet."
+      "body": "Il suffit d'un téléphone ou d'un navigateur. Pas de rigs ni de gros délégation. Créez un portefeuille en 30 secondes et essayez sur le réseau de test."
     },
     {
       "id": "contracts",
@@ -71,7 +71,7 @@
   "footerCta": {
     "title": "PEOPLE Mainnet Beta · Ouvre le 10 décembre",
     "body": "Soyez en avance, cassez des choses, dites-nous ce qui cloche.",
-    "cta": "Commencer sur le testnet"
+    "cta": "Commencer sur le réseau de test"
   },
   "notInvestmentDisclaimer": "C'est une participation à un réseau, pas un investissement.",
   "visuals": {
@@ -109,8 +109,8 @@
         "body": "Plafonds, listes autorisées et gels ne changent que par vote du token."
       },
       {
-        "title": "Visible dans l'explorer",
-        "body": "Chaque paiement est on-chain — la même transparence que tout autre portefeuille."
+        "title": "Visible dans l'explorateur",
+        "body": "Chaque paiement est en chaîne — la même transparence que tout autre portefeuille."
       },
       {
         "title": "Conçu pour les groupes",
@@ -121,7 +121,7 @@
   },
   "foundersTeaser": {
     "eyebrow": "Un million de fondateurs",
-    "lead": "Les participants vérifiés reçoivent leur numéro, un bonus d'entrée anticipée et des points d'activité sur le testnet PEOPLE Blockchain.",
+    "lead": "Les participants vérifiés reçoivent leur numéro, un bonus d'entrée anticipée et des points d'activité sur le réseau de test PEOPLE Blockchain.",
     "cta": "Rejoindre les fondateurs",
     "href": "/founders",
     "titleWithNumber": "Devenez fondateur n° {{n}} avant PEOPLE Mainnet Beta",

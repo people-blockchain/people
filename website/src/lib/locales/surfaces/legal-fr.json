@@ -14,7 +14,7 @@
         "title": "À qui s'adresse cette politique",
         "body": [
           "La présente politique décrit le site web www.peopleblockchain.network (le « site »), exploité par les opérateurs du projet PEOPLE Blockchain (« nous »). Elle s'applique lorsque vous consultez les pages publiques, utilisez le portefeuille intégré au navigateur, explorez le réseau de test ou vous connectez au portail partenaire.",
-          "La présente politique ne remet pas en cause le caractère public des données de la blockchain. L'activité on-chain sur le réseau de test PEOPLE Blockchain est visible par tous et ne peut plus être rendue privée une fois confirmée."
+          "La présente politique ne remet pas en cause le caractère public des données de la blockchain. L'activité en chaîne sur le réseau de test PEOPLE Blockchain est visible par tous et ne peut plus être rendue privée une fois confirmée."
         ]
       },
       {
@@ -53,7 +53,7 @@
         "title": "Blockchain et réseau de test",
         "body": [
           "PEOPLE Blockchain est proposée comme réseau de test public (bêta). Les transactions, adresses et soldes sur la chaîne sont publics et permanents dès leur inclusion. Les PPL de test n'ont aucune valeur monétaire et ne constituent ni une promesse de valeur future ni de revenu. Les achats dans le cadre de la vente de PPL sont des transactions publiques sur Base.",
-          "La suppression de votre compte sur le site n'efface ni ne modifie l'historique on-chain."
+          "La suppression de votre compte sur le site n'efface ni ne modifie l'historique en chaîne."
         ]
       },
       {
@@ -125,7 +125,7 @@
           "Aucun KYC n'est requis pour acheter. La revente à la réserve exige une preuve d'humanité (Human Passport ou Telegram), qui n'est pas un KYC.",
           "La vente se poursuit jusqu'à épuisement (la courbe se ferme à 4 M$ levés) ou pendant 24 mois à compter de l'ouverture, selon la première de ces échéances. Aucune prolongation. Les PPL invendus vont au Community Pool. Aucun remboursement : tout achat est définitif.",
           "La durée de la vente, la formule de prix et les limites ne changent pas après l'ouverture de la vente.",
-          "La revente n'est pas un remboursement : revente à la réserve — réservée aux utilisateurs vérifiés. Chaque lot peut être revendu après une période de détention de 30 jours, au prix de la courbe au moment de la revente. Le total des reventes est plafonné à 2 % de la réserve sur toute période glissante de 24 heures pour l'ensemble des utilisateurs et à 2 000 $ par adresse sur une fenêtre glissante de 24 heures. Frais : 1,5 %, ou 3 % seulement sur la part des reventes de ces 24 heures au-dessus de 1 % de la réserve. Se ferme après la graduation. Versements en USDC sur Base.",
+          "La revente n'est pas un remboursement : revente à la réserve — réservée aux utilisateurs vérifiés. Chaque lot peut être revendu après une période de détention de 30 jours, au prix de la courbe au moment de la revente. Le total des reventes est plafonné à 2 % de la réserve sur toute période glissante de 24 heures pour l'ensemble des utilisateurs et à 2 000 $ par adresse sur une fenêtre glissante de 24 heures. Frais : 1,5 %, ou 3 % seulement sur la part des reventes de ces 24 heures au-dessus de 1 % de la réserve. Se ferme après la fin de courbe. Versements en USDC sur Base.",
           "Rien sur ce site ne constitue une offre ni une promesse de vendre des PPL là où la vente est restreinte, et la participation peut être indisponible dans votre juridiction."
         ]
       },
@@ -133,7 +133,7 @@
         "title": "Aucun conseil en investissement ou financier",
         "body": [
           "Rien sur ce site ne constitue un conseil en investissement, fiscal ou juridique. Nous ne promettons aucun profit, rendement, prix de jeton, cotation ni revenu, de quelque nature que ce soit.",
-          "Les PPL de test et les autres actifs du réseau de test n'ont aucune valeur monétaire. Détenir ou gagner des jetons de test ne vous donne droit ni à des jetons du mainnet, ni à de l'argent, ni à de futures attributions, sauf si nous publions un programme distinct et contraignant — et aucun n'est promis ici."
+          "Les PPL de test et les autres actifs du réseau de test n'ont aucune valeur monétaire. Détenir ou gagner des jetons de test ne vous donne droit ni à des jetons du réseau principal, ni à de l'argent, ni à de futures attributions, sauf si nous publions un programme distinct et contraignant — et aucun n'est promis ici."
         ]
       },
       {
@@ -141,7 +141,7 @@
         "body": [
           "PPL est le jeton utilitaire du réseau PEOPLE. Sur la courbe, son prix suit la formule publiée ; après la vente, il est fixé par le marché et peut monter ou baisser. PPL n'est pas un titre, une part d'entreprise, un dépôt ni un produit d'investissement ; aucun profit, rendement ou retour n'est promis ni garanti.",
           "La participation peut être restreinte ou indisponible où vous vivez ; vérifier les règles applicables vous incombe. N'utilisez que de l'argent que vous pouvez perdre.",
-          "Les revues de sécurité assistées par IA mentionnées sur le site ont été réalisées par l'équipe du projet. Ce ne sont pas des audits externes ; un audit de sécurité tiers est réalisé avant le mainnet. La prime aux bugs réduit le risque sans l'éliminer."
+          "Les revues de sécurité assistées par IA mentionnées sur le site ont été réalisées par l'équipe du projet. Ce ne sont pas des audits externes ; un audit de sécurité tiers est réalisé avant le réseau principal. La prime aux bugs réduit le risque sans l'éliminer."
         ]
       },
       {
@@ -161,8 +161,8 @@
       {
         "title": "Programme partenaire et parrainages",
         "body": [
-          "Le portail partenaire vous permet de vous connecter, d'obtenir un code de parrainage et un lien d'invitation, de consulter dans notre base de données les partenaires directs (L1) et de deuxième ligne (L2) que vous avez parrainés, et d'associer une adresse de portefeuille pour consulter les chiffres publics on-chain liés à la Croissance (Growth).",
-          "Les relations de parrainage sont enregistrées hors chaîne pour le site lorsque vous vous inscrivez avec le lien d'invitation de quelqu'un, dans la limite de profondeur prévue (pas de parrainage de troisième ligne dans le graphe des partenaires). Le partage on-chain des frais Growth suit les règles du protocole (y compris L1 70 % / L2 30 % du budget de récompense Growth, lorsque cela s'applique sur le réseau). Les gains affichés dépendent des données du réseau en direct et peuvent être indisponibles si aucun nœud n'est connecté.",
+          "Le portail partenaire vous permet de vous connecter, d'obtenir un code de parrainage et un lien d'invitation, de consulter dans notre base de données les partenaires directs (L1) et de deuxième ligne (L2) que vous avez parrainés, et d'associer une adresse de portefeuille pour consulter les chiffres publics en chaîne liés à la Croissance (Growth).",
+          "Les relations de parrainage sont enregistrées hors chaîne pour le site lorsque vous vous inscrivez avec le lien d'invitation de quelqu'un, dans la limite de profondeur prévue (pas de parrainage de troisième ligne dans le graphe des partenaires). Le partage en chaîne des frais Growth suit les règles du protocole (y compris L1 70 % / L2 30 % du budget de récompense Growth, lorsque cela s'applique sur le réseau). Les gains affichés dépendent des données du réseau en direct et peuvent être indisponibles si aucun nœud n'est connecté.",
           "Les mécanismes de parrainage et de Growth ne garantissent ni parrainages, ni versements, ni partenaires, ni revenus. Les résultats dépendent de l'activité réelle du réseau, des règles d'éligibilité et des paramètres du protocole, qui peuvent changer."
         ]
       },

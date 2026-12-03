@@ -58,7 +58,7 @@
     "chartEnd": "{price} à la fermeture de la courbe",
     "axisSold": "PPL vendus",
     "detailsToggle": "Détails : la formule",
-    "details": "C’est une courbe de prix (bonding curve) : prix = {start} × e^(k·x), où x est le nombre de millions de PPL vendus et k = ln(50)/100. Chaque achat fait monter le prix le long de la courbe, chaque revente le fait descendre. La courbe compte {supply} PPL. Elle se ferme quand {graduation} ont été levés (vers {end} par PPL) ou {term} après l’ouverture, selon ce qui arrive en premier."
+    "details": "C’est une courbe de prix (courbe de prix) : prix = {start} × e^(k·x), où x est le nombre de millions de PPL vendus et k = ln(50)/100. Chaque achat fait monter le prix le long de la courbe, chaque revente le fait descendre. La courbe compte {supply} PPL. Elle se ferme quand {fin de courbe} ont été levés (vers {end} par PPL) ou {term} après l’ouverture, selon ce qui arrive en premier."
   },
   "how": {
     "eyebrow": "Comment acheter",
@@ -127,10 +127,10 @@
     "details": [
       "La réserve, ce sont les USDC conservés dans le contrat de vente. Les reventes sont payées avec, et leurs frais y restent. Plus la réserve est petite, plus la limite quotidienne de revente est basse. La revente continue après la fermeture de la courbe, jusqu’au transfert de la réserve en liquidité.",
       "La réserve ne quitte le contrat que sous forme de liquidité PPL, à la fermeture de la courbe ou au lancement du réseau PEOPLE, et seulement après un préavis public de {releaseDays} jours. Pendant le préavis, les nouveaux achats s’arrêtent, mais la revente continue.",
-      "Trésorerie : un portefeuille multisig ({signersM} signatures sur {signersN}) qui reçoit les {treasuryPct} restants de chaque achat.",
-      "Le multisig peut suspendre les achats et la revente, et régler dans des limites fixes, avec un délai de 48 heures, la protection anti-spam : nombre d’achats et de reventes par jour et montant minimum. Il ne peut pas retirer la réserve pour lui-même : elle ne peut aller qu’à un contrat de liquidité PPL annoncé 30 jours à l’avance. Il ne peut pas modifier la formule, les plafonds par adresse ou les frais, ni prolonger la vente.",
-      "La vente dure jusqu’à ce que {graduation} soient levés ou {term} après l’ouverture, selon ce qui arrive en premier. Les PPL invendus vont au Community Pool. Les achats sont définitifs.",
-      "Équipe : {teamPct} de tous les PPL. Rien pendant {cliff}, puis chaque mois pendant {linear}, à compter du lancement complet du réseau."
+      "Trésorerie : un portefeuille multisignature ({signersM} signatures sur {signersN}) qui reçoit les {treasuryPct} restants de chaque achat.",
+      "Le multisignature peut suspendre les achats et la revente, et régler dans des limites fixes, avec un délai de 48 heures, la protection anti-spam : nombre d’achats et de reventes par jour et montant minimum. Il ne peut pas retirer la réserve pour lui-même : elle ne peut aller qu’à un contrat de liquidité PPL annoncé 30 jours à l’avance. Il ne peut pas modifier la formule, les plafonds par adresse ou les frais, ni prolonger la vente.",
+      "La vente dure jusqu’à ce que {fin de courbe} soient levés ou {term} après l’ouverture, selon ce qui arrive en premier. Les PPL invendus vont au Community Pool. Les achats sont définitifs.",
+      "Équipe : {teamPct} de tous les PPL. Rien pendant {carence}, puis chaque mois pendant {linear}, à compter du lancement complet du réseau."
     ]
   },
   "faq": {
@@ -170,7 +170,7 @@
     "notes": [
       {
         "marker": "*",
-        "text": "Le PPL est le jeton utilitaire du réseau PEOPLE. Pendant la vente, son prix suit la formule publiée ; ensuite, c’est le marché qui le fixe, et il peut baisser comme monter. Le PPL n’est ni un titre financier, ni une part de société, ni un dépôt, ni un produit d’investissement. Aucun profit, rendement ou retour n’est promis ni garanti. Les chiffres affichés avant un achat sont des estimations ; les montants exacts sont confirmés on-chain avant votre signature. Rien sur cette page ne constitue un conseil en investissement, juridique ou fiscal."
+        "text": "Le PPL est le jeton utilitaire du réseau PEOPLE. Pendant la vente, son prix suit la formule publiée ; ensuite, c’est le marché qui le fixe, et il peut baisser comme monter. Le PPL n’est ni un titre financier, ni une part de société, ni un dépôt, ni un produit d’investissement. Aucun profit, rendement ou retour n’est promis ni garanti. Les chiffres affichés avant un achat sont des estimations ; les montants exacts sont confirmés en chaîne avant votre signature. Rien sur cette page ne constitue un conseil en investissement, juridique ou fiscal."
       },
       {
         "marker": "**",
@@ -178,7 +178,7 @@
       },
       {
         "marker": "***",
-        "text": "Les examens assistés par IA cités plus haut ont été menés par l’équipe du projet. Ce ne sont pas des audits de sécurité, et aucun audit externe n’a encore été réalisé. Un bug bounty réduit le risque sans le supprimer : aucun examen ne peut prouver qu’un logiciel est exempt de défauts."
+        "text": "Les examens assistés par IA cités plus haut ont été menés par l’équipe du projet. Ce ne sont pas des audits de sécurité, et aucun audit externe n’a encore été réalisé. Un bug prime réduit le risque sans le supprimer : aucun examen ne peut prouver qu’un logiciel est exempt de défauts."
       }
     ]
   },
@@ -186,13 +186,13 @@
     "price": "Prix actuel",
     "priceStartHint": "Départ à {start}",
     "raised": "Levé",
-    "raisedTarget": "sur {target} jusqu’à la graduation",
+    "raisedTarget": "sur {target} jusqu’à la fin de courbe",
     "sold": "PPL vendus",
     "soldTarget": "sur {supply} sur la courbe",
     "buyers": "Acheteurs",
     "none": "—",
     "notOpenYet": "Pas encore ouverte",
-    "progressLabel": "Progression vers la graduation à {target}",
+    "progressLabel": "Progression vers la fin de courbe à {target}",
     "saleStatus": "Statut de la vente",
     "whitelistStatus": "Liste blanche : utilisateurs vérifiés uniquement",
     "openStatus": "Ouverte",
@@ -210,7 +210,7 @@
     "stableLabel": "Vous payez avec",
     "avgPrice": "Prix moyen",
     "priceAfter": "Prix après votre achat",
-    "estimate": "Estimation. Le montant exact est confirmé on-chain avant votre signature.",
+    "estimate": "Estimation. Le montant exact est confirmé en chaîne avant votre signature.",
     "limitPerBuy": "{min}–{max} par achat",
     "limitPerDay": "Jusqu’à {amount} par adresse dans une fenêtre glissante de 24 heures",
     "cooldown": "Pause de {seconds} s entre deux achats",
@@ -273,7 +273,7 @@
     "riskTitle": "Avertissement sur les risques",
     "riskBody": "Les cryptoactifs sont risqués : le prix peut baisser, vous ne pourrez peut-être pas revendre tout de suite et les achats ne sont pas remboursables. N’utilisez que de l’argent que vous pouvez perdre.",
     "riskMoreToggle": "Tous les risques",
-    "riskMore": "Par ailleurs : les PPL sont crédités sur PEOPLE Mainnet Beta juste après l’achat, et les transferts entre personnes ouvrent après environ 1 000 participants vérifiés. La revente à la réserve est réservée aux utilisateurs vérifiés, 30 jours après chaque achat et dans les limites journalières. Le contrat de vente n’a été examiné que par des modèles d’IA ; aucun audit externe n’a encore été réalisé. Le multisig du projet peut mettre en pause les achats et la revente.",
+    "riskMore": "Par ailleurs : les PPL sont crédités sur PEOPLE Mainnet Beta juste après l’achat, et les transferts entre personnes ouvrent après environ 1 000 participants vérifiés. La revente à la réserve est réservée aux utilisateurs vérifiés, 30 jours après chaque achat et dans les limites journalières. Le contrat de vente n’a été examiné que par des modèles d’IA ; aucun audit externe n’a encore été réalisé. Le multisignature du projet peut mettre en pause les achats et la revente.",
     "saleTermsNote": "La vente dure jusqu’à épuisement (la courbe se ferme à 4 M$ levés) ou 24 mois après l’ouverture, selon la première échéance. Aucune prolongation. Les PPL invendus vont au Community Pool. Aucun remboursement : tout achat est définitif.",
     "termsAgree": "En achetant, vous acceptez les {terms}.",
     "termsLink": "Conditions",
@@ -325,15 +325,15 @@
       "body": "Vérifiez-vous via Telegram (numéro de téléphone) ou Human Passport pour participer.",
       "ctaVerify": "Se vérifier",
       "ctaSignIn": "Connectez-vous pour vous vérifier",
-      "confirmTitle": "Il reste une étape on-chain",
+      "confirmTitle": "Il reste une étape en chaîne",
       "confirmBody": "Confirmez votre identité vérifiée sur Base pour débloquer l’achat.",
-      "ctaConfirm": "Confirmer on-chain",
-      "confirming": "Confirmation on-chain…",
-      "confirmed": "Confirmé on-chain. Vous pouvez acheter.",
-      "error": "Impossible de confirmer on-chain. Réessayez.",
+      "ctaConfirm": "Confirmer en chaîne",
+      "confirming": "Confirmation en chaîne…",
+      "confirmed": "Confirmé en chaîne. Vous pouvez acheter.",
+      "error": "Impossible de confirmer en chaîne. Réessayez.",
       "notEligible": "Ce compte ne remplit pas encore les conditions de vérification pour acheter.",
       "connectWallet": "Connectez un portefeuille pour continuer.",
-      "alreadyVerified": "Déjà confirmé on-chain."
+      "alreadyVerified": "Déjà confirmé en chaîne."
     },
     "form": {
       "title": "Acheter PPL",

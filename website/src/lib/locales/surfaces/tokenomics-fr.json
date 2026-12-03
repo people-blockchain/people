@@ -5,24 +5,24 @@
   "banner": "Préliminaire — soumis au vote de gouvernance communautaire.",
   "supplyTitle": "Offre fixe",
   "supplyBody": "Offre fixe de 1 000 000 000 PPL (un milliard). Années 1–4 : 0 % d’inflation — pas de nouvelles pièces hors déblocages prévus. À partir de l’année 5, émission supplémentaire plafonnée à 2 % par an et uniquement par vote.",
-  "testnetNote": "Le testnet interne a utilisé un premine de 1M PPL pour les tests. Il n’est pas reporté — la comptabilité de Mainnet Beta démarre à zéro.",
+  "testnetNote": "Le réseau de test interne a utilisé un premine de 1M PPL pour les tests. Il n’est pas reporté — la comptabilité de PEOPLE Mainnet Beta démarre à zéro.",
   "allocationTitle": "Allocation genesis",
   "allocationLead": "Six réserves au lancement. Touchez ou survolez une part pour voir la quote, le volume et le déblocage.",
   "bucketLabels": {
     "community": "Communauté et récompenses",
-    "validators": "Validateurs et staking",
+    "validators": "Validateurs et délégation",
     "team": "Équipe et fondateurs",
     "treasury": "Trésorerie de l’écosystème (DAO)",
     "sale": "Vente communautaire",
     "liquidity": "Liquidité"
   },
   "bucketNotes": {
-    "community": "35 % genesis — fondateurs, primes, ambassadeurs et airdrops uniquement depuis ce fonds (6 ans).",
+    "community": "35 % genesis — fondateurs, primes, ambassadeurs et largages aériens uniquement depuis ce fonds (6 ans).",
     "validators": "200M PPL (20 %) : années 1–4 versent 6 %, 5 %, 5 %, 4 % du supply total par an (60M / 50M / 50M / 40M PPL) plus 30 % des frais réseau.",
-    "team": "15 % de l'offre : 0 % au lancement, cliff de 6 mois, puis 18 mois de déblocage mensuel linéaire (24 mois au total).",
-    "treasury": "Dépensé seulement après votes DAO ; en multisig.",
+    "team": "15 % de l'offre : 0 % au lancement, carence de 6 mois, puis 18 mois de déblocage mensuel linéaire (24 mois au total).",
+    "treasury": "Dépensé seulement après votes DAO ; en multisignature.",
     "sale": "Vendu sur la courbe publique sur Base (PplCurveHub). Les PPL sont crédités sur PEOPLE Mainnet Beta juste après l’achat ; les transferts entre personnes ouvrent après environ 1 000 participants vérifiés.",
-    "liquidity": "Pool PPL/USDC à la graduation ; jetons LP bloqués pendant 24 mois."
+    "liquidity": "Pool PPL/USDC à la fin de courbe ; jetons LP bloqués pendant 24 mois."
   },
   "donutTitle": "Allocation",
   "shareLabel": "Part",
@@ -37,15 +37,15 @@
   "salePayBody": "Sur Base, en USDC ou en USDT. Depuis d’autres réseaux, via l’échange automatique intégré (LI.FI) : les réseaux EVM (Ethereum, BNB Chain, Polygon, Arbitrum, Optimism, Avalanche et d’autres), Tron et Solana fonctionnent. TON n’est pas pris en charge. Vous recevez les fonds en USDC sur Base.",
   "saleDeliveryTitle": "Comment recevoir des PPL",
   "saleDeliveryBody": "Les PPL sont crédités sur votre adresse PEOPLE Mainnet Beta tout de suite, mais vous ne pouvez les envoyer à d’autres personnes qu’après environ 1 000 participants vérifiés. Seuls les utilisateurs vérifiés peuvent les revendre, 30 jours après chaque achat.",
-  "curveTitle": "Courbe de bonding",
-  "curveLead": "Courbe exponentielle : le prix démarre à 0,005 $ par PPL et monte à chaque achat, jusqu'à un plafond de 0,25 $ tant que la courbe est ouverte. La graduation ferme la courbe à 4 M$ levés.",
+  "curveTitle": "Courbe de liaison",
+  "curveLead": "Courbe exponentielle : le prix démarre à 0,005 $ par PPL et monte à chaque achat, jusqu'à un plafond de 0,25 $ tant que la courbe est ouverte. La fin de courbe ferme la courbe à 4 M$ levés.",
   "unsoldTitle": "Jetons invendus",
   "unsoldBody": "La vente dure jusqu’à épuisement (la courbe se ferme à 4 M$ levés) ou 24 mois après l’ouverture, selon la première échéance. Aucune prolongation. Les PPL invendus vont au Community Pool. Aucun remboursement : tout achat est définitif.",
   "feeTitle": "Répartition des frais réseau",
   "feeLead": "Chaque frais de protocole sur PEOPLE suit la Model A approuvée :",
   "feeNote": "Chaque frais de protocole est réparti : 30 % validateurs, 25 % pool communautaire, 20 % trésorerie, 10 % liquidité, 15 % Growth, 0 % brûlé.",
   "buybackTitle": "Rachats",
-  "buybackBody": "100% des frais de lancement de tokens et NFT (USDC/USDT) vont aux rachats publics de PPL. Le contrat StableFeeGateway est implémenté et déployé sur le testnet : chaque frais de lancement en stablecoin va au destinataire public des rachats. 30% des frais de réseau vont aux rachats publics de PPL (trésorerie 20% + liquidité 10%). Les 70% restants des frais de réseau vont aux validateurs (30%), au pool communautaire (25%) et au Growth Pool (15%) — et tout cela revient finalement aux participants. Les PPL rachetés sont ensuite répartis 30/25/20/10/15 par le multisig de trésorerie 2-sur-3 — cette répartition est une politique de multisig publiée, pas une règle appliquée on-chain.",
+  "buybackBody": "100% des frais de lancement de tokens et NFT (USDC/USDT) vont aux rachats publics de PPL. Le contrat StableFeeGateway est implémenté et déployé sur le réseau de test : chaque frais de lancement en stablecoin va au destinataire public des rachats. 30% des frais de réseau vont aux rachats publics de PPL (trésorerie 20% + liquidité 10%). Les 70% restants des frais de réseau vont aux validateurs (30%), au pool communautaire (25%) et au Growth Pool (15%) — et tout cela revient finalement aux participants. Les PPL rachetés sont ensuite répartis 30/25/20/10/15 par le multisignature de trésorerie 2-sur-3 — cette répartition est une politique de multisignature publiée, pas une règle appliquée en chaîne.",
   "contractsTitle": "Adresses de contrats",
   "contractsLead": "Chaque adresse est publiée ici dès que le contrat existe — sans adresse fictive.",
   "contractRows": [
@@ -54,15 +54,15 @@
       "status": "Publié avant l’ouverture de la vente"
     },
     {
-      "name": "Multisig destinataire (multisig du projet)",
+      "name": "Multisignature destinataire (multisignature du projet)",
       "status": "Publié avant l’ouverture de la vente"
     },
     {
-      "name": "Multisig de trésorerie (2-sur-3)",
+      "name": "Multisignature de trésorerie (2-sur-3)",
       "status": "Publié au lancement complet du réseau"
     },
     {
-      "name": "Contrôleurs de vesting",
+      "name": "Contrôleurs de déblocage progressif",
       "status": "Publié au lancement complet du réseau"
     },
     {
@@ -84,7 +84,7 @@
   "emissionBullets": [
     "Années 1–4 : 0 % d’inflation — le plafond d’un milliard ne bouge pas.",
     "Pool validateurs : 200M PPL selon 6 % / 5 % / 5 % / 4 % du supply (60M, 50M, 50M, 40M PPL en années 1–4) plus 30 % de chaque frais de protocole.",
-    "Fondateurs, primes, ambassadeurs et airdrops uniquement depuis le fonds communautaire 35 %.",
+    "Fondateurs, primes, ambassadeurs et largages aériens uniquement depuis le fonds communautaire 35 %.",
     "À partir de l’année 5, émission nouvelle max. 2 % par an et seulement par vote communautaire."
   ],
   "launchOrderTitle": "Ordre de lancement",
@@ -98,7 +98,7 @@
   "saleCurveBullets": [
     "100 000 000 PPL sur la courbe (10 % de l'offre) ; départ 0,005 $, hausse exponentielle, plafond 0,25 $ sur la courbe seulement.",
     "La vente dure jusqu’à épuisement (la courbe se ferme à 4 M$ levés) ou 24 mois après l’ouverture, selon la première échéance. Aucune prolongation. Les PPL invendus vont au Community Pool. Aucun remboursement : tout achat est définitif.",
-    "Levée 50 % liquidité verrouillée / 50 % multisig projet ; jetons LP verrouillés 24 mois.",
+    "Levée 50 % liquidité verrouillée / 50 % multisignature projet ; jetons LP verrouillés 24 mois.",
     "Revente à la réserve réservée aux utilisateurs vérifiés. Chaque lot peut être revendu après 30 jours de détention, au prix de la courbe au moment de la vente. Plafond global : 2 % de la réserve sur toute fenêtre glissante de 24 heures pour tous, et 2 000 $ par adresse dans une fenêtre glissante de 24 heures. Frais de 1,5 % (3 % seulement sur la part des reventes de ces 24 heures qui dépasse 1 % de la réserve). Reste ouverte après la fermeture de la courbe, jusqu’au transfert de la réserve en liquidité. Vous recevez des USDC sur Base. Les PPL retournent au portefeuille de vente sur PEOPLE Mainnet Beta ; rien n’est détruit.",
     "$10–$500 par achat; Jusqu’à $2,000 par personne dans une fenêtre glissante de 24 heures; Pause de 60 s entre deux achats"
   ],

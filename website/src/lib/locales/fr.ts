@@ -66,8 +66,8 @@ export const fr: LocaleContent = {
         "href": "/swap"
       },
       {
-        "label": "Staking",
-        "href": "/staking"
+        "label": "Délégation",
+        "href": "/délégation"
       },
       {
         "label": "Gouvernance",
@@ -128,7 +128,7 @@ export const fr: LocaleContent = {
     "principles": [
       {
         "label": "Fondation du registre",
-        "value": "Testnet multi-actifs"
+        "value": "Réseau de test multi-actifs"
       },
       {
         "label": "Moteur de consensus",
@@ -144,7 +144,7 @@ export const fr: LocaleContent = {
       {
         "id": "creators",
         "title": "Créateurs",
-        "desc": "Lancez des économies de jetons personnalisées avec des règles standardisées et du vesting",
+        "desc": "Lancez des économies de jetons personnalisées avec des règles standardisées et du déblocage progressif",
         "status": "Implémenté",
         "badgeColor": "emerald"
       },
@@ -193,7 +193,7 @@ export const fr: LocaleContent = {
       },
       {
         "title": "Économie communautaire",
-        "desc": "Chaque jeton créé selon le modèle standard du testnet achemine de manière déterministe 10 % de son offre initiale et une part des frais de négociation vers le Pool communautaire (paramètre provisoire).",
+        "desc": "Chaque jeton créé selon le modèle standard du réseau de test achemine de manière déterministe 10 % de son offre initiale et une part des frais de négociation vers le Pool communautaire (paramètre provisoire).",
         "tag": "Recyclage de valeur"
       },
       {
@@ -227,13 +227,13 @@ export const fr: LocaleContent = {
       {
         "num": "01",
         "name": "Les gens",
-        "desc": "Des participants humains vérifiés rejoignent le réseau depuis leurs appareils quotidiens sans matériel spécialisé ni exigences de staking.",
+        "desc": "Des participants humains vérifiés rejoignent le réseau depuis leurs appareils quotidiens sans matériel spécialisé ni exigences de délégation.",
         "highlight": "Réseau humain"
       },
       {
         "num": "02",
         "name": "Activité économique",
-        "desc": "Les créateurs déploient des jetons et des projets ; les utilisateurs échangent, transfèrent, organisent et interagissent on-chain.",
+        "desc": "Les créateurs déploient des jetons et des projets ; les utilisateurs échangent, transfèrent, organisent et interagissent en chaîne.",
         "highlight": "Utilité réelle"
       },
       {
@@ -249,7 +249,7 @@ export const fr: LocaleContent = {
         "highlight": "Distribution de valeur"
       }
     ],
-    "cta": "Explorer le fonctionnement",
+    "cta": "Parcourir le fonctionnement",
     "ctaSubtext": "Découvrez le guide visuel complet en 10 chapitres couvrant la Puissance de Participation, le double circuit de récompenses, les protections anti-farming et le volant d'inertie économique.",
     "sourcesBadge": "DOUBLE CIRCUIT DE RÉCOMPENSES",
     "sourcesText": "Comptabilité strictement séparée pour les frais de réseau en PPL (part de 25 %) et les réserves de jetons utilisateurs (10 % de l'offre).",
@@ -449,7 +449,7 @@ export const fr: LocaleContent = {
         }
       ],
       "ctaTitle": "Envie d'en comprendre les rouages ?",
-      "ctaAction": "Explorer l'explication complète"
+      "ctaAction": "Voir l'explication complète"
     },
     "section1": {
       "id": "what-is",
@@ -464,7 +464,7 @@ export const fr: LocaleContent = {
     },
     "section2": {
       "id": "how-to-participate",
-      "tag": "02 // ONBOARDING FLOW",
+      "tag": "02 // PARCOURS D'INTÉGRATION",
       "title": "Comment participe-t-on ?",
       "subtitle": "Faire ses premiers pas ne requiert aucun matériel spécialisé ni capital initial.",
       "steps": [
@@ -630,7 +630,7 @@ export const fr: LocaleContent = {
         {
           "step": "04",
           "name": "ACTIVITÉ",
-          "desc": "Swaps on-chain, transferts, mints et engagements avec les créateurs"
+          "desc": "Échanges en chaîne, transferts, mints et engagements avec les créateurs"
         },
         {
           "step": "05",
@@ -701,7 +701,7 @@ export const fr: LocaleContent = {
         {
           "step": "04",
           "name": "TRANSACTIONS ET ACTIVITÉ",
-          "desc": "Swaps on-chain, transferts, mints et engagements avec les créateurs"
+          "desc": "Échanges en chaîne, transferts, mints et engagements avec les créateurs"
         },
         {
           "step": "05",
@@ -738,7 +738,7 @@ export const fr: LocaleContent = {
       "separateMechanism": "MÉCANISME DISTINCT",
       "flowNotes": {
         "0": "Origine du réseau",
-        "3": "Activité on-chain",
+        "3": "Activité en chaîne",
         "4": "Répartition déterministe",
         "5": "25 % Pool communautaire",
         "6": "Fraction d'époque",
@@ -754,13 +754,13 @@ export const fr: LocaleContent = {
         {
           "type": "TOKENS",
           "title": "Jetons définis par l'utilisateur",
-          "desc": "Lancez des jetons de communauté ou de projet personnalisés avec courbes de liaison déterministes, liquidité dès le bloc zéro, allocation obligatoire de 10 % de l'offre au Pool communautaire et vesting appliqué pour le créateur.",
+          "desc": "Lancez des jetons de communauté ou de projet personnalisés avec courbes de liaison déterministes, liquidité dès le bloc zéro, allocation obligatoire de 10 % de l'offre au Pool communautaire et déblocage progressif appliqué pour le créateur.",
           "badge": "Liquidité automatisée et pool de 10 %"
         },
         {
           "type": "NFTS",
           "title": "Objets de collection et actifs numériques",
-          "desc": "Créez des adhésions numériques, des identifiants communautaires et des actifs créatifs avec une traçabilité on-chain transparente et l'acheminement des redevances. (Remarque : le minting standard de NFT n'alloue pas 10 % de l'offre à un pool communautaire).",
+          "desc": "Créez des adhésions numériques, des identifiants communautaires et des actifs créatifs avec une traçabilité en chaîne transparente et l'acheminement des redevances. (Remarque : le minting standard de NFT n'alloue pas 10 % de l'offre à un pool communautaire).",
           "badge": "Traçabilité numérique"
         },
         {
@@ -822,7 +822,7 @@ export const fr: LocaleContent = {
       "simulationNotice": {
         "badge": "STATUT DE SIMULATION — PAS UNE RÈGLE DÉFINITIVE",
         "headline": "Les ratios d'allocation sont en cours d'évaluation par simulation",
-        "body": "Dans la simulation du protocole (v0.1), les allocations du Pool communautaire vers le Pool dynamique des participants sont testées selon des ratios de 50 %, 60 % et 70 % (60 % étant le candidat central). Le chiffre de 60 % N'EST PAS une règle définitive du protocole. Les valeurs finales restent soumises aux tests de résistance sur le testnet actif et à la gouvernance du protocole."
+        "body": "Dans la simulation du protocole (v0.1), les allocations du Pool communautaire vers le Pool dynamique des participants sont testées selon des ratios de 50 %, 60 % et 70 % (60 % étant le candidat central). Le chiffre de 60 % N'EST PAS une règle définitive du protocole. Les valeurs finales restent soumises aux tests de résistance sur le réseau de test actif et à la gouvernance du protocole."
       }
     },
     "section7": {
@@ -950,7 +950,7 @@ export const fr: LocaleContent = {
         {
           "num": "3",
           "title": "Plus d'actifs et de projets",
-          "desc": "De nouvelles économies numériques et de nouveaux usages émergent on-chain"
+          "desc": "De nouvelles économies numériques et de nouveaux usages émergent en chaîne"
         },
         {
           "num": "4",
@@ -1031,7 +1031,7 @@ export const fr: LocaleContent = {
         "features": [
           "Création de jetons au niveau du protocole en 1 clic",
           "Courbes de liaison algorithmiques dès le bloc zéro",
-          "Vesting linéaire de 180 jours appliqué par cryptographie",
+          "Déblocage linéaire de 180 jours appliqué par cryptographie",
           "Migration automatique vers des pools AMM verrouillés"
         ],
         "cta": "Voir la Phase 2 : Couche économique",
@@ -1043,10 +1043,10 @@ export const fr: LocaleContent = {
         "headline": "Bâtir une participation économique partagée",
         "desc": "Pour les communautés décentralisées, collectifs sociaux et organisations à la recherche d'une structure financière alignée où la croissance du projet enrichit directement le pool communautaire partagé.",
         "features": [
-          "Allocation de 10 % au Pool communautaire — Référence Testnet (provisoire)",
+          "Allocation de 10 % au Pool communautaire — Référence réseau de test (provisoire)",
           "Flux continus issus des frais de négociation de protocole de 1,00 %",
           "Suivi de trésorerie multi-actifs sur l'ensemble des jetons",
-          "Comptabilité on-chain transparente des allocations"
+          "Comptabilité en chaîne transparente des allocations"
         ],
         "cta": "Voir la Phase 1 : Infrastructure de base",
         "anchor": "#phase-1",
@@ -1083,7 +1083,7 @@ export const fr: LocaleContent = {
     "phase1Title": "Phase 1 — Infrastructure de base",
     "phase1Subtitle": "Registre, référentiel d'actifs et distribution des frais",
     "phase2Title": "Phase 2 — Couche économique",
-    "phase2Subtitle": "Émission de jetons, courbes de liaison et vesting",
+    "phase2Subtitle": "Émission de jetons, courbes de liaison et déblocage progressif",
     "phase3Title": "Phase 3 — Réseau humain",
     "phase3Subtitle": "Participation mobile, Proof of Humanity et anti-Sybil",
     "inspectorHeading": "Spécifications techniques",
@@ -1091,7 +1091,7 @@ export const fr: LocaleContent = {
     "tapToInspect": "Touchez pour afficher la spécification technique",
     "closeDrawer": "Fermer l'inspecteur",
     "explorerEyebrow": "Explorateur interactif de modules",
-    "explorerLead": "Cliquez sur un module pour inspecter son rôle on-chain, ses garanties de sécurité du consensus et ses invariants mathématiques déterministes.",
+    "explorerLead": "Cliquez sur un module pour inspecter son rôle en chaîne, ses garanties de sécurité du consensus et ses invariants mathématiques déterministes.",
     "governsAndBuilds": "gouverne et construit",
     "layerSequence": "séquence d'implémentation par couches",
     "selectPrompt": "Sélectionnez un module...",
@@ -1103,7 +1103,7 @@ export const fr: LocaleContent = {
       "token-factory": "Répartition standard en 5 volets",
       "bonding-curve": "K = X · Y (integer)",
       "creator-vesting": "Déblocage linéaire sur 180 jours",
-      "liquidity-migration": "Graduation verrouillée",
+      "liquidity-migration": "Migration verrouillée",
       "mobile-mining": "Boucle d'activité humaine",
       "proof-of-humanity": "Vérification multi-signaux",
       "anti-sybil": "Défense contre les grappes de bots",
@@ -1128,7 +1128,7 @@ export const fr: LocaleContent = {
     "title": "Comprendre tout le cycle en moins de deux minutes",
     "body": "L'histoire économique complète — la participation, la Puissance de Participation, la provenance des récompenses, le Pool communautaire et le volant d'inertie — présentée dans un parcours visuel continu.",
     "primary": "Lire le fonctionnement",
-    "secondary": "Explorer l'architecture"
+    "secondary": "Parcourir l'architecture"
   },
   "phase1": {
     "tag": "PHASE 1 // SPÉCIFICATION DE PRODUCTION",
@@ -1166,7 +1166,7 @@ export const fr: LocaleContent = {
   "phase2": {
     "tag": "PHASE 2 // SPÉCIFICATION ÉCONOMIQUE",
     "title": "La couche économique",
-    "subtitle": "Un moteur économique décentralisé autonome construit directement sur les primitives du registre de Phase 1, offrant une émission de jetons sans autorisation, une liquidité algorithmique et un vesting anti-rug pour les créateurs.",
+    "subtitle": "Un moteur économique décentralisé autonome construit directement sur les primitives du registre de Phase 1, offrant une émission de jetons sans autorisation, une liquidité algorithmique et un déblocage progressif anti-rug pour les créateurs.",
     "status": "STATUT : IMPLÉMENTÉ ET VÉRIFIÉ",
     "card1": {
       "tag": "01 // FACTORY",
@@ -1187,21 +1187,21 @@ export const fr: LocaleContent = {
       "code": "K = (X_virt) × (Y_virt)"
     },
     "card3": {
-      "tag": "03 // VESTING",
-      "title": "Vesting du créateur",
+      "tag": "03 // DÉBLOCAGE",
+      "title": "Déblocage du créateur",
       "desc": "Calendrier de déblocage linéaire appliqué par cryptographie conçu pour aligner les intérêts du créateur avec la croissance à long terme de l'écosystème.",
       "f1": "10 % immédiats : liquidité instantanée pour les dépenses de déploiement.",
       "f2": "Déblocage linéaire sur 180 jours : référence de 5 184 000 blocs à 3 s/bloc.",
-      "f3": "Réclamations on-chain : transaction de réclamation vérifiable plafonnée par la hauteur écoulée.",
+      "f3": "Réclamations en chaîne : transaction de réclamation vérifiable plafonnée par la hauteur écoulée.",
       "code": "10 % débloqués • 90 % sur 180 jours"
     },
     "card4": {
       "tag": "04 // MIGRATION",
       "title": "Migration de liquidité",
-      "desc": "Déclencheur automatique de protocole faisant évoluer les courbes de liaison parvenues à maturité en pools de liquidité verrouillés permanents Les swaps AMM à produit constant sont en service.",
+      "desc": "Déclencheur automatique de protocole faisant évoluer les courbes de liaison parvenues à maturité en pools de liquidité verrouillés permanents Les échanges AMM à produit constant sont en service.",
       "f1": "IMPLÉMENTÉ : Seuil d'activation lorsque l'inventaire de la courbe est ≤ 1/3 de l'allocation initiale.",
       "f2": "IMPLÉMENTÉ : Création d'un état LiquidityPoolState verrouillé associant la réserve native aux jetons réservés.",
-      "f3": "IMPLÉMENTÉ : Continuité du prix spot initial ($P_{\\text{AMM}} \\approx P_{\\text{final}}$) ; swaps AMM à produit constant, parts LP et pools jeton/PPL sont en service.",
+      "f3": "IMPLÉMENTÉ : Continuité du prix spot initial ($P_{\\text{AMM}} \\approx P_{\\text{final}}$) ; échanges AMM à produit constant, parts LP et pools jeton/PPL sont en service.",
       "code": "Déclencheur : réserve ≤ 1/3 allocation"
     }
   },
@@ -1222,7 +1222,7 @@ export const fr: LocaleContent = {
       "desc": "Sessions de participation pour téléphones et tablettes. Explicitement PAS d'énigmes de hachage Proof-of-Work et PAS de production de blocs de consensus (mise en œuvre définie dans le design de la Phase 3).",
       "f1": "Zéro matériel spécialisé ni gaspillage d'énergie",
       "f2": "Sessions d'activité design et télémétrie de connectivité (protocole en design)",
-      "f3": "L'inactivité réduit les récompenses, jamais le stake des validateurs",
+      "f3": "L'inactivité réduit les récompenses, jamais la délégation des validateurs",
       "code": "Participation ≠ Minage PoW (design)"
     },
     "card2": {
@@ -1231,7 +1231,7 @@ export const fr: LocaleContent = {
       "desc": "Cadre de vérification humaine multi-signaux. Le modèle d'identité exact est soumis à des recherches et simulations futures.",
       "f1": "Ancienneté du compte et rythme d'interaction (sujet à recherche)",
       "f2": "Continuité de l'appareil et attestations cryptographiques (TBD)",
-      "f3": "Zéro information personnelle identifiable (PII) ou données biométriques brutes stockées on-chain",
+      "f3": "Zéro information personnelle identifiable (PII) ou données biométriques brutes stockées en chaîne",
       "code": "Vérification respectueuse de la vie privée (design)"
     },
     "card3": {
@@ -1256,12 +1256,12 @@ export const fr: LocaleContent = {
   "invariants": {
     "tag": "INTÉGRITÉ ET DÉTERMINISME DU PROTOCOLE",
     "title": "Invariants mathématiques",
-    "subtitle": "Ce sont les invariants visés pour un testnet expérimental. La comptabilité entièrement entière et la conservation de l’offre nécessitent des vérifications supplémentaires.",
+    "subtitle": "Ce sont les invariants visés pour un réseau de test expérimental. La comptabilité entièrement entière et la conservation de l’offre nécessitent des vérifications supplémentaires.",
     "inv1Title": "Précision comptable",
     "inv1Desc": "La comptabilité Growth et la répartition des frais utilisent des micro-PPL entiers. Les soldes utilisent encore des nombres JavaScript ; une comptabilité entièrement entière est prévue.",
     "inv1Formula": "div(n, d) = ⌊n / d⌋; rem = n % d",
     "inv2Title": "Invariant de conservation de l'offre",
-    "inv2Desc": "Ce sont les invariants visés pour un testnet expérimental. La comptabilité entièrement entière et la conservation de l’offre nécessitent des vérifications supplémentaires.",
+    "inv2Desc": "Ce sont les invariants visés pour un réseau de test expérimental. La comptabilité entièrement entière et la conservation de l’offre nécessitent des vérifications supplémentaires.",
     "inv2Formula": "∑(balances) + reserves ≡ TotalSupply",
     "inv3Title": "Invariant de découplage du consensus",
     "inv3Desc": "La Puissance de Participation est structurellement séparée du pouvoir de vote des validateurs. La télémétrie des participants et les pointages grand public ne peuvent jamais compromettre la sécurité du consensus BFT ou les quorums de finalité des blocs.",
