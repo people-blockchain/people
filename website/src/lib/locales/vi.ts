@@ -104,7 +104,7 @@ export const vi: LocaleContent = {
     ],
     "moreLabel": "Thêm",
     "ctaJoin": "Tham gia",
-    "đăng nhập": "Đăng nhập đối tác",
+    "login": "Đăng nhập",
     "signIn": "Đăng nhập",
     "becomePartner": "Trở thành đối tác",
     "logoAlt": "Blockchain dành cho cộng đồng",
@@ -1099,16 +1099,16 @@ export const vi: LocaleContent = {
     "hints": {
       "multi-asset-ledger": "Số dư đọc kép",
       "feesplitter": "Bảo toàn không làm tròn",
-      "community-quỹ": "Kế toán đa tài sản",
-      "mã thông báo-nhà máy": "Phân chia chuẩn 5 phần",
-      "định giá-đường cong": "K = X · Y (số nguyên)",
-      "creator-mở khóa dần": "Mở khóa tuyến tính 180 ngày",
+      "community-pool": "Kế toán đa tài sản",
+      "token-factory": "Phân chia chuẩn 5 phần",
+      "bonding-curve": "K = X · Y (số nguyên)",
+      "creator-vesting": "Mở khóa tuyến tính 180 ngày",
       "liquidity-migration": "Tốt nghiệp thanh khoản bị khóa",
       "mobile-mining": "Vòng lặp hoạt động con người",
       "proof-of-humanity": "Xác minh đa tín hiệu",
       "anti-sybil": "Phòng thủ cụm bot",
       "participation-power": "Chỉ số không thể chuyển nhượng",
-      "nft-nhà máy": "Đúc hình ảnh + siêu dữ liệu"
+      "nft-factory": "Đúc hình ảnh + siêu dữ liệu"
     },
     "targetNameSecondary": ""
   },
@@ -1286,9 +1286,9 @@ export const vi: LocaleContent = {
   },
   "networkMode": {
     "label": "Chế độ mạng",
-    "mạng chính": "Mạng chính",
+    "mainnet": "Mạng chính",
     "mainnetTitle": "PEOPLE mạng chính Beta: thanh toán bằng USDC hoặc USDT trên Base; PPL được ghi có trên mạng PEOPLE.",
-    "mạng thử nghiệm": "Mạng thử nghiệm",
+    "testnet": "Mạng thử nghiệm",
     "testnetTitle": "Mạng thử nghiệm: mạng thử nghiệm PEOPLE để tạo mã thông báo và NFT"
   },
   "a11y": {

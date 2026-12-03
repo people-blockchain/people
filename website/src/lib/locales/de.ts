@@ -1102,7 +1102,7 @@ export const de: LocaleContent = {
       "community-pool": "Multi-Asset-Buchführung",
       "token-factory": "Standardmäßige 5-Wege-Teilung",
       "bonding-curve": "K = X · Y (integer)",
-      "creator-Freigabe": "180 Tage lineare Freigabe",
+      "creator-vesting": "180 Tage lineare Freigabe",
       "liquidity-migration": "Gesperrte Abschluss",
       "mobile-mining": "Menschliche Aktivitätsschleife",
       "proof-of-humanity": "Mehrschichtige Verifikation",
@@ -1288,8 +1288,8 @@ export const de: LocaleContent = {
     "label": "Netzwerkmodus",
     "mainnet": "Hauptnetz",
     "mainnetTitle": "PEOPLE Mainnet Beta: Zahlung in USDC oder USDT auf Base; PPL werden im PEOPLE-Netzwerk gutgeschrieben.",
-    "Testnetz": "Testnetzzz",
-    "TestnetzTitle": "Testnetzzz: das PEOPLE-Testnetzzz zum Erstellen von Token und NFTs"
+    "testnet": "Testnetz",
+    "testnetTitle": "Testnetz: das PEOPLE-Testnetz zum Erstellen von Token und NFTs"
   },
   "a11y": {
     "skipToContent": "Zum Inhalt springen",

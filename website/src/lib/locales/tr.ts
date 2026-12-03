@@ -104,7 +104,7 @@ export const tr: LocaleContent = {
     ],
     "moreLabel": "Daha Fazla",
     "ctaJoin": "Katıl",
-    "giriş": "Ortak girişi",
+    "login": "Giriş yap",
     "signIn": "Giriş yap",
     "becomePartner": "Ortak olun",
     "logoAlt": "Topluluk için blokzincir",
@@ -1099,16 +1099,16 @@ export const tr: LocaleContent = {
     "hints": {
       "multi-asset-ledger": "Çift okuma bakiyeleri",
       "feesplitter": "Sıfır yuvarlama korunumu",
-      "community-havuz": "Çok varlıklı muhasebe",
-      "jeton-fabrika": "5 yönlü standart dağılım",
-      "fiyat-eğri": "K = X · Y (tam sayı)",
-      "creator-kademeli açılım": "180 günlük doğrusal kilit açılımı",
+      "community-pool": "Çok varlıklı muhasebe",
+      "token-factory": "5 yönlü standart dağılım",
+      "bonding-curve": "K = X · Y (tam sayı)",
+      "creator-vesting": "180 günlük doğrusal kilit açılımı",
       "liquidity-migration": "Kilitli mezuniyet",
       "mobile-mining": "İnsan aktivitesi döngüsü",
       "proof-of-humanity": "Çok sinyalli doğrulama",
       "anti-sybil": "Bot kümesi savunması",
       "participation-power": "Devredilemez metrik",
-      "nft-fabrika": "Resim + meta veri basımı"
+      "nft-factory": "Resim + meta veri basımı"
     },
     "targetNameSecondary": ""
   },
@@ -1286,9 +1286,9 @@ export const tr: LocaleContent = {
   },
   "networkMode": {
     "label": "Ağ modu",
-    "ana ağ": "Ana ağ",
+    "mainnet": "Ana ağ",
     "mainnetTitle": "PEOPLE ana ağ Beta: Base üzerinde USDC veya USDT ile ödeyin; PPL, PEOPLE ağında tanımlanır.",
-    "test ağı": "Test ağı",
+    "testnet": "Test ağı",
     "testnetTitle": "Test ağı: jeton ve NFT oluşturmak için PEOPLE test ağı"
   },
   "a11y": {

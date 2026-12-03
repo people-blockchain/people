@@ -104,9 +104,9 @@ export const id: LocaleContent = {
     ],
     "moreLabel": "Lainnya",
     "ctaJoin": "Bergabung",
-    "masuk": "masuk mitra",
+    "login": "Masuk",
     "signIn": "Masuk",
-    "becomePartner": "Menjadi mitra",
+    "becomePartner": "Jadi mitra",
     "logoAlt": "Blockchain untuk komunitas",
     "brandAria": "Beranda Blockchain untuk komunitas",
     "buy": "Penjualan PPL"
@@ -507,16 +507,16 @@ export const id: LocaleContent = {
     "hints": {
       "multi-asset-ledger": "Saldo dual-read",
       "feesplitter": "Konservasi nol-pembulatan",
-      "community-kolam": "Akuntansi multi-aset",
-      "aset-pabrik": "Pembagian standar 5 arah",
-      "harga-kurva": "K = X · Y (integer)",
-      "creator-pembukaan bertahap": "Pembukaan linear 180 hari",
+      "community-pool": "Akuntansi multi-aset",
+      "token-factory": "Pembagian standar 5 arah",
+      "bonding-curve": "K = X · Y (integer)",
+      "creator-vesting": "Pembukaan linear 180 hari",
       "liquidity-migration": "Kelulusan terkunci",
       "mobile-mining": "Siklus aktivitas manusia",
       "proof-of-humanity": "Verifikasi multi-sinyal",
       "anti-sybil": "Pertahanan klaster bot",
       "participation-power": "Metrik non-transferabel",
-      "nft-pabrik": "Pencetakan gambar + metadata"
+      "nft-factory": "Pencetakan gambar + metadata"
     },
     "targetNameSecondary": ""
   },
@@ -1286,9 +1286,9 @@ export const id: LocaleContent = {
   },
   "networkMode": {
     "label": "Mode jaringan",
-    "jaringan utama": "Jaringan utama",
+    "mainnet": "Jaringan utama",
     "mainnetTitle": "PEOPLE jaringan utama Beta: bayar dengan USDC atau USDT di Base; PPL dikreditkan di jaringan PEOPLE.",
-    "jaringan uji": "Jaringan uji",
+    "testnet": "Jaringan uji",
     "testnetTitle": "Jaringan uji: jaringan uji PEOPLE untuk membuat aset dan NFT"
   },
   "a11y": {
