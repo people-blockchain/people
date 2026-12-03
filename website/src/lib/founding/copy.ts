@@ -289,7 +289,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       emailPlaceholder: "ty@example.com",
       emailSubmit: "Встать в лист",
       emailSubmitting: "Сохраняю…",
-      emailError: "Введи корректный email.",
+      emailError: "Введи корректный адрес почты.",
       emailSuccessTitle: "Ты в листе ожидания первой тысячи.",
       emailSuccessBody:
         "Теперь пройди 20-секундную проверку @PeopleVerifyBot в Telegram — получишь дополнительные очки Сезона 1 и зафиксируешь место:",

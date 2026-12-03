@@ -145,6 +145,7 @@ const CALQUE_PATTERNS = [
   { re: /крив(?:ая|ой)\s+привязки/gi, tag: "кривая привязки" },
   { re: /вестируется/gi, tag: "вестируется" },
   { re: /email o email/gi, tag: "email o email" },
+  { re: /\bgraduation\b/gi, tag: "graduation" },
   { re: /\bthe fee split\b/gi, tag: "the fee split" },
   { re: /\bverified-/gi, tag: "verified-" },
   { re: /\bGrowth claim\b/gi, tag: "Growth claim" },
@@ -185,20 +186,22 @@ function denyListHits(stripped) {
   return [...new Set(hits)];
 }
 
-function calqueHits(value) {
+function calqueHits(value, lang) {
+  const stripped = stripForScan(value);
   const hits = [];
   for (const { re, tag } of CALQUE_PATTERNS) {
-    if (re.test(value)) hits.push(tag);
+    if (re.test(stripped)) hits.push(tag);
     re.lastIndex = 0;
   }
+  if (lang === "ru" && /\bemail\b/i.test(stripped)) hits.push("email");
   return [...new Set(hits)];
 }
 
 /** Gate TS copy modules: calques and regex deny (no ru/zh Latin token sweep). */
-export function latinViolationsInExtendedCopy(value) {
+export function latinViolationsInExtendedCopy(value, lang) {
   const stripped = stripForScan(value);
   if (!stripped.trim()) return [];
-  return [...new Set([...calqueHits(value), ...denyListHits(stripped)])];
+  return [...new Set([...calqueHits(value, lang), ...denyListHits(stripped)])];
 }
 
 /** ru/zh/es: banned English roots (grep) plus en-deny Latin tokens in ru/zh. */
@@ -206,7 +209,7 @@ export function latinViolationsInValue(value, lang) {
   const stripped = stripForScan(value);
   if (!stripped.trim()) return [];
 
-  const hits = [...calqueHits(value), ...denyListHits(stripped)];
+  const hits = [...calqueHits(value, lang), ...denyListHits(stripped)];
   if (lang === "es") return [...new Set(hits)];
 
   const words = stripped.match(LATIN) ?? [];
@@ -246,11 +249,10 @@ function litepaperBody(mdPath) {
 }
 
 export function scanFlattenedObject(rel, lang, data, { extended = false } = {}) {
-  const scan = extended ? latinViolationsInExtendedCopy : latinViolationsInValue;
   const problems = [];
   for (const [path, value] of flattenStrings(data)) {
     if (skipValuePath(path)) continue;
-    for (const w of (extended ? scan(value) : scan(value, lang))) {
+    for (const w of (extended ? latinViolationsInExtendedCopy(value, lang) : latinViolationsInValue(value, lang))) {
       problems.push({ rel, path, word: w, sample: value.slice(0, 72) });
     }
   }
