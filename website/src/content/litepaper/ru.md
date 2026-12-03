@@ -43,7 +43,7 @@ status: public-draft
 
 **Верифицированные люди, не боты.** Награды идут на аккаунты, прошедшие бесплатную проверку человека. Один человек, один аккаунт. Только регистрация ничего не дает.
 
-**10% каждого нового токена — в пул сообщества, гарантированно.** При запуске создатель может также направить остаток непроданной кривой (до ~17%) в пул вместо сжигания — до 27% суммарно. В протоколе, не в посте. Timelock PEOPLE, выплаты verified-участникам со временем — не доходность. Не смешивается с сетевыми комиссиями.
+**10% каждого нового токена — в пул сообщества, гарантированно.** При запуске создатель может также направить остаток непроданной кривой (до ~17%) в пул вместо сжигания — до 27% суммарно. В протоколе, не в посте. Отложенный контракт PEOPLE, выплаты verified-участникам со временем — не доходность. Не смешивается с сетевыми комиссиями.
 
 ---
 
@@ -194,10 +194,10 @@ status: public-draft
 | Создание аккаунта | Создание аккаунта стоит ничего; проверка личности не требуется ⁵ | Не требование протокола | **Награды только для верифицированных людей** |
 | Доля сообщества для новых токенов | Не правило протокола | Не правило протокола | **10% гарантировано** (до **27%** всего) |
 
-1. ethereum.org — Gas and fees: https://ethereum.org/en/developers/docs/gas/
-2. solana.com — Fees: https://solana.com/docs/core/fees
+1. ethereum.org — Gas: https://ethereum.org/en/developers/docs/gas/
+2. solana.com — Сетевые комиссии: https://solana.com/docs/core/fees
 3. ethereum.org — History (2014 Ether sale): https://ethereum.org/en/history/
-4. Solana Labs, "Solana Completes $20 Million Raise Led by Multicoin Capital" (30 Jul 2019): https://medium.com/solana-labs/solana-completes-20-million-raise-led-by-multicoin-capital-3d7f939475b6 · CoinDesk (30 Jul 2019): https://www.coindesk.com/markets/2019/07/30/multicoin-leads-20-million-round-for-speed-focused-solana-blockchain
+4. Solana Labs, «Solana привлекла $20 млн под руководством Multicoin Capital» (30 июл. 2019): https://medium.com/solana-labs/solana-completes-20-million-raise-led-by-multicoin-capital-3d7f939475b6 · CoinDesk (30 июл. 2019): https://www.coindesk.com/markets/2019/07/30/multicoin-leads-20-million-round-for-speed-focused-solana-blockchain
 5. ethereum.org — Accounts: https://ethereum.org/en/developers/docs/accounts/
 
 *Источники проверены в октябре 2026. «Не правило протокола/требование» означает, что цитируемая документация не описывает такое правило. Это сравнивает выбор дизайна, а не качество.*
@@ -208,7 +208,7 @@ status: public-draft
 
 - Сайт: https://peopleblockchain.network
 - Программа миллиона основателей: https://peopleblockchain.network/founders
-- Litepaper: https://peopleblockchain.network/litepaper
+- Обзорная бумага: https://peopleblockchain.network/litepaper
 - Telegram: https://t.me/people_blockchain
 - X: https://x.com/Peoplebchain
 - YouTube: https://www.youtube.com/@PeoplesBlockchain
@@ -217,7 +217,7 @@ status: public-draft
 
 ### Что изменилось в v1.0
 
-- До **27%** предложения нового токена может попасть в пул сообщества: **10%** при запуске гарантированно, плюс до **~17%** из остатка кривой, если создатель при запуске выберет пул вместо сжигания. Выплаты через timelock PEOPLE верифицированным людям со временем — не сразу, не обещание доходности.
+- До **27%** предложения нового токена может попасть в пул сообщества: **10%** при запуске гарантированно, плюс до **~17%** из остатка кривой, если создатель при запуске выберет пул вместо сжигания. Выплаты через отложенный контракт PEOPLE верифицированным людям со временем — не сразу, не обещание доходности.
 - Вестинг команды: **0% на старте, клифф 6 месяцев, затем 18 месяцев линейно** (24 месяца всего).
 
 - Комиссии запуска: утверждённый план — фиксированные **5 USD за запуск токена и 10 USD за минт NFT**, оплата в PPL, USDT или USDC, со скидкой 20% при оплате в PPL по цене TWAP; развёрнутые фабрики пока берут фиксированную комиссию в PPL.
