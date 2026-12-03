@@ -58,7 +58,7 @@
     "chartEnd": "曲线关闭时 {price}",
     "axisSold": "已售 PPL",
     "detailsToggle": "详情：公式",
-    "details": "这是一条价格曲线（绑定曲线）：价格 = {start} × e^(k·x)，其中 x 为已售出的 PPL（单位：百万），k = ln(50)/100。每笔买入让价格沿曲线上移，每笔卖回让价格下移。曲线上共有 {supply} PPL。募集到 {graduation} 时（约每枚 {end}）或开启 {term}后曲线关闭，以先到者为准。"
+    "details": "这是一条价格曲线：价格 = {start} × e^(k·x)，其中 x 为已售出的 PPL（单位：百万），k = ln(50)/100。每笔买入让价格沿曲线上移，每笔卖回让价格下移。曲线上共有 {supply} PPL。募集到 {graduation} 时（约每枚 {end}）或开启 {term}后曲线关闭，以先到者为准。"
   },
   "how": {
     "eyebrow": "如何购买",
