@@ -215,7 +215,7 @@ const COPY = {
     switchWallet: "Cambiar cartera",
     expected: "Direcciones de propietarios esperadas:",
     searching: "Buscando carteras…",
-    title: "Multisig de testnet",
+    title: "Multisig de red de prueba",
     lead: "Multisig 2-de-3 de PEOPLE en la testnet. Los propietarios pueden enviar, confirmar y ejecutar transacciones aquí.",
     connect: "Conectar cartera",
     openInApp: "Abrir en la app MetaMask",
