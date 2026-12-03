@@ -43,7 +43,7 @@
   "tasks": {
     "eyebrow": "PUNTOS",
     "title": "Tus puntos y tareas",
-    "lead": "Los puntos se otorgan por acciones reales tras la verificación humana. Comprar PPL y participar en airdrops no se recompensa.",
+    "lead": "Los puntos se otorgan por acciones reales tras la verificación humana. Comprar PPL y participar en repartos promocionales no se recompensa.",
     "yourPoints": "Tus puntos",
     "yourNumber": "Número de fundador",
     "notFounder": "Inicia sesión y reclama un número de fundador para empezar a ganar puntos.",
@@ -63,7 +63,7 @@
     },
     {
       "id": "stake",
-      "label": "Hacer staking de PPL",
+      "label": "Delegar PPL",
       "href": "/staking"
     },
     {
@@ -107,7 +107,7 @@
     "l2Value": "{{percent}} de los puntos de referido del invitado L1 (L2)",
     "poolLabel": "Fondo de referidos de la temporada 1",
     "poolValue": "6M PPL",
-    "vestingLabel": "Vesting",
+    "vestingLabel": "Desbloqueo gradual",
     "vestingValue": "10% de inmediato y el resto durante 52 semanas, condicionado a la actividad.",
     "yourLink": "Tu enlace de referido personal",
     "signIn": "Inicia sesión y reclama un número de fundador para obtener tu enlace personal.",
@@ -136,7 +136,7 @@
     "communityNote": "Liberado durante 6 años.",
     "seasonLabel": "Temporada 1 (propuesta)",
     "seasonValue": "20M PPL en 3 meses",
-    "vestingLabel": "Vesting",
+    "vestingLabel": "Desbloqueo gradual",
     "vestingValue": "10% de inmediato y el resto durante 12 meses, condicionado a la actividad.",
     "growthLabel": "Growth Pool",
     "growthValue": "15% de las comisiones de red elegibles",
