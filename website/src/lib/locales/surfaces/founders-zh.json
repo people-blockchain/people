@@ -1,7 +1,7 @@
 {
   "tag": "创始人",
   "title": "百万创始人",
-  "lead": "在 PEOPLE Mainnet Beta 之前，与一百万已验证的人一起建设 PEOPLE Blockchain。您的创始人编号和活动积分今天起在 testnet 上记录。",
+  "lead": "在 PEOPLE Mainnet Beta 之前，与一百万已验证的人一起建设 PEOPLE Blockchain。您的创始人编号和活动积分今天起在测试网上记录。",
   "preliminaryBanner": "初步数值 — 积分权重、倍数和每日上限可能在 PEOPLE Mainnet Beta 前调整。",
   "counterLabel": "已验证创始人",
   "goalLabel": "PEOPLE Mainnet Beta 前目标",
@@ -134,7 +134,7 @@
   "visibilityError": "保存失败。",
   "loading": "加载中…",
   "discoverCta": "项目动态",
-  "swapCta": "在 testnet 兑换",
+  "swapCta": "在测试网兑换",
   "createTokenCta": "发行代币",
   "refresh": "刷新",
   "live": "实时",
