@@ -56,6 +56,10 @@ const ALLOW =
 const ES_LINE =
   /[áéíóúñ¿¡]|\b(?:para|como|con|los|las|del|de|una|uno|pero|más|también|puede|esta|este|son|sus|tus|desde|hasta|sobre|entre|cada|todo|toda|todos|todas|está|están|usted|tiene|hacer|aquí|ahora|red|redes|comunidad|comunidades|cartera|billetera|billeteras|documentación|comisiones|intercambio|explorador|fundadores|gobierno|ayuda|privacidad|términos|condiciones|crear|contrato|bloques|transacciones|saltar|contenido|reclamar|asiento|comprobando|intercambiar|fondos|elegir|creado|sellado|abre|cadena|comunitario|comunitarios|compartir|conecta|conectando|comisiones|conocimiento|contratos|arquitectura|acuerdo|agente|agentes|comunes|perfil|bloque|moneda|monedas|recompensa|recompensas|volver|vista|cerrar|buscar|enviar|guardar|cancelar|continuar|siguiente|anterior|detalles|estado|activo|activos|prueba|pruebas|seguridad|equipo|transparencia)\b/i;
 
+/** English UI tokens that must not appear as visible copy on non-EN locales. */
+const EN_UI_LEAK =
+  /^(?:Founders?|Founding|Verify|Sign|Connect|Connected|Step|History|Testnet|Explorer|Bonding|Bounty|Draw|Million|Vault|Reload|ERROR|Back|home|Reloading|Loading|Pending|Submit|Couldn|couldn|could|found|load|server|occurred|Sign in|Welcome)$/i;
+
 function visibleLatinLeaks(text, lang) {
   const stripped = text.replace(/\{[^{}]+\}/g, " ").replace(/\{\{[^{}]+\}\}/g, " ");
   const chunks =
@@ -75,6 +79,9 @@ function visibleLatinLeaks(text, lang) {
           })
       : [stripped];
   const words = chunks.join(" ").match(LATIN_WORD) ?? [];
+  if (lang === "es") {
+    return [...new Set(words.filter((w) => EN_UI_LEAK.test(w) && !ALLOW.test(w)))];
+  }
   return [...new Set(words.filter((w) => !ALLOW.test(w)))];
 }
 

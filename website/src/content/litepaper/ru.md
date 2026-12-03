@@ -206,7 +206,7 @@ status: public-draft
 
 ## Ссылки
 
-- Website: https://peopleblockchain.network
+- Сайт: https://peopleblockchain.network
 - Million Founders: https://peopleblockchain.network/founders
 - Litepaper: https://peopleblockchain.network/litepaper
 - Telegram: https://t.me/people_blockchain
