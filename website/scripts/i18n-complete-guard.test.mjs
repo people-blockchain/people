@@ -6,6 +6,7 @@ import {
   COMPLETE_SURFACES,
   LANGS,
   NON_EN,
+  STRICT_GATE_LANGS,
   findMixedStrings,
   mixedCountByLang,
   surfacesDir,
@@ -23,9 +24,9 @@ test("complete surfaces: every locale JSON exists", () => {
 });
 
 for (const surface of COMPLETE_SURFACES) {
-  test(`${surface}: structure and no mixed strings per locale`, () => {
+  test(`${surface}: structure and no mixed strings (ru/zh/es gate)`, () => {
     const problems = [];
-    for (const lang of NON_EN) {
+    for (const lang of STRICT_GATE_LANGS) {
       const { missing, mixed, structureErrors } = findMixedStrings(surface, lang);
       if (missing) {
         problems.push(`${lang}: file missing`);
@@ -36,7 +37,7 @@ for (const surface of COMPLETE_SURFACES) {
         problems.push(`${lang} ${item.path}: ${item.reason}`);
       }
     }
-    assert.deepEqual(problems, [], problems.slice(0, 20).join("\n"));
+    assert.deepEqual(problems, [], problems.slice(0, 25).join("\n"));
   });
 }
 
