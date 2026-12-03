@@ -238,7 +238,7 @@ export const it: LocaleContent = {
       },
       {
         "num": "03",
-        "name": "Community Pool",
+        "name": "Pool comunitario",
         "desc": "Cattura il 25% delle commissioni di protocollo (in PPL, provvisorio) e il 10% dell'offerta dei nuovi token creati in riserve dedicate.",
         "highlight": "Riserve condivise"
       },
@@ -299,7 +299,7 @@ export const it: LocaleContent = {
       {
         "num": "03",
         "id": "participation-power",
-        "short": "Participation Power"
+        "short": "Potere di partecipazione"
       },
       {
         "num": "04",
@@ -376,7 +376,7 @@ export const it: LocaleContent = {
         },
         {
           "id": "pool",
-          "label": "Community Pool",
+          "label": "Pool comunitario",
           "sub": "riserva condivisa"
         },
         {
@@ -392,7 +392,7 @@ export const it: LocaleContent = {
         },
         {
           "id": "pool",
-          "label": "Community Pool"
+          "label": "Pool comunitario"
         },
         {
           "id": "treasury",
@@ -586,7 +586,7 @@ export const it: LocaleContent = {
           "tone": "brand"
         },
         {
-          "label": "Community Pool",
+          "label": "Pool comunitario",
           "share": "25%",
           "tone": "value"
         },
@@ -740,7 +740,7 @@ export const it: LocaleContent = {
         "0": "Origine della rete",
         "3": "Attività on-chain",
         "4": "Suddivisione deterministica",
-        "5": "25% Community Pool",
+        "5": "25% pool comunitario",
         "6": "Quota per epoca",
         "8": "Pagamento proporzionale"
       }

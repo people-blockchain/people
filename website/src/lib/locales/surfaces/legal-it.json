@@ -20,7 +20,7 @@
       {
         "title": "Informazioni che raccogliamo",
         "body": [
-          "Accesso partner con Google: se scegli \"Continue with Google\", Google OAuth ci trasmette il tuo nome, il tuo indirizzo email e la tua immagine del profilo, così da poter creare o identificare il tuo account.",
+          "Accesso partner con Google: se scegli «Continua con Google», Google OAuth ci trasmette nome, e-mail e immagine del profilo per creare o identificare l'account.",
           "Accesso partner con email: se richiedi un magic link, raccogliamo l'indirizzo email che inserisci, inviamo un link di accesso monouso tramite Resend e conserviamo i token di verifica necessari per completare l'accesso.",
           "Account e dati dei partner nel nostro database (ospitato su Neon Postgres): il tuo id utente, i campi dell'account OAuth collegato (provider, id dell'account presso il provider e, ove applicabile, i token restituiti dal provider), i record di sessione, le date di verifica dell'email, il codice di riferimento del partner, la persona che ti ha invitato (se registrata al momento dell'iscrizione), l'indirizzo pubblico e la chiave pubblica del wallet dopo che lo hai collegato, nonché marcature temporali come quelle di creazione del profilo partner o di collegamento del wallet.",
           "Attribuzione dei referral: se arrivi tramite un link o un codice di invito, possiamo salvare un cookie di referral (people_partner_ref) per un massimo di 30 giorni, così da associarti al partner che ti ha invitato al tuo primo accesso, secondo la regola del primo che arriva.",

@@ -50,7 +50,7 @@
   "signInGoogle": "Continua",
   "signInMagicCta": "Continua",
   "signInEmailLabel": "Email",
-  "signInEmailPlaceholder": "you@example.com",
+  "signInEmailPlaceholder": "tu@esempio.com",
   "signInDivider": "Oppure usa una password su questo dispositivo",
   "signInOpening": "Apertura del tuo PEOPLE Wallet in corso…",
   "signInUnavailable": "L'accesso al portafoglio tramite account non è disponibile su questo deployment.",
@@ -65,5 +65,5 @@
   "signInHeadingCloud": "Accedi con email",
   "signInGoogleCloud": "Continua con email",
   "signInMagicCtaCloud": "Send login link",
-  "faucetExternalLink": "PEOPLE Blockchain testnet · PPL · 97401 ↗"
+  "faucetExternalLink": "Testnet PEOPLE Blockchain · PPL · 97401 ↗"
 }

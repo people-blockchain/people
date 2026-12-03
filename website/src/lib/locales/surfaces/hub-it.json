@@ -52,7 +52,7 @@
       },
       {
         "id": "lines",
-        "label": "L1 70% → L2 30%",
+        "label": "Due linee: L1 70% → L2 30%",
         "sub": "Due linee Growth-referral pagate"
       }
     ]
@@ -75,7 +75,7 @@
         "id": "fees",
         "kicker": "ECONOMIA DI RETE",
         "title": "Le commissioni non spariscono — vengono instradate",
-        "body": "Le commissioni di rete idonee seguono the fee split approvato. Questo è l’instradamento dell’economia di rete, non la promessa che ogni partecipante sia pagato da ogni commissione.",
+        "body": "Le commissioni di rete idonee seguono ripartizione delle commissioni del protocollo approvato. Questo è l’instradamento dell’economia di rete, non la promessa che ogni partecipante sia pagato da ogni commissione.",
         "href": "#economics",
         "cta": "Instradamento commissioni"
       },
@@ -83,7 +83,7 @@
         "id": "partner",
         "kicker": "GROWTH REFERRAL",
         "title": "L1 70% · L2 30% del budget di ricompensa Growth",
-        "body": "Growth Pool (15% delle commissioni idonee) finanzia due linee di referral pagate: L1 al 70% e L2 al 30% del budget di ricompensa Growth. Distinto dall’offerta Token Factory e dallo split delle commissioni the fee split.",
+        "body": "Growth Pool (15% delle commissioni idonee) finanzia due linee di referral pagate: L1 al 70% e L2 al 30% del budget di ricompensa Growth. Distinto dall’offerta Token Factory e dallo split delle commissioni ripartizione delle commissioni del protocollo.",
         "href": "#partner",
         "cta": "Growth-referral"
       }
@@ -93,9 +93,9 @@
     "id": "partner",
     "tag": "GROWTH REFERRAL",
     "title": "You → L1 → L2",
-    "subtitle": "Payout Growth Beta attivo: L1 70% · L2 30% del budget di ricompensa Growth. Growth Pool è il 15% delle commissioni idonee. Distinto dalle destinazioni the fee split delle commissioni di rete e dal Fino al 27% di ogni nuovo token che va al pool della comunità.",
+    "subtitle": "Payout Growth Beta attivo: L1 70% · L2 30% del budget di ricompensa Growth. Growth Pool è il 15% delle commissioni idonee. Distinto dalle destinazioni ripartizione delle commissioni del protocollo delle commissioni di rete e dal Fino al 27% di ogni nuovo token che va al pool della comunità.",
     "you": "Tu",
-    "budgetNote": "Le percentuali sono quote del budget di ricompensa Growth dopo che the fee split indirizza il 15% delle commissioni idonee nel Growth Pool — non quote di ogni commissione di rete.",
+    "budgetNote": "Le percentuali sono quote del budget di ricompensa Growth dopo che ripartizione delle commissioni del protocollo indirizza il 15% delle commissioni idonee nel Growth Pool — non quote di ogni commissione di rete.",
     "detailsTitle": "Come funziona il Growth-referral",
     "details": [
       {
@@ -104,7 +104,7 @@
       },
       {
         "title": "Separato da commissioni e token",
-        "body": "I pesi Growth L1/L2 non sono lo split the fee split delle commissioni di rete né il Fino al 27% di ogni nuovo token per il pool della comunità. Growth Pool è una destinazione di commissioni the fee split con regole di regolamento proprie."
+        "body": "I pesi Growth L1/L2 non sono lo split ripartizione delle commissioni del protocollo delle commissioni di rete né il Fino al 27% di ogni nuovo token per il pool della comunità. Growth Pool è una destinazione di commissioni ripartizione delle commissioni del protocollo con regole di regolamento proprie."
       },
       {
         "title": "Questo sito",
@@ -164,7 +164,7 @@
       {
         "id": "economics",
         "title": "Economia",
-        "summary": "Le commissioni di rete idonee seguono the fee split approvato. I mercati dei token utente sono un canale separato."
+        "summary": "Le commissioni di rete idonee seguono ripartizione delle commissioni del protocollo approvato. I mercati dei token utente sono un canale separato."
       },
       {
         "id": "participation",
@@ -207,7 +207,7 @@
       {
         "id": "grow",
         "title": "GROW",
-        "summary": "Growth Pool è una destinazione di commissioni the fee split — non un reddito garantito o passivo.",
+        "summary": "Growth Pool è una destinazione di commissioni ripartizione delle commissioni del protocollo — non un reddito garantito o passivo.",
         "href": "#economics"
       },
       {
@@ -258,7 +258,7 @@
         "id": "community",
         "title": "COMMUNITY",
         "summary": "Le commissioni di rete e la quota di comunità di ogni token restano in canali separati.",
-        "detail": "Le commissioni di rete in PPL seguono the fee split. I token standard creati dagli utenti inviano il Fino al 27% dell’offerta di quel token al proprio pool della comunità — quella non è una commissione di rete."
+        "detail": "Le commissioni di rete in PPL seguono ripartizione delle commissioni del protocollo. I token standard creati dagli utenti inviano il Fino al 27% dell’offerta di quel token al proprio pool della comunità — quella non è una commissione di rete."
       }
     ],
     "storyCta": "Storia visiva completa"
@@ -275,7 +275,7 @@
       },
       {
         "title": "NETWORK",
-        "body": "Denomina le commissioni di protocollo idonee che lo splitter live instrada secondo the fee split."
+        "body": "Denomina le commissioni di protocollo idonee che lo splitter live instrada secondo ripartizione delle commissioni del protocollo."
       },
       {
         "title": "FEES",
@@ -321,7 +321,7 @@
         "tone": "brand"
       },
       {
-        "label": "Community Pool",
+        "label": "Pool comunitario",
         "pct": 25,
         "tone": "value"
       },
@@ -473,7 +473,7 @@
       {
         "href": "#economics",
         "label": "Commissioni di rete",
-        "hint": "Instradamento the fee split delle commissioni PPL idonee"
+        "hint": "Instradamento ripartizione delle commissioni del protocollo delle commissioni PPL idonee"
       }
     ]
   }

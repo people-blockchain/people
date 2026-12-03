@@ -294,7 +294,7 @@
     "bridgeClosed": "Il pagamento da altre reti apre insieme alla vendita.",
     "bridgeStatus": "Scambio in corso. Seguilo su {link}.",
     "bridgeFailed": "Lo scambio non è stato completato. Controlla lo stato su scan.li.fi o riprova.",
-    "bridgeFundsHint": "Se il widget indica “not enough funds”, ricarica prima il wallet sulla rete di origine: altrimenti lo scambio non può andare a buon fine.",
+    "bridgeFundsHint": "Se il widget mostra «fondi insufficienti», ricarica prima il wallet sulla rete di origine — altrimenti lo swap non può andare a buon fine.",
     "bridgeToAddressName": "Il tuo wallet su Base",
     "wrongNetwork": "L’acquisto avviene sulla rete Base. Il tuo wallet è su un’altra rete.",
     "switchToBase": "Passa a Base",
