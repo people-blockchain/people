@@ -18,7 +18,7 @@
   "activeRules": [
     "通过 Telegram 电话机器人或 Human Passport 验证。",
     "已创建钱包。",
-    "至少在测试网完成一项真实操作：swap、stake、pool、NFT、发币或 governance 投票。",
+    "至少在测试网完成一项真实操作：兑换、质押、流动性池、NFT、发币或治理投票。",
     "仅注册得 0 分。"
   ],
   "extraTitle": "受邀人活动额外积分",
@@ -47,13 +47,13 @@
   "statusInactive": "未活跃",
   "statusBot": "已排除",
   "needsVerification": "需要验证",
-  "vestingTitle": "Vesting",
-  "vestingBody": "推荐 PPL：10% 立即可流动，90% 在 12 个月（52 周）内每周解锁。每笔入账自入账日起 vesting。",
+  "vestingTitle": "归属释放",
+  "vestingBody": "推荐 PPL：10% 立即可流动，90% 在 12 个月（52 周）内每周解锁。每笔入账自入账日起按归属计划解锁。",
   "vestingTotal": "已入账",
   "vestingVested": "目前已解锁",
   "vestingClaimed": "已领取",
   "vestingClaimable": "可领取",
-  "vestingNote": "领取记录在计划账本中。mainnet 分配上线后支付 PPL。",
+  "vestingNote": "领取记录在计划账本中。主网分配上线后支付 PPL。",
   "claimButton": "领取已解锁部分",
   "claiming": "领取中…",
   "claimedOk": "领取已记录。",
@@ -63,7 +63,7 @@
   "loadError": "无法加载推荐数据。",
   "launchTitle": "发行方推荐计划（可选）",
   "launchLabel": "为我的推荐计划增加供应量 +{{pct}}%",
-  "launchHint": "默认关闭。在代币强制性社区份额之上。按受邀人购买该代币向邀请人支付，同样两级（L2 = L1 的 30%），同样 vesting。本测试网链下记账；预留份额来自你自己的分配。",
+  "launchHint": "默认关闭。在代币强制性社区份额之上。按受邀人购买该代币向邀请人支付，同样两级（L2 = L1 的 30%），同样归属释放。本测试网链下记账；预留份额来自你自己的分配。",
   "launchRegistered": "已为此代币注册推荐计划。",
   "launchFailed": "代币已创建，但推荐计划未能注册。"
 }
