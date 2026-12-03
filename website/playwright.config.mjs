@@ -29,6 +29,7 @@ const scriptSpecs = [
   "bug-button.spec.mjs",
   "buy-page-screenshots.spec.mjs",
   "wallet-keep-current.spec.mjs",
+  "login-guest-local-wallet.spec.mjs",
 ];
 
 const sharedUse = {
