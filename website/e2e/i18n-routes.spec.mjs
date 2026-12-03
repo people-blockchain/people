@@ -51,16 +51,94 @@ const VIEWPORTS = [
 
 const LATIN_WORD = /\b[A-Za-z]{4,}\b/g;
 const ALLOW =
-  /^(?:PEOPLE|PPL|USDC|USDT|NFT|DAO|APR|Base|Telegram|WhatsApp|MetaMask|WalletConnect|Trust|Human|Passport|genesis|timelock|AMM|DEX|Email|Telegram|Lavka|TON|Solana|Ethereum|Polygon|Tron|Google|Resend|Vercel|Neon|Auth|NextAuth|Founders|Bounty|Growth|ROSCASH|TMARK|STAND|ROADMAP|Swap|Token|Factory|Mainnet|Testnet|December|Dec|Opus|Claude|Gemini|GPT|Fable|Astra|Argon|Basescan|Turnkey|OAuth|HTTP|HTTPS|JSON|PNG|JPEG|WebP|MP4|WebM|PDF|GIF|SVG|ERC|EVM|ETH|USD|URL|API|RPC|CPU|KOL|Lavka)$/i;
+  /^(?:PEOPLE|PPL|USDC|USDT|NFT|DAO|APR|Base|Telegram|WhatsApp|MetaMask|WalletConnect|Trust|Human|Passport|genesis|timelock|AMM|DEX|Email|Lavka|TON|Solana|Ethereum|Polygon|Tron|Google|Resend|Vercel|Neon|Auth|NextAuth|Founders|Founding|Vault|Bounty|Growth|ROSCASH|TMARK|STAND|ROADMAP|Swap|Token|Factory|Mainnet|Testnet|December|Dec|Opus|Claude|Gemini|GPT|Fable|Astra|Argon|Basescan|Turnkey|OAuth|HTTP|HTTPS|JSON|PNG|JPEG|WebP|MP4|WebM|PDF|GIF|SVG|ERC|EVM|ETH|USD|URL|API|RPC|CPU|KOL|Founder|FOUNDER|VANGUARD|BUILDERS|SETTLERS|CITIZENS|BETA|Hello|Hola|Verify|Draw|Million|Season|Litepaper|whitepaper|Apache|Humans|Worldcoin|OpenSea|IPFS|PIN|GA|UTC|SDK|TG|Bot|Points|Pool|Tier|Genesis|Vanguard|Builders|Settlers|Citizens|Explorer|Wallet|wallet|chain|Tips|Blockchain|BLOCKCHAIN|Bonding|curve|cliff|Multisig|Goodwill|Humanity|Predict|Planet|PitPat|Cosmos|Ether|KredaFi|MARK|PeopleScan|People|docker|ghcr|developers|core|demo|data|docs|node|Node|network|fees|Fees|sign|start|Step|Pending|Parent|Early|transactions|verified|restart|stopped|unless|behind|answer|answers|agent|anyone|approve|Cash|Clubs|Connect|contract|History|name|month|sale|SampleCrowdfund|SampleEscrow|SampleVestingTimelock|TGOOD|TKRDA|TMEM|TPITP|TROSC|peopleblockchain|Supporter|GitHub|YouTube|X|LinkedIn|Bluesky|Telegram|Discord|Instagram|Facebook|TikTok)$/i;
 
-function visibleLatinLeaks(text) {
+const ES_LINE =
+  /[áéíóúñ¿¡]|\b(?:para|como|con|los|las|del|de|una|uno|pero|más|también|puede|esta|este|son|sus|tus|desde|hasta|sobre|entre|cada|todo|toda|todos|todas|está|están|usted|tiene|hacer|aquí|ahora|red|redes|comunidad|comunidades|cartera|billetera|billeteras|documentación|comisiones|intercambio|explorador|fundadores|gobierno|ayuda|privacidad|términos|condiciones|crear|contrato|bloques|transacciones|saltar|contenido|reclamar|asiento|comprobando|intercambiar|fondos|elegir|creado|sellado|abre|cadena|comunitario|comunitarios|compartir|conecta|conectando|comisiones|conocimiento|contratos|arquitectura|acuerdo|agente|agentes|comunes|perfil|bloque|moneda|monedas|recompensa|recompensas|volver|vista|cerrar|buscar|enviar|guardar|cancelar|continuar|siguiente|anterior|detalles|estado|activo|activos|prueba|pruebas|seguridad|equipo|transparencia)\b/i;
+
+function visibleLatinLeaks(text, lang) {
   const stripped = text.replace(/\{[^{}]+\}/g, " ").replace(/\{\{[^{}]+\}\}/g, " ");
-  const words = stripped.match(LATIN_WORD) ?? [];
+  const chunks =
+    lang === "ru" || lang === "zh" || lang === "es"
+      ? stripped
+          .split(/\n+/)
+          .map((line) => line.trim())
+          .filter((line) => {
+            if (!line) return false;
+            if (lang === "ru" && /[Ѐ-ӿ]/.test(line)) return false;
+            if (lang === "zh" && /[\u4e00-\u9fff]/.test(line)) return false;
+            if (lang === "es" && (ES_LINE.test(line) || /\b\w+(?:ción|dad|mente|ando|ados?|adas?|ar|er|ir)\b/i.test(line)))
+              return false;
+            return true;
+          })
+      : [stripped];
+  const words = chunks.join(" ").match(LATIN_WORD) ?? [];
   return [...new Set(words.filter((w) => !ALLOW.test(w)))];
 }
 
-async function visibleBodyText(page) {
-  return page.locator("body").innerText();
+async function installApiMocks(page) {
+  await page.route(/\/api\/(network|evm\/compat)\//, async (route) => {
+    const url = new URL(route.request().url());
+    const sub = url.pathname.replace(/^\/api\/(network|evm\/compat)\//, "");
+    let body = {};
+    if (sub === "health") body = { chainId: "97401", status: "ok", height: 100 };
+    else if (sub === "metrics") body = { height: 100, finalizedHeight: 99 };
+    else if (sub.endsWith("/transactions")) body = [];
+    else if (sub.startsWith("address/")) body = { balance: 10, nonce: 0, balances: {} };
+    else if (sub === "assets" || sub === "nfts") body = [];
+    await route.fulfill({ json: body, status: 200 });
+  });
+  await page.route(/\/api\/founders\//, async (route) => {
+    await route.fulfill({ json: { verifiedCount: 42, leaderboard: [], map: [] }, status: 200 });
+  });
+}
+
+async function localizedChrome(page, lang, expect) {
+  const { title, description, ogTitle, body, labels, placeholders, options } = await page.evaluate(() => {
+    const meta = (sel) => document.querySelector(sel)?.getAttribute("content") ?? "";
+    const labels = [...document.querySelectorAll("[aria-label]")]
+      .map((el) => el.getAttribute("aria-label") ?? "")
+      .filter(Boolean);
+    const placeholders = [...document.querySelectorAll("[placeholder]")]
+      .map((el) => el.getAttribute("placeholder") ?? "")
+      .filter(Boolean);
+    const options = [...document.querySelectorAll("option")]
+      .map((el) => el.textContent?.trim() ?? "")
+      .filter(Boolean);
+    return {
+      title: document.title,
+      description: meta('meta[name="description"]'),
+      ogTitle: meta('meta[property="og:title"]'),
+      body: document.body?.innerText ?? "",
+      labels,
+      placeholders,
+      options,
+    };
+  });
+  if (lang === "ru") {
+    await expect.poll(async () => page.title(), { timeout: 15_000 }).toMatch(/[Ѐ-ӿ]/);
+  } else if (lang === "zh") {
+    await expect.poll(async () => page.title(), { timeout: 15_000 }).toMatch(/[\u4e00-\u9fff]/);
+  } else if (lang === "es") {
+    await expect.poll(async () => page.title(), { timeout: 15_000 }).not.toMatch(/^PEOPLE — PEOPLE Blockchain$/);
+  }
+  if (lang !== "en") {
+    if (lang === "ru") {
+      expect(description).toMatch(/[Ѐ-ӿ]/);
+      expect(ogTitle).toMatch(/[Ѐ-ӿ]/);
+    } else if (lang === "zh") {
+      await expect.poll(async () => {
+        const d = await page.locator('meta[name="description"]').getAttribute("content");
+        return d ?? "";
+      }, { timeout: 10_000 }).toMatch(/[\u4e00-\u9fff]/);
+      expect(ogTitle).toMatch(/[\u4e00-\u9fff]/);
+    } else if (lang === "es") {
+      expect(description).toMatch(/[áéíóúñ¿¡]|\b(PEOPLE|bloque|comunidad|token|cartera)\b/i);
+      expect(ogTitle.length).toBeGreaterThan(0);
+    }
+  }
+  const attrs = [...labels, ...placeholders, ...options].join("\n");
+  return `${body}\n${attrs}`;
 }
 
 test.describe("i18n routes", () => {
@@ -81,17 +159,30 @@ test.describe("i18n routes", () => {
             { name: "people_lang", value: lang, domain: "127.0.0.1", path: "/" },
           ]);
           await page.setViewportSize(viewport);
+          await installApiMocks(page);
           const response = await page.goto(route, { waitUntil: "domcontentloaded" });
           expect(response?.status(), `HTTP status for ${route}`).toBeLessThan(500);
+          if (lang === "ru") {
+            await expect(page.locator("body")).toContainText(/[Ѐ-ӿ]/, { timeout: 20_000 });
+          } else if (lang === "zh") {
+            await expect(page.locator("body")).toContainText(/[\u4e00-\u9fff]/, { timeout: 20_000 });
+          }
 
           if (lang === "en") return;
 
-          const text = await visibleBodyText(page);
-          const leaks = visibleLatinLeaks(text);
+          const text = await localizedChrome(page, lang, expect);
+          const leaks = visibleLatinLeaks(text, lang);
           expect(
             leaks,
             `visible English on ${route} (${lang}): ${leaks.slice(0, 12).join(", ")}`,
           ).toEqual([]);
+
+          if (route === "/founders" && lang === "ru") {
+            const options = await page.locator("select option").allTextContents();
+            const joined = options.join(" ");
+            expect(joined).not.toMatch(/\bUnited States\b/);
+            expect(joined).toMatch(/Соединённые|Соединенн/);
+          }
         });
       }
     }

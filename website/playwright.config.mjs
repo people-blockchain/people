@@ -61,7 +61,7 @@ const config = {
   fullyParallel: false,
   workers: 1,
   timeout: 60_000,
-  maxFailures: process.env.CI ? 10 : 0,
+  maxFailures: 0,
   reporter: process.env.CI ? [["line"], ["html", { open: "never" }]] : "list",
   webServer,
   projects: [
