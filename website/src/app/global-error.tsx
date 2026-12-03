@@ -2,7 +2,7 @@
 
 import { SiteErrorView } from "@/components/SiteErrorView";
 import { LanguageProvider } from "@/context/LanguageContext";
-import "../globals.css";
+import "./globals.css";
 
 export default function GlobalError({ reset }: { error: Error & { digest?: string }; reset: () => void }) {
   return (
