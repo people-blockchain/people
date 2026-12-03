@@ -6,7 +6,7 @@ import { Loader2 } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { useWallet } from "@/context/WalletContext";
 import { useWalletModal } from "@/context/WalletModalContext";
-import { foundersCopyLang, foundersPublicCopy } from "@/lib/founders-public-content";
+import { foundersPublicCopy } from "@/lib/founders-public-content";
 import { foundersReferralCopy } from "@/lib/founders-referral-content";
 import { foundersPromoCopy } from "@/lib/founders-promo-content";
 import { foundersLandingCopy } from "@/lib/founders-landing-content";
@@ -14,6 +14,7 @@ import { decideAutoClaim, isIdempotentClaimSuccess } from "@/lib/founders/auto-c
 import { detectBrowserCountryCode } from "@/lib/founders/country-detect";
 import { persistCountryChoice, readPersistedCountryChoice } from "@/lib/founders/country-choice";
 import { FOUNDER_COUNTRY_OPTIONS, countryFlagEmoji } from "@/lib/founders/countries";
+import { foundersIntlLocale } from "@/lib/founders/intl-locale";
 import { getOrCreateFounderDeviceId } from "@/lib/founders/device-id";
 import { useVisibleInterval } from "@/lib/use-visible-interval";
 import { readStoredReferralCode, readStoredReferrer } from "@/lib/referral-ref";
@@ -192,7 +193,7 @@ export function FoundersApp({ variant = "landing" }: { variant?: "landing" | "bo
   const countryName = useCallback(
     (code: string) => {
       try {
-        const dn = new Intl.DisplayNames([foundersCopyLang(lang)], { type: "region" });
+        const dn = new Intl.DisplayNames([foundersIntlLocale(lang)], { type: "region" });
         return dn.of(code) ?? code;
       } catch {
         return FOUNDER_COUNTRY_OPTIONS.find((c) => c.code === code)?.name ?? code;
