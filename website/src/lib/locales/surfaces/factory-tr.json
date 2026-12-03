@@ -103,7 +103,7 @@
     "reviewNote": "Bu jeton oluşturmaz veya imza atmaz.",
     "priceTitle": "Tahmini eğri başlangıç fiyatı",
     "priceSpot": "≈ {{spot}} PPL / tam jeton",
-    "priceExplain": "Protokol başlangıç fiyatını sanal rezervlerle belirler: {{virtual}} PPL ÷ {{eğri}} eğri jetonı. Doğrudan dolar fiyatı seçemezsiniz.",
+    "priceExplain": "Protokol başlangıç fiyatını sanal rezervlerle belirler: {{virtual}} PPL ÷ {{curve}} eğri jetonı. Doğrudan dolar fiyatı seçemezsiniz.",
     "warnFundraising": "Hiçbir fon toplama tutarı garanti değildir — sadece eğri ve piyasa talebi.",
     "warnDollar": "Dolar fiyatı yapılandırılamaz; arzı zincir formülüne uyarladık.",
     "errorGeneric": "Açıklama okunamadı. Tekrar deneyin veya alanları elle doldurun.",

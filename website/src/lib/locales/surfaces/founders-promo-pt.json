@@ -204,9 +204,6 @@
   "tickVerified": "Verificado",
   "tickWallet": "Carteira",
   "tickAction": "Ação",
-  "desbloqueio gradualTimeline": "Cronograma de desbloqueio",
-  "desbloqueio gradualWeek": "semana {{w}}",
-  "desbloqueio gradualNow": "agora",
   "verifyTitle": "A sua verificação",
   "verifyHumanPassport": "Verificar com Human Passport",
   "verifyHumanPassportBusy": "A verificar Human Passport…",
@@ -215,5 +212,8 @@
   "verifyHumanPassportError": "A verificação Human Passport falhou. Tente mais tarde.",
   "verifyHumanPassportOff": "Human Passport ainda não está configurado neste ambiente.",
   "claimSignInLeadSocial": "Inicie sessão com Google ou email, ligue uma carteira, escolha o seu país — e o próximo número é seu.",
-  "claimSignInLeadCloud": "Inicie sessão com email, ligue uma carteira, escolha o seu país — e o próximo número é seu."
+  "claimSignInLeadCloud": "Inicie sessão com email, ligue uma carteira, escolha o seu país — e o próximo número é seu.",
+  "vestingTimeline": "Cronograma de desbloqueio",
+  "vestingWeek": "semana {{w}}",
+  "vestingNow": "agora"
 }

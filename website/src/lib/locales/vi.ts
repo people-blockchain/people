@@ -59,23 +59,23 @@ export const vi: LocaleContent = {
       },
       {
         "label": "Trình khám phá",
-        "href": "/trình khám phá"
+        "href": "/explorer"
       },
       {
         "label": "Đổi",
-        "href": "/hoán đổi"
+        "href": "/swap"
       },
       {
         "label": "ủy thác",
-        "href": "/ủy thác"
+        "href": "/staking"
       },
       {
         "label": "Quản trị",
-        "href": "/quản trị"
+        "href": "/governance"
       },
       {
         "label": "Tạo mã thông báo",
-        "href": "/create/mã thông báo"
+        "href": "/create/token"
       },
       {
         "label": "Tạo NFT",
@@ -95,7 +95,7 @@ export const vi: LocaleContent = {
       },
       {
         "label": "sách trắng tóm tắt",
-        "href": "/sách trắng tóm tắt"
+        "href": "/litepaper"
       },
       {
         "label": "Tài liệu",

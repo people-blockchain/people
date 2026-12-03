@@ -103,7 +103,7 @@
     "reviewNote": "Không tạo mã thông báo và không ký gì.",
     "priceTitle": "Giá khởi điểm ước tính của đường cong",
     "priceSpot": "≈ {{spot}} PPL / một mã thông báo nguyên",
-    "priceExplain": "Giao thức đặt giá khởi điểm từ dự trữ ảo: {{virtual}} PPL ÷ {{đường cong}} mã thông báo trên đường cong lúc mở. Không chọn giá USD trực tiếp.",
+    "priceExplain": "Giao thức đặt giá khởi điểm từ dự trữ ảo: {{virtual}} PPL ÷ {{curve}} mã thông báo trên đường cong lúc mở. Không chọn giá USD trực tiếp.",
     "warnFundraising": "Không đảm bảo số tiền huy động — chỉ đường cong và cầu thị trường.",
     "warnDollar": "Giá USD không cấu hình được; chúng tôi điều chỉnh cung theo công thức trên chuỗi.",
     "errorGeneric": "Không đọc được mô tả. Thử lại hoặc điền thủ công.",

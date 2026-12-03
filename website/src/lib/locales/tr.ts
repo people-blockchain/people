@@ -59,23 +59,23 @@ export const tr: LocaleContent = {
       },
       {
         "label": "Gezgin",
-        "href": "/gezgin"
+        "href": "/explorer"
       },
       {
         "label": "Takas",
-        "href": "/takas"
+        "href": "/swap"
       },
       {
         "label": "kilitleme",
-        "href": "/kilitleme"
+        "href": "/staking"
       },
       {
         "label": "Yönetişim",
-        "href": "/yönetişim"
+        "href": "/governance"
       },
       {
         "label": "jeton oluştur",
-        "href": "/create/jeton"
+        "href": "/create/token"
       },
       {
         "label": "NFT oluştur",
@@ -95,7 +95,7 @@ export const tr: LocaleContent = {
       },
       {
         "label": "özet belge",
-        "href": "/özet belge"
+        "href": "/litepaper"
       },
       {
         "label": "Belgeler",

@@ -59,12 +59,12 @@
     {
       "id": "Tausch",
       "label": "PPL tauschen",
-      "href": "/Tausch"
+      "href": "/swap"
     },
     {
       "id": "Delegation",
       "label": "PPL delegieren",
-      "href": "/Delegation"
+      "href": "/staking"
     },
     {
       "id": "token_launch",
@@ -79,7 +79,7 @@
     {
       "id": "governance_vote",
       "label": "In der Protokollsteuerung abstimmen",
-      "href": "/Protokollsteuerung"
+      "href": "/governance"
     },
     {
       "id": "discover_reaction",
@@ -94,7 +94,7 @@
     {
       "id": "Einladung",
       "label": "Eine verifizierte Person einladen",
-      "href": "#Empfehlung"
+      "href": "#referral"
     }
   ],
   "referral": {

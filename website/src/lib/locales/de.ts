@@ -63,15 +63,15 @@ export const de: LocaleContent = {
       },
       {
         "label": "Tausch",
-        "href": "/Tausch"
+        "href": "/swap"
       },
       {
         "label": "Delegation",
-        "href": "/Delegation"
+        "href": "/staking"
       },
       {
         "label": "Steuerung",
-        "href": "/Mitbestimmung"
+        "href": "/governance"
       },
       {
         "label": "Token erstellen",

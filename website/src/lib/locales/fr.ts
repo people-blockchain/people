@@ -67,7 +67,7 @@ export const fr: LocaleContent = {
       },
       {
         "label": "Délégation",
-        "href": "/délégation"
+        "href": "/staking"
       },
       {
         "label": "Gouvernance",

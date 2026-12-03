@@ -59,23 +59,23 @@ export const id: LocaleContent = {
       },
       {
         "label": "Penjelajah",
-        "href": "/penjelajah"
+        "href": "/explorer"
       },
       {
         "label": "Tukar",
-        "href": "/tukar"
+        "href": "/swap"
       },
       {
         "label": "penyimpanan",
-        "href": "/penyimpanan"
+        "href": "/staking"
       },
       {
         "label": "Tata kelola",
-        "href": "/tata kelola"
+        "href": "/governance"
       },
       {
         "label": "Buat aset",
-        "href": "/create/aset"
+        "href": "/create/token"
       },
       {
         "label": "Buat NFT",
@@ -95,7 +95,7 @@ export const id: LocaleContent = {
       },
       {
         "label": "ringkasan teknis",
-        "href": "/ringkasan teknis"
+        "href": "/litepaper"
       },
       {
         "label": "Dokumen",
