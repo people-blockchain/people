@@ -5,6 +5,7 @@
   "searchHint": "Address, transaction id, or block height",
   "blocks": "Blocks",
   "transactions": "Transactions",
+  "recentTransactionsEmpty": "No transactions in the latest 40 blocks.",
   "tokens": "Tokens",
   "nfts": "NFTs",
   "contracts": "Contracts",
