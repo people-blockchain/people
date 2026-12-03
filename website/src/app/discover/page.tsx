@@ -2,21 +2,15 @@ import type { Metadata } from "next";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { DiscoverFeed } from "@/components/discover/DiscoverFeed";
-import { SITE_NAME } from "@/lib/site";
 import { loadDiscoverFeedForPage } from "@/lib/discover/feed-server";
+import { discoverCopy } from "@/lib/discover-content";
+import { resolveRequestLang } from "@/lib/request-lang";
+import { buildDocumentTitleMetadata } from "@/lib/route-metadata";
 
-export const metadata: Metadata = {
-  title: "Project feed | PEOPLE",
-  description: "Project cards from founders. Your reactions help ideas reach the next circle.",
-  alternates: { canonical: "/discover" },
-  openGraph: {
-    title: "Project feed",
-    description: "Project cards from founders building on the PEOPLE Blockchain testnet.",
-    type: "website",
-    siteName: SITE_NAME,
-    url: "/discover",
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const lang = await resolveRequestLang();
+  return buildDocumentTitleMetadata(lang, "home", "/discover", discoverCopy[lang].lead);
+}
 
 export default async function DiscoverPage() {
   const { projects, viewer } = await loadDiscoverFeedForPage();

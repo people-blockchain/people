@@ -1,23 +1,17 @@
 import type { Metadata } from "next";
 import { SiteChrome } from "@/components/SiteChrome";
 import { TokenList, type PoolRow, type TokenRow } from "@/components/explorer/ExplorerLists";
-import { SITE_NAME } from "@/lib/site";
+import { explorerCopy } from "@/lib/explorer-copy";
+import { resolveRequestLang } from "@/lib/request-lang";
+import { buildDocumentTitleMetadata } from "@/lib/route-metadata";
 import { isCosmosEvmChain } from "@/lib/chain-mode";
 import { handleEvmCompatGet } from "@/lib/evm/people-compat";
 import { SSR_PREFETCH_BUDGET_MS, withTimeout } from "@/lib/ssr-prefetch";
 
-export const metadata: Metadata = {
-  title: "Tokens | PEOPLE Blockchain",
-  description: "All tokens on PEOPLE Blockchain: supply, pools and where to swap them.",
-  alternates: { canonical: "/explorer/tokens" },
-  openGraph: {
-    title: "Tokens",
-    description: "All tokens on PEOPLE Blockchain: supply, pools and where to swap them.",
-    type: "website",
-    siteName: SITE_NAME,
-    url: "/explorer/tokens",
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const lang = await resolveRequestLang();
+  return buildDocumentTitleMetadata(lang, "explorer", "/explorer/tokens", explorerCopy[lang].lead);
+}
 
 /**
  * The token list is served by the same cached, batched on-chain scan the `/api/evm/compat` route

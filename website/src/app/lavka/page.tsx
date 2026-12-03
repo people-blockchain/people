@@ -6,13 +6,16 @@ import { Footer } from "@/components/Footer";
 import { LavkaMerchantApp } from "@/components/lavka/LavkaMerchantApp";
 import { isAuthConfigured } from "@/lib/partner/guards";
 import { linkPartnerWalletFromVaultIfAbsent } from "@/lib/partner/service";
+import { resolveRequestLang } from "@/lib/request-lang";
+import { buildDocumentTitleMetadata } from "@/lib/route-metadata";
 
-export const metadata: Metadata = {
-  title: "Local shop | PEOPLE",
-  description: "Merchant loyalty passes and checkout QR on PEOPLE Blockchain testnet.",
-  alternates: { canonical: "/lavka" },
-  robots: { index: false, follow: false },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const lang = await resolveRequestLang();
+  return {
+    ...buildDocumentTitleMetadata(lang, "home", "/lavka"),
+    robots: { index: false, follow: false },
+  };
+}
 
 export const dynamic = "force-dynamic";
 

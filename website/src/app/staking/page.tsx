@@ -2,21 +2,13 @@ import type { Metadata } from "next";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { StakingApp } from "@/components/staking/StakingApp";
-import { SITE_NAME } from "@/lib/site";
+import { resolveRequestLang } from "@/lib/request-lang";
+import { buildDocumentTitleMetadata } from "@/lib/route-metadata";
 
-export const metadata: Metadata = {
-  title: "Staking | PEOPLE Blockchain",
-  description:
-    "Delegate test PPL to a validator on PEOPLE Blockchain testnet, earn a share of rewards, and help secure the network.",
-  alternates: { canonical: "/staking" },
-  openGraph: {
-    title: "Stake PPL",
-    description: "Delegate, undelegate, redelegate and claim staking rewards on the testnet.",
-    type: "website",
-    siteName: SITE_NAME,
-    url: "/staking",
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const lang = await resolveRequestLang();
+  return buildDocumentTitleMetadata(lang, "home", "/staking");
+}
 
 export default function StakingPage() {
   return (

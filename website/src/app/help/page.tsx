@@ -13,12 +13,13 @@ import {
   jsonLdGraph,
 } from "@/lib/seo/json-ld";
 
-export const metadata: Metadata = {
-  title: "Help | PEOPLE Blockchain",
-  description:
-    "Short answers to common questions about PPL, the wallet, staking, taking part and staying safe on PEOPLE Blockchain.",
-  alternates: { canonical: "/help" },
-};
+import { resolveRequestLang } from "@/lib/request-lang";
+import { buildDocumentTitleMetadata } from "@/lib/route-metadata";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const lang = await resolveRequestLang();
+  return buildDocumentTitleMetadata(lang, "home", "/help");
+}
 
 export default async function HelpPage() {
   const [cookieStore, headerStore] = await Promise.all([cookies(), headers()]);
