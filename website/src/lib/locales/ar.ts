@@ -379,7 +379,7 @@ export const ar: LocaleContent = {
       "code": "K = (X_virt) × (Y_virt)"
     },
     "card3": {
-      "tag": "03 // VESTING",
+      "tag": "03 // الإطلاق التدريجي",
       "title": "استحقاق المبتكر (Creator Vesting)",
       "desc": "جدول فتح خطي مفروض تشفيرياً يهدف لمواءمة حوافز المبتكر مع نمو النظام البيئي على المدى الطويل.",
       "f1": "10% فورية مسبقة: سيولة فورية لتغطية مصاريف الإطلاق والنشر.",
@@ -729,7 +729,7 @@ export const ar: LocaleContent = {
     },
     "section2": {
       "id": "how-to-participate",
-      "tag": "02 // ONBOARDING FLOW",
+      "tag": "02 // مسار الانضمام",
       "title": "كيف يشارك الشخص في الشبكة؟",
       "subtitle": "البدء لا يتطلب أي أجهزة متخصصة أو رأس مال مسبق.",
       "steps": [

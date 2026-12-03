@@ -185,17 +185,17 @@
   "upgradeWalletAddress": "عنوانك",
   "turnkeyLead": "محفظة PEOPLE محمية بمفتاح مدعوم عتاديًا. سجّل الدخول بنفس حساب PEOPLE.",
   "turnkeyOpening": "جارٍ فتح المحفظة…",
-  "turnkeyOtpLead": "أرسلنا رمزًا لمرة واحدة إلى بريدك ليتمكن هذا المتصفح من التوقيع بمحفظة People Wallet.",
+  "turnkeyOtpLead": "أرسلنا رمزًا لمرة واحدة إلى بريدك ليتمكن هذا المتصفح من التوقيع بمحفظة PEOPLE.",
   "turnkeyOtpPlaceholder": "رمز من 6 أحرف",
   "turnkeyOtpVerify": "تحقق وتابع",
-  "turnkeyCreateFailed": "تعذر إنشاء People Wallet. سجّل الدخول ثم أعد المحاولة.",
-  "turnkeySessionFailed": "تعذر فتح جلسة People Wallet. أرسل رمزًا جديدًا.",
-  "turnkeyUnavailable": "People Wallet غير متاحة مؤقتًا.",
+  "turnkeyCreateFailed": "تعذر إنشاء محفظة PEOPLE. سجّل الدخول ثم أعد المحاولة.",
+  "turnkeySessionFailed": "تعذر فتح جلسة محفظة PEOPLE. أرسل رمزًا جديدًا.",
+  "turnkeyUnavailable": "محفظة PEOPLE غير متاحة مؤقتًا.",
   "exportPrivateKeyCta": "تصدير المفتاح الخاص",
   "exportPrivateKeyWarning": "أي شخص يملك هذا المفتاح يمكنه إنفاق PPL الخاصة بك. فك التشفير يتم فقط في متصفحك داخل إطار تصدير Turnkey. خوادم PEOPLE لا ترى المفتاح أبدًا. بعد ذلك يمكنك استيراده إلى MetaMask أو محفظة أخرى. سجّل الدخول مجددًا إذا طُلب منك.",
   "exportPrivateKeyConfirm": "أفهم — صدّر المفتاح",
   "exportPrivateKeyCancel": "إلغاء",
   "exportPrivateKeyReauth": "سجّل الدخول مجددًا لتصدير هذا المفتاح. العنوان والأرصدة لم تتغير.",
   "exportPrivateKeyFailed": "تعذر تصدير هذا المفتاح. العنوان والأرصدة لم تتغير.",
-  "exportPrivateKeyNoSeed": "لا توجد عبارة استرداد لهذه People Wallet. صدّر المفتاح الخاص."
+  "exportPrivateKeyNoSeed": "لا توجد عبارة استرداد لهذه محفظة PEOPLE. صدّر المفتاح الخاص."
 }

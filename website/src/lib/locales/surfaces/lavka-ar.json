@@ -47,7 +47,7 @@
   "disputeEscrow": "فتح نزاع",
   "escrowLocked": "الأموال مقفلة على شبكة اختبار PEOPLE Blockchain.",
   "visitsLeft": "الزيارات المتبقية: {{n}}",
-  "founderWelcome": "انضممت إلى Million Founders برقم {{n}}.",
+  "founderWelcome": "انضممت إلى برنامج مليون مؤسس برقم {{n}}.",
   "founderAlready": "مؤسس #{{n}}",
   "errorLoad": "تعذر تحميل البيانات.",
   "errorTx": "فشلت المعاملة. تحقق من الرصيد.",
@@ -60,5 +60,5 @@
   "connectWallet": "ربط المحفظة",
   "preliminaryBanner": "مبدئي — قد تتغير معاملات التجربة قبل PEOPLE Mainnet Beta.",
   "pohRequiredSocial": "سجّل عبر Google أو البريد واربط محفظتك لإدارة المتجر أو استخدام الزيارات.",
-  "pohRequiredCloud": "سجّل عبر email أو البريد واربط محفظتك لإدارة المتجر أو استخدام الزيارات."
+  "pohRequiredCloud": "سجّل عبر البريد الإلكتروني واربط محفظتك لإدارة المتجر أو استخدام الزيارات."
 }
