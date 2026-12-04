@@ -60,11 +60,11 @@ export function UnifiedWalletAuthPanel({
       ) : null}
       {showAgreement ? (
         <p className="text-center text-xs leading-relaxed text-ink-3">
-          {t.signInAgreementBefore}
+          {t.signInAgreementBefore}{" "}
           <Link href="/terms" className="text-brand hover:underline">
             {t.signInTermsLink}
-          </Link>
-          {t.signInAgreementAnd}
+          </Link>{" "}
+          {t.signInAgreementAnd}{" "}
           <Link href="/privacy" className="text-brand hover:underline">
             {t.signInPrivacyLink}
           </Link>

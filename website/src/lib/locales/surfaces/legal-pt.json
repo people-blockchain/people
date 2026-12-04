@@ -20,7 +20,7 @@
       {
         "title": "Informações que coletamos",
         "body": [
-          "Login de parceiro com o Google: se escolher «Continuar com o Google», o Google OAuth compartilha connosco o nome, o endereço de e-mail e a foto de perfil para podermos criar ou identificar a conta.",
+          "Login de parceiro com o Google: se escolher «Continuar com o Google», o Google OAuth compartilha conosco o nome, o endereço de e-mail e a foto de perfil para podermos criar ou identificar a conta.",
           "Login de parceiro com e-mail: se você solicitar um link mágico, coletamos o endereço de e-mail que você digitar, enviamos um link de login de uso único por meio do Resend e armazenamos os tokens de verificação necessários para concluir o login.",
           "Registros da conta e do parceiro em nosso banco de dados (hospedado no Neon Postgres): seu identificador de usuário, os campos da conta OAuth vinculada (provedor, identificador da conta no provedor e tokens retornados por ele, quando aplicável), registros de sessão, carimbos de data e hora de verificação do e-mail, código de indicação do parceiro, quem indicou você (se registrado no cadastro), endereço público e chave pública da carteira depois que você vincular uma carteira, e carimbos de data e hora como o da criação do perfil de parceiro ou o da vinculação da carteira.",
           "Atribuição de indicações: se você chegar com um link ou código de indicação, podemos armazenar um cookie de indicação (people_partner_ref) por até 30 dias para associá-lo ao parceiro que o convidou quando você entrar pela primeira vez, aplicando a regra de que prevalece o primeiro.",

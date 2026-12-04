@@ -96,6 +96,7 @@ const PT_EU_BAN = [
   "cadastros",
   "secção",
   "partilhar",
+  "connosco",
 ];
 
 const PT_PT_TU = /\b(tua|teu|teus|teua)\b/i;
@@ -110,7 +111,7 @@ const PT_EST_A_VERB = /\bestá a \w+r\b/i;
 
 /** EU vocabulary scanned by regression helper (also in PT_EU_BAN). */
 const PT_EU_SCAN =
-  /\b(contentor|arranque|regista|descarrega|cadastros|secção|ecrã|utilizador|partilhar)\b/i;
+  /\b(contentor|arranque|regista|descarrega|cadastros|secção|ecrã|utilizador|partilhar|connosco)\b/i;
 
 /** tu conditional / subjunctive (EU). */
 const PT_TU_CONDITIONAL =
@@ -224,7 +225,8 @@ function collectPtCopyFiles() {
 
 function ptTextFromFile(rel, raw) {
   if (rel.startsWith("src/") && /\.(ts|tsx)$/.test(rel)) {
-    return extractPtLocaleBlocks(raw).join("\n") || (rel.endsWith("/pt.ts") ? raw : "");
+    const parts = [...extractPtLocaleBlocks(raw), ...extractPtInlineStrings(raw)];
+    return parts.join("\n") || (rel.endsWith("/pt.ts") ? raw : "");
   }
   return raw;
 }
@@ -271,6 +273,14 @@ function extractPtLocaleBlocks(source) {
     if (i >= source.length) break;
   }
   return blocks;
+}
+
+/** Inline `pt: "…"` / `pt: '…'` string literals in locale maps. */
+function extractPtInlineStrings(source) {
+  const out = [];
+  const re = /\bpt:\s*(['"])(?:\\.|(?!\1)[^\\\n])*\1/g;
+  for (const m of source.matchAll(re)) out.push(m[0]);
+  return out;
 }
 
 function stripIgnored(raw) {
@@ -345,6 +355,7 @@ test("pt BR regression scanner catches reintroduced EU/tu samples", () => {
     "O contentor está a correr",
     "Verifique os cadastros do nó",
     "Experimenta uma transferência.",
+    "OAuth compartilha connosco o nome",
   ];
   for (const sample of bad) {
     const hits = scanPtBrRegression(sample);

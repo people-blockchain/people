@@ -170,6 +170,7 @@ export function stripForScan(s) {
   for (const phrase of ALLOWED_PHRASES) out = out.split(phrase).join(" ");
   return out
     .replace(/https?:\/\/[^\s)\]"']+/gi, " ")
+    .replace(/\/[a-z][a-z0-9]*(?:\/[a-z0-9._-]*)*/gi, " ")
     .replace(/`[^`]*`/g, " ")
     .replace(/\{\{[^}]+\}\}/g, " ")
     .replace(/\{[a-zA-Z_][a-zA-Z0-9_]*\}/g, " ")

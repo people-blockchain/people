@@ -533,7 +533,7 @@ export const HELP_ENTRIES: readonly HelpEntry[] = [
       ru: "Кому можно сообщать фразу восстановления?",
       es: "¿Con quién puedo compartir mi frase de recuperación?",
       zh: "可以把恢复短语告诉谁？",
-      pt: "Com quem posso partilhar a frase de recuperação?",
+      pt: "Com quem posso compartilhar a frase de recuperação?",
       fr: "À qui puis-je partager ma phrase de récupération ?",
       de: "Mit wem darf ich meine Wiederherstellungsphrase teilen?",
       it: "Con chi posso condividere la frase di recupero?",
