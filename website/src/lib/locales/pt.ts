@@ -166,7 +166,7 @@ export const pt: LocaleContent = {
         "id": "human-network",
         "title": "Rede humana",
         "desc": "Participação móvel, humanidade verificada e heurísticas anti-Sybil",
-        "status": "No arranque",
+        "status": "Na inicialização",
         "badgeColor": "amber"
       },
       {
@@ -1117,7 +1117,7 @@ export const pt: LocaleContent = {
     "title": "Três fases, uma rede",
     "subtitle": "A Blockchain para a comunidade é construída em sequência: primeiro o livro-razão, depois a economia de criadores, em seguida a camada de participação humana.",
     "statusImplemented": "Implementado e verificado",
-    "statusDesign": "No arranque",
+    "statusDesign": "Na inicialização",
     "layerLabel": "Camada",
     "cta": "Abrir a arquitetura interativa",
     "bridge1": "Fundação para a camada econômica",

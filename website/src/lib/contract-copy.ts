@@ -167,7 +167,7 @@ export const contractCopy = {
       "gasLimit": "Limite de gás",
       "gasLimitHint": "O máximo de gás que o contrato pode usar. O gás não usado não é devolvido, por isso mantenha-o perto do previsto.",
       "maxPrepay": "Paga no máximo",
-      "noRpc": "A rede não está a responder agora. Ainda pode preparar e verificar o código.",
+      "noRpc": "A rede não está respondendo agora. Você ainda pode preparar e verificar o código.",
       "success": "Feito. A rede aceitou o seu contrato.",
       "contractAddress": "Endereço do contrato",
       "transaction": "Transação",

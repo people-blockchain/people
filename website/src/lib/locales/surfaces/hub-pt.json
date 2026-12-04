@@ -7,7 +7,7 @@
     "slogan": "Criado por pessoas. Para a comunidade.",
     "valueLine": "A comunidade participa no valor criado pela rede.",
     "lead": "Construído pela comunidade. Compartilhado pela comunidade. Pessoas comuns participam na emissão, no encaminhamento de taxas de rede e no Growth-indicação — enquanto validadores dedicados asseguram o consenso. Os participantes não são validadores.",
-    "unlike": "Numa blockchain típica, os usuários sobretudo pagam taxas. Aqui, a participação da comunidade está desenhada na economia.",
+    "unlike": "Em uma blockchain típica, os usuários sobretudo pagam taxas. Aqui, a participação da comunidade está integrada à economia.",
     "ctaJoin": "Participar",
     "ctaHow": "Como funciona",
     "ctaCreate": "Criar um token",
@@ -15,7 +15,7 @@
       {
         "id": "allocation",
         "value": "10%",
-        "title": "10% de cada novo token vão para a sua gente — garantido",
+        "title": "10% de cada novo token vão para sua comunidade — garantido",
         "note": "No lançamento, o criador também pode enviar o restante não vendido da curva (até ~17 %) para o pool em vez de queimar."
       },
       {
@@ -75,7 +75,7 @@
         "id": "fees",
         "kicker": "ECONOMIA DE REDE",
         "title": "As taxas não desaparecem — são encaminhadas",
-        "body": "As taxas de rede elegíveis seguem o repartição de taxas do protocolo aprovado. Isto é encaminhamento da economia de rede, não uma promessa de que cada participante é pago de cada taxa.",
+        "body": "As taxas de rede elegíveis seguem o repartição de taxas do protocolo aprovado. Isso é encaminhamento da economia de rede, não uma promessa de que cada participante é pago de cada taxa.",
         "href": "#economics",
         "cta": "Encaminhamento de taxas"
       },
@@ -114,7 +114,7 @@
   },
   "join": {
     "id": "join",
-    "tag": "JUNTA-TE",
+    "tag": "JUNTE-SE",
     "title": "Como participar",
     "subtitle": "Junte-se à People’s Blockchain como participante da comunidade — a partir de um celular, tablet ou navegador.",
     "steps": [
@@ -128,20 +128,20 @@
       {
         "num": "02",
         "title": "Crie uma carteira não custodial",
-        "body": "Gera uma frase de 12 palavras no navegador, anota-a e cifra-a com uma senha. As chaves nunca saem deste dispositivo.",
+        "body": "Gere uma frase de 12 palavras no navegador, anote-a e cifre-a com uma senha. As chaves nunca saem deste dispositivo.",
         "href": "/wallet",
         "cta": "Abrir carteira"
       },
       {
         "num": "03",
-        "title": "Ver ativos no explorador",
-        "body": "Consulta blocos, transações, endereços, tokens e NFTs no scanner público.",
+        "title": "Veja ativos no explorador",
+        "body": "Consulte blocos, transações, endereços, tokens e NFTs no scanner público.",
         "href": "/explorer",
         "cta": "Abrir explorador"
       },
       {
         "num": "04",
-        "title": "Participa na economia",
+        "title": "Participe na economia",
         "body": "Paga taxas de Token Factory e de cunhagem NFT a partir da mesma carteira. A quota de Até 27% para o pool da comunidade em novos tokens, as taxas de rede e o Growth-indicação continuam três mecanismos separados.",
         "href": "/create",
         "cta": "Criar"
@@ -184,12 +184,12 @@
     "id": "what-can-i-do",
     "tag": "PAPÉIS",
     "title": "O que posso fazer?",
-    "subtitle": "Escolhe um papel. Os detalhes ficam a um clique.",
+    "subtitle": "Escolha um papel. Os detalhes ficam a um clique.",
     "cards": [
       {
         "id": "build",
         "title": "BUILD",
-        "summary": "Lança tokens, projetos e economias comunitárias com regras de protocolo.",
+        "summary": "Lance tokens, projetos e economias comunitárias com regras de protocolo.",
         "href": "/create"
       },
       {
@@ -201,7 +201,7 @@
       {
         "id": "participate",
         "title": "PARTICIPATE",
-        "summary": "Entra a partir de dispositivos do dia a dia. Não é um papel de validador de consenso.",
+        "summary": "Entre a partir de dispositivos do dia a dia. Não é um papel de validador de consenso.",
         "href": "/wallet"
       },
       {
@@ -213,7 +213,7 @@
       {
         "id": "explore",
         "title": "EXPLORE",
-        "summary": "Consulta blocos, transações, tokens e NFTs.",
+        "summary": "Consulte blocos, transações, tokens e NFTs.",
         "href": "/explorer"
       }
     ]
@@ -222,7 +222,7 @@
     "id": "how-the-network-works",
     "tag": "COMO",
     "title": "Como funciona",
-    "subtitle": "Um caminho pela rede. Abre um passo para o mecanismo exato.",
+    "subtitle": "Um caminho pela rede. Abra um passo para o mecanismo exato.",
     "steps": [
       {
         "id": "user",
@@ -299,12 +299,12 @@
         "value": "Os validadores asseguram a cadeia; os participantes nunca se sentam no quórum."
       },
       {
-        "label": "Quem corre o quê",
+        "label": "Quem opera o quê",
         "value": "Nós dedicados propõem e atestam blocos. Celulares, tablets e navegadores entram como participantes."
       },
       {
         "label": "Rede pública",
-        "value": "A rede de testes pública v2 está a correr. A PEOPLE Mainnet Beta abre em 10 de dezembro de 2026."
+        "value": "A rede de testes pública v2 está em execução. A PEOPLE Mainnet Beta abre em 10 de dezembro de 2026."
       }
     ],
     "caveat": ""
@@ -389,7 +389,7 @@
     "id": "technology",
     "tag": "TECNOLOGIA",
     "title": "Tecnologia",
-    "subtitle": "O que é a stack. Abre um cartão para a ideia voltada ao usuário.",
+    "subtitle": "O que é a stack. Abra um cartão para a ideia voltada ao usuário.",
     "cards": [
       {
         "title": "Consenso",
@@ -438,7 +438,7 @@
         "id": "testnet",
         "title": "REDE DE TESTES",
         "items": [
-          "Uma rede de testes pública está a correr.",
+          "Uma rede de testes pública está em execução.",
           "A PEOPLE Mainnet Beta abre em 10 de dezembro de 2026; os tokens de teste não têm valor."
         ]
       },
@@ -468,7 +468,7 @@
       {
         "href": "/docs",
         "label": "Ler a guia",
-        "hint": "Primeiros passos, recompensas e arranque do nó"
+        "hint": "Primeiros passos, recompensas e inicialização do nó"
       },
       {
         "href": "#economics",
