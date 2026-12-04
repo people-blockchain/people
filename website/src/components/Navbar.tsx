@@ -38,6 +38,22 @@ const FOUNDERS_VERIFY_NAV_LABEL: Record<Language, string> = {
   ar: "المؤسسون / التحقق",
 };
 
+/** Short pill label below xl — the same native word the /founders page uses (never English in a non-en locale). */
+const FOUNDERS_NAV_SHORT_LABEL: Record<Language, string> = {
+  en: "Founders",
+  ru: "Основатели",
+  es: "Fundadores",
+  pt: "Fundadores",
+  fr: "Fondateurs",
+  de: "Gründer",
+  it: "Fondatori",
+  tr: "Kurucular",
+  vi: "Nhà sáng lập",
+  id: "Pendiri",
+  zh: "创始人",
+  ar: "المؤسسون",
+};
+
 /** Hidden when unset — no Vercel dashboard change required to ship without it. */
 const SUPPORT_TG_URL = process.env.NEXT_PUBLIC_SUPPORT_TG_URL;
 
@@ -177,6 +193,7 @@ export function Navbar() {
   const t = content[lang].nav;
   const bounty = bountyCopy(lang);
   const foundersVerifyLabel = FOUNDERS_VERIFY_NAV_LABEL[lang] ?? FOUNDERS_VERIFY_NAV_LABEL.en;
+  const foundersShortLabel = FOUNDERS_NAV_SHORT_LABEL[lang] ?? FOUNDERS_NAV_SHORT_LABEL.en;
   const foundersVerifyLink: NavLink = { label: foundersVerifyLabel, href: "/founders" };
   const bountyLink: NavLink = { label: bounty.navLabel, href: "/bounty" };
   const supportLabel = bugReportCopy[lang].supportLink;
@@ -251,7 +268,34 @@ export function Navbar() {
       const slogan = anchor.querySelector<HTMLElement>('[data-testid="header-brand-slogan"]');
       if (!lockup || !slogan) return;
 
-      const w = Math.ceil(Math.max(slogan.scrollWidth, lockup.getBoundingClientRect().width));
+      const isPainted = (el: HTMLElement | null) => {
+        if (!el) return false;
+        const st = getComputedStyle(el);
+        return st.display !== "none" && st.visibility !== "hidden";
+      };
+      const paintedContentRight = (el: HTMLElement | null, anchorLeft: number) => {
+        if (!el || !isPainted(el)) return 0;
+        const range = document.createRange();
+        range.selectNodeContents(el);
+        let right = 0;
+        for (const rect of Array.from(range.getClientRects())) {
+          right = Math.max(right, rect.right);
+        }
+        if (right <= 0) return 0;
+        // A small gap so a long tagline cannot sit under the Founders pill.
+        return Math.ceil(right - anchorLeft + 8);
+      };
+
+      const anchorLeft = anchor.getBoundingClientRect().left;
+      const tagline = anchor.querySelector<HTMLElement>('[data-testid="header-brand-tagline"]');
+      const sloganW = isPainted(slogan) ? slogan.scrollWidth : 0;
+      const w = Math.ceil(
+        Math.max(
+          sloganW,
+          lockup.getBoundingClientRect().width,
+          paintedContentRight(tagline, anchorLeft),
+        ),
+      );
       if (w > 0) {
         anchor.style.minWidth = `${w}px`;
       }
@@ -333,9 +377,11 @@ export function Navbar() {
             room to spare. Earn PPL only goes inline from xl: at 1024px it
             pushed the long-locale header into the sign-in button, so below xl
             it lives in More (like the sheet, which always lists it). The
-            Founders / Verify pill likewise uses a short “Founders” label below
-            xl, and the brand slogan stays hidden until xl so a long DE line
-            cannot push Sign in past the viewport edge. */}
+            Founders / Verify pill likewise uses a short native-language
+            label (the same word as the /founders page; never leftover English)
+            below xl, and the brand slogan stays hidden until xl so a long DE
+            line cannot push Sign in past the viewport edge. The brand lockup
+            reserves width for a long native tagline so it cannot overlap that pill. */}
         <nav
           aria-label={content[lang].a11y.navPrimary}
           className="header-primary-nav hidden shrink items-center gap-0.5 lg:flex lg:pl-4 xl:gap-1 xl:pl-5 2xl:pl-6"
@@ -345,7 +391,7 @@ export function Navbar() {
             data-testid="nav-founders-verify"
             className="header-label mr-1 inline-flex h-10 items-center rounded-full border border-warm/45 bg-warm/15 px-3 text-sm font-semibold text-ink shadow-[var(--elev-1)] transition-colors hover:border-warm hover:bg-warm/25 xl:px-3.5"
           >
-            <span className="xl:hidden">Founders</span>
+            <span className="xl:hidden">{foundersShortLabel}</span>
             <span className="hidden xl:inline">{foundersVerifyLink.label}</span>
           </Link>
           {t.links.map((link) => (

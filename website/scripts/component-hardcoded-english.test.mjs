@@ -15,6 +15,7 @@ const SCAN_ROOTS = ["src/components", "src/app"];
 /** Substrings that must never appear as visible UI copy in TSX (regression list). */
 const FORBIDDEN = [
   "Founders / Verify",
+  ">Founders</span>",
   "Founders / Verificar",
   "Sign in to check and deploy",
   "Step 1 · Connect wallet",
