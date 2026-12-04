@@ -151,7 +151,7 @@ export const tr: LocaleContent = {
       {
         "id": "jeton-economy",
         "title": "jeton Ekonomisi",
-        "desc": "Sanal bağlanma eğrisi anında likidite ve sürekli fiyatlandırma sağlar",
+        "desc": "Sanal fiyat eğrisi anında likidite ve sürekli fiyatlandırma sağlar",
         "status": "Uygulandı",
         "badgeColor": "emerald"
       },
@@ -198,7 +198,7 @@ export const tr: LocaleContent = {
       },
       {
         "title": "Üretici Ekonomileri",
-        "desc": "İçerik üreticileri, pahalı üçüncü taraf piyasa yapıcılara veya spekülatif ön satışlara ihtiyaç duymadan yerleşik algoritmik bağlanma eğrileriyle jeton ekonomileri başlatır.",
+        "desc": "İçerik üreticileri, pahalı üçüncü taraf piyasa yapıcılara veya spekülatif ön satışlara ihtiyaç duymadan yerleşik algoritmik fiyat eğrileriyle jeton ekonomileri başlatır.",
         "tag": "Algoritmik Likidite"
       },
       {
@@ -754,7 +754,7 @@ export const tr: LocaleContent = {
         {
           "type": "jetonlar",
           "title": "Kullanıcı Tanımlı Tokenlar",
-          "desc": "Deterministik bağlanma eğrileri, sıfırıncı blok likiditesi, zorunlu %10 Topluluk Havuzu arz tahsisatı ve uygulanan üretici hakedişi ile özel topluluk veya proje tokenları başlatın.",
+          "desc": "Deterministik fiyat eğrileri, sıfırıncı blok likiditesi, zorunlu %10 Topluluk Havuzu arz tahsisatı ve uygulanan üretici hakedişi ile özel topluluk veya proje tokenları başlatın.",
           "badge": "Otomatik Likidite ve %10 Havuz"
         },
         {
@@ -1030,7 +1030,7 @@ export const tr: LocaleContent = {
         "desc": "Karmaşık akıllı sözleşmeler, yırtıcı likidite sağlayıcıları veya adaletsiz lansmanlar olmadan topluluk tokenları çıkarmak isteyen dijital üreticiler, geliştiriciler, projeler ve kurucular için.",
         "features": [
           "Tek tıkla protokol düzeyinde jeton oluşturma",
-          "Sıfırıncı bloktan itibaren algoritmik bağlanma eğrileri",
+          "Sıfırıncı bloktan itibaren algoritmik fiyat eğrileri",
           "Kriptografik olarak uygulanan 180 günlük hakediş (kademeli açılım)",
           "Kilitli AMM havuzlarına otomatik geçiş"
         ],
@@ -1083,7 +1083,7 @@ export const tr: LocaleContent = {
     "phase1Title": "Aşama 1 — Temel Altyapı",
     "phase1Subtitle": "Kayıt Defteri, Varlık Kaydı ve Ücret Dağıtımı",
     "phase2Title": "Aşama 2 — Ekonomik Katman",
-    "phase2Subtitle": "jeton İhracı, Bağlanma Eğrileri ve Hakediş",
+    "phase2Subtitle": "jeton İhracı, Fiyat Eğrileri ve Hakediş",
     "phase3Title": "Aşama 3 — İnsan Ağı",
     "phase3Subtitle": "Mobil Katılım, İnsanlık Kanıtı ve Sybil Koruması",
     "inspectorHeading": "Teknik Özellikler",
@@ -1179,7 +1179,7 @@ export const tr: LocaleContent = {
     },
     "card2": {
       "tag": "02 // EĞRİ",
-      "title": "Sanal Bağlanma Eğrisi",
+      "title": "Sanal Fiyat Eğrisi",
       "desc": "Dış piyasa yapıcılara ihtiyaç duymadan sıfırıncı bloktan itibaren sürekli algoritmik fiyatlandırma sağlayan otonom sabit çarpım likidite havuzu.",
       "f1": "Formül: Y₀ = 60 PPL ile sanal değişmez K = X · Y.",
       "f2": "Deterministik Taban: Sıfır kayan nokta yuvarlaması, kesin tam sayı taban bölmesi.",
@@ -1198,7 +1198,7 @@ export const tr: LocaleContent = {
     "card4": {
       "tag": "04 // GEÇİŞ",
       "title": "Likidite Geçişi",
-      "desc": "Olgunlaşan bağlanma eğrilerini kalıcı kilitli likidite havuzlarına geçiren otomatik protokol tetikleyicisi Sabit çarpım AMM takasları canlıdır.",
+      "desc": "Olgunlaşan fiyat eğrilerini kalıcı kilitli likidite havuzlarına geçiren otomatik protokol tetikleyicisi Sabit çarpım AMM takasları canlıdır.",
       "f1": "UYGULANDI: Eğri jeton stoku ≤ ilk tahsisatın 1/3'ü olduğunda tetikleme eşiği etkinleşir.",
       "f2": "UYGULANDI: Yerel rezervi ayrılmış tokenlarla eşleştiren kilitli LiquidityPoolState oluşturulur.",
       "f3": "UYGULANDI: Başlangıç spot fiyat sürekliliği ($P_{\\text{AMM}} \\approx P_{\\text{final}}$); sabit çarpım AMM takasları, LP payları ve jeton/PPL havuzları canlıdır.",

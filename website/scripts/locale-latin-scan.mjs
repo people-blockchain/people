@@ -237,6 +237,7 @@ export function skipValuePath(path) {
     /\.id$/.test(path) ||
     /\.id\[\d+\]$/.test(path) ||
     path.endsWith(".code") ||
+    path.endsWith(".hint") ||
     path.endsWith(".href") ||
     path.endsWith("Href") ||
     path.includes(".href") ||

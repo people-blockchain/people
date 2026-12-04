@@ -1423,7 +1423,7 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
       "status": "IMPLEMENTED",
       "summary": "İçerik üreticilerinin standartlaştırılmış arz tahsisatları ve hile önleyici (anti-rug) hakediş takvimleriyle topluluk tokenları çıkarmasını sağlayan protokol ilkesi.",
       "technicalDetails": [
-        "Deterministik 5 yönlü arz dağılımı: %60 Bağlanma Eğrisi, %10 Topluluk Havuzu, %15 Üretici, %10 Likidite Rezervi, %5 Ekosistem Rezervi",
+        "Deterministik 5 yönlü arz dağılımı: %60 Fiyat Eğrisi, %10 Topluluk Havuzu, %15 Üretici, %10 Likidite Rezervi, %5 Ekosistem Rezervi",
         "Spamı önlemek için doğrudan protokol ücret havuzlarına yönlendirilen zorunlu minimum çıkarma ücreti (1 PPL)",
         "Kesin arz sınırlandırması: sum(allocations) === totalSupply eşitliğini garanti etmek için tam sayı bölme kalanları eğri tahsisatına atanır"
       ],
@@ -1485,7 +1485,7 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
       "name": "AMM Likidite Geçişi",
       "phase": "Aşama 2: Ekonomik Katman",
       "status": "IMPLEMENTED",
-      "summary": "Olgunlaşan bir bağlanma eğrisini kilitli bir AMM likidite havuzuna geçiren otomatik protokol tetikleyicisi Sabit çarpım AMM takasları canlıdır.",
+      "summary": "Olgunlaşan bir fiyat eğrisini kilitli bir AMM likidite havuzuna geçiren otomatik protokol tetikleyicisi Sabit çarpım AMM takasları canlıdır.",
       "technicalDetails": [
         "UYGULANDI: Eğri token rezervi, başlangıçtaki eğri tahsisatının <= 1/3'üne düştüğünde tetikleme koşulu etkinleşir",
         "UYGULANDI: Biriken gerçek yerel rezervi ve ayrılmış likidite tokenlarını kilitli bir AMM çiftine taşır",
@@ -2203,7 +2203,7 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
       "status": "IMPLEMENTED",
       "summary": "أداة بروتوكولية بدائية تمكّن المبتكرين من إطلاق رموز المجتمع بتوزيعات إمداد موحدة وجداول إطلاق تدريجي تمنع الاحتيال والسحب المفاجئ.",
       "technicalDetails": [
-        "تقسيم إمداد خماسي حتمي: 60% لمنحنى الربط، 10% لمجمع المجتمع، 15% للمبتكر، 10% لاحتياطي السيولة، 5% لاحتياطي النظام البيئي",
+        "تقسيم إمداد خماسي حتمي: 60% لمنحنى السعر، 10% لمجمع المجتمع، 15% للمبتكر، 10% لاحتياطي السيولة، 5% لاحتياطي النظام البيئي",
         "رسوم إطلاق إلزامية كحد أدنى (1 PPL) يتم توجيهها إلى مصارف رسوم البروتوكول لمنع الرسائل غير المرغوب فيها (spam)",
         "تحديد دقيق للإمداد: يتم تخصيص بواقي القسمة الصحيحة لحصة المنحنى لضمان تحقيق المعادلة sum(allocations) === totalSupply"
       ],
@@ -2265,7 +2265,7 @@ export const ARCHITECTURE_NODES_DATA: Record<Language, Record<string, Architectu
       "name": "ترحيل السيولة إلى صانع السوق الآلي (AMM)",
       "phase": "المرحلة 2: الطبقة الاقتصادية",
       "status": "IMPLEMENTED",
-      "summary": "مُحفِّز بروتوكولي تلقائي ينقل منحنى الربط الناضج إلى مجمع سيولة AMM مقفل. مقايضات AMM ذات الحاصل الثابت تعمل الآن.",
+      "summary": "مُحفِّز بروتوكولي تلقائي ينقل منحنى السعر الناضج إلى مجمع سيولة AMM مقفل. مقايضات AMM ذات الحاصل الثابت تعمل الآن.",
       "technicalDetails": [
         "منفّذ (IMPLEMENTED): يتم تفعيل شرط النقل عندما ينخفض احتياطي رموز المنحنى إلى <= 1/3 من المخصص الأولي للمنحنى",
         "منفّذ (IMPLEMENTED): يقوم بترحيل الاحتياطي الفعلي المتراكم من الأصل الأصلي ورموز السيولة المحجوزة إلى زوج AMM مقفل",

@@ -21,7 +21,7 @@ const FOUNDERS_DESCRIPTION: Partial<Record<Language, string>> = {
   es: "Únete al programa de fundadores: número de fundador, invitaciones y puntos en la red de prueba PEOPLE.",
   pt: "Junte-se ao programa de fundadores: número de fundador, convites e pontos na rede de testes PEOPLE.",
   fr: "Rejoignez le programme fondateurs : numéro, invitations et points sur le testnet PEOPLE.",
-  de: "Mach beim Gründerprogramm mit: Gründernummer, Einladungen und Punkte im PEOPLE-Testnetz.",
+  de: "Machen Sie beim Gründerprogramm mit: Gründernummer, Einladungen und Punkte im PEOPLE-Testnetz.",
   it: "Unisciti al programma fondatori: numero, inviti e punti sulla rete di prova PEOPLE.",
   tr: "Kurucu programına katılın: kurucu numarası, davetler ve PEOPLE test ağında puanlar.",
   vi: "Tham gia chương trình người sáng lập: số thành viên, lời mời và điểm trên mạng thử nghiệm PEOPLE.",

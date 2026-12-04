@@ -61,9 +61,29 @@ const REGRESSION = [
   "đường cong liên kết",
   "kurva ikatan",
   "curva di collegamento",
+  "منحنى الربط",
+  "bağlanma eğrisi",
+  "Bağlanma Eğrisi",
+  "绑定曲线",
+  "кривая привязки",
+  "кривой привязки",
 ];
 
-const PT_EU_BAN = ["telemóvel", "utilizador", "utilizadores", " equipa", "Factores", "registo", "registar", "registos"];
+const PT_EU_BAN = [
+  "telemóvel",
+  "utilizador",
+  "utilizadores",
+  "equipa",
+  "facto",
+  "ecrã",
+  "ficheiro",
+  "contacto",
+  "acção",
+  "registo",
+  "registar",
+  "registos",
+  "factores",
+];
 
 function stripIgnored(raw) {
   return raw
@@ -104,12 +124,32 @@ test("ru/zh/es: regression English leftovers", () => {
 
 test("pt surfaces: Brazilian Portuguese wording", () => {
   const problems = [];
+  const files = [];
   for (const f of readdirSync(surfaces)) {
-    if (!f.endsWith("-pt.json")) continue;
-    const rel = `src/lib/locales/surfaces/${f}`;
-    const text = readFileSync(join(surfaces, f), "utf8");
-    for (const needle of PT_EU_BAN) {
-      if (text.includes(needle)) problems.push(`${rel}: ${needle.trim()}`);
+    if (f.endsWith("-pt.json")) files.push(join(surfaces, f));
+  }
+  const ptTs = join(root, "src/lib/locales/pt.ts");
+  if (existsSync(ptTs)) files.push(ptTs);
+  const ptMd = join(litepaper, "pt.md");
+  if (existsSync(ptMd)) files.push(ptMd);
+  const extras = [
+    join(root, "src/lib/og-meta.ts"),
+    join(root, "src/lib/market-panel-copy.ts"),
+    join(root, "src/components/wallet/PeopleMobileConnect.tsx"),
+    join(root, "src/lib/founding/copy.ts"),
+  ];
+  for (const p of extras) {
+    if (existsSync(p)) files.push(p);
+  }
+  const ptBanRes = PT_EU_BAN.map((word) => {
+    const w = word.trim().toLowerCase();
+    return { word: w, re: new RegExp(`\\b${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i") };
+  });
+  for (const file of files) {
+    const rel = file.slice(root.length + 1);
+    const text = readFileSync(file, "utf8");
+    for (const { word, re } of ptBanRes) {
+      if (re.test(text)) problems.push(`${rel}: ${word}`);
     }
   }
   assert.deepEqual(problems, [], problems.join("\n"));

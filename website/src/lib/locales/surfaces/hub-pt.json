@@ -292,7 +292,7 @@
     "id": "network",
     "tag": "NETWORK",
     "title": "Rede e validadores",
-    "summary": "O consenso é Proof-of-Stake com um líder e um quórum de atestação. Os telemóveis são participantes, não validadores.",
+    "summary": "O consenso é Proof-of-Stake com um líder e um quórum de atestação. Os celulares são participantes, não validadores.",
     "facts": [
       {
         "label": "Papel",
@@ -393,7 +393,7 @@
     "cards": [
       {
         "title": "Consenso",
-        "summary": "Validadores Proof-of-Stake propõem e atestam blocos. Os telemóveis não votam."
+        "summary": "Validadores Proof-of-Stake propõem e atestam blocos. Os celulares não votam."
       },
       {
         "title": "Estado",

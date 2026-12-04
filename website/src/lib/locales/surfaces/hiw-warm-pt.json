@@ -8,7 +8,7 @@
   },
   "steps": {
     "eyebrow": "Três passos",
-    "title": "O que uma pessoa comum faz de facto",
+    "title": "O que uma pessoa comum faz na prática",
     "lead": "Isto é toda a integração. O resto desta página é detalhe para os curiosos.",
     "items": [
       {
@@ -42,7 +42,7 @@
     "bucketLabels": {
       "community": "Comunidade e recompensas",
       "validators": "Validadores",
-      "team": "Equipa",
+      "team": "Equipe",
       "treasury": "Tesouraria",
       "sale": "Venda comunitária",
       "liquidity": "Liquidez"

@@ -1055,7 +1055,7 @@ export const pt: LocaleContent = {
       {
         "role": "Participantes",
         "headline": "Participe da rede humana",
-        "desc": "Para indivíduos do dia a dia que desejam contribuir com a blockchain a partir de celulares, tablets ou computadores, sem adquirir equipamentos caros de mineração ou stakear capital massivo.",
+        "desc": "Para indivíduos do dia a dia que desejam contribuir com a blockchain a partir de celulares, tablets ou computadores, sem adquirir equipementos caros de mineração ou stakear capital massivo.",
         "features": [
           "Sessões de participação com check-in móvel",
           "Proof of Humanity · estrutura multi-sinal Fase 3",

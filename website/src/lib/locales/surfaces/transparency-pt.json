@@ -20,7 +20,7 @@
     ]
   },
   "team": {
-    "eyebrow": "EQUIPA",
+    "eyebrow": "EQUIPE",
     "title": "Uma equipe núcleo pequena",
     "body": "Uma equipe núcleo pequena trabalha sob o nome do projeto, não sob nomes pessoais. Isso protege quem faz o trabalho e permite julgar o projeto pelo que entrega, não por quem aparece numa foto.",
     "points": [
@@ -120,7 +120,7 @@
     "founderLabel": "Número de fundador",
     "walletLabel": "Carteira",
     "countryLabel": "País",
-    "registeredLabel": "Registo",
+    "registeredLabel": "Registro",
     "privateNote": "Este fundador não ativou mostrar nome nem avatar."
   },
   "report": {

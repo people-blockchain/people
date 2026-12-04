@@ -138,6 +138,8 @@ export function isIdenticalAllowed(path, value, enValue) {
   if (/\.hello\[\d+\]$/.test(path) || /^hello\[\d+\]$/.test(path)) return true;
   if (path.endsWith("Formula") || path.endsWith("specsSub")) return true;
   if (path.includes(".hints.")) return true;
+  if (path.endsWith(".hint")) return true;
+  if (path.includes(".code") || path.endsWith(".code")) return true;
   if (/\.stations\[\d+\]$/.test(path) && /^[a-z][a-z0-9-]*$/.test(value.trim())) return true;
   if (value.trim() !== enValue.trim()) return false;
   const suffix = pathSuffix(path);

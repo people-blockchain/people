@@ -34,7 +34,7 @@
   "noRpc": "Ağ geçici olarak kullanılamıyor",
   "needWallet": "Önce bir cüzdan oluşturun veya kilidini açın.",
   "helpK": "Havuz tam tamsayı matematiğiyle x × y = k tutar. Çıkış aşağı yuvarlanır, havuzun lehine.",
-  "helpLock": "Havuzun boşaltılamaması için küçük bir asgari LP payı kilitli kalır. Bağlanma eğrisi göçünden gelen likidite de kilitli kalır.",
+  "helpLock": "Havuzun boşaltılamaması için küçük bir asgari LP payı kilitli kalır. Fiyat eğrisi göçünden gelen likidite de kilitli kalır.",
   "tokensEmpty": "Ağda henüz jeton yok. jeton fabrika’de başlatın — takas havuzları likiditeyle gelir.",
   "searchTokens": "Ad veya sembolle ara",
   "networkBadge": "PEOPLE ağı · zincir 97401",
