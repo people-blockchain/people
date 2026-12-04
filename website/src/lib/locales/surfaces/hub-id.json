@@ -6,17 +6,17 @@
     "headlineSecondary": "",
     "slogan": "Dibuat oleh orang. Untuk komunitas.",
     "valueLine": "Komunitas ikut serta dalam nilai yang diciptakan jaringan.",
-    "lead": "Dibangun komunitas. Dibagi komunitas. Orang biasa ikut penerbitan, perutean biaya jaringan, dan Growth-referral — sementara validator khusus mengamankan konsensus. Peserta bukan validator.",
+    "lead": "Dibangun komunitas. Dibagi komunitas. Orang biasa ikut penerbitan, perutean biaya jaringan, dan Growth-undangan — sementara validator khusus mengamankan konsensus. Peserta bukan validator.",
     "unlike": "Pada blockchain tipikal, pengguna terutama membayar biaya. Di sini partisipasi komunitas dirancang ke dalam ekonomi.",
     "ctaJoin": "Bergabung",
     "ctaHow": "Cara kerjanya",
-    "ctaCreate": "Buat token",
+    "ctaCreate": "Buat aset",
     "pillars": [
       {
         "id": "allocation",
         "value": "10%",
-        "title": "10% setiap token baru untuk orang Anda — dijamin",
-        "note": "Saat peluncuran, kreator juga dapat mengirim sisa kurva yang belum terjual (hingga ~17%) ke pool alih-alih membakar."
+        "title": "10% setiap aset baru untuk orang Anda — dijamin",
+        "note": "Saat peluncuran, kreator juga dapat mengirim sisa kurva yang belum terjual (hingga ~17%) ke kolam alih-alih membakar."
       },
       {
         "id": "fees",
@@ -27,7 +27,7 @@
       {
         "id": "partner",
         "value": "70/30",
-        "title": "Growth-referral",
+        "title": "Growth-undangan",
         "note": "Dua jalur berbayar: L1 70% · L2 30% anggaran imbalan Growth."
       }
     ],
@@ -37,13 +37,13 @@
     "flowSteps": [
       {
         "id": "created",
-        "label": "Token dibuat",
+        "label": "aset dibuat",
         "sub": "Sebuah proyek diluncurkan di jaringan"
       },
       {
         "id": "community",
         "label": "Hingga 10% komunitas + biaya jaringan",
-        "sub": "Bagian token baru dan biaya protokol tetap terpisah"
+        "sub": "Bagian aset baru dan biaya protokol tetap terpisah"
       },
       {
         "id": "economy",
@@ -52,8 +52,8 @@
       },
       {
         "id": "lines",
-        "label": "L1 70% → L2 30%",
-        "sub": "Dua jalur Growth-referral berbayar"
+        "label": "Dua jalur: L1 70% → L2 30%",
+        "sub": "Dua jalur Growth-undangan berbayar"
       }
     ]
   },
@@ -61,54 +61,54 @@
     "id": "community-value",
     "tag": "MENGAPA BERPARTISIPASI",
     "title": "Tiga cara berbeda komunitas ikut serta",
-    "subtitle": "Penerbitan token, biaya jaringan, dan Growth-referral adalah tiga mekanisme terpisah. Tidak pernah digabung jadi pembayaran pribadi.",
+    "subtitle": "Penerbitan aset, biaya jaringan, dan Growth-undangan adalah tiga mekanisme terpisah. Tidak pernah digabung jadi pembayaran pribadi.",
     "cards": [
       {
         "id": "allocation",
-        "kicker": "TOKEN FACTORY",
-        "title": "10% setiap token baru masuk ke kolam komunitas",
-        "body": "Saat peluncuran, kreator juga dapat mengirim sisa kurva yang belum terjual (hingga ~17%) ke pool alih-alih membakar — hingga 27% total. 10% setiap token baru masuk ke pool komunitas saat peluncuran, dijamin. Sisa di kurva (~17%) masuk ke pool komunitas atau dibakar — kreator memilih sekali saat peluncuran.",
+        "kicker": "aset pabrik",
+        "title": "10% setiap aset baru masuk ke kolam komunitas",
+        "body": "Saat peluncuran, kreator juga dapat mengirim sisa kurva yang belum terjual (hingga ~17%) ke kolam alih-alih membakar — hingga 27% total. 10% setiap aset baru masuk ke kolam komunitas saat peluncuran, dijamin. Sisa di kurva (~17%) masuk ke kolam komunitas atau dibakar — kreator memilih sekali saat peluncuran.",
         "href": "/create/token",
-        "cta": "Buat token"
+        "cta": "Buat aset"
       },
       {
         "id": "fees",
         "kicker": "EKONOMI JARINGAN",
         "title": "Biaya tidak hilang — dirutekan",
-        "body": "Biaya jaringan yang memenuhi syarat mengikuti the fee split yang disetujui. Ini adalah perutean ekonomi jaringan, bukan janji bahwa setiap peserta dibayar dari setiap biaya.",
+        "body": "Biaya jaringan yang memenuhi syarat mengikuti pembagian biaya protokol yang disetujui. Ini adalah perutean ekonomi jaringan, bukan janji bahwa setiap peserta dibayar dari setiap biaya.",
         "href": "#economics",
         "cta": "Perutean biaya"
       },
       {
         "id": "partner",
-        "kicker": "GROWTH REFERRAL",
+        "kicker": "GROWTH undangan",
         "title": "L1 70% · L2 30% anggaran imbalan Growth",
-        "body": "Growth Pool (15% biaya yang memenuhi syarat) mendanai dua jalur referral berbayar: L1 70% dan L2 30% dari anggaran imbalan Growth. Terpisah dari pasokan Token Factory dan dari pembagian biaya the fee split.",
+        "body": "Growth Pool (15% biaya yang memenuhi syarat) mendanai dua jalur undangan berbayar: L1 70% dan L2 30% dari anggaran imbalan Growth. Terpisah dari pasokan aset pabrik dan dari pembagian biaya pembagian biaya protokol.",
         "href": "#partner",
-        "cta": "Growth-referral"
+        "cta": "Growth-undangan"
       }
     ]
   },
   "partner": {
     "id": "partner",
-    "tag": "GROWTH REFERRAL",
+    "tag": "GROWTH undangan",
     "title": "You → L1 → L2",
-    "subtitle": "Pembayaran Growth Beta aktif: L1 70% · L2 30% dari anggaran imbalan Growth. Growth Pool adalah 15% biaya yang memenuhi syarat. Terpisah dari tujuan the fee split biaya jaringan dan dari Hingga 27% setiap token baru yang masuk ke kumpulan komunitas.",
+    "subtitle": "Pembayaran Growth Beta aktif: L1 70% · L2 30% dari anggaran imbalan Growth. Growth Pool adalah 15% biaya yang memenuhi syarat. Terpisah dari tujuan pembagian biaya protokol biaya jaringan dan dari Hingga 27% setiap aset baru yang masuk ke kumpulan komunitas.",
     "you": "Anda",
-    "budgetNote": "Persentase adalah bagian anggaran imbalan Growth setelah the fee split mengarahkan 15% biaya yang memenuhi syarat ke Growth Pool — bukan bagian dari setiap biaya jaringan.",
-    "detailsTitle": "Cara kerja Growth-referral",
+    "budgetNote": "Persentase adalah bagian anggaran imbalan Growth setelah pembagian biaya protokol mengarahkan 15% biaya yang memenuhi syarat ke Growth Pool — bukan bagian dari setiap biaya jaringan.",
+    "detailsTitle": "Cara kerja Growth-undangan",
     "details": [
       {
         "title": "Dua jalur berbayar",
-        "body": "L1 (referral langsung) menerima 70% dan L2 (tingkat kedua) menerima 30% dari anggaran imbalan Growth aktif."
+        "body": "L1 (undangan langsung) menerima 70% dan L2 (tingkat kedua) menerima 30% dari anggaran imbalan Growth aktif."
       },
       {
-        "title": "Terpisah dari biaya dan token",
-        "body": "Bobot Growth L1/L2 bukan pembagian biaya jaringan the fee split dan bukan Hingga 27% setiap token baru untuk kumpulan komunitas. Growth Pool adalah tujuan biaya the fee split dengan aturan penyelesaian sendiri."
+        "title": "Terpisah dari biaya dan aset",
+        "body": "Bobot Growth L1/L2 bukan pembagian biaya jaringan pembagian biaya protokol dan bukan Hingga 27% setiap aset baru untuk kumpulan komunitas. Growth Pool adalah tujuan biaya pembagian biaya protokol dengan aturan penyelesaian sendiri."
       },
       {
         "title": "Situs ini",
-        "body": "Tidak ada login atau dasbor referral di situs publik ini. Growth-referral hidup bersama partisipasi jaringan."
+        "body": "Tidak ada masuk atau dasbor undangan di situs publik ini. Growth-undangan hidup bersama partisipasi jaringan."
       }
     ]
   },
@@ -135,14 +135,14 @@
       {
         "num": "03",
         "title": "Lihat aset di penjelajah",
-        "body": "Cari blok, transaksi, alamat, token, dan NFT di pemindai publik.",
+        "body": "Cari blok, transaksi, alamat, aset, dan NFT di pemindai publik.",
         "href": "/explorer",
         "cta": "Buka penjelajah"
       },
       {
         "num": "04",
         "title": "Ikut serta dalam ekonomi",
-        "body": "Bayar biaya Token Factory dan mint NFT dari dompet yang sama. Bagian Hingga 27% kumpulan komunitas pada token baru, biaya jaringan, dan Growth-referral tetap tiga mekanisme terpisah.",
+        "body": "Bayar biaya aset pabrik dan cetak NFT dari dompet yang sama. Bagian Hingga 27% kumpulan komunitas pada aset baru, biaya jaringan, dan Growth-undangan tetap tiga mekanisme terpisah.",
         "href": "/create",
         "cta": "Buat"
       }
@@ -154,7 +154,7 @@
     "id": "what-is",
     "tag": "WHAT",
     "title": "Apa itu Blockchain untuk komunitas?",
-    "summary": "Blockchain untuk komunitas adalah infrastruktur komunitas: perangkat biasa untuk berpartisipasi, pembuatan token dan proyek di tingkat protokol, dan validator Proof-of-Stake untuk produksi blok. Peserta bukan validator.",
+    "summary": "Blockchain untuk komunitas adalah infrastruktur komunitas: perangkat biasa untuk berpartisipasi, pembuatan aset dan proyek di tingkat protokol, dan validator Proof-of-simpan untuk produksi blok. Peserta bukan validator.",
     "items": [
       {
         "id": "consensus",
@@ -164,7 +164,7 @@
       {
         "id": "economics",
         "title": "Ekonomi",
-        "summary": "Biaya jaringan yang memenuhi syarat mengikuti the fee split yang disetujui. Pasar token pengguna adalah saluran terpisah."
+        "summary": "Biaya jaringan yang memenuhi syarat mengikuti pembagian biaya protokol yang disetujui. Pasar aset pengguna adalah saluran terpisah."
       },
       {
         "id": "participation",
@@ -189,7 +189,7 @@
       {
         "id": "build",
         "title": "BUILD",
-        "summary": "Luncurkan token, proyek, dan ekonomi komunitas dengan aturan protokol.",
+        "summary": "Luncurkan aset, proyek, dan ekonomi komunitas dengan aturan protokol.",
         "href": "/create"
       },
       {
@@ -207,13 +207,13 @@
       {
         "id": "grow",
         "title": "GROW",
-        "summary": "Growth Pool adalah tujuan biaya the fee split — bukan pendapatan terjamin atau pasif.",
+        "summary": "Growth Pool adalah tujuan biaya pembagian biaya protokol — bukan pendapatan terjamin atau pasif.",
         "href": "#economics"
       },
       {
         "id": "explore",
         "title": "EXPLORE",
-        "summary": "Cari blok, transaksi, token, dan NFT.",
+        "summary": "Cari blok, transaksi, aset, dan NFT.",
         "href": "/explorer"
       }
     ]
@@ -239,7 +239,7 @@
       {
         "id": "validator",
         "title": "VALIDATOR",
-        "summary": "Node ber-stake yang mengusulkan dan mengesahkan.",
+        "summary": "Node ber-simpan yang mengusulkan dan mengesahkan.",
         "detail": "Validator adalah infrastruktur khusus. Telepon dan peramban tidak memproduksi blok."
       },
       {
@@ -257,33 +257,33 @@
       {
         "id": "community",
         "title": "COMMUNITY",
-        "summary": "Biaya jaringan dan bagian komunitas setiap token tetap di saluran terpisah.",
-        "detail": "Biaya jaringan dalam PPL mengikuti the fee split. Token standar buatan pengguna mengirim Hingga 27% pasokan token itu ke kumpulan komunitas miliknya — itu bukan biaya jaringan."
+        "summary": "Biaya jaringan dan bagian komunitas setiap aset tetap di saluran terpisah.",
+        "detail": "Biaya jaringan dalam PPL mengikuti pembagian biaya protokol. aset standar buatan pengguna mengirim Hingga 27% pasokan aset itu ke kumpulan komunitas miliknya — itu bukan biaya jaringan."
       }
     ],
     "storyCta": "Cerita visual lengkap"
   },
   "ppl": {
     "id": "ppl",
-    "tag": "NATIVE ASSET",
+    "tag": "ASET ASLI",
     "title": "People (PPL)",
-    "summary": "People adalah aset asli Blockchain untuk komunitas. Ticker: PPL.",
+    "summary": "People adalah aset asli Blockchain untuk komunitas. kode: PPL.",
     "cards": [
       {
         "title": "UTILITY",
-        "body": "Aset penyelesaian untuk operasi jaringan: biaya, pembuatan token, dan layanan protokol yang dijelaskan dalam spesifikasi."
+        "body": "Aset penyelesaian untuk operasi jaringan: biaya, pembuatan aset, dan layanan protokol yang dijelaskan dalam spesifikasi."
       },
       {
         "title": "NETWORK",
-        "body": "Menyatakan biaya protokol yang memenuhi syarat yang dipisah live fee splitter menurut the fee split."
+        "body": "Menyatakan biaya protokol yang memenuhi syarat yang dipisah live fee splitter menurut pembagian biaya protokol."
       },
       {
-        "title": "FEES",
+        "title": "BIAYA",
         "body": "Dibayar dalam PPL pada operasi yang memenuhi syarat. Jadwal biaya yang tepat tetap protokol/konfigurasi — halaman ini tidak mengarang tarif."
       },
       {
         "title": "PARTICIPATION",
-        "body": "Dipakai dalam akuntansi ekonomi jaringan. Participation Power bukan token yang dapat dipindahtangankan dan bukan daya suara validator."
+        "body": "Dipakai dalam akuntansi ekonomi jaringan. Participation Power bukan aset yang dapat dipindahtangankan dan bukan daya suara validator."
       }
     ],
     "notMarket": "Situs ini tidak menerbitkan harga, kapitalisasi pasar, listing, ROI, APY, kedalaman likuiditas, atau harga masa depan."
@@ -292,7 +292,7 @@
     "id": "network",
     "tag": "NETWORK",
     "title": "Jaringan dan validator",
-    "summary": "Konsensus adalah Proof-of-Stake dengan pemimpin dan kuorum pengesahan. Telepon adalah peserta, bukan validator.",
+    "summary": "Konsensus adalah Proof-of-simpan dengan pemimpin dan kuorum pengesahan. Telepon adalah peserta, bukan validator.",
     "facts": [
       {
         "label": "Peran",
@@ -304,14 +304,14 @@
       },
       {
         "label": "Jaringan publik",
-        "value": "Testnet publik v2 sedang berjalan. PEOPLE Mainnet Beta dibuka 10 Desember 2026."
+        "value": "Jaringan uji publik v2 sedang berjalan. PEOPLE Mainnet Beta dibuka 10 Desember 2026."
       }
     ],
     "caveat": ""
   },
   "economics": {
     "id": "economics",
-    "tag": "NETWORK FEES",
+    "tag": "NETWORK BIAYA",
     "title": "Ekonomi biaya jaringan",
     "summary": "Setiap biaya protokol dibagi: 30% validator, 25% komunitas, 20% treasury, 10% likuiditas, 15% Growth, 0% dibakar — termasuk pecahan.",
     "splits": [
@@ -321,7 +321,7 @@
         "tone": "brand"
       },
       {
-        "label": "Community Pool",
+        "label": "kolam komunitas",
         "pct": 25,
         "tone": "value"
       },
@@ -341,29 +341,29 @@
         "tone": "brand"
       },
       {
-        "label": "Burn",
+        "label": "bakar",
         "pct": 0,
         "tone": "neutral"
       }
     ],
     "growthNote": "Growth Pool menerima 15% biaya yang memenuhi syarat. Bukan pendapatan terjamin, imbal hasil pasif, atau produk investasi.",
     "detailsTitle": "Cara kerja perutean biaya",
-    "detailsBody": "Setiap biaya protokol dibagi: 30% validator, 25% komunitas, 20% kas, 10% likuiditas, 15% Growth, 0% dibakar — termasuk pecahan. Setelah pembagian bilangan bulat, sisa apapun tetap pada validator. Hingga 27% setiap token baru yang masuk ke dana komunitas adalah jalur berbeda — bukan biaya jaringan.",
+    "detailsBody": "Setiap biaya protokol dibagi: 30% validator, 25% komunitas, 20% kas, 10% likuiditas, 15% Growth, 0% dibakar — termasuk pecahan. Setelah pembagian bilangan bulat, sisa apapun tetap pada validator. Hingga 27% setiap aset baru yang masuk ke dana komunitas adalah jalur berbeda — bukan biaya jaringan.",
     "storyLink": "Bagaimana imbalan dijelaskan"
   },
   "tokenMarket": {
-    "id": "token-market",
-    "tag": "TOKEN MARKET",
+    "id": "aset-market",
+    "tag": "aset MARKET",
     "title": "Buat → Luncurkan → Temukan → Perdagangkan",
-    "subtitle": "Buat token, luncurkan dengan harga bawaan, biarkan orang lain menemukannya, dan dagangkan di kurva peluncuran.",
+    "subtitle": "Buat aset, luncurkan dengan harga bawaan, biarkan orang lain menemukannya, dan dagangkan di kurva peluncuran.",
     "steps": [
       {
         "title": "Buat",
-        "body": "Gunakan formulir Token Factory: gambar, nama, ticker, pasokan, lalu bayar dalam PPL."
+        "body": "Gunakan formulir aset pabrik: gambar, nama, kode, pasokan, lalu bayar dalam PPL."
       },
       {
         "title": "Luncurkan",
-        "body": "Bonding curve virtual memberi harga berkelanjutan dari blok pertama."
+        "body": "kurva harga virtual memberi harga berkelanjutan dari blok pertama."
       },
       {
         "title": "Feed proyek",
@@ -371,17 +371,17 @@
       },
       {
         "title": "Perdagangkan",
-        "body": "Beli dan jual di kurva peluncuran, lalu tukar di kolam AMM token/PPL yang sudah aktif."
+        "body": "Beli dan jual di kurva peluncuran, lalu tukar di kolam AMM aset/PPL yang sudah aktif."
       }
     ],
-    "expandTitle": "Kurva peluncuran, likuiditas, vesting",
+    "expandTitle": "Kurva peluncuran, likuiditas, pembukaan bertahap",
     "expandItems": [
       "Harga peluncuran memakai kurva constant-product dengan matematika bilangan bulat tepat.",
       "Biaya perdagangan protokol pada kurva diarahkan melalui ekonomi biaya jaringan.",
-      "Pembagian peluncuran standar mencakup wajib Hingga 27% pasokan token itu ke kumpulan komunitas miliknya (bukan biaya jaringan PPL).",
-      "Vesting pencipta menahan sebagian besar bagian pencipta terbuka seiring waktu, agar komunitas tidak di-dump pada hari pertama."
+      "Pembagian peluncuran standar mencakup wajib Hingga 27% pasokan aset itu ke kumpulan komunitas miliknya (bukan biaya jaringan PPL).",
+      "pembukaan bertahap pencipta menahan sebagian besar bagian pencipta terbuka seiring waktu, agar komunitas tidak di-dump pada hari pertama."
     ],
-    "createCta": "Buka Token Factory",
+    "createCta": "Buka aset pabrik",
     "nftCta": "Buat NFT",
     "swapCta": "Buka tukar"
   },
@@ -393,11 +393,11 @@
     "cards": [
       {
         "title": "Konsensus",
-        "summary": "Validator Proof-of-Stake mengusulkan dan mengesahkan blok. Telepon tidak memilih."
+        "summary": "Validator Proof-of-simpan mengusulkan dan mengesahkan blok. Telepon tidak memilih."
       },
       {
         "title": "Keadaan",
-        "summary": "Saldo bilangan bulat tepat pada PPL asli dan token buatan pengguna."
+        "summary": "Saldo bilangan bulat tepat pada PPL asli dan aset buatan pengguna."
       },
       {
         "title": "Jaringan",
@@ -430,16 +430,16 @@
         "title": "CURRENT",
         "items": [
           "Buku besar, akuntansi komunitas, dan perutean biaya jaringan.",
-          "Pembuatan token dan pasar kurva peluncuran.",
-          "Partisipasi komunitas dalam emisi, biaya, dan Growth-referral."
+          "Pembuatan aset dan pasar kurva peluncuran.",
+          "Partisipasi komunitas dalam emisi, biaya, dan Growth-undangan."
         ]
       },
       {
-        "id": "testnet",
-        "title": "TESTNET",
+        "id": "jaringan uji",
+        "title": "JARINGAN UJI",
         "items": [
-          "Sebuah testnet publik sedang berjalan.",
-          "PEOPLE Mainnet Beta dibuka 10 Desember 2026; token uji tidak memiliki nilai."
+          "Sebuah jaringan uji publik sedang berjalan.",
+          "PEOPLE Mainnet Beta dibuka 10 Desember 2026; aset uji tidak memiliki nilai."
         ]
       },
       {
@@ -473,7 +473,7 @@
       {
         "href": "#economics",
         "label": "Biaya jaringan",
-        "hint": "Perutean the fee split biaya PPL yang memenuhi syarat"
+        "hint": "Perutean pembagian biaya protokol biaya PPL yang memenuhi syarat"
       }
     ]
   }

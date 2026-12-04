@@ -5,6 +5,7 @@ import Link from "next/link";
 import { signIn, signOut } from "next-auth/react";
 import { useLanguage } from "@/context/LanguageContext";
 import { partnerCopy } from "@/lib/partner/copy";
+import { signInAgreementAfterPrefix, signInAgreementAndGap } from "@/lib/partner/sign-in-agreement";
 import { readLastAuthEmail, rememberAuthEmail } from "@/lib/wallet-auth-storage";
 
 /**
@@ -103,14 +104,16 @@ export function SessionSignInPanel({
 
       {showAgreement ? (
         <p className="text-center text-xs leading-relaxed text-ink-3">
-          {t.signInAgreementBefore}
+          {t.signInAgreementBefore}{" "}
           <Link href="/terms" className="text-brand hover:underline">
             {t.signInTermsLink}
-          </Link>
+          </Link>{" "}
           {t.signInAgreementAnd}
+          {signInAgreementAndGap(t.signInAgreementAnd) ? " " : null}
           <Link href="/privacy" className="text-brand hover:underline">
             {t.signInPrivacyLink}
           </Link>
+          {signInAgreementAfterPrefix(t.signInAgreementAfter)}
           {t.signInAgreementAfter}
         </p>
       ) : null}

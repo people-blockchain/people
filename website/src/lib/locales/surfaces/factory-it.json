@@ -8,7 +8,7 @@
   "hub": {
     "tag": "BUILDER NO-CODE",
     "title": "Builder no-code",
-    "subtitle": "Token, NFT, escrow, crowdfunding, contratti in linguaggio naturale e Lavka — procedimenti guidati già disponibili sulla testnet pubblica.",
+    "subtitle": "Token, NFT, escrow, crowdfunding, contratti in linguaggio naturale e Lavka — procedimenti guidati già disponibili sulla rete di test pubblica.",
     "tokenCta": "Lancia un token",
     "nftCta": "Conia un NFT",
     "contractCta": "Crea un contratto",
@@ -19,11 +19,11 @@
     "crowdfundLead": "Modello di crowdfunding di esempio: imposta un obiettivo e raccogli in PPL o in una stablecoin di test.",
     "lavkaLead": "Pass fedeltà ed escrow per commercianti per negozi locali.",
     "statusUnavailable": "Rete temporaneamente non disponibile",
-    "statusTestnet": "Testnet"
+    "statusTestnet": "Rete di test"
   },
   "token": {
     "title": "Crea un token",
-    "lead": "Lancio standard Token Factory: nome, ticker, offerta, immagine, poi pagare la commissione in PPL.",
+    "lead": "Lancio standard Token Factory: nome, simbolo, offerta, immagine, poi pagare la commissione in PPL.",
     "steps": [
       "Immagine",
       "Dettagli",
@@ -52,7 +52,7 @@
     "imageUrl": "Oppure incolla un URL immagine",
     "name": "Nome",
     "description": "Descrizione",
-    "ticker": "Ticker",
+    "ticker": "Simbolo",
     "supply": "Offerta totale",
     "decimals": "Decimali",
     "review": "Controlla prima di pagare",
@@ -87,16 +87,16 @@
     "payingStableFee": "Pagamento della commissione…",
     "creatingAfterStableFee": "Creazione…",
     "leftoverTitle": "Rimanenza curva e invenduto a 180 giorni",
-    "leftoverHint": "Scegli cosa succede ai token ancora sulla bonding curve quando migra all'AMM, o se la curva non si esaurisce entro 180 giorni. Mai a te (il creatore) e mai alla tesoreria del protocollo.",
+    "leftoverHint": "Scegli cosa succede ai token ancora sulla curva di prezzo quando migra all'AMM, o se la curva non si esaurisce entro 180 giorni. Mai a te (il creatore) e mai alla tesoreria del protocollo.",
     "leftoverBurnLabel": "Brucia (consigliato)",
     "leftoverBurnHint": "Predefinito. I token rimanenti e invenduti vengono bruciati permanentemente.",
     "leftoverPoolLabel": "Al pool della community",
     "leftoverPoolHint": "Invia i token rimanenti e invenduti al pool della community di questo token.",
-    "launchSummary": "Al lancio: il 10% dell'offerta va al pool della community del tuo token. Scegli se le rimanenze della curva dopo la migrazione all'AMM e i token invenduti alla finalizzazione dei 180 giorni vengono bruciati (predefinito, consigliato) o inviati a quel pool della community — mai a te o alla tesoreria. Quota referral opzionale: predefinito 5% dell'offerta (max 10%), bounty invito 5%."
+    "launchSummary": "Al lancio: il 10% dell'offerta va al pool della community del tuo token. Scegli se le rimanenze della curva dopo la migrazione all'AMM e i token invenduti alla finalizzazione dei 180 giorni vengono bruciati (predefinito, consigliato) o inviati a quel pool della community — mai a te o alla tesoreria. Quota invito opzionale: predefinito 5% dell'offerta (max 10%), incentivo invito 5%."
   },
   "tokenDescribe": {
     "title": "Descrivi con parole tue",
-    "lead": "Aiuto opzionale: proponiamo nome, ticker e offerta. Tu controlli e firmi il lancio.",
+    "lead": "Aiuto opzionale: proponiamo nome, simbolo e offerta. Tu controlli e firmi il lancio.",
     "placeholder": "Voglio un token per il mio canale caffè su Telegram, 1 milione di token perché gli iscritti supportino il canale.",
     "submit": "Compila il modulo",
     "busy": "Lettura…",
@@ -105,7 +105,7 @@
     "priceSpot": "≈ {{spot}} PPL per token intero",
     "priceExplain": "Il protocollo imposta il prezzo iniziale con riserve virtuali: {{virtual}} PPL ÷ {{curve}} token sulla curva al lancio. Non puoi scegliere un prezzo in dollari direttamente.",
     "warnFundraising": "Nessun importo di raccolta è garantito — solo curva e domanda di mercato.",
-    "warnDollar": "Il prezzo in dollari non è configurabile; abbiamo adattato l'offerta alla formula on-chain.",
+    "warnDollar": "Il prezzo in dollari non è configurabile; abbiamo adattato l'offerta alla formula in catena.",
     "errorGeneric": "Impossibile leggere la descrizione. Riprova o compila i campi manualmente.",
     "errorRateLimited": "Troppi tentativi. Attendi un minuto.",
     "errorTooShort": "Aggiungi qualche dettaglio in più (almeno una frase).",
@@ -113,7 +113,7 @@
     "nftLead": "Aiuto opzionale: proponiamo nome, descrizione e modalità collezione. Tu controlli e fai il mint.",
     "nftPlaceholder": "Voglio un NFT di membership per il mio club del caffè, un pezzo unico chiamato Coffee Club Pass.",
     "contractLead": "Aiuto opzionale: proponiamo un modello revisionato e i valori del costruttore. Tu compili, controlli e fai il deploy.",
-    "contractPlaceholder": "Mi serve un vesting lineare del mio token a un partner per un anno.",
+    "contractPlaceholder": "Mi serve un sblocco graduale lineare del mio token a un partner per un anno.",
     "contractTemplate": "Modello suggerito: {{template}}",
     "discoverLead": "Aiuto opzionale: proponiamo titolo, idea, pubblico e perché il token. Tu controlli e invii.",
     "discoverPlaceholder": "Un progetto di premi di quartiere per i negozi locali con un token di comunità.",

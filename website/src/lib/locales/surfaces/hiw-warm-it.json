@@ -3,13 +3,13 @@
     "eyebrow": "PEOPLE Blockchain",
     "title": "Come funziona People, in 1 minuto.",
     "lead": "Un wallet, un controllo che sei una persona, poi puoi lanciare, mintare, scambiare o votare. Senza codice e senza background crypto.",
-    "betaBadge": "PEOPLE Mainnet Beta parte il 1° dicembre 2026.",
-    "saleNote": "PEOPLE Mainnet Beta parte il 1° dicembre 2026 — una mainnet reale in fase iniziale, con limiti finché più persone non sono verificate. Paga in USDC o USDT su Base; il PPL viene accreditato su PEOPLE Mainnet Beta."
+    "betaBadge": "PEOPLE Mainnet Beta parte il 10 dicembre 2026.",
+    "saleNote": "PEOPLE Mainnet Beta parte il 10 dicembre 2026 — una rete principale reale in fase iniziale, con limiti finché più persone non sono verificate. Paga in USDC o USDT su Base; il PPL viene accreditato su PEOPLE Mainnet Beta."
   },
   "steps": {
     "eyebrow": "Tre passi",
     "title": "Cosa fa davvero una persona normale",
-    "lead": "Questo è tutto l'onboarding. Il resto della pagina è dettaglio per i curiosi.",
+    "lead": "Questo è tutto l'inserimento. Il resto della pagina è dettaglio per i curiosi.",
     "items": [
       {
         "title": "Ottieni un wallet in 30 secondi",
@@ -77,7 +77,7 @@
     "points": [
       {
         "title": "La curva fissa il prezzo dal primo trade",
-        "body": "Niente round privato né prezzo prestabilito. Il token parte su una bonding curve, quindi il primissimo acquisto fissa il prezzo che vedono tutti."
+        "body": "Niente round privato né prezzo prestabilito. Il token parte su una curva di prezzo, quindi il primissimo acquisto fissa il prezzo che vedono tutti."
       },
       {
         "title": "Il 10% va al pool community di quel token — garantito",
@@ -92,23 +92,23 @@
         "body": "Dopo la migrazione della curva all'AMM — o se viene finalizzata dopo 180 giorni senza esaurirsi — token rimasti e invenduti seguono la scelta del creatore al lancio: bruciati di default (consigliato) o inviati al pool community di quel token. Mai al creatore o alla treasury del protocollo. Ogni token standard invia anche il 10% dell'offerta al suo pool community al lancio."
       },
       {
-        "title": "Quota referral opzionale",
-        "body": "Al lancio, un creatore può aderire a un programma referral emittente: di default il 5% dell'offerta (massimo 10%) può essere riservato per ricompense invito, con bounty invito predefinito del 5% dell'acquisto dell'invitato. Spento finché il creatore non aderisce."
+        "title": "Quota invito opzionale",
+        "body": "Al lancio, un creatore può aderire a un programma invito emittente: di default il 5% dell'offerta (massimo 10%) può essere riservato per ricompense invito, con incentivo invito predefinito del 5% dell'acquisto dell'invitato. Spento finché il creatore non aderisce."
       }
     ],
-    "curveCaption": "Prezzo lungo la bonding curve",
+    "curveCaption": "Prezzo lungo la curva di prezzo",
     "curveStartLabel": "Primo trade",
     "curveEndLabel": "Esaurito",
     "curveNote": "Forma illustrativa della curva — così funziona il meccanismo, non una previsione di prezzo."
   },
   "founders": {
-    "eyebrow": "Million Founders",
+    "eyebrow": "Un milione di fondatori",
     "title": "Sii tra i primi e porta la tua gente",
-    "lead": "I numeri founder sono ancora aperti. Due livelli referral, e contano solo persone attive.",
+    "lead": "I numeri founder sono ancora aperti. Due livelli invito, e contano solo persone attive.",
     "bullets": [
       "Due livelli: guadagni dai tuoi invitati e una quota minore dai loro.",
       "Account inattivi non guadagnano — cento account falsi valgono cento volte zero.",
-      "Ricompense in vesting: 10% liquido subito, il resto in quote settimanali su 52 settimane."
+      "Ricompense in sblocco graduale: 10% liquido subito, il resto in quote settimanali su 52 settimane."
     ],
     "cta": "Diventa founder",
     "href": "/founders"
@@ -118,8 +118,8 @@
     "title": "Risposte dirette",
     "items": [
       {
-        "q": "È mainnet?",
-        "a": "PEOPLE Mainnet Beta parte il 1° dicembre 2026. È la vera mainnet PEOPLE in fase iniziale, con limiti finché più persone non sono verificate. Paghi in USDC o USDT su Base e il PPL viene accreditato su PEOPLE Mainnet Beta."
+        "q": "È rete principale?",
+        "a": "PEOPLE Mainnet Beta parte il 10 dicembre 2026. È la vera rete principale PEOPLE in fase iniziale, con limiti finché più persone non sono verificate. Paghi in USDC o USDT su Base e il PPL viene accreditato su PEOPLE Mainnet Beta."
       },
       {
         "q": "Devo saper programmare?",

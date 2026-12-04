@@ -1,7 +1,7 @@
 {
-  "eyebrow": "Million Founders · Saison 1",
+  "eyebrow": "Un million de fondateurs · Saison 1",
   "heroTitle": "Soyez l'un des premiers millions de personnes à construire une blockchain pour tous.",
-  "heroSub": "Pas de code, pas de compétences crypto. Obtenez votre numéro de fondateur, invitez des amis et gagnez des points quand ils lancent des tokens, des NFT et des cartes de club sur la testnet PEOPLE.",
+  "heroSub": "Pas de code, pas de compétences crypto. Obtenez votre numéro de fondateur, invitez des amis et gagnez des points quand ils lancent des tokens, des NFT et des cartes de club sur la réseau de test PEOPLE.",
   "ctaClaim": "Réclamer mon numéro de fondateur",
   "ctaHow": "Comment ça marche",
   "disclaimer": "Provisoire. Points, taux et budget de saison peuvent changer avant PEOPLE Mainnet Beta. Ce n'est pas une promesse de revenu.",
@@ -9,7 +9,7 @@
   "stripGoal": "objectif",
   "cardFounder": "Fondateur",
   "cardNumberPlaceholder": "Révélé à 1 000 portefeuilles",
-  "cardNetwork": "testnet PEOPLE",
+  "cardNetwork": "réseau de test PEOPLE",
   "cardFlipHint": "Appuyez pour retourner",
   "cardBackTitle": "Votre carte fondateur",
   "cardBackLines": [
@@ -32,7 +32,7 @@
     "Halo"
   ],
   "poolEyebrow": "Pool de parrainage saison 1",
-  "poolNoNewCoins": "Payé depuis le pool Million Founders. Pas de nouvelles pièces.",
+  "poolNoNewCoins": "Payé depuis le pool Un million de fondateurs. Pas de nouvelles pièces.",
   "poolSpent": "Dépensé",
   "poolRemaining": "Restant",
   "poolLiveHint": "Le solde dépensé/restant en direct est affiché aux fondateurs inscrits.",
@@ -51,8 +51,8 @@
       "bodyCloud": "Connectez-vous par e-mail et liez votre portefeuille PEOPLE en quelques appuis."
     },
     {
-      "title": "Faire une action testnet",
-      "body": "Un swap, un mint de NFT ou un lancement de token sur la testnet PEOPLE."
+      "title": "Faire une action réseau de test",
+      "body": "Un échange, un mint de NFT ou un lancement de token sur la réseau de test PEOPLE."
     }
   ],
   "inviteLine": "Invitez des amis : vous gagnez quand EUX font l'étape 3.",
@@ -64,7 +64,7 @@
   "levelL1": "{{pts}} points par ami actif",
   "levelL2": "+{{pct}}% du L1 de votre ami — pas prélevé sur lui",
   "levelsTagline": "Seulement 2 niveaux. Seulement des personnes réelles et actives.",
-  "gpplEyebrow": "Governance",
+  "gpplEyebrow": "Gouvernance",
   "gpplTitle": "gPPL — votes de gouvernance",
   "gppl": [
     {
@@ -73,26 +73,26 @@
     },
     {
       "title": "1 000 000 gPPL, détenus par le DAO",
-      "body": "Toute l'offre est dans le timelock du DAO — un contrat on-chain, pas une personne."
+      "body": "Toute l'offre est dans le verrouillage temporel du DAO — un contrat en chaîne, pas une personne."
     },
     {
       "title": "Part égale par fondateur vérifié",
-      "body": "Chaque fondateur vérifié reçoit une part égale de gPPL. La distribution se fait par lots depuis le trésor multisig 2-sur-3."
+      "body": "Chaque fondateur vérifié reçoit une part égale de gPPL. La distribution se fait par lots depuis le trésor multisignature 2-sur-3."
     },
     {
-      "title": "Multisig maintenant, vote DAO plus tard",
-      "body": "Jusqu'à ce qu'il y ait assez de fondateurs vérifiés, le multisig 2-sur-3 décide des lots et du calendrier. Ensuite, les décisions passent au vote DAO des détenteurs de gPPL."
+      "title": "Multisignature maintenant, vote DAO plus tard",
+      "body": "Jusqu'à ce qu'il y ait assez de fondateurs vérifiés, le multisignature 2-sur-3 décide des lots et du calendrier. Ensuite, les décisions passent au vote DAO des détenteurs de gPPL."
     }
   ],
-  "gpplNote": "Testnet : gPPL n'a pas de prix et n'est pas un revenu. Le montant par fondateur est annoncé par lot.",
+  "gpplNote": "Réseau de test : gPPL n'a pas de prix et n'est pas un revenu. Le montant par fondateur est annoncé par lot.",
   "activeEyebrow": "Qui compte comme actif",
   "activeTitle": "Les trois, sinon ça ne compte pas",
   "activeChecklist": [
     "Vérifié (téléphone Telegram ou Human Passport)",
     "Portefeuille créé",
-    "Au moins 1 action testnet réelle"
+    "Au moins 1 action réseau de test réelle"
   ],
-  "activeActionsHint": "Actions réelles : swap, stake, pool de liquidité, mint de NFT, lancement de token, vote de gouvernance. Les likes et follows ne comptent pas.",
+  "activeActionsHint": "Actions réelles : échange, délégation, pool de liquidité, mint de NFT, lancement de token, vote de gouvernance. Les likes et follows ne comptent pas.",
   "signupZero": "Inscription seule = 0",
   "bonusTitle": "Points bonus de vos amis actifs",
   "bonusStay": "+{{pts}} · toujours actif après {{days}} jours",
@@ -101,7 +101,7 @@
   "build": [
     {
       "title": "Lancer un token",
-      "body": "Nom, ticker, offre — un court formulaire, pas de code. Mis en ligne sur la testnet.",
+      "body": "Nom, symbole, offre — un court formulaire, pas de code. Mis en ligne sur la réseau de test.",
       "href": "/create/token",
       "cta": "Lancer un token"
     },
@@ -113,12 +113,12 @@
     },
     {
       "title": "Lever des fonds",
-      "body": "Collectez du soutien pour un projet avec des modèles de contrat revus — escrow, vesting, vote pondéré par token.",
+      "body": "Collectez du soutien pour un projet avec des modèles de contrat revus — escrow, déblocage progressif, vote pondéré par token.",
       "href": "/create/contract",
       "cta": "Ouvrir les modèles"
     }
   ],
-  "buildTestnet": "Ouvrir la testnet PEOPLE",
+  "buildTestnet": "Ouvrir la réseau de test PEOPLE",
   "ranksEyebrow": "Entrée anticipée",
   "ranksTitle": "Les fondateurs plus tôt obtiennent un multiplicateur plus élevé",
   "ranksHint": "S'applique aux points d'activité du titulaire du numéro de fondateur. Provisoire.",
@@ -154,7 +154,7 @@
   "faq": [
     {
       "q": "Est-ce une promesse de revenu ?",
-      "a": "Non. Tout ici est provisoire : points, taux PPL par point et budget de saison peuvent changer avant PEOPLE Mainnet Beta. Les points sont un enregistrement d'activité réelle sur la testnet, pas une garantie de paiement."
+      "a": "Non. Tout ici est provisoire : points, taux PPL par point et budget de saison peuvent changer avant PEOPLE Mainnet Beta. Les points sont un enregistrement d'activité réelle sur la réseau de test, pas une garantie de paiement."
     },
     {
       "q": "Pourquoi seulement 2 niveaux ?",
@@ -162,11 +162,11 @@
     },
     {
       "q": "Qui compte comme actif ?",
-      "a": "Quelqu'un qui a vérifié (téléphone Telegram ou Human Passport), a un portefeuille et a fait au moins une action testnet réelle : swap, stake, pool, NFT, lancement de token ou vote de gouvernance. L'inscription seule ne rapporte rien."
+      "a": "Quelqu'un qui a vérifié (téléphone Telegram ou Human Passport), a un portefeuille et a fait au moins une action réseau de test réelle : échange, délégation, pool, NFT, lancement de token ou vote de gouvernance. L'inscription seule ne rapporte rien."
     },
     {
       "q": "Quand puis-je vendre ?",
-      "a": "Pas sur la testnet. Une fois la distribution mainnet active, 10% du PPL crédité est liquide immédiatement et 90% se débloque chaque semaine sur 52 semaines. Pendant les 30 premiers jours mainnet, des frais de vente anticipée s'appliquent, de 10% à 0%."
+      "a": "Pas sur la réseau de test. Une fois la distribution réseau principal active, 10% du PPL crédité est liquide immédiatement et 90% se débloque chaque semaine sur 52 semaines. Pendant les 30 premiers jours réseau principal, des frais de vente anticipée s'appliquent, de 10% à 0%."
     },
     {
       "q": "Et si le pool est épuisé ?",
@@ -181,7 +181,7 @@
   "finalTitle": "Votre numéro vous attend.",
   "finalSub": "Réclamez-le, puis partagez-le avec les personnes avec qui vous aimeriez construire.",
   "shareTitle": "Partager le programme",
-  "shareText": "Je rejoins Million Founders sur PEOPLE Blockchain — une blockchain pour tous, sans code.",
+  "shareText": "Je rejoins Un million de fondateurs sur PEOPLE Blockchain — une blockchain pour tous, sans code.",
   "shareMine": "Je suis Fondateur #{{n}} sur PEOPLE Blockchain. Obtenez votre numéro de fondateur :",
   "shareCopy": "Copier",
   "shareCopied": "Copié",

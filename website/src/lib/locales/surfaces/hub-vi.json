@@ -6,16 +6,16 @@
     "headlineSecondary": "",
     "slogan": "Được tạo bởi con người. Vì cộng đồng.",
     "valueLine": "Cộng đồng tham gia vào giá trị do mạng tạo ra.",
-    "lead": "Do cộng đồng xây. Do cộng đồng chia sẻ. Người bình thường tham gia phát hành, định tuyến phí mạng và Growth-referral — trong khi trình xác thực chuyên trách bảo vệ đồng thuận. Người tham gia không phải trình xác thực.",
+    "lead": "Do cộng đồng xây. Do cộng đồng chia sẻ. Người bình thường tham gia phát hành, định tuyến phí mạng và Growth-giới thiệu — trong khi trình xác thực chuyên trách bảo vệ đồng thuận. Người tham gia không phải trình xác thực.",
     "unlike": "Trên blockchain điển hình, người dùng chủ yếu trả phí. Ở đây, sự tham gia của cộng đồng được thiết kế trong kinh tế.",
     "ctaJoin": "Tham gia",
     "ctaHow": "Cách hoạt động",
-    "ctaCreate": "Tạo token",
+    "ctaCreate": "Tạo mã thông báo",
     "pillars": [
       {
         "id": "allocation",
         "value": "10%",
-        "title": "10% mỗi token mới dành cho người của bạn — được đảm bảo",
+        "title": "10% mỗi mã thông báo mới dành cho người của bạn — được đảm bảo",
         "note": "Khi ra mắt, người tạo cũng có thể gửi phần còn lại trên đường cong chưa bán (tới ~17%) vào quỹ thay vì đốt."
       },
       {
@@ -27,7 +27,7 @@
       {
         "id": "partner",
         "value": "70/30",
-        "title": "Growth-referral",
+        "title": "Growth-giới thiệu",
         "note": "Hai dòng được trả: L1 70% · L2 30% ngân sách thưởng Growth."
       }
     ],
@@ -37,13 +37,13 @@
     "flowSteps": [
       {
         "id": "created",
-        "label": "Token đã tạo",
+        "label": "mã thông báo đã tạo",
         "sub": "Một dự án ra mắt trên mạng"
       },
       {
         "id": "community",
         "label": "Lên đến 10% cộng đồng + phí mạng",
-        "sub": "Một phần token mới và phí giao thức được giữ tách"
+        "sub": "Một phần mã thông báo mới và phí giao thức được giữ tách"
       },
       {
         "id": "economy",
@@ -52,8 +52,8 @@
       },
       {
         "id": "lines",
-        "label": "L1 70% → L2 30%",
-        "sub": "Hai dòng Growth-referral được trả"
+        "label": "Hai dòng: L1 70% → L2 30%",
+        "sub": "Hai dòng Growth-giới thiệu được trả"
       }
     ]
   },
@@ -61,54 +61,54 @@
     "id": "community-value",
     "tag": "VÌ SAO THAM GIA",
     "title": "Ba cách riêng để cộng đồng tham gia",
-    "subtitle": "Phát hành token, phí mạng và Growth-referral là ba cơ chế riêng. Không bao giờ gộp thành một khoản trả cá nhân.",
+    "subtitle": "Phát hành mã thông báo, phí mạng và Growth-giới thiệu là ba cơ chế riêng. Không bao giờ gộp thành một khoản trả cá nhân.",
     "cards": [
       {
         "id": "allocation",
-        "kicker": "TOKEN FACTORY",
-        "title": "10% mỗi token mới đi vào quỹ cộng đồng",
-        "body": "Khi ra mắt, người tạo cũng có thể gửi phần còn lại trên đường cong chưa bán (tới ~17%) vào quỹ thay vì đốt — tối đa 27% tổng cộng. 10% mỗi token mới vào pool cộng đồng khi ra mắt — được đảm bảo. Phần còn lại trên đường cong (~17%) vào pool cộng đồng hoặc bị đốt — người tạo chọn một lần khi ra mắt.",
+        "kicker": "mã thông báo nhà máy",
+        "title": "10% mỗi mã thông báo mới đi vào quỹ cộng đồng",
+        "body": "Khi ra mắt, người tạo cũng có thể gửi phần còn lại trên đường cong chưa bán (tới ~17%) vào quỹ thay vì đốt — tối đa 27% tổng cộng. 10% mỗi mã thông báo mới vào quỹ cộng đồng khi ra mắt — được đảm bảo. Phần còn lại trên đường cong (~17%) vào quỹ cộng đồng hoặc bị đốt — người tạo chọn một lần khi ra mắt.",
         "href": "/create/token",
-        "cta": "Tạo token"
+        "cta": "Tạo mã thông báo"
       },
       {
         "id": "fees",
         "kicker": "KINH TẾ MẠNG",
         "title": "Phí không biến mất — chúng được định tuyến",
-        "body": "Phí mạng đủ điều kiện theo the fee split đã duyệt. Đây là định tuyến kinh tế mạng, không phải lời hứa mọi người tham gia đều được trả từ mọi khoản phí.",
+        "body": "Phí mạng đủ điều kiện theo phân chia phí giao thức đã duyệt. Đây là định tuyến kinh tế mạng, không phải lời hứa mọi người tham gia đều được trả từ mọi khoản phí.",
         "href": "#economics",
         "cta": "Định tuyến phí"
       },
       {
         "id": "partner",
-        "kicker": "GROWTH REFERRAL",
+        "kicker": "GROWTH giới thiệu",
         "title": "L1 70% · L2 30% ngân sách thưởng Growth",
-        "body": "Growth Pool (15% phí đủ điều kiện) tài trợ hai tuyến referral trả phí: L1 70% và L2 30% ngân sách thưởng Growth. Tách biệt với nguồn cung Token Factory và phần chia phí the fee split.",
+        "body": "Growth Pool (15% phí đủ điều kiện) tài trợ hai tuyến giới thiệu trả phí: L1 70% và L2 30% ngân sách thưởng Growth. Tách biệt với nguồn cung mã thông báo nhà máy và phần chia phí phân chia phí giao thức.",
         "href": "#partner",
-        "cta": "Growth-referral"
+        "cta": "Growth-giới thiệu"
       }
     ]
   },
   "partner": {
     "id": "partner",
-    "tag": "GROWTH REFERRAL",
+    "tag": "GROWTH giới thiệu",
     "title": "You → L1 → L2",
-    "subtitle": "Chi trả Growth Beta đang hoạt động: L1 70% · L2 30% ngân sách thưởng Growth. Growth Pool là 15% phí đủ điều kiện. Tách biệt với đích the fee split của phí mạng và với Lên đến 27% mỗi token mới đi vào pool cộng đồng.",
+    "subtitle": "Chi trả Growth Beta đang hoạt động: L1 70% · L2 30% ngân sách thưởng Growth. Growth Pool là 15% phí đủ điều kiện. Tách biệt với đích phân chia phí giao thức của phí mạng và với Lên đến 27% mỗi mã thông báo mới đi vào quỹ cộng đồng.",
     "you": "Bạn",
-    "budgetNote": "Phần trăm là phần ngân sách thưởng Growth sau khi the fee split đưa 15% phí đủ điều kiện vào Growth Pool — không phải phần của mọi phí mạng.",
-    "detailsTitle": "Growth-referral hoạt động thế nào",
+    "budgetNote": "Phần trăm là phần ngân sách thưởng Growth sau khi phân chia phí giao thức đưa 15% phí đủ điều kiện vào Growth Pool — không phải phần của mọi phí mạng.",
+    "detailsTitle": "Growth-giới thiệu hoạt động thế nào",
     "details": [
       {
         "title": "Hai dòng được trả",
-        "body": "L1 (referral trực tiếp) nhận 70% và L2 (cấp hai) nhận 30% ngân sách thưởng Growth đang hoạt động."
+        "body": "L1 (giới thiệu trực tiếp) nhận 70% và L2 (cấp hai) nhận 30% ngân sách thưởng Growth đang hoạt động."
       },
       {
-        "title": "Tách khỏi phí và token",
-        "body": "Trọng số Growth L1/L2 không phải phần chia phí mạng the fee split và không phải Lên đến 27% mỗi token mới cho pool cộng đồng. Growth Pool là đích phí the fee split với quy tắc quyết toán riêng."
+        "title": "Tách khỏi phí và mã thông báo",
+        "body": "Trọng số Growth L1/L2 không phải phần chia phí mạng phân chia phí giao thức và không phải Lên đến 27% mỗi mã thông báo mới cho quỹ cộng đồng. Growth Pool là đích phí phân chia phí giao thức với quy tắc quyết toán riêng."
       },
       {
         "title": "Site này",
-        "body": "Không có đăng nhập hay bảng điều khiển referral trên trang công khai này. Growth-referral gắn với tham gia mạng."
+        "body": "Không có đăng nhập hay bảng điều khiển giới thiệu trên trang công khai này. Growth-giới thiệu gắn với tham gia mạng."
       }
     ]
   },
@@ -135,14 +135,14 @@
       {
         "num": "03",
         "title": "Xem tài sản trên trình khám phá",
-        "body": "Tra khối, giao dịch, địa chỉ, token và NFT trên trình quét công khai.",
+        "body": "Tra khối, giao dịch, địa chỉ, mã thông báo và NFT trên trình quét công khai.",
         "href": "/explorer",
         "cta": "Mở trình khám phá"
       },
       {
         "num": "04",
         "title": "Tham gia kinh tế",
-        "body": "Trả phí Token Factory và mint NFT từ cùng ví. Phần Lên đến 27% pool cộng đồng trên token mới, phí mạng và Growth-referral vẫn là ba cơ chế riêng.",
+        "body": "Trả phí mã thông báo nhà máy và đúc NFT từ cùng ví. Phần Lên đến 27% quỹ cộng đồng trên mã thông báo mới, phí mạng và Growth-giới thiệu vẫn là ba cơ chế riêng.",
         "href": "/create",
         "cta": "Tạo"
       }
@@ -154,7 +154,7 @@
     "id": "what-is",
     "tag": "WHAT",
     "title": "Blockchain dành cho cộng đồng là gì?",
-    "summary": "Blockchain dành cho cộng đồng là hạ tầng cộng đồng: thiết bị thường để tham gia, tạo token và dự án ở tầng giao thức, và validator Proof-of-Stake để sản xuất khối. Người tham gia không phải validator.",
+    "summary": "Blockchain dành cho cộng đồng là hạ tầng cộng đồng: thiết bị thường để tham gia, tạo mã thông báo và dự án ở tầng giao thức, và validator Proof-of-ủy thác để sản xuất khối. Người tham gia không phải validator.",
     "items": [
       {
         "id": "consensus",
@@ -164,7 +164,7 @@
       {
         "id": "economics",
         "title": "Kinh tế",
-        "summary": "Phí mạng đủ điều kiện theo the fee split đã duyệt. Thị trường token người dùng là một kênh riêng."
+        "summary": "Phí mạng đủ điều kiện theo phân chia phí giao thức đã duyệt. Thị trường mã thông báo người dùng là một kênh riêng."
       },
       {
         "id": "participation",
@@ -189,7 +189,7 @@
       {
         "id": "build",
         "title": "BUILD",
-        "summary": "Phát hành token, dự án và kinh tế cộng đồng theo quy tắc giao thức.",
+        "summary": "Phát hành mã thông báo, dự án và kinh tế cộng đồng theo quy tắc giao thức.",
         "href": "/create"
       },
       {
@@ -207,13 +207,13 @@
       {
         "id": "grow",
         "title": "GROW",
-        "summary": "Growth Pool là đích phí the fee split — không phải thu nhập bảo đảm hay thụ động.",
+        "summary": "Growth Pool là đích phí phân chia phí giao thức — không phải thu nhập bảo đảm hay thụ động.",
         "href": "#economics"
       },
       {
         "id": "explore",
         "title": "EXPLORE",
-        "summary": "Tra khối, giao dịch, token và NFT.",
+        "summary": "Tra khối, giao dịch, mã thông báo và NFT.",
         "href": "/explorer"
       }
     ]
@@ -239,7 +239,7 @@
       {
         "id": "validator",
         "title": "VALIDATOR",
-        "summary": "Nút gắn stake đề xuất và xác nhận.",
+        "summary": "Nút gắn ủy thác đề xuất và xác nhận.",
         "detail": "Validator là hạ tầng chuyên dụng. Điện thoại và trình duyệt không sản xuất khối."
       },
       {
@@ -257,33 +257,33 @@
       {
         "id": "community",
         "title": "COMMUNITY",
-        "summary": "Phí mạng và phần cộng đồng của mỗi token ở các kênh riêng.",
-        "detail": "Phí mạng bằng PPL theo the fee split. Token chuẩn do người dùng tạo gửi Lên đến 27% nguồn cung token đó vào pool cộng đồng riêng — đó không phải phí mạng."
+        "summary": "Phí mạng và phần cộng đồng của mỗi mã thông báo ở các kênh riêng.",
+        "detail": "Phí mạng bằng PPL theo phân chia phí giao thức. mã thông báo chuẩn do người dùng tạo gửi Lên đến 27% nguồn cung mã thông báo đó vào quỹ cộng đồng riêng — đó không phải phí mạng."
       }
     ],
     "storyCta": "Câu chuyện hình đầy đủ"
   },
   "ppl": {
     "id": "ppl",
-    "tag": "NATIVE ASSET",
+    "tag": "TÀI SẢN GỐC",
     "title": "People (PPL)",
     "summary": "People là tài sản gốc của Blockchain dành cho cộng đồng. Mã: PPL.",
     "cards": [
       {
         "title": "UTILITY",
-        "body": "Tài sản quyết toán cho thao tác mạng: phí, tạo token và dịch vụ giao thức trong đặc tả."
+        "body": "Tài sản quyết toán cho thao tác mạng: phí, tạo mã thông báo và dịch vụ giao thức trong đặc tả."
       },
       {
         "title": "NETWORK",
-        "body": "Định danh phí giao thức đủ điều kiện mà bộ chia phí đang chạy định tuyến theo the fee split."
+        "body": "Định danh phí giao thức đủ điều kiện mà bộ chia phí đang chạy định tuyến theo phân chia phí giao thức."
       },
       {
-        "title": "FEES",
+        "title": "PHÍ",
         "body": "Trả bằng PPL trên thao tác đủ điều kiện. Biểu phí chính xác thuộc giao thức/cấu hình — trang này không bịa tỷ lệ."
       },
       {
         "title": "PARTICIPATION",
-        "body": "Dùng trong kế toán kinh tế mạng. Participation Power không phải token chuyển nhượng và không phải quyền biểu quyết của validator."
+        "body": "Dùng trong kế toán kinh tế mạng. Participation Power không phải mã thông báo chuyển nhượng và không phải quyền biểu quyết của validator."
       }
     ],
     "notMarket": "Trang này không công bố giá, vốn hóa, niêm yết, ROI, APY, độ sâu thanh khoản hay giá tương lai."
@@ -292,7 +292,7 @@
     "id": "network",
     "tag": "NETWORK",
     "title": "Mạng và trình xác thực",
-    "summary": "Đồng thuận là Proof-of-Stake với leader và quorum chứng thực. Điện thoại là người tham gia, không phải validator.",
+    "summary": "Đồng thuận là Proof-of-ủy thác với leader và quorum chứng thực. Điện thoại là người tham gia, không phải validator.",
     "facts": [
       {
         "label": "Vai",
@@ -304,14 +304,14 @@
       },
       {
         "label": "Mạng công khai",
-        "value": "Testnet công khai v2 đang chạy. PEOPLE Mainnet Beta mở vào ngày 10 tháng 12 năm 2026."
+        "value": "Mạng thử nghiệm công khai v2 đang chạy. PEOPLE Mainnet Beta mở vào ngày 10 tháng 12 năm 2026."
       }
     ],
     "caveat": ""
   },
   "economics": {
     "id": "economics",
-    "tag": "NETWORK FEES",
+    "tag": "NETWORK PHÍ",
     "title": "Kinh tế phí mạng",
     "summary": "Mỗi phí giao thức chia: 30% validator, 25% cộng đồng, 20% kho bạc, 10% thanh khoản, 15% Growth, 0% đốt — kể cả phí phân số.",
     "splits": [
@@ -321,7 +321,7 @@
         "tone": "brand"
       },
       {
-        "label": "Community Pool",
+        "label": "quỹ cộng đồng",
         "pct": 25,
         "tone": "value"
       },
@@ -348,22 +348,22 @@
     ],
     "growthNote": "Growth Pool nhận 15% phí đủ điều kiện. Không phải thu nhập bảo đảm, lợi nhuận thụ động hay sản phẩm đầu tư.",
     "detailsTitle": "Định tuyến phí hoạt động thế nào",
-    "detailsBody": "Mỗi phí giao thức chia: 30% validator, 25% cộng đồng, 20% kho bạc, 10% thanh khoản, 15% Growth, 0% đốt — kể cả phí phân số. Sau khi chia số nguyên, phần dư còn lại ở validator. Lên đến 27% mỗi token mới vào quỹ cộng đồng là lộ trình khác — không phải phí mạng.",
+    "detailsBody": "Mỗi phí giao thức chia: 30% validator, 25% cộng đồng, 20% kho bạc, 10% thanh khoản, 15% Growth, 0% đốt — kể cả phí phân số. Sau khi chia số nguyên, phần dư còn lại ở validator. Lên đến 27% mỗi mã thông báo mới vào quỹ cộng đồng là lộ trình khác — không phải phí mạng.",
     "storyLink": "Phần thưởng được giải thích thế nào"
   },
   "tokenMarket": {
-    "id": "token-market",
-    "tag": "TOKEN MARKET",
+    "id": "mã thông báo-market",
+    "tag": "mã thông báo MARKET",
     "title": "Tạo → Ra mắt → Khám phá → Giao dịch",
-    "subtitle": "Tạo token, phát hành với giá sẵn, để người khác tìm và giao dịch trên đường cong phát hành.",
+    "subtitle": "Tạo mã thông báo, phát hành với giá sẵn, để người khác tìm và giao dịch trên đường cong phát hành.",
     "steps": [
       {
         "title": "Tạo",
-        "body": "Dùng form Token Factory: ảnh, tên, mã, nguồn cung, rồi trả bằng PPL."
+        "body": "Dùng form mã thông báo nhà máy: ảnh, tên, mã, nguồn cung, rồi trả bằng PPL."
       },
       {
         "title": "Ra mắt",
-        "body": "Bonding curve ảo cung cấp giá liên tục từ khối đầu."
+        "body": "đường cong giá ảo cung cấp giá liên tục từ khối đầu."
       },
       {
         "title": "Bảng tin dự án",
@@ -371,17 +371,17 @@
       },
       {
         "title": "Giao dịch",
-        "body": "Mua bán trên đường cong phát hành, rồi đổi trong nhóm AMM token/PPL đang hoạt động."
+        "body": "Mua bán trên đường cong phát hành, rồi đổi trong nhóm AMM mã thông báo/PPL đang hoạt động."
       }
     ],
-    "expandTitle": "Đường cong ra mắt, thanh khoản, vesting",
+    "expandTitle": "Đường cong ra mắt, thanh khoản, mở khóa dần",
     "expandItems": [
       "Giá phát hành dùng đường cong constant-product với toán số nguyên chính xác.",
       "Phí giao dịch giao thức trên đường cong được định tuyến qua kinh tế phí mạng.",
-      "Phần chia phát hành chuẩn gồm bắt buộc Lên đến 27% nguồn cung token đó vào pool cộng đồng riêng (không phải phí mạng PPL).",
-      "Vesting của người tạo giữ phần lớn phần của họ mở dần theo thời gian, để cộng đồng không bị dump ngày đầu."
+      "Phần chia phát hành chuẩn gồm bắt buộc Lên đến 27% nguồn cung mã thông báo đó vào quỹ cộng đồng riêng (không phải phí mạng PPL).",
+      "mở khóa dần của người tạo giữ phần lớn phần của họ mở dần theo thời gian, để cộng đồng không bị dump ngày đầu."
     ],
-    "createCta": "Mở Token Factory",
+    "createCta": "Mở mã thông báo nhà máy",
     "nftCta": "Tạo NFT",
     "swapCta": "Mở trang đổi"
   },
@@ -393,11 +393,11 @@
     "cards": [
       {
         "title": "Đồng thuận",
-        "summary": "Validator Proof-of-Stake đề xuất và chứng thực khối. Điện thoại không bỏ phiếu."
+        "summary": "Validator Proof-of-ủy thác đề xuất và chứng thực khối. Điện thoại không bỏ phiếu."
       },
       {
         "title": "Trạng thái",
-        "summary": "Số dư số nguyên chính xác trên PPL gốc và token người dùng tạo."
+        "summary": "Số dư số nguyên chính xác trên PPL gốc và mã thông báo người dùng tạo."
       },
       {
         "title": "Mạng",
@@ -430,16 +430,16 @@
         "title": "CURRENT",
         "items": [
           "Sổ cái, kế toán cộng đồng và định tuyến phí mạng.",
-          "Tạo token và thị trường đường cong ra mắt.",
-          "Tham gia cộng đồng vào phát hành, phí và Growth-referral."
+          "Tạo mã thông báo và thị trường đường cong ra mắt.",
+          "Tham gia cộng đồng vào phát hành, phí và Growth-giới thiệu."
         ]
       },
       {
-        "id": "testnet",
-        "title": "TESTNET",
+        "id": "mạng thử nghiệm",
+        "title": "MẠNG THỬ",
         "items": [
-          "Một testnet công khai đang chạy.",
-          "PEOPLE Mainnet Beta mở vào ngày 10 tháng 12 năm 2026; token thử nghiệm không có giá trị."
+          "Một mạng thử nghiệm công khai đang chạy.",
+          "PEOPLE Mainnet Beta mở vào ngày 10 tháng 12 năm 2026; mã thông báo thử nghiệm không có giá trị."
         ]
       },
       {
@@ -473,7 +473,7 @@
       {
         "href": "#economics",
         "label": "Phí mạng",
-        "hint": "Định tuyến the fee split cho phí PPL đủ điều kiện"
+        "hint": "Định tuyến phân chia phí giao thức cho phí PPL đủ điều kiện"
       }
     ]
   }

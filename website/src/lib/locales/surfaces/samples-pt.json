@@ -2,7 +2,7 @@
   "title": "Modelos de contratos de exemplo",
   "lead": "Contratos de exemplo prontos para ler e implantar. Revise o código-fonte e depois implante direto da sua carteira conectada.",
   "notDeployed": "Ainda não implantado",
-  "testnetAddress": "Endereço na testnet",
+  "testnetAddress": "Endereço na rede de testes",
   "viewSource": "Ver código-fonte",
   "hideSource": "Ocultar código-fonte",
   "copy": "Copiar",
@@ -26,7 +26,7 @@
       "description": "Um comprador deposita PPL para um vendedor. Um árbitro neutro pode liberar os fundos ao vendedor ou reembolsar o comprador; o comprador também pode liberar antecipadamente. Aceita PPL nativo ou uma stablecoin de teste (tUSDC/tUSDT)."
     },
     "vesting": {
-      "title": "Timelock com vesting",
+      "title": "Bloqueio temporal com desbloqueio gradual",
       "description": "Trava PPL para um único beneficiário e libera de forma linear entre um horário de início e um de término."
     },
     "crowdfund": {

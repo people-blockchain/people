@@ -626,8 +626,10 @@ const GUIDE: Record<string, { steps: string[]; firstPrimary: string; firstPrimar
     ],
   },
   de: {
-    firstPrimary: "Um Human Passport zu verifizieren, verknüpfe MetaMask oder eine andere unterstützte Wallet (WalletConnect usw.): öffne unten „Stattdessen eine andere Wallet verwenden“, verbinde und signiere. Dann „Human Passport öffnen“ drücken und dieselbe Wallet dort verbinden. Safari hat keine MetaMask-Erweiterung: nutze Chrome oder Brave, oder den In-App-Browser von MetaMask bzw. deiner Wallet-App.",
-    firstPrimaryCloud: "Deine PEOPLE-Wallet {{wallet}} wurde von der Website (E-Mail-Anmeldung) erstellt und lässt sich auf der Passport-Website nicht öffnen. Verknüpfe deshalb zuerst MetaMask: öffne unten „Stattdessen eine andere Wallet verwenden“, verbinde MetaMask und signiere. Dann „Human Passport öffnen“ drücken und dieselbe MetaMask dort verbinden. Safari hat keine MetaMask: nutze Chrome oder Brave, oder den Browser in der MetaMask-App.",
+    firstPrimary:
+      "Um Human Passport zu verifizieren, verknüpfen Sie MetaMask oder eine andere unterstützte Wallet (WalletConnect usw.): öffnen Sie unten „Stattdessen eine andere Wallet verwenden“, verbinden Sie und signieren Sie. Drücken Sie dann „Human Passport öffnen“ und verbinden Sie dieselbe Wallet dort. Safari hat keine MetaMask-Erweiterung: nutzen Sie Chrome oder Brave oder den In-App-Browser von MetaMask bzw. Ihrer Wallet-App.",
+    firstPrimaryCloud:
+      "Ihre PEOPLE-Wallet {{wallet}} wurde von der Website (E-Mail-Anmeldung) erstellt und lässt sich auf der Passport-Website nicht öffnen. Verknüpfen Sie deshalb zuerst MetaMask: öffnen Sie unten „Stattdessen eine andere Wallet verwenden“, verbinden Sie MetaMask und signieren Sie. Drücken Sie dann „Human Passport öffnen“ und verbinden Sie dieselbe MetaMask dort. Safari hat keine MetaMask: nutzen Sie Chrome oder Brave oder den Browser in der MetaMask-App.",
     steps: [],
   },
   es: {
@@ -771,46 +773,63 @@ const COPY: Record<string, FlowCopy> = {
   de: {
     stepOf: "Schritt {{step}} von 4",
     step1Title: "Anmelden",
-    step1SignInBody: "Die Verifizierung hängt an deiner Gründerkarte — melde dich zuerst an.",
-    step1FounderBody: "Du bist angemeldet, aber deine Gründernummer ist noch nicht bereit. Lade neu, um fortzufahren.",
+    step1SignInBody:
+      "Die Verifizierung hängt an Ihrer Gründerkarte — melden Sie sich zuerst an.",
+    step1FounderBody:
+      "Sie sind angemeldet, aber Ihre Gründernummer ist noch nicht bereit. Laden Sie neu, um fortzufahren.",
     signInCta: "Anmelden",
     reloadCta: "Neu laden",
     step2Title: "Human Passport",
-    step2Body: "Öffne Human Passport, füge dort deine Stempel hinzu und komm dann zurück, um deinen Score zu prüfen.",
-    step2Order: "In dieser Reihenfolge: Human Passport öffnen, Score aufbauen, dann hier prüfen.",
+    step2Body:
+      "Öffnen Sie Human Passport, fügen Sie dort Ihre Stempel hinzu und kehren Sie dann zurück, um Ihren Score zu prüfen.",
+    step2Order:
+      "In dieser Reihenfolge: Human Passport öffnen, Score aufbauen, dann hier prüfen.",
     openPassportCta: "Human Passport öffnen",
     checkCta: "Fertig — Score prüfen",
     checkBusy: "Score wird geprüft…",
-    welcomeBack: "Willkommen zurück. Prüfe deinen Score, um abzuschließen.",
+    welcomeBack:
+      "Willkommen zurück. Prüfen Sie Ihren Score, um abzuschließen.",
     scoredWallet: "Geprüft wird {{walletLabel}} {{wallet}}.",
     passportWalletCaption: "Wallet für Passport: {{wallet}}",
     walletLabelPrimary: "Wallet",
     walletLabelPassport: "Human-Passport-Wallet",
     walletLabelNone: "noch keine Wallet",
     walletDetails: "Stattdessen eine andere Wallet verwenden",
-    walletHint: "Sammle Human-Passport-Punkte auf einer separaten Wallet statt auf deiner Gründer-Wallet.",
+    walletHint:
+      "Sammeln Sie Human-Passport-Punkte auf einer separaten Wallet statt auf Ihrer Gründer-Wallet.",
     walletCta: "MetaMask für Human Passport verlinken",
     walletReady: "Bereit zum Signieren mit {{address}}.",
     walletLinking: "Signieren…",
     walletLinked: "Wallet für Human Passport verlinkt.",
     walletUnlink: "Trennen",
     walletUnlinking: "Wird getrennt…",
-    walletTaken: "Diese Wallet ist bereits mit einem anderen Gründer verknüpft.",
-    walletExpired: "Diese Anfrage ist abgelaufen. Versuche es erneut.",
-    walletError: "Die Wallet konnte nicht verlinkt werden. Versuche es erneut.",
-    low: "Dein Human-Passport-Score für {{walletLabel}} {{wallet}} ist {{score}}, benötigt werden {{need}}. Füge Stempel auf app.passport.xyz hinzu und prüfe erneut.",
+    walletTaken:
+      "Diese Wallet ist bereits mit einem anderen Gründer verknüpft.",
+    walletExpired: "Diese Anfrage ist abgelaufen. Versuchen Sie es erneut.",
+    walletError:
+      "Die Wallet konnte nicht verlinkt werden. Versuchen Sie es erneut.",
+    low: "Ihr Human-Passport-Score für {{walletLabel}} {{wallet}} ist {{score}}, benötigt werden {{need}}. Fügen Sie Stempel auf app.passport.xyz hinzu und prüfen Sie erneut.",
     verified: "Human Passport verifiziert.",
     telegramOptional: "Optional: zuerst per Telegram verifizieren",
-    telegramError: "Der Telegram-Bot ließ sich nicht öffnen. Seite neu laden und erneut versuchen.",
-    errNotConfigured: "Human Passport ist in dieser Umgebung noch nicht konfiguriert.",
-    errNotRegistered: "Hole dir zuerst deine Gründernummer.",
-    errInvalidCredential: "Human Passport hat diese Angabe nicht akzeptiert. Baue deinen Score auf app.passport.xyz auf und prüfe erneut.",
-    errWalletNotLinked: "Mit deiner Gründerkarte ist noch keine Wallet verknüpft. Verbinde oben eine Wallet und versuche es erneut.",
-    errWalletMismatch: "Die verbundene Wallet unterscheidet sich von der Wallet deiner Gründerkarte.",
-    errSignIn: "Deine Sitzung ist abgelaufen. Melde dich erneut an und versuche es noch einmal.",
-    errVerificationFailed: "Human-Passport-Verifizierung fehlgeschlagen. Versuche es später erneut.",
-    errTimeout: "Die Score-Prüfung hat zu lange gedauert. Prüfe deine Verbindung und versuche es erneut.",
-    errNetwork: "Der Server war nicht erreichbar. Prüfe deine Verbindung und versuche es erneut.",
+    telegramError:
+      "Der Telegram-Bot ließ sich nicht öffnen. Laden Sie die Seite neu und versuchen Sie es erneut.",
+    errNotConfigured:
+      "Human Passport ist in dieser Umgebung noch nicht konfiguriert.",
+    errNotRegistered: "Holen Sie sich zuerst Ihre Gründernummer.",
+    errInvalidCredential:
+      "Human Passport hat diese Angabe nicht akzeptiert. Bauen Sie Ihren Score auf app.passport.xyz auf und prüfen Sie erneut.",
+    errWalletNotLinked:
+      "Mit Ihrer Gründerkarte ist noch keine Wallet verknüpft. Verbinden Sie oben eine Wallet und versuchen Sie es erneut.",
+    errWalletMismatch:
+      "Die verbundene Wallet unterscheidet sich von der Wallet Ihrer Gründerkarte.",
+    errSignIn:
+      "Ihre Sitzung ist abgelaufen. Melden Sie sich erneut an und versuchen Sie es noch einmal.",
+    errVerificationFailed:
+      "Human-Passport-Verifizierung fehlgeschlagen. Versuchen Sie es später erneut.",
+    errTimeout:
+      "Die Score-Prüfung hat zu lange gedauert. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
+    errNetwork:
+      "Der Server war nicht erreichbar. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
     retryCta: "Erneut versuchen",
   },
   es: {

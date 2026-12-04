@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Mua PPL",
-    "description": "PPL là token của mạng PEOPLE. Giá được tính theo công thức công bố trước và tăng dần khi PPL được bán ra. Chỉ người đã xác minh mới được mua. Giao dịch mua là cuối cùng."
+    "description": "PPL là mã thông báo của mạng PEOPLE. Giá được tính theo công thức công bố trước và tăng dần khi PPL được bán ra. Chỉ người đã xác minh mới được mua. Giao dịch mua là cuối cùng."
   },
   "hero": {
     "eyebrow": "Mở bán PPL",
@@ -31,15 +31,15 @@
       {
         "before": "Cụm từ khôi phục, phí gas và cả chục bước trước thao tác đầu tiên.",
         "after": "Tạo hoặc kết nối ví.",
-        "afterSocial": "Đăng nhập bằng Google hoặc email, như mọi ứng dụng bình thường.",
-        "afterCloud": "Đăng nhập bằng email, như mọi ứng dụng bình thường."
+        "afterSocial": "Đăng nhập bằng Google hoặc thư điện tử, như mọi ứng dụng bình thường.",
+        "afterCloud": "Đăng nhập bằng thư điện tử, như mọi ứng dụng bình thường."
       },
       {
         "before": "Bot và tài khoản giả lẫn với người thật.",
         "after": "Chỉ người đã xác minh: một người, một địa chỉ."
       },
       {
-        "before": "Phần lớn token về tay người trong cuộc trước tất cả mọi người.",
+        "before": "Phần lớn mã thông báo về tay người trong cuộc trước tất cả mọi người.",
         "after": "{communityPct} tổng số PPL dành cho cộng đồng. Đội ngũ nhận {teamPct}, được mở khóa dần trong {teamVesting}."
       }
     ]
@@ -48,7 +48,7 @@
     "eyebrow": "PPL là gì",
     "title": "PPL trong ba dòng",
     "lines": [
-      "PPL là token của mạng PEOPLE.",
+      "PPL là mã thông báo của mạng PEOPLE.",
       "Giá theo một công thức được công bố trước: tăng khi PPL được mua và giảm khi PPL được bán lại.",
       "PEOPLE không đặt hay nâng giá. Không ai điều chỉnh giá bằng tay."
     ],
@@ -58,7 +58,7 @@
     "chartEnd": "{price} khi đường cong đóng",
     "axisSold": "PPL đã bán",
     "detailsToggle": "Chi tiết: công thức",
-    "details": "Đây là đường cong giá (bonding curve): giá = {start} × e^(k·x), trong đó x là số triệu PPL đã bán và k = ln(50)/100. Mỗi lần mua đẩy giá lên theo đường cong, mỗi lần bán lại kéo giá xuống. Trên đường cong có {supply} PPL. Đường cong đóng lại khi đã huy động được {graduation} (giá khoảng {end} mỗi PPL) hoặc {term} sau khi mở, tùy điều nào đến trước."
+    "details": "Đây là đường cong giá: giá = {start} × e^(k·x), trong đó x là số triệu PPL đã bán và k = ln(50)/100. Mỗi lần mua đẩy giá lên theo đường cong, mỗi lần bán lại kéo giá xuống. Trên đường cong có {supply} PPL. Đường cong đóng lại khi đã huy động được {graduation} (giá khoảng {end} mỗi PPL) hoặc {term} sau khi mở, tùy điều nào đến trước."
   },
   "how": {
     "eyebrow": "Cách mua",
@@ -127,8 +127,8 @@
     "details": [
       "Quỹ dự trữ là số USDC nằm trong hợp đồng bán. Tiền bán lại được trả từ quỹ này và phí bán lại được giữ lại trong đó. Quỹ càng nhỏ thì giới hạn bán lại mỗi ngày càng nhỏ. Sau khi đường cong đóng, bán lại vẫn hoạt động cho đến khi quỹ dự trữ được chuyển thành thanh khoản.",
       "Quỹ dự trữ chỉ rời hợp đồng dưới dạng thanh khoản PPL, khi đường cong đóng hoặc khi mạng PEOPLE ra mắt, và chỉ sau thông báo công khai {releaseDays} ngày. Trong thời gian thông báo, giao dịch mua mới dừng lại nhưng bán lại vẫn hoạt động.",
-      "Ngân quỹ: một ví multisig ({signersM} trên {signersN} chữ ký) nhận {treasuryPct} còn lại của mỗi giao dịch mua.",
-      "Multisig có thể tạm dừng mua và bán lại, và điều chỉnh chống spam trong giới hạn cố định với độ trễ 48 giờ: số lần mua và bán lại mỗi ngày và số tiền tối thiểu. Multisig không thể tự rút quỹ dự trữ: quỹ dự trữ chỉ có thể chuyển vào một hợp đồng thanh khoản PPL được thông báo trước 30 ngày. Multisig không thể thay đổi công thức, giới hạn mỗi địa chỉ hay mức phí, cũng không thể kéo dài đợt bán.",
+      "Ngân quỹ: một ví đa chữ ký ({signersM} trên {signersN} chữ ký) nhận {treasuryPct} còn lại của mỗi giao dịch mua.",
+      "đa chữ ký có thể tạm dừng mua và bán lại, và điều chỉnh chống spam trong giới hạn cố định với độ trễ 48 giờ: số lần mua và bán lại mỗi ngày và số tiền tối thiểu. đa chữ ký không thể tự rút quỹ dự trữ: quỹ dự trữ chỉ có thể chuyển vào một hợp đồng thanh khoản PPL được thông báo trước 30 ngày. đa chữ ký không thể thay đổi công thức, giới hạn mỗi địa chỉ hay mức phí, cũng không thể kéo dài đợt bán.",
       "Đợt bán kéo dài đến khi huy động đủ {graduation} hoặc {term} sau khi mở, tùy điều nào đến trước. PPL chưa bán chuyển vào Community Pool. Mọi giao dịch mua là cuối cùng.",
       "Đội ngũ: {teamPct} tổng số PPL. Không nhận gì trong {cliff} đầu, sau đó nhận hằng tháng trong {linear}, tính từ khi ra mắt mạng đầy đủ."
     ]
@@ -170,7 +170,7 @@
     "notes": [
       {
         "marker": "*",
-        "text": "PPL là token tiện ích của mạng PEOPLE. Trong đợt bán, giá theo công thức đã công bố; sau đó thị trường quyết định giá, và giá có thể giảm cũng như tăng. PPL không phải là chứng khoán, cổ phần công ty, khoản tiền gửi hay sản phẩm đầu tư. Không có lợi nhuận, lợi suất hay khoản hoàn vốn nào được hứa hẹn hoặc bảo đảm. Các con số hiển thị trước khi mua là ước tính; số tiền chính xác được xác nhận trên chuỗi trước khi bạn ký. Không nội dung nào trên trang này là tư vấn đầu tư, pháp lý hay thuế."
+        "text": "PPL là mã thông báo tiện ích của mạng PEOPLE. Trong đợt bán, giá theo công thức đã công bố; sau đó thị trường quyết định giá, và giá có thể giảm cũng như tăng. PPL không phải là chứng khoán, cổ phần công ty, khoản tiền gửi hay sản phẩm đầu tư. Không có lợi nhuận, lợi suất hay khoản hoàn vốn nào được hứa hẹn hoặc bảo đảm. Các con số hiển thị trước khi mua là ước tính; số tiền chính xác được xác nhận trên chuỗi trước khi bạn ký. Không nội dung nào trên trang này là tư vấn đầu tư, pháp lý hay thuế."
       },
       {
         "marker": "**",
@@ -186,13 +186,13 @@
     "price": "Giá hiện tại",
     "priceStartHint": "Bắt đầu từ {start}",
     "raised": "Đã gom",
-    "raisedTarget": "/ {target} tới lúc đường cong đóng (graduation)",
+    "raisedTarget": "/ {target} tới lúc đường cong đóng (ngưỡng tốt nghiệp)",
     "sold": "PPL đã bán",
     "soldTarget": "/ {supply} trên đường cong",
     "buyers": "Người mua",
     "none": "—",
     "notOpenYet": "Chưa mở",
-    "progressLabel": "Tiến độ tới graduation ở mức {target}",
+    "progressLabel": "Tiến độ tới ngưỡng tốt nghiệp ở mức {target}",
     "saleStatus": "Trạng thái đợt bán",
     "whitelistStatus": "Danh sách trắng: chỉ người đã xác minh",
     "openStatus": "Đang mở",
@@ -210,7 +210,7 @@
     "stableLabel": "Bạn trả bằng",
     "avgPrice": "Giá trung bình",
     "priceAfter": "Giá sau giao dịch của bạn",
-    "estimate": "Đây là ước tính. Số lượng chính xác được xác nhận on-chain trước khi bạn ký.",
+    "estimate": "Đây là ước tính. Số lượng chính xác được xác nhận trên chuỗi trước khi bạn ký.",
     "limitPerBuy": "{min}–{max} mỗi lần mua",
     "limitPerDay": "Tối đa {amount} mỗi địa chỉ trong cửa sổ trượt 24 giờ",
     "cooldown": "Nghỉ {seconds} giây giữa các lần mua",
@@ -223,9 +223,9 @@
     "payOnBase": "Thanh toán trên Base",
     "payFromOther": "Thanh toán từ mạng khác",
     "basePayHint": "Bán trên Base. Trả USDC hoặc USDT — USDT được quy đổi sang USDC trước.",
-    "bridgeHint": "Chọn mạng và token của bạn trong widget bên dưới. Chúng sẽ tự động được đổi sang USDC trên Base (qua LI.FI); sau đó xác nhận giao dịch mua.",
+    "bridgeHint": "Chọn mạng và mã thông báo của bạn trong widget bên dưới. Chúng sẽ tự động được đổi sang USDC trên Base (qua LI.FI); sau đó xác nhận giao dịch mua.",
     "stableUsdtOption": "USDT (quy đổi sang USDC)",
-    "usdtConvertHint": "Thanh toán USDT: quy đổi sang USDC trước, giao dịch mua dùng USDC. Phí swap nhỏ.",
+    "usdtConvertHint": "Thanh toán USDT: quy đổi sang USDC trước, giao dịch mua dùng USDC. Phí hoán đổi nhỏ.",
     "usdtSwapTitle": "Quy đổi USDT sang USDC",
     "usdtSwapAwaiting": "Quy đổi USDT ở trên để mở nút mua.",
     "usdtSwapReady": "Đã quy đổi. Hoàn tất mua bằng USDC bên dưới.",
@@ -235,8 +235,8 @@
     "autoBuyReceived": "Đã nhận thanh toán — hãy xác nhận trong ví việc mua PPL trị giá {amount}.",
     "autoBuyBelowMin": "Đã nhận thanh toán ({amount}) nhưng thấp hơn mức mua tối thiểu {min}. Hãy nạp thêm để tiếp tục.",
     "autoBuyCta": "Mua trên {chain}",
-    "testnetNote": "Chế độ thử nghiệm: mạng Base Sepolia, token thử nghiệm không có giá trị thực.",
-    "testModeNote": "Chế độ thử nghiệm: token TEST USDC / TEST USDT không có giá trị.",
+    "testnetNote": "Chế độ thử nghiệm: mạng Base Sepolia, mã thông báo thử nghiệm không có giá trị thực.",
+    "testModeNote": "Chế độ thử nghiệm: mã thông báo TEST USDC / TEST USDT không có giá trị.",
     "faucetButton": "Nhận USDC thử nghiệm",
     "faucetSwitching": "Xác nhận chuyển mạng trong ví của bạn…",
     "faucetMinting": "Xác nhận phát hành trong ví của bạn…",
@@ -273,7 +273,7 @@
     "riskTitle": "Cảnh báo rủi ro",
     "riskBody": "Tiền mã hóa có rủi ro: giá có thể giảm, bạn có thể không bán được ngay và các giao dịch mua không được hoàn tiền. Chỉ dùng số tiền bạn chấp nhận mất.",
     "riskMoreToggle": "Tất cả rủi ro",
-    "riskMore": "Ngoài ra: PPL được ghi có trên PEOPLE Mainnet Beta ngay sau khi mua, và việc chuyển giữa mọi người sẽ mở sau khi có khoảng 1.000 người tham gia đã xác minh. Bán lại vào quỹ dự trữ chỉ dành cho người dùng đã xác minh, 30 ngày sau mỗi giao dịch mua và trong giới hạn hằng ngày. Hợp đồng bán mới chỉ được các mô hình AI xem xét; chưa có kiểm toán độc lập bên ngoài. Multisig của dự án có thể tạm dừng việc mua và bán lại.",
+    "riskMore": "Ngoài ra: PPL được ghi có trên PEOPLE Mainnet Beta ngay sau khi mua, và việc chuyển giữa mọi người sẽ mở sau khi có khoảng 1.000 người tham gia đã xác minh. Bán lại vào quỹ dự trữ chỉ dành cho người dùng đã xác minh, 30 ngày sau mỗi giao dịch mua và trong giới hạn hằng ngày. Hợp đồng bán mới chỉ được các mô hình AI xem xét; chưa có kiểm toán độc lập bên ngoài. đa chữ ký của dự án có thể tạm dừng việc mua và bán lại.",
     "saleTermsNote": "Đợt bán kéo dài đến khi bán hết (đường cong đóng khi gom đủ $4M) hoặc 24 tháng kể từ ngày mở, tùy mốc nào đến trước. Không gia hạn. PPL chưa bán sẽ chuyển vào Community Pool. Không hoàn tiền: mọi giao dịch mua đều là cuối cùng.",
     "termsAgree": "Khi mua, bạn đồng ý với {terms}.",
     "termsLink": "Điều khoản",
@@ -285,27 +285,27 @@
     "feesBody": "Phí: phí mạng Base (gas), trả bằng ETH — thường khoảng $0,01; phí hoán đổi hoặc cầu nối của LI.FI — hiển thị trong widget trước khi xác nhận; phí bán lại vào quỹ dự trữ — 1,5%, và 3% chỉ cho phần bán lại trong cửa sổ trượt 24 giờ vượt 1% quỹ dự trữ.",
     "timingBody": "Giao dịch mua trên Base được xác nhận trong vài giây. Thanh toán từ mạng khác thường đến trong 1–20 phút. Tiền bán lại được trả bằng USDC trên mạng Base.",
     "getUsdc": "Chưa có USDC? Mua trên sàn giao dịch rồi rút về mạng Base, hoặc thanh toán từ mạng khác ở bên dưới. Bạn cũng cần một ít ETH trên Base để trả phí.",
-    "glossaryBase": "Base là mạng phí thấp xây dựng trên Ethereum. USDC và USDT là stablecoin neo theo đô la Mỹ. LI.FI là dịch vụ hoán đổi token và chuyển chúng giữa các mạng.",
-    "phishing": "Địa chỉ chính thức duy nhất của đợt bán được hiển thị trên trang này. PEOPLE không bao giờ hỏi cụm từ khôi phục (seed phrase) của bạn và không gửi liên kết thanh toán qua tin nhắn riêng.",
+    "glossaryBase": "Base là mạng phí thấp xây dựng trên Ethereum. USDC và USDT là stablecoin neo theo đô la Mỹ. LI.FI là dịch vụ hoán đổi mã thông báo và chuyển chúng giữa các mạng.",
+    "phishing": "Địa chỉ chính thức duy nhất của đợt bán được hiển thị trên trang này. PEOPLE không bao giờ hỏi cụm từ khôi phục (khôi phục phrase) của bạn và không gửi liên kết thanh toán qua tin nhắn riêng.",
     "stableUsdtDirectOption": "USDT trên Base (bridged)",
     "payFromNetworks": "Hoạt động từ các mạng EVM (Ethereum, BNB Chain, Polygon, Arbitrum, Optimism, Avalanche và các mạng khác), Tron và Solana. TON không được hỗ trợ.",
-    "bridgeSteps": "Bước 1. Đổi token của bạn sang USDC trên Base trong widget (thường 1–20 phút). Bước 2. Mua PPL bằng nút bên dưới.",
+    "bridgeSteps": "Bước 1. Đổi mã thông báo của bạn sang USDC trên Base trong widget (thường 1–20 phút). Bước 2. Mua PPL bằng nút bên dưới.",
     "solanaHint": "Thanh toán từ Solana hoặc Tron? Bạn cũng cần địa chỉ trên Base để nhận USDC: kết nối MetaMask, Trust Wallet hoặc WalletConnect, hoặc tạo/kết nối ví.",
     "bridgeClosed": "Thanh toán từ các mạng khác sẽ mở cùng lúc với đợt bán.",
     "bridgeStatus": "Đang hoán đổi. Theo dõi trên {link}.",
     "bridgeFailed": "Hoán đổi chưa hoàn tất. Kiểm tra trạng thái trên scan.li.fi hoặc thử lại.",
-    "bridgeFundsHint": "Nếu widget báo “not enough funds”, hãy nạp thêm vào ví trên mạng nguồn trước — nếu không, việc hoán đổi không thể thực hiện.",
+    "bridgeFundsHint": "Nếu widget báo «không đủ tiền», hãy nạp ví trên mạng nguồn trước — nếu không hoán đổi sẽ không thực hiện được.",
     "bridgeToAddressName": "Ví của bạn trên Base",
     "wrongNetwork": "Giao dịch mua diễn ra trên mạng Base. Ví của bạn đang ở mạng khác.",
     "switchToBase": "Chuyển sang Base",
     "switchRejected": "Chưa chuyển mạng. Giao dịch mua cần mạng Base — hãy thử lại.",
     "embeddedNoBase": "PEOPLE Wallet chưa thể thanh toán trên mạng Base. Để mua, hãy kết nối MetaMask, Trust Wallet hoặc WalletConnect.",
-    "walletsSocial": "PEOPLE Wallet (đăng nhập bằng Google hoặc email) · MetaMask · Trust Wallet · WalletConnect",
-    "noWalletHintSocial": "Chưa có ví? Chọn Google hoặc email — PEOPLE Wallet sẽ được tạo cho bạn. Để thanh toán, bạn cần USDC trên Base trong ví đó hoặc trong ví bạn kết nối.",
+    "walletsSocial": "PEOPLE Wallet (đăng nhập bằng Google hoặc thư điện tử) · MetaMask · Trust Wallet · WalletConnect",
+    "noWalletHintSocial": "Chưa có ví? Chọn Google hoặc thư điện tử — PEOPLE Wallet sẽ được tạo cho bạn. Để thanh toán, bạn cần USDC trên Base trong ví đó hoặc trong ví bạn kết nối.",
     "solanaHintSocial": "Thanh toán từ Solana hoặc Tron? Bạn cũng cần một địa chỉ trên Base để nhận USDC: kết nối MetaMask, Trust Wallet hoặc WalletConnect, hoặc đăng nhập bằng Google.",
-    "walletsCloud": "PEOPLE Wallet (đăng nhập bằng email) · MetaMask · Trust Wallet · WalletConnect",
-    "solanaHintCloud": "Thanh toán từ Solana hoặc Tron? Bạn cũng cần một địa chỉ trên Base để nhận USDC: kết nối MetaMask, Trust Wallet hoặc WalletConnect, hoặc đăng nhập bằng email.",
-    "noWalletHintCloud": "Chưa có ví? Chọn email hoặc email — PEOPLE Wallet sẽ được tạo cho bạn. Để thanh toán, bạn cần USDC trên Base trong ví đó hoặc trong ví bạn kết nối."
+    "walletsCloud": "PEOPLE Wallet (đăng nhập bằng thư điện tử) · MetaMask · Trust Wallet · WalletConnect",
+    "solanaHintCloud": "Thanh toán từ Solana hoặc Tron? Bạn cũng cần một địa chỉ trên Base để nhận USDC: kết nối MetaMask, Trust Wallet hoặc WalletConnect, hoặc đăng nhập bằng thư điện tử.",
+    "noWalletHintCloud": "Chưa có ví? Chọn thư điện tử hoặc thư điện tử — PEOPLE Wallet sẽ được tạo cho bạn. Để thanh toán, bạn cần USDC trên Base trong ví đó hoặc trong ví bạn kết nối."
   },
   "v2": {
     "banner": {
@@ -338,7 +338,7 @@
     "form": {
       "title": "Mua PPL",
       "network": "Mạng",
-      "token": "Token",
+      "token": "mã thông báo",
       "amount": "Số tiền",
       "networkBase": "Base",
       "networkOther": "Mạng khác",

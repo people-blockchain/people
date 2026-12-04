@@ -14,24 +14,24 @@
           "textCloud": "Telefonda veya tarayıcıda bir cüzdan oluşturun. 12 kelimelik tarayıcı cüzdanı emanetsizdir: anahtarlar cihazınızdan çıkmaz. Bulut cüzdanı (e-posta ile giriş) PEOPLE sunucularında şifreli saklanır ve PEOPLE altyapısı onu çözebilir."
         },
         {
-          "title": "Token oluştur",
-          "text": "Ad, ticker, görsel ve arz, PPL ile ödeyin. İlk işlemden eğriyle fiyatlanır."
+          "title": "jeton oluştur",
+          "text": "Ad, sembol, görsel ve arz, PPL ile ödeyin. İlk işlemden eğriyle fiyatlanır."
         },
         {
           "title": "Al-sat",
-          "text": "Lansman eğrisinde, sonra token/PPL havuzunda alıp satın."
+          "text": "Lansman eğrisinde, sonra jeton/PPL havuzunda alıp satın."
         },
         {
           "title": "Topluluğa %10",
-          "text": "Her standart token arzının %10'sini kendi topluluk havuzuna gönderir."
+          "text": "Her standart jeton arzının %10'sini kendi topluluk havuzuna gönderir."
         },
         {
-          "title": "Creator vesting",
+          "title": "Creator kademeli açılım",
           "text": "Creator payı 180 günde açılır, birinci gün dump yok."
         },
         {
           "title": "Eğri kalanları",
-          "text": "Eğri AMM'ye geçtikten sonra — veya 180 gün sonra satılmadan finalize edilirse — kalan ve satılmayan tokenlar oluşturucunun başlatma seçimini takip eder: varsayılan olarak yakılır (önerilen) veya o tokenın topluluk havuzuna gönderilir. Asla oluşturucuya veya protokol hazinesine değil. Her standart token ayrıca başlatmada arzın %10'unu topluluk havuzuna gönderir."
+          "text": "Eğri AMM'ye geçtikten sonra — veya 180 gün sonra satılmadan sonlandırma edilirse — kalan ve satılmayan tokenlar oluşturucunun başlatma seçimini takip eder: varsayılan olarak yakılır (önerilen) veya o jetonın topluluk havuzuna gönderilir. Asla oluşturucuya veya protokol hazinesine değil. Her standart jeton ayrıca başlatmada arzın %10'unu topluluk havuzuna gönderir."
         },
         {
           "title": "İsteğe bağlı referans payı",
@@ -64,9 +64,9 @@
       "bullets": [
         "Yıl 1–4: %0 enflasyon — 1B PPL.",
         "Doğrulayıcılar: 200M PPL, %6 / %5 / %5 / %4 arz (60M, 50M, 50M, 40M) + %30 ücret.",
-        "Kurucular, ödüller, elçiler, airdrop: yalnızca %35 topluluk havuzu.",
+        "Kurucular, ödüller, elçiler, dağıtım: yalnızca %35 topluluk havuzu.",
         "5. yıldan: yılda en fazla %2 yeni emisyon, topluluk oyu.",
-        "Önce kurucu airdrop; PPL satışı 10 Aralık 2026'da PEOPLE Mainnet Beta olarak açılır (Base üzerinde USDC veya USDT ile ödeme; PPL, PEOPLE Mainnet Beta üzerinde tanımlanır).",
+        "Önce kurucu dağıtım; PPL satışı 10 Aralık 2026'da PEOPLE Mainnet Beta olarak açılır (Base üzerinde USDC veya USDT ile ödeme; PPL, PEOPLE Mainnet Beta üzerinde tanımlanır).",
         "Her ücret: %30 doğrulayıcı, %25 topluluk, %20 hazine, %10 likidite, %15 Growth, %0 yakım."
       ]
     },
@@ -100,10 +100,10 @@
           "pct": 0
         }
       ],
-      "communityPoolExample": "Topluluk havuzu, katılım puanlarına göre aktif katılımcılar arasında paylaşılır. Örnek: havuzda 600 token, 1, 2 ve 3 puanlı üç kişi 100, 200 ve 300 alır.",
-      "tokenPoolNote": "Ayrıca her token'ın %10 topluluk payı kendi havuzunda kalır. PPL ücretleriyle karışmaz.",
-      "buybackNote": "Token ve NFT lansman ücretlerinin %100'ü (USDC/USDT) halka açık PPL geri alımlarına gider. Ağ ücretlerinin %30'u halka açık PPL geri alımlarına gider (hazine %20 + likidite %10). Kalan %70'i doğrulayıcılara (%30), topluluk havuzuna (%25) ve Growth Pool'a (%15) gider. Hepsi nihayetinde katılımcılara geri döner — geri alımlar yayınlanmış multisig aracılığıyla yürütülür ve gezginde görülebilir.",
-      "launchFeeNote": "Bir token veya NFT başlatmak protokol ücreti gerektirir; PPL veya desteklenen bir stabilcoin (USDC/USDT) ile ödenebilir — seçim sizin. Gas her zaman PPL ile ödenir."
+      "communityPoolExample": "Topluluk havuzu, katılım puanlarına göre aktif katılımcılar arasında paylaşılır. Örnek: havuzda 600 jeton, 1, 2 ve 3 puanlı üç kişi 100, 200 ve 300 alır.",
+      "tokenPoolNote": "Ayrıca her jeton'ın %10 topluluk payı kendi havuzunda kalır. PPL ücretleriyle karışmaz.",
+      "buybackNote": "jeton ve NFT lansman ücretlerinin %100'ü (USDC/USDT) halka açık PPL geri alımlarına gider. Ağ ücretlerinin %30'u halka açık PPL geri alımlarına gider (hazine %20 + likidite %10). Kalan %70'i doğrulayıcılara (%30), topluluk havuzuna (%25) ve Growth Pool'a (%15) gider. Hepsi nihayetinde katılımcılara geri döner — geri alımlar yayınlanmış çoklu imza aracılığıyla yürütülür ve gezginde görülebilir.",
+      "launchFeeNote": "Bir jeton veya NFT başlatmak protokol ücreti gerektirir; PPL veya desteklenen bir stabilcoin (USDC/USDT) ile ödenebilir — seçim sizin. Gas her zaman PPL ile ödenir."
     },
     {
       "id": "anti-bot",
@@ -115,12 +115,12 @@
       "title": "Dürüst kısım",
       "bullets": [
         "Ödüller sabit değil. Aktivite yoksa ödül yok.",
-        "Token fiyatları yükselir, düşer veya sıfırlanır.",
+        "jeton fiyatları yükselir, düşer veya sıfırlanır.",
         "Bu bir ağa katılım, yatırım değil."
       ]
     }
   ],
   "ctaWallet": "Cüzdan oluştur",
-  "ctaCreate": "Token başlat",
+  "ctaCreate": "jeton başlat",
   "feeChartLabel": "Ağ ücreti dağılımı"
 }

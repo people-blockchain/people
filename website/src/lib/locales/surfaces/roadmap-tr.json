@@ -20,8 +20,8 @@
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "PEOPLE Blockchain testnet (EVM)",
-      "summary": "PEOPLE Blockchain testnet EVM üzerinde büyütülüyor. Aşama 1 (chain/) sürüyor; mevcut genel testnet hâlâ salt okunur RPC ile legacy people-node legacy düğümünde."
+      "title": "PEOPLE Blockchain test ağı (EVM)",
+      "summary": "PEOPLE Blockchain test ağı EVM üzerinde büyütülüyor. Aşama 1 (chain/) sürüyor; mevcut genel test ağı hâlâ salt okunur RPC ile legacy people-node legacy düğümünde."
     },
     "genesis-snapshot-0x": {
       "title": "Estado en genesis",
@@ -29,11 +29,11 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: fábrica, curva, AMM, NFT",
-      "summary": "Protokol modülleri testnet legacy düğümünde çalışıyor; hedef, Uniswap V2 tarzı AMM dahil PEOPLE Blockchain testnet üzerinde denetlenmiş Solidity."
+      "summary": "Protokol modülleri test ağı legacy düğümünde çalışıyor; hedef, Uniswap V2 tarzı AMM dahil PEOPLE Blockchain test ağı üzerinde denetlenmiş Solidity."
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
-      "summary": "Validadores 30%, pool comunitario 25%, tesoro 20%, liquidez 10%, Growth Pool 15%, quema 0%."
+      "summary": "Validadores 30%, havuz comunitario 25%, tesoro 20%, liquidez 10%, Growth Pool 15%, quema 0%."
     },
     "tokenomics-1b-ppl": {
       "title": "1 mil millones de PPL",
@@ -44,8 +44,8 @@
       "summary": "Proje kartları, tepkiler, sorular ve istatistikler."
     },
     "ai-token-icons": {
-      "title": "Iconos IA para tokens",
-      "summary": "Lansmada bir token görseli oluşturun."
+      "title": "Iconos IA para jetonlar",
+      "summary": "Lansmada bir jeton görseli oluşturun."
     },
     "evm-wallet-site-package": {
       "title": "Carteras EVM en el sitio",
@@ -53,7 +53,7 @@
     },
     "community-ai-agent-wallet": {
       "title": "Topluluk yapay zekâ ajanları",
-      "summary": "Limitli multisig hazinesi, beyaz liste ve değişiklikler yalnızca oyla — explorer’da görünür."
+      "summary": "Limitli çoklu imza hazinesi, beyaz liste ve değişiklikler yalnızca oyla — gezgin’da görünür."
     },
     "oz-contract-builder": {
       "title": "Constructor de contratos",
@@ -65,7 +65,7 @@
     },
     "ai-governance-summaries": {
       "title": "Resúmenes IA de votos",
-      "summary": "Explicaciones breves y neutrales de votaciones on-chain."
+      "summary": "Explicaciones breves y neutrales de votaciones zincir üstü."
     },
     "rewards-proof-of-humanity": {
       "title": "Recompensas con prueba de humanidad",
@@ -76,7 +76,7 @@
       "summary": "Registro de agentes y pagos compatibles con estándares emergentes."
     },
     "no-agent-memecoins": {
-      "title": "Sin memecoins para agentes",
+      "title": "Ajanlar için mizah jetonu yok",
       "summary": "Los agentes sirven al trabajo comunitario, no a lanzar memes — política pendiente."
     },
     "site-wide-wallet-connect-modal": {
@@ -85,7 +85,7 @@
     },
     "cosmos-evm-smart-accounts": {
       "title": "Testnette akıllı hesaplar",
-      "summary": "ERC-4337 veya eşdeğeri: Google, e-posta veya passkey ile giriş; otomatik cüzdan, seed cümlesi yok (isteğe bağlı anahtar dışa aktarma). Kayıtta: «Google/e-posta ile cüzdan oluştur» veya «Kendininkini bağla». Gasless: yeni kullanıcıların ilk N işlemini topluluk/proje fonundan paymaster öder."
+      "summary": "ERC-4337 veya eşdeğeri: Google, e-posta veya passkey ile giriş; otomatik cüzdan, kurtarma cümlesi yok (isteğe bağlı anahtar dışa aktarma). Kayıtta: «Google/e-posta ile cüzdan oluştur» veya «Kendininkini bağla». Gasless: yeni kullanıcıların ilk N işlemini topluluk/proje fonundan paymaster öder."
     },
     "ai-monthly-community-report": {
       "title": "Aylık YZ topluluk raporu",
@@ -96,20 +96,20 @@
       "summary": "Akıştaki her proje kartının Growth Pool (Model A) ödüllerine bağlı kendi yönlendirme linki olacak."
     },
     "founders-stage1-founders-page": {
-      "title": "Bir milyon kurucu — aşama 1: /founders",
+      "title": "Bir milyon kurucu — aşama 1: kurucu sayfası",
       "summary": "Canlı sayaç, dünya haritası ve ülke sıralaması, kurucu numarası, erken çarpanlar (Preliminary: 10k×5, 100k×3, 1M×1,5). Google girişi + proof of humanity; doğrulama yoksa puan yok."
     },
     "founders-stage2-points-antibot": {
       "title": "Bir milyon kurucu — aşama 2: puan ve anti-bot",
-      "summary": "Testnette gerçek eylemler için günlük puan (swap, feed, token, NFT, pool, oy) ve anti-Sybil skoru; yönlendirme puanı yalnızca davetli doğrulandıktan ve hareket ettikten sonra."
+      "summary": "Testnette gerçek eylemler için günlük puan (takas, feed, jeton, NFT, havuz, oy) ve anti-Sybil skoru; yönlendirme puanı yalnızca davetli doğrulandıktan ve hareket ettikten sonra."
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Bir milyon kurucu — aşama 3: kayıt ve Growth payı",
-      "summary": "97401 üzerinde on-chain kayıt; ömür boyu Growth Pool payı (Preliminary %10 / %3) — yeni sözleşmeler, Beta 70/30’a karşı onay gerekir."
+      "summary": "97401 üzerinde zincir üstü kayıt; ömür boyu Growth Pool payı (Preliminary %10 / %3) — yeni sözleşmeler, Beta 70/30’a karşı onay gerekir."
     },
     "founders-stage4-grants-mainnet-conversion": {
-      "title": "Bir milyon kurucu — aşama 4: hibeler ve mainnet",
-      "summary": "Gerçek insan getiren projelere community pool hibeleri; 10k/100k/1M kilometre taşları; puan→PPL (Preliminary: %35 bucket, %20 anında, 12 ay aktif, stake +%25)."
+      "title": "Bir milyon kurucu — aşama 4: hibeler ve ana ağ",
+      "summary": "Gerçek insan getiren projelere community havuz hibeleri; 10k/100k/1M kilometre taşları; puan→PPL (Preliminary: %35 bucket, %20 anında, 12 ay aktif, kilitle +%25)."
     },
     "founders-stage5-ambassadors-ai-bot": {
       "title": "Bir milyon kurucu — aşama 5: elçiler ve yapay zekâ botu",
@@ -136,24 +136,24 @@
       "summary": "Sonra: yapay zekâ alıcı grubu için müzakere eder — yalnızca roadmap, henüz uygulama yok."
     },
     "token-project-pages-lightpaper": {
-      "title": "Token project pages & lightpaper",
-      "summary": "Launch form captures goal, distribution, vesting, team and links; the site builds a project page with a tokenomics chart and short lightpaper (extendable to a white paper), PDF download and embed. Planning only."
+      "title": "jeton proje sayfaları ve özet belge",
+      "summary": "Lansman formu hedef, dağıtım, kademeli açılım, ekip ve bağlantıları toplar; site tokenomics grafiği ve kısa özet belge ile proje sayfası oluşturur (teknik belgeye genişletilebilir), PDF indirme ve gömme. Yalnızca planlama."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Mainnet migration via testnet snapshot",
-      "summary": "Move projects to mainnet using a testnet balance snapshot; each project confirms its tokenomics before migration. Planning only."
+      "title": "Test ağı snapshot ile ana ağ geçişi",
+      "summary": "Test ağı bakiye snapshot’ı ile projeleri ana ağ’e taşıyın; her proje geçişten önce tokenomics’ini onaylar. Yalnızca planlama."
     },
     "ambassador-promo-kit": {
-      "title": "Ambassador promo kit",
-      "summary": "Promo materials for ambassadors and active founders after the Million Founders launch. Planning only."
+      "title": "Elçi promo kiti",
+      "summary": "Milyon Kurucu lansmanından sonra elçiler ve aktif kurucular için promo materyaller. Yalnızca planlama."
     },
     "app-builder-audited-templates": {
       "title": "App Builder: uygulamalar için denetlenmiş şablonlar (NFT-gated kulüp, DAO oylaması, abonelik, USDC mağazası, çekiliş), kod yok",
-      "summary": "Mainnet sonrası: yaygın uygulamalar için denetlenmiş kod gerektirmeyen şablonlara sahip bir App Builder — NFT-gated kulüp, DAO oylaması, abonelik, USDC mağazası ve çekiliş. Yalnızca planlama; uygulanmadı."
+      "summary": "ana ağ sonrası: yaygın uygulamalar için denetlenmiş kod gerektirmeyen şablonlara sahip bir App Builder — NFT-gated kulüp, DAO oylaması, abonelik, USDC mağazası ve çekiliş. Yalnızca planlama; uygulanmadı."
     },
     "people-node-device": {
       "title": "PEOPLE Node",
-      "summary": "PEOPLE Node — tek tıkla kurulan bir yazılım düğümü, ardından ağı desteklemek isteyen herkes için hazır bir plug-and-play cihaz."
+      "summary": "PEOPLE Node — tek tıkla yazılım düğümü, ardından ağı desteklemek isteyenler için tak-çalıştır hazır cihaz."
     }
   }
 }

@@ -13,8 +13,7 @@
     ],
     "headlineAccent": "Jusqu'à 27 % vont à vos gens, pas aux baleines.",
     "headlineAccentLines": [
-      "Jusqu'à 27 % vont à vos gens,",
-      "pas aux baleines."
+      "10 % de chaque jeton va à votre communauté, garanti."
     ],
     "sub": "Sans code, sans compétences crypto. Un téléphone ou un navigateur suffit : créez un portefeuille en 30 secondes.",
     "pitchLine": "Une blockchain pour les gens ordinaires : votre propre token, des cartes NFT de club et lever des fonds pour une idée — sans code.",
@@ -23,7 +22,7 @@
     "card": {
       "badge": "Exemple",
       "tokenName": "Le token de votre communauté",
-      "ticker": "TICKER",
+      "ticker": "SYMBOLE",
       "price": "$0.005"
     },
     "stages": [
@@ -35,7 +34,7 @@
       {
         "id": "token",
         "label": "Votre token en ligne",
-        "sub": "Nom et ticker — la courbe fixe le prix."
+        "sub": "Nom et symbole — la courbe fixe le prix."
       },
       {
         "id": "share",
@@ -47,7 +46,7 @@
     "peopleLine": "Vos gens, pas les baleines",
     "saleNote": "PEOPLE Mainnet Beta ouvre le 10 décembre 2026 : payez en USDC ou USDT sur Base ; les PPL sont crédités sur PEOPLE Mainnet Beta.",
     "subheadline": "Lancez un token pour votre communauté en une minute — sans code. 10 % de chaque token revient à vos gens, garanti.",
-    "betaBadge": "PEOPLE Mainnet Beta · ouverture 1 déc",
+    "betaBadge": "PEOPLE Mainnet Beta · ouverture 10 déc",
     "trustLine": "Personnes vérifiées uniquement · une personne, une adresse · Construit sur Base",
     "ctaWallet": "Créer un portefeuille gratuit",
     "countdown": {
@@ -56,7 +55,7 @@
       "minutes": "min",
       "seconds": "s",
       "dateLabel": "Ouverture",
-      "open": "Mainnet Beta est en ligne."
+      "open": "La beta du réseau principal est en ligne."
     }
   },
   "community": {
@@ -64,7 +63,7 @@
     "title": "10 % de chaque nouveau token vont à vos gens — garanti",
     "lead": "Au lancement, le créateur peut aussi envoyer le reliquat invendu de la courbe (jusqu'à ~17 %) au pool au lieu de le brûler — jusqu'à 27 % au total.",
     "statLabel": "de l'offre de chaque nouveau token va à son pool communautaire",
-    "statNote": "Le pool est gouverné par le timelock PEOPLE et versé aux personnes vérifiées dans le temps, pas instantanément — ce n'est pas une promesse de rendement.",
+    "statNote": "Le pool est gouverné par le verrouillage temporel PEOPLE et versé aux personnes vérifiées dans le temps, pas instantanément — ce n'est pas une promesse de rendement.",
     "footnote": "Les frais du réseau sont répartis séparément : {{community}} % au pool communautaire, {{validators}} % aux validateurs.",
     "cta": "Où vont les frais",
     "href": "/how-it-works#hiw-fees"
@@ -78,7 +77,7 @@
       {
         "id": "token",
         "title": "Lancez le token de votre club ou communauté en une minute",
-        "body": "Choisissez un nom, un ticker, une image et une offre. Payez les frais de lancement en PPL et le token est en ligne sur sa propre courbe de liaison.",
+        "body": "Choisissez un nom, un symbole, une image et une offre. Payez les frais de lancement en PPL et le token est en ligne sur sa propre courbe de prix.",
         "href": "/create/token"
       },
       {
@@ -128,7 +127,7 @@
   },
   "foundersTeaser": {
     "eyebrow": "Un million de fondateurs",
-    "title": "Les places Founding 1,000 sont ouvertes",
+    "title": "Les places Programme fondateur 1 000 sont ouvertes",
     "titleWithNumber": "Le fondateur #{{n}} est le suivant",
     "lead": "Réservez une place fondatrice maintenant. Le registre et l'ordre restent scellés jusqu'à ce que 1 000 portefeuilles vérifiés soient enregistrés.",
     "cta": "Devenez fondateur",
@@ -154,7 +153,7 @@
     "note": "Blocs en direct du réseau PEOPLE."
   },
   "final": {
-    "title": "PEOPLE Mainnet Beta ouvre le 10 décembre. Réservez votre place dans Founding 1,000.",
+    "title": "PEOPLE Mainnet Beta ouvre le 10 décembre. Réservez votre place dans Programme fondateur 1 000.",
     "body": "Chaque rapport de bug et chaque question confuse va directement dans ce que nous construisons ensuite.",
     "ctaWallet": "Créer un portefeuille gratuit",
     "ctaExplore": "Regardez l'explorateur",

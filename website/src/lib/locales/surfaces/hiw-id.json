@@ -5,36 +5,36 @@
   "blocks": [
     {
       "id": "live",
-      "title": "Sudah di testnet",
+      "title": "Sudah di jaringan uji",
       "items": [
         {
           "title": "Dompet",
           "text": "Buat dompet di ponsel atau browser. Dompet peramban 12 kata bersifat non-kustodial: kunci tidak meninggalkan perangkat. Dompet cloud disimpan terenkripsi di server PEOPLE, dan infrastruktur PEOPLE mampu mendekripsinya.",
-          "textSocial": "Buat dompet di ponsel atau browser. Dompet peramban 12 kata bersifat non-kustodial: kunci tidak meninggalkan perangkat. Dompet cloud (masuk dengan Google atau email) disimpan terenkripsi di server PEOPLE, dan infrastruktur PEOPLE mampu mendekripsinya.",
-          "textCloud": "Buat dompet di ponsel atau browser. Dompet peramban 12 kata bersifat non-kustodial: kunci tidak meninggalkan perangkat. Dompet cloud (masuk dengan email) disimpan terenkripsi di server PEOPLE, dan infrastruktur PEOPLE mampu mendekripsinya."
+          "textSocial": "Buat dompet di ponsel atau browser. Dompet peramban 12 kata bersifat non-kustodial: kunci tidak meninggalkan perangkat. Dompet cloud (masuk dengan Google atau surel) disimpan terenkripsi di server PEOPLE, dan infrastruktur PEOPLE mampu mendekripsinya.",
+          "textCloud": "Buat dompet di ponsel atau browser. Dompet peramban 12 kata bersifat non-kustodial: kunci tidak meninggalkan perangkat. Dompet cloud (masuk dengan surel) disimpan terenkripsi di server PEOPLE, dan infrastruktur PEOPLE mampu mendekripsinya."
         },
         {
-          "title": "Buat token",
-          "text": "Nama, ticker, gambar, dan suplai, bayar dengan PPL. Harga di kurva dari perdagangan pertama."
+          "title": "Buat aset",
+          "text": "Nama, kode, gambar, dan suplai, bayar dengan PPL. Harga di kurva dari perdagangan pertama."
         },
         {
           "title": "Perdagangan",
-          "text": "Beli jual di kurva peluncuran, lalu di pool token/PPL."
+          "text": "Beli jual di kurva peluncuran, lalu di kolam aset/PPL."
         },
         {
           "title": "10% ke komunitas",
-          "text": "Setiap token standar mengirim 10% suplai ke pool komunitas token itu."
+          "text": "Setiap aset standar mengirim 10% suplai ke kolam komunitas aset itu."
         },
         {
           "title": "Sisa kurva",
-          "text": "Setelah kurva bermigrasi ke AMM — atau jika difinalisasi setelah 180 hari tanpa terjual habis — token sisa dan tidak terjual mengikuti pilihan peluncuran kreator: dibakar secara default (disarankan), atau dikirim ke kolam komunitas token tersebut. Tidak pernah untuk kreator atau treasury protokol. Setiap token standar juga mengirim 10% pasokan ke kolam komunitasnya saat peluncuran."
+          "text": "Setelah kurva bermigrasi ke AMM — atau jika difinalisasi setelah 180 hari tanpa terjual habis — aset sisa dan tidak terjual mengikuti pilihan peluncuran kreator: dibakar secara default (disarankan), atau dikirim ke kolam komunitas aset tersebut. Tidak pernah untuk kreator atau treasury protokol. Setiap aset standar juga mengirim 10% pasokan ke kolam komunitasnya saat peluncuran."
         },
         {
-          "title": "Bagian referral opsional",
-          "text": "Saat peluncuran, kreator dapat memilih program referral penerbit: secara default 5% pasokan (maksimum 10%) dapat disisihkan untuk hadiah undangan, dengan bounty undangan default 5% dari pembelian yang diundang. Nonaktif sampai kreator memilih ikut."
+          "title": "Bagian undangan opsional",
+          "text": "Saat peluncuran, kreator dapat memilih program undangan penerbit: secara default 5% pasokan (maksimum 10%) dapat disisihkan untuk hadiah undangan, dengan hadiah undangan default 5% dari pembelian yang diundang. Nonaktif sampai kreator memilih ikut."
         },
         {
-          "title": "Vesting kreator",
+          "title": "pembukaan bertahap kreator",
           "text": "Bagian kreator terbuka selama 180 hari, tanpa dump hari pertama."
         }
       ]
@@ -60,14 +60,14 @@
     {
       "id": "ppl-supply",
       "title": "Pasokan PPL tetap",
-      "intro": "Satu miliar PPL tanpa mint kejutan di awal. Validator dan hadiah peluncuran dari genesis dan biaya.",
+      "intro": "Satu miliar PPL tanpa cetak kejutan di awal. Validator dan hadiah peluncuran dari genesis dan biaya.",
       "bullets": [
         "Tahun 1–4: inflasi 0% — 1B PPL.",
         "Validator: 200M PPL, 6% / 5% / 5% / 4% pasokan (60M, 50M, 50M, 40M) + 30% biaya.",
-        "Pendiri, hadiah, duta, airdrop: hanya kolam 35%.",
+        "Pendiri, hadiah, duta, bagi-bagi: hanya kolam 35%.",
         "Dari tahun 5: maks. 2% emisi/tahun, voting komunitas.",
-        "Airdrop pendiri dulu; penjualan PPL dibuka pada 10 Desember 2026 sebagai PEOPLE Mainnet Beta (pembayaran dengan USDC atau USDT di Base; PPL dikreditkan di PEOPLE Mainnet Beta).",
-        "Setiap biaya: 30% validator, 25% komunitas, 20% treasury, 10% likuiditas, 15% Growth, 0% burn."
+        "bagi-bagi pendiri dulu; penjualan PPL dibuka pada 10 Desember 2026 sebagai PEOPLE Mainnet Beta (pembayaran dengan USDC atau USDT di Base; PPL dikreditkan di PEOPLE Mainnet Beta).",
+        "Setiap biaya: 30% validator, 25% komunitas, 20% treasury, 10% likuiditas, 15% Growth, 0% bakar."
       ]
     },
     {
@@ -80,7 +80,7 @@
           "pct": 30
         },
         {
-          "label": "Pool komunitas",
+          "label": "kolam komunitas",
           "pct": 25
         },
         {
@@ -92,18 +92,18 @@
           "pct": 10
         },
         {
-          "label": "Growth Pool (referral)",
+          "label": "Growth Pool (undangan)",
           "pct": 15
         },
         {
-          "label": "Burn",
+          "label": "bakar",
           "pct": 0
         }
       ],
-      "communityPoolExample": "Pool komunitas dibagi di antara peserta aktif sesuai poin partisipasi. Contoh: pool 600 token, tiga orang dengan poin 1, 2, dan 3 mendapat 100, 200, dan 300.",
-      "tokenPoolNote": "Terpisah, 10% komunitas setiap token tetap di pool token itu. Tidak dicampur dengan biaya PPL.",
-      "buybackNote": "100% dari biaya peluncuran token dan NFT (USDC/USDT) masuk ke pembelian kembali PPL publik. 30% dari biaya jaringan masuk ke pembelian kembali PPL publik (treasury 20% + likuiditas 10%). Sisa 70% masuk ke validator (30%), community pool (25%) dan Growth Pool (15%). Semuanya pada akhirnya kembali ke peserta — pembelian kembali dijalankan melalui multisig yang dipublikasikan dan terlihat di explorer.",
-      "launchFeeNote": "Meluncurkan token atau NFT memerlukan biaya protokol, dapat dibayar dengan PPL atau stablecoin yang didukung (USDC/USDT) — sesuai pilihan Anda. Gas selalu dibayar dengan PPL."
+      "communityPoolExample": "kolam komunitas dibagi di antara peserta aktif sesuai poin partisipasi. Contoh: kolam 600 aset, tiga orang dengan poin 1, 2, dan 3 mendapat 100, 200, dan 300.",
+      "tokenPoolNote": "Terpisah, 10% komunitas setiap aset tetap di kolam aset itu. Tidak dicampur dengan biaya PPL.",
+      "buybackNote": "100% dari biaya peluncuran aset dan NFT (USDC/USDT) masuk ke pembelian kembali PPL publik. 30% dari biaya jaringan masuk ke pembelian kembali PPL publik (treasury 20% + likuiditas 10%). Sisa 70% masuk ke validator (30%), community kolam (25%) dan Growth Pool (15%). Semuanya pada akhirnya kembali ke peserta — pembelian kembali dijalankan melalui multi-tanda tangan yang dipublikasikan dan terlihat di penjelajah.",
+      "launchFeeNote": "Meluncurkan aset atau NFT memerlukan biaya protokol, dapat dibayar dengan PPL atau stablecoin yang didukung (USDC/USDT) — sesuai pilihan Anda. Gas selalu dibayar dengan PPL."
     },
     {
       "id": "anti-bot",
@@ -115,12 +115,12 @@
       "title": "Bagian jujur",
       "bullets": [
         "Imbalan tidak tetap. Tanpa aktivitas tidak ada imbalan.",
-        "Harga token bisa naik, turun, atau nol.",
+        "Harga aset bisa naik, turun, atau nol.",
         "Ini partisipasi di jaringan, bukan investasi."
       ]
     }
   ],
   "ctaWallet": "Buat dompet",
-  "ctaCreate": "Luncurkan token",
+  "ctaCreate": "Luncurkan aset",
   "feeChartLabel": "Pembagian biaya jaringan"
 }

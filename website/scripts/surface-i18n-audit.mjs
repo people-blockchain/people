@@ -11,8 +11,8 @@ import { englishWordHits } from "./legal-untranslated.mjs";
 export const LANGS = ["en", "ru", "es", "pt", "fr", "de", "it", "tr", "vi", "id", "zh", "ar"];
 export const NON_EN = LANGS.filter((l) => l !== "en");
 
-/** Primary locales that must be 100% localized (PR #152 gate). */
-export const STRICT_GATE_LANGS = ["ru", "zh", "es"];
+/** Non-English site locales — full localization gate (surfaces, TS, litepaper). */
+export const STRICT_GATE_LANGS = NON_EN;
 
 /** Every surface with an `*-en.json` file under locales/surfaces. */
 export function listSurfaceIds() {
@@ -77,9 +77,11 @@ const LATIN_WORD = /\b[A-Za-z]{3,}\b/g;
 const LATIN_ALLOW =
   /^(?:PEOPLE|PPL|USDC|USDT|NFT|DAO|APR|Base|Telegram|WhatsApp|MetaMask|WalletConnect|Trust|Human|Passport|genesis|timelock|AMM|DEX|hex|Nonce|Email|Docker|Solidity|OpenZeppelin|Lavka|TON|Solana|Ethereum|Polygon|Tron)$/i;
 
-/** Obvious English spill in ru/zh: Latin tokens not on the brand allowlist. */
+const LATIN_LEAK_LANGS = new Set(["ru", "zh", "ar", "pt", "fr", "de", "it", "tr", "vi", "id"]);
+
+/** Obvious English spill: Latin tokens not on the brand allowlist. */
 export function latinLeaks(value, lang) {
-  if (lang !== "ru" && lang !== "zh") return [];
+  if (!LATIN_LEAK_LANGS.has(lang)) return [];
   const stripped = value.replace(/\{[^{}]+\}/g, " ").replace(/\{\{[^{}]+\}\}/g, " ");
   const words = stripped.match(LATIN_WORD) ?? [];
   return words.filter((w) => !LATIN_ALLOW.test(w) && englishWordHits(w).hits > 0);
@@ -136,6 +138,8 @@ export function isIdenticalAllowed(path, value, enValue) {
   if (/\.hello\[\d+\]$/.test(path) || /^hello\[\d+\]$/.test(path)) return true;
   if (path.endsWith("Formula") || path.endsWith("specsSub")) return true;
   if (path.includes(".hints.")) return true;
+  if (path.endsWith(".hint")) return true;
+  if (path.includes(".code") || path.endsWith(".code")) return true;
   if (/\.stations\[\d+\]$/.test(path) && /^[a-z][a-z0-9-]*$/.test(value.trim())) return true;
   if (value.trim() !== enValue.trim()) return false;
   const suffix = pathSuffix(path);

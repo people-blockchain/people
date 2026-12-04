@@ -8,7 +8,7 @@
   "hub": {
     "tag": "BUILDER NO-CODE",
     "title": "Builder no-code",
-    "subtitle": "Token, NFT, escrow, crowdfunding, contrats en langage clair et Lavka — des assistants qui existent déjà sur le testnet public.",
+    "subtitle": "Token, NFT, escrow, crowdfunding, contrats en langage clair et Lavka — des assistants qui existent déjà sur le réseau de test public.",
     "tokenCta": "Lancer un token",
     "nftCta": "Minter un NFT",
     "contractCta": "Créer un contrat",
@@ -19,11 +19,11 @@
     "crowdfundLead": "Modèle de crowdfunding exemple : fixez un objectif et collectez en PPL ou dans une stablecoin de test.",
     "lavkaLead": "Pass de fidélité et escrow marchand pour les commerces locaux.",
     "statusUnavailable": "Réseau temporairement indisponible",
-    "statusTestnet": "Testnet"
+    "statusTestnet": "Réseau de test"
   },
   "token": {
     "title": "Créer un jeton",
-    "lead": "Lancement standard Token Factory : nom, ticker, offre, image, puis payer les frais en PPL.",
+    "lead": "Lancement standard Token Factory : nom, symbole, offre, image, puis payer les frais en PPL.",
     "steps": [
       "Image",
       "Détails",
@@ -52,7 +52,7 @@
     "imageUrl": "Ou collez une URL d’image",
     "name": "Nom",
     "description": "Description",
-    "ticker": "Ticker",
+    "ticker": "Symbole",
     "supply": "Offre totale",
     "decimals": "Décimales",
     "review": "Vérifiez avant de payer",
@@ -87,7 +87,7 @@
     "payingStableFee": "Paiement des frais…",
     "creatingAfterStableFee": "Création…",
     "leftoverTitle": "Restes de courbe et invendus à 180 jours",
-    "leftoverHint": "Choisissez ce qui arrive aux tokens encore sur la courbe de liaison lors de sa migration vers l'AMM, ou si la courbe n'est pas épuisée dans les 180 jours. Jamais pour vous (le créateur) et jamais pour la trésorerie du protocole.",
+    "leftoverHint": "Choisissez ce qui arrive aux tokens encore sur la courbe de prix lors de sa migration vers l'AMM, ou si la courbe n'est pas épuisée dans les 180 jours. Jamais pour vous (le créateur) et jamais pour la trésorerie du protocole.",
     "leftoverBurnLabel": "Brûler (recommandé)",
     "leftoverBurnHint": "Par défaut. Les tokens restants et invendus sont brûlés définitivement.",
     "leftoverPoolLabel": "Vers le pool communautaire",
@@ -96,7 +96,7 @@
   },
   "tokenDescribe": {
     "title": "Décrivez avec vos mots",
-    "lead": "Aide optionnelle : nous proposons nom, ticker et offre. Vous vérifiez et signez vous-même.",
+    "lead": "Aide optionnelle : nous proposons nom, symbole et offre. Vous vérifiez et signez vous-même.",
     "placeholder": "Je veux un token pour mon canal café Telegram, 1 million de tokens pour que les abonnés soutiennent le canal.",
     "submit": "Remplir le formulaire",
     "busy": "Lecture…",
@@ -105,7 +105,7 @@
     "priceSpot": "≈ {{spot}} PPL par jeton entier",
     "priceExplain": "Le protocole fixe le prix de départ via les réserves virtuelles : {{virtual}} PPL ÷ {{curve}} jetons sur la courbe au lancement. Vous ne choisissez pas un prix en dollars directement.",
     "warnFundraising": "Aucun montant levé n'est garanti — seule la courbe et la demande comptent.",
-    "warnDollar": "Le prix en dollars n'est pas configurable ; l'offre est ajustée à la formule on-chain.",
+    "warnDollar": "Le prix en dollars n'est pas configurable ; l'offre est ajustée à la formule en chaîne.",
     "errorGeneric": "Impossible de lire la description. Réessayez ou remplissez les champs manuellement.",
     "errorRateLimited": "Trop de tentatives. Attendez une minute.",
     "errorTooShort": "Ajoutez un peu plus de détail (au moins une phrase).",
@@ -113,7 +113,7 @@
     "nftLead": "Aide optionnelle : nous proposons nom, description et mode collection. Vous vérifiez et mintez vous-même.",
     "nftPlaceholder": "Je veux un NFT de membre pour mon club café, une pièce unique nommée Coffee Club Pass.",
     "contractLead": "Aide optionnelle : nous proposons un modèle revu et des valeurs de constructeur. Vous compilez, vérifiez et déployez.",
-    "contractPlaceholder": "J’ai besoin d’un vesting linéaire de mon token vers un partenaire sur un an.",
+    "contractPlaceholder": "J’ai besoin d’un déblocage progressif linéaire de mon token vers un partenaire sur un an.",
     "contractTemplate": "Modèle suggéré : {{template}}",
     "discoverLead": "Aide optionnelle : nous proposons titre, idée, audience et raison du token. Vous vérifiez et envoyez.",
     "discoverPlaceholder": "Un projet de récompenses de quartier pour les commerces locaux avec un token communautaire.",

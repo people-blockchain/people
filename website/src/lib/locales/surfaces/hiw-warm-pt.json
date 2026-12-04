@@ -3,20 +3,20 @@
     "eyebrow": "PEOPLE Blockchain",
     "title": "Como o People funciona, em 1 minuto.",
     "lead": "Uma carteira, uma verificação de que você é uma pessoa, e depois pode lançar, fazer mint, trocar ou votar. Sem código e sem experiência em crypto.",
-    "betaBadge": "PEOPLE Mainnet Beta lança a 1 de dezembro de 2026.",
-    "saleNote": "PEOPLE Mainnet Beta lança a 1 de dezembro de 2026 — uma mainnet real em fase inicial, com limites até mais pessoas serem verificadas. Pague em USDC ou USDT na Base; o PPL é creditado na PEOPLE Mainnet Beta."
+    "betaBadge": "PEOPLE Mainnet Beta lança a 10 de dezembro de 2026.",
+    "saleNote": "PEOPLE Mainnet Beta lança a 10 de dezembro de 2026 — uma rede principal real em fase inicial, com limites até mais pessoas serem verificadas. Pague em USDC ou USDT na Base; o PPL é creditado na PEOPLE Mainnet Beta."
   },
   "steps": {
     "eyebrow": "Três passos",
-    "title": "O que uma pessoa comum faz de facto",
-    "lead": "Isto é todo o onboarding. O resto desta página é detalhe para os curiosos.",
+    "title": "O que uma pessoa comum faz na prática",
+    "lead": "Isto é toda a integração. O resto desta página é detalhe para os curiosos.",
     "items": [
       {
         "title": "Obtenha uma carteira em 30 segundos",
-        "body": "Abra o site no telemóvel ou no browser e crie uma carteira — frase de 12 palavras sem custódia (as chaves ficam no seu dispositivo).",
+        "body": "Abra o site no celular ou no browser e crie uma carteira — frase de 12 palavras sem custódia (as chaves ficam no seu dispositivo).",
         "note": "Sem app store, sem lição de frase-semente.",
-        "bodySocial": "Abra o site no telemóvel ou no browser e crie uma carteira — frase de 12 palavras sem custódia (as chaves ficam no seu dispositivo), ou início de sessão mais rápido com Google com chave encriptada sincronizada na nuvem.",
-        "bodyCloud": "Abra o site no telemóvel ou no browser e crie uma carteira — frase de 12 palavras sem custódia (as chaves ficam no seu dispositivo), ou início de sessão mais rápido com email com chave encriptada sincronizada na nuvem."
+        "bodySocial": "Abra o site no celular ou no browser e crie uma carteira — frase de 12 palavras sem custódia (as chaves ficam no seu dispositivo), ou início de sessão mais rápido com Google com chave encriptada sincronizada na nuvem.",
+        "bodyCloud": "Abra o site no celular ou no browser e crie uma carteira — frase de 12 palavras sem custódia (as chaves ficam no seu dispositivo), ou início de sessão mais rápido com email com chave encriptada sincronizada na nuvem."
       },
       {
         "title": "Prove que é humano",
@@ -42,7 +42,7 @@
     "bucketLabels": {
       "community": "Comunidade e recompensas",
       "validators": "Validadores",
-      "team": "Equipa",
+      "team": "Equipe",
       "treasury": "Tesouraria",
       "sale": "Venda comunitária",
       "liquidity": "Liquidez"
@@ -56,10 +56,10 @@
     "poolLabel": "Pool de validadores",
     "unit": "PPL",
     "shareLabel": "mais 30% de cada taxa de rede",
-    "yearsLabel": "PPL libertados por ano",
+    "yearsLabel": "PPL liberados por ano",
     "yearLabel": "Ano {{n}}",
     "pctLabel": "{{pct}}% da oferta total",
-    "scheduleNote": "Os anos 1–4 libertam 60M, 50M, 50M e 40M PPL do pool de 200M. Nada é mintado para pagar.",
+    "scheduleNote": "Os anos 1–4 liberam 60M, 50M, 50M e 40M PPL do pool de 200M. Nada é mintado para pagar.",
     "feeNote": "Para além do calendário, os validadores recebem 30% de cada taxa de rede, repartido a cada bloco."
   },
   "fees": {
@@ -77,7 +77,7 @@
     "points": [
       {
         "title": "A curva define o preço desde o primeiro trade",
-        "body": "Não há ronda privada nem preço pré-definido. O token começa numa bonding curve, por isso a primeira compra define o preço que todos veem."
+        "body": "Não há ronda privada nem preço pré-definido. O token começa numa curva de preços, por isso a primeira compra define o preço que todos veem."
       },
       {
         "title": "10% vai para o pool comunitário desse token — garantido",
@@ -93,22 +93,22 @@
       },
       {
         "title": "Quota de referência opcional",
-        "body": "No lançamento, o criador pode optar por um programa de referência do emissor: por defeito 5% da oferta (máximo 10%) pode ser reservado para recompensas de convite, com bounty de convite por defeito de 5% da compra do convidado. Desligado até o criador optar."
+        "body": "No lançamento, o criador pode optar por um programa de referência do emissor: por defeito 5% da oferta (máximo 10%) pode ser reservado para recompensas de convite, com incentivo de convite por defeito de 5% da compra do convidado. Desligado até o criador optar."
       }
     ],
-    "curveCaption": "Preço ao longo da bonding curve",
+    "curveCaption": "Preço ao longo da curva de preços",
     "curveStartLabel": "Primeiro trade",
     "curveEndLabel": "Esgotado",
     "curveNote": "Forma ilustrativa da curva — é assim que o mecanismo funciona, não uma previsão de preço."
   },
   "founders": {
-    "eyebrow": "Million Founders",
+    "eyebrow": "Um milhão de fundadores",
     "title": "Chegue cedo e traga a sua gente",
     "lead": "Números de fundador ainda abertos. Dois níveis de referência, e só contam pessoas ativas.",
     "bullets": [
       "Dois níveis: ganha com os seus convidados e uma parte menor dos deles.",
       "Contas inativas não ganham nada — cem contas falsas ganham cem vezes zero.",
-      "Recompensas com vesting: 10% líquido de imediato, o resto em fatias semanais em 52 semanas."
+      "Recompensas com desbloqueio gradual: 10% líquido de imediato, o resto em fatias semanais em 52 semanas."
     ],
     "cta": "Tornar-se fundador",
     "href": "/founders"
@@ -118,8 +118,8 @@
     "title": "Respostas diretas",
     "items": [
       {
-        "q": "Isto é mainnet?",
-        "a": "PEOPLE Mainnet Beta lança a 1 de dezembro de 2026. É a mainnet real PEOPLE em fase inicial, com limites até mais pessoas serem verificadas. Paga em USDC ou USDT na Base e o PPL é creditado na PEOPLE Mainnet Beta."
+        "q": "Isto é rede principal?",
+        "a": "PEOPLE Mainnet Beta lança a 10 de dezembro de 2026. É a rede principal real PEOPLE em fase inicial, com limites até mais pessoas serem verificadas. Paga em USDC ou USDT na Base e o PPL é creditado na PEOPLE Mainnet Beta."
       },
       {
         "q": "Preciso de saber programar?",

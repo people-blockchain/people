@@ -2,7 +2,7 @@
   "title": "Beispiel-Vertragsvorlagen",
   "lead": "Beispielverträge, bereit zum Lesen und Bereitstellen. Prüfen Sie den Quellcode und stellen Sie ihn direkt aus Ihrer verbundenen Wallet bereit.",
   "notDeployed": "Noch nicht bereitgestellt",
-  "testnetAddress": "Adresse im Testnet",
+  "testnetAddress": "Adresse im Testnetz",
   "viewSource": "Quellcode anzeigen",
   "hideSource": "Quellcode ausblenden",
   "copy": "Kopieren",
@@ -26,7 +26,7 @@
       "description": "Ein Käufer hinterlegt PPL für einen Verkäufer. Ein neutraler Schiedsrichter kann die Mittel an den Verkäufer freigeben oder dem Käufer erstatten; der Käufer kann die Freigabe auch vorzeitig auslösen. Unterstützt sowohl natives PPL als auch einen Test-Stablecoin (tUSDC/tUSDT)."
     },
     "vesting": {
-      "title": "Vesting-Timelock",
+      "title": "Freischaltung-Zeitsperre",
       "description": "Sperrt PPL für einen einzigen Begünstigten und gibt sie linear zwischen einem Start- und einem Endzeitpunkt frei."
     },
     "crowdfund": {
@@ -59,7 +59,7 @@
   "faucetDone": "Geprägt",
   "faucetBalance": "Guthaben: {amount} {symbol}",
   "faucetLimitHint": "Limit: bis zu 1000 Token pro 24 Stunden.",
-  "faucetCooldown": "Du hast das 24-Stunden-Limit des Faucets erreicht. Versuch es später erneut.",
+  "faucetCooldown": "Sie haben das 24-Stunden-Limit des Faucets erreicht. Versuchen Sie es später erneut.",
   "approveDepositLead": "Zwei Wallet-Transaktionen: zuerst den Token freigeben (approve), dann einzahlen.",
   "approveAndDeposit": "Freigeben & einzahlen",
   "approving": "Wird freigegeben…",

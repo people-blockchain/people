@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "title": "Đội ngũ và minh bạch | PEOPLE Blockchain",
+    "description": "PEOPLE Blockchain được tài trợ thế nào: không vốn mạo hiểm, nhóm lõi nhỏ, cung cố định 1 tỷ PPL, kho bạc đa chữ ký 2/3, rà soát bảo mật bằng AI (Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon); chưa có kiểm toán bên ngoài."
+  },
+  "hero": {
+    "eyebrow": "MINH BẠCH",
+    "title": "Đội ngũ và minh bạch",
+    "lead": "Ai đứng sau PEOPLE, dự án được tài trợ ra sao và điều gì ai cũng có thể xác minh trên chuỗi. Không tên hay mặt đội ngũ — chỉ sự thật có thể kiểm chứng.",
+    "secondaryCta": "Xem trình khám phá"
+  },
+  "investors": {
+    "eyebrow": "TÀI TRỢ",
+    "title": "Không nhà đầu tư",
+    "body": "PEOPLE Blockchain không có vốn mạo hiểm hay nhà đầu tư tư nhân. Phát triển tự tài trợ và không có phân bổ cho nhà đầu tư sớm: không ai giữ PPL vì tiền đầu tư trước khi ra mắt.",
+    "points": [
+      "Không vòng VC hay bán riêng cho quỹ.",
+      "Đội ngũ tự chi trả phát triển.",
+      "Không phân bổ nhà đầu tư sớm trong chia genesis."
+    ]
+  },
+  "team": {
+    "eyebrow": "ĐỘI NGŨ",
+    "title": "Nhóm lõi nhỏ",
+    "body": "Một nhóm lõi nhỏ làm việc dưới tên dự án, không dưới tên cá nhân. Điều này bảo vệ người làm việc và giúp đánh giá dự án bằng sản phẩm, không bằng khuôn mặt trên ảnh.",
+    "points": [
+      "Thành viên đội ngũ giữ riêng tư vì an toàn.",
+      "Niềm tin ở đây không dựa vào biết mặt ai.",
+      "Mọi tuyên bố trên trang này trỏ tới dữ liệu bạn tự kiểm tra được."
+    ]
+  },
+  "tokenomics": {
+    "eyebrow": "TOKENOMICS",
+    "title": "Cung cố định, chia cố định",
+    "lead": "Tổng cung cố định: một tỷ PPL. Chia genesis sáu nhóm giống trang tokenomics:",
+    "supplyLabel": "Tổng cung",
+    "supplyValue": "1.000.000.000 PPL",
+    "splitTitle": "Chia genesis",
+    "splitLead": "Phần của cung cố định một tỷ tại genesis mạng chính.",
+    "bucketNote": "Tên nhóm lấy từ trang tokenomics — không thêm con số riêng ở đây.",
+    "vestTitle": "Mở khóa dần đội ngũ",
+    "vestBody": "Phần đội ngũ thanh khoản 0% khi ra mắt: chờ 6 tháng rồi mở khóa tuyến tính 18 tháng (tổng 24 tháng).",
+    "vestSplit": {
+      "genesis": "Khi ra mắt",
+      "genesisPct": "0%",
+      "remainder": "Chờ 6 tháng, sau đó tuyến tính 18 tháng",
+      "remainderPct": "100%"
+    },
+    "linkCta": "Tokenomics đầy đủ"
+  },
+  "treasury": {
+    "eyebrow": "KHO BẠC",
+    "title": "Kho bạc và chi tiêu",
+    "body": "Kho bạc phí mạng là đa chữ ký 2/3 trên mạng PEOPLE; mọi chi tiêu hiện trên trình khám phá. Doanh thu bán vào đa chữ ký dự án trên Base, công bố trước khi mở bán.",
+    "points": [
+      "Địa chỉ ký đa chữ ký được công bố trước khi mở bán.",
+      "Mọi giao dịch chi từ kho bạc là bản ghi công khai trên trình khám phá.",
+      "Không có gì chuyển im lặng: ai cũng đọc được chi tiêu kho bạc."
+    ]
+  },
+  "audit": {
+    "eyebrow": "RÀ SOÁT BẢO MẬT",
+    "title": "Rà soát bảo mật",
+    "body": "Được rà soát bởi mô hình AI: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (do đội dự án chạy). Đây không phải kiểm toán bảo mật. Chưa có kiểm toán bên ngoài. Thưởng lỗi: báo lỗ hổng bằng nút lỗi trên mọi trang.",
+    "placeholderTitle": "Báo cáo kiểm toán bên thứ ba",
+    "placeholderBody": "Báo cáo kiểm toán bảo mật bên thứ ba sẽ đăng tại đây khi có. Trước đó, không trang nào trên site tuyên bố kết quả kiểm toán bên ngoài."
+  },
+  "launch": {
+    "eyebrow": "KẾ HOẠCH RA MẮT",
+    "title": "Một triệu người sáng lập, mạng thử nghiệm, PEOPLE Mainnet Beta",
+    "lead": "Thứ tự cố định; mỗi bước chỉ mở khi bước trước hoàn tất.",
+    "steps": [
+      {
+        "title": "Mạng thử nghiệm công khai có điểm",
+        "body": "Mạng đã mở cho mọi người. Người sáng lập nhận số, mời người và kiếm điểm cho hành động thật trên mạng thử nghiệm."
+      },
+      {
+        "title": "1.000 người đã xác minh",
+        "body": "Chuyển giữa người trên PEOPLE Mainnet Beta mở sau khoảng 1.000 người tham gia đã xác minh."
+      },
+      {
+        "title": "Kho bạc đa chữ ký",
+        "body": "Kho bạc phí mạng là đa chữ ký 2/3 để chi tiêu hiện trên trình khám phá."
+      },
+      {
+        "title": "PEOPLE Mainnet Beta và bán PPL",
+        "body": "Bán PPL mở ngày 10 tháng 12 năm 2026 là PEOPLE Mainnet Beta: trả bằng USDC hoặc USDT trên Base (PplCurveHub) và PPL được ghi có ngay trên PEOPLE Mainnet Beta. Chuyển giữa người mở sau khoảng 1.000 người đã xác minh."
+      }
+    ]
+  },
+  "community": {
+    "eyebrow": "CỘNG ĐỒNG",
+    "title": "Bộ đếm cộng đồng",
+    "lead": "Số trực tiếp đọc từ mạng và cơ sở người sáng lập. Bộ đếm ẩn khi nguồn không sẵn — không gì trên trang này là giả lập.",
+    "verified": "Người đã xác minh",
+    "countries": "Quốc gia",
+    "tokens": "PPL đã tạo",
+    "nfts": "NFT đã tạo",
+    "hidden": "Hiện không khả dụng"
+  },
+  "ambassadors": {
+    "eyebrow": "ĐẠI SỨ",
+    "title": "Đại sứ hàng đầu",
+    "lead": "Người sáng lập xếp theo số người đã xác minh họ mời. Tên và avatar chỉ cho ai chọn hiển thị.",
+    "empty": "Chưa có lời mời đã xác minh — danh sách xuất hiện khi có dữ liệu.",
+    "rank": "Hạng",
+    "founder": "Người sáng lập",
+    "wallet": "Ví",
+    "invites": "Lời mời đã xác minh",
+    "ambassadorBadge": "Đại sứ"
+  },
+  "search": {
+    "eyebrow": "TÌM NGƯỜI SÁNG LẬP",
+    "title": "Tìm người sáng lập",
+    "lead": "Tìm theo số hoặc địa chỉ ví.",
+    "placeholder": "Số người sáng lập hoặc địa chỉ 0x",
+    "button": "Tìm",
+    "notFound": "Không có người sáng lập khớp số hoặc địa chỉ đó.",
+    "error": "Tìm kiếm hiện không khả dụng.",
+    "founderLabel": "Số người sáng lập",
+    "walletLabel": "Ví",
+    "countryLabel": "Quốc gia",
+    "registeredLabel": "Đăng ký",
+    "privateNote": "Người này chưa bật hiển thị tên và avatar."
+  },
+  "report": {
+    "eyebrow": "BÁO CÁO THÁNG",
+    "title": "Báo cáo cộng đồng hàng tháng",
+    "lead": "Tạo từ dữ liệu mạng cho tháng bạn chọn.",
+    "monthLabel": "Tháng",
+    "growthLabel": "Tăng trưởng",
+    "countriesLabel": "Quốc gia hàng đầu",
+    "launchedLabel": "Đã ra mắt gì",
+    "newPeople": "người đã xác minh mới",
+    "launches": "lần ra mắt ghi nhận",
+    "nothing": "Chưa có ghi nhận cho tháng này.",
+    "error": "Báo cáo hiện không khả dụng."
+  }
+}

@@ -37,11 +37,11 @@
   "factory": "Criar um token ou NFT",
   "submitted": "A transação foi aceite pelo nó.",
   "error": "Não foi possível concluir",
-  "testnet": "Testnet",
+  "testnet": "Rede de testes",
   "minPassword": "Use pelo menos 8 caracteres.",
-  "faucet": "Obter PPL de testnet",
-  "faucetHint": "Apenas faucet de testnet — sem valor real. Com limite de ritmo.",
-  "faucetOk": "PPL de testnet enviados para este endereço.",
+  "faucet": "Obter PPL da rede de testes",
+  "faucetHint": "Apenas torneira da rede de testes — sem valor real. Com limite de ritmo.",
+  "faucetOk": "PPL de rede de testes enviados para este endereço.",
   "createdConnected": "Carteira criada e ligada à rede.",
   "registrationPending": "A ligar à rede — tentaremos de novo automaticamente.",
   "networkChecking": "A conectar…",
@@ -50,7 +50,7 @@
   "signInGoogle": "Continuar",
   "signInMagicCta": "Continuar",
   "signInEmailLabel": "E-mail",
-  "signInEmailPlaceholder": "you@example.com",
+  "signInEmailPlaceholder": "voce@exemplo.com",
   "signInDivider": "Ou use uma senha neste dispositivo",
   "signInOpening": "Abrindo sua PEOPLE Wallet…",
   "signInUnavailable": "O login na carteira por conta não está disponível nesta implantação.",
@@ -65,5 +65,5 @@
   "signInHeadingCloud": "Entrar com e-mail",
   "signInGoogleCloud": "Continuar com e-mail",
   "signInMagicCtaCloud": "Send login link",
-  "faucetExternalLink": "PEOPLE Blockchain testnet · PPL · 97401 ↗"
+  "faucetExternalLink": "Rede de testes PEOPLE Blockchain · PPL · 97401 ↗"
 }

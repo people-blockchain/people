@@ -84,10 +84,13 @@ test("OG metadata: absolute https 1200x630 image, canonical url without ref, twi
   }
   const foundersRu = og.buildPageMetadata("founders", "ru");
   const foundersEn = og.buildPageMetadata("founders", "en");
-  assert.equal(foundersRu.openGraph.description, foundersEn.openGraph.description);
-  assert.equal(foundersRu.openGraph.title, foundersEn.openGraph.title);
-  assert.doesNotMatch(JSON.stringify(foundersRu), /[Ѐ-ӿ]/);
-  assert.ok(foundersRu.openGraph.images[0].url.endsWith("/og-image.jpg"));
+  assert.notEqual(foundersRu.openGraph.description, foundersEn.openGraph.description);
+  assert.notEqual(foundersRu.openGraph.title, foundersEn.openGraph.title);
+  assert.match(foundersRu.openGraph.description, /[Ѐ-ӿ]/);
+  assert.match(foundersRu.openGraph.title, /[Ѐ-ӿ]/);
+  assert.ok(foundersRu.openGraph.images[0].url.endsWith("/og-image-ru.jpg"));
+  const foundersEs = og.buildPageMetadata("founders", "es");
+  assert.match(foundersEs.openGraph.description, /fundador|red de prueba/i);
 });
 
 test("OG images are under 300 KB", () => {

@@ -1,6 +1,6 @@
 {
   "title": "Invitez des personnes — prime de parrainage",
-  "lead": "Pour votre invité direct : 100. Pour les personnes que votre invité amène : 30. Payé depuis le pool Million Founders, sans nouvelles pièces.",
+  "lead": "Pour votre invité direct : 100. Pour les personnes que votre invité amène : 30. Payé depuis le pool Un million de fondateurs, sans nouvelles pièces.",
   "preliminary": "Préliminaire : les valeurs de points, le taux PPL par point et le budget de saison peuvent changer avant PEOPLE Mainnet Beta. Ce n'est pas une promesse de revenu.",
   "linkLabel": "Votre lien de parrainage",
   "copy": "Copier le lien",
@@ -18,7 +18,7 @@
   "activeRules": [
     "Vérifié via le bot téléphone Telegram ou Human Passport.",
     "Portefeuille créé.",
-    "Au moins une action réelle sur le testnet : swap, stake, pool, NFT, lancement de token ou vote governance.",
+    "Au moins une action réelle sur le réseau de test : échange, délégation, pool, NFT, lancement de token ou vote gouvernance.",
     "L'inscription seule rapporte 0 point."
   ],
   "extraTitle": "Points supplémentaires liés à l'activité de l'invité",
@@ -47,13 +47,13 @@
   "statusInactive": "Inactif",
   "statusBot": "Exclu",
   "needsVerification": "vérification requise",
-  "vestingTitle": "Vesting",
-  "vestingBody": "PPL de parrainage : 10 % liquides immédiatement, 90 % se débloquent chaque semaine sur 12 mois (52 semaines). Chaque crédit vesting à partir du jour du crédit.",
+  "vestingTitle": "Déblocage progressif",
+  "vestingBody": "PPL de parrainage : 10 % liquides immédiatement, 90 % se débloquent chaque semaine sur 12 mois (52 semaines). Chaque crédit déblocage progressif à partir du jour du crédit.",
   "vestingTotal": "Crédité",
   "vestingVested": "Débloqué à ce jour",
   "vestingClaimed": "Réclamé",
   "vestingClaimable": "Disponible à réclamer",
-  "vestingNote": "Les réclamations sont enregistrées dans le registre du programme. Le paiement PPL intervient une fois la distribution mainnet active.",
+  "vestingNote": "Les réclamations sont enregistrées dans le registre du programme. Le paiement PPL intervient une fois la distribution réseau principal active.",
   "claimButton": "Réclamer le débloqué",
   "claiming": "Réclamation…",
   "claimedOk": "Réclamation enregistrée.",
@@ -63,7 +63,7 @@
   "loadError": "Impossible de charger les données de parrainage.",
   "launchTitle": "Programme de parrainage émetteur (optionnel)",
   "launchLabel": "Ajouter +{{pct}} % de l'offre pour mon propre programme de parrainage",
-  "launchHint": "Désactivé par défaut. En plus de la part communautaire obligatoire du token. Payé aux parrains sur les achats de ce token par leurs invités, mêmes deux niveaux (L2 = 30 % de L1), même vesting. Comptabilité off-chain sur ce testnet ; la part réservée provient de votre propre allocation.",
+  "launchHint": "Désactivé par défaut. En plus de la part communautaire obligatoire du token. Payé aux parrains sur les achats de ce token par leurs invités, mêmes deux niveaux (L2 = 30 % de L1), même déblocage progressif. Comptabilité hors chaîne sur ce réseau de test ; la part réservée provient de votre propre allocation.",
   "launchRegistered": "Programme de parrainage enregistré pour ce token.",
   "launchFailed": "Le token a été créé, mais le programme de parrainage n'a pas pu être enregistré."
 }

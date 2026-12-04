@@ -8,9 +8,9 @@
     "lead": "Um agente é um software que pode enviar transações de uma carteira compartilhada — apenas dentro das regras que sua comunidade define e aprova."
   },
   "liveAgent": {
-    "badge": "Ativo em testnet",
+    "badge": "Ativo em rede de testes",
     "title": "Agente comunitário nº 1",
-    "lead": "Um CommunityAgentWallet v2 real já está gastando pequenas quantias on-chain, dentro de limites rígidos que qualquer pessoa pode verificar.",
+    "lead": "Um CommunityAgentWallet v2 real já está gastando pequenas quantias na cadeia, dentro de limites rígidos que qualquer pessoa pode verificar.",
     "walletLabel": "Carteira",
     "executorLabel": "Executor",
     "guardianLabel": "Guardião (congelamento instantâneo)",
@@ -24,12 +24,12 @@
     "amountLabel": "Valor",
     "recipientLabel": "Destinatário",
     "timeLabel": "Hora",
-    "viewTx": "Ver no explorer"
+    "viewTx": "Ver no explorador"
   },
   "sections": {
     "how": {
       "title": "Como funciona",
-      "body": "A comunidade financia uma carteira inteligente compartilhada. Um agente de IA propõe pagamentos — para grants, ferramentas ou serviços. Todo gasto precisa respeitar limites diários e semanais e uma lista de endereços permitidos. Os detentores do token podem mudar as regras por votação. Nada acontece em segredo: cada ação tem um hash que você pode abrir no explorer."
+      "body": "A comunidade financia uma carteira inteligente compartilhada. Um agente de IA propõe pagamentos — para grants, ferramentas ou serviços. Todo gasto precisa respeitar limites diários e semanais e uma lista de endereços permitidos. Os detentores do token podem mudar as regras por votação. Nada acontece em segredo: cada ação tem um hash que você pode abrir no explorador."
     },
     "limits": {
       "title": "Limites e votação",
@@ -44,7 +44,7 @@
         },
         {
           "title": "Voto do Governor",
-          "text": "Mudar os limites, a lista permitida ou o próprio agente exige uma votação on-chain do token."
+          "text": "Mudar os limites, a lista permitida ou o próprio agente exige uma votação na cadeia do token."
         },
         {
           "title": "Congelamento de emergência",
@@ -64,7 +64,7 @@
           "text": "Planejamos publicar como contamos um «agente ativo» (por exemplo, uma carteira com ao menos uma transação de saída por dia) para que qualquer pessoa possa reproduzir os números."
         },
         {
-          "title": "Não é um lançador de memecoins",
+          "title": "Não é um lançador de moedas meme",
           "text": "Agentes são para trabalho real da comunidade — não para lançar tokens de brincadeira."
         }
       ]
@@ -78,12 +78,12 @@
           "body": "Avisos antes de transferências e contratos arriscados, para o dia a dia."
         },
         {
-          "title": "Resumos de IA sobre votos de governance",
-          "body": "Explicações curtas e neutras de votos on-chain no site."
+          "title": "Resumos de IA sobre votos de governação",
+          "body": "Explicações curtas e neutras de votos na cadeia no site."
         },
         {
           "title": "Registro de agentes ERC-8004 / pagamentos x402",
-          "body": "Registro on-chain de agentes e trilhos de pagamento compatíveis com padrões emergentes."
+          "body": "Registro na cadeia de agentes e trilhos de pagamento compatíveis com padrões emergentes."
         }
       ]
     }
@@ -103,8 +103,8 @@
         "body": "Limites, listas permitidas e congelamentos só mudam por votação do token."
       },
       {
-        "title": "Visível no explorer",
-        "body": "Todo pagamento é on-chain — a mesma transparência de qualquer outra carteira."
+        "title": "Visível no explorador",
+        "body": "Todo pagamento é na cadeia — a mesma transparência de qualquer outra carteira."
       },
       {
         "title": "Feito para grupos",
@@ -133,12 +133,12 @@
       {
         "id": "confirm",
         "title": "Rede",
-        "body": "A rede confirma on-chain."
+        "body": "A rede confirma na cadeia."
       },
       {
         "id": "result",
         "title": "Resultado",
-        "body": "O resultado volta ao utilizador."
+        "body": "O resultado volta ao usuário."
       }
     ]
   }

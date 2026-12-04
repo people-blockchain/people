@@ -38,7 +38,7 @@
       {
         "id": "trade",
         "label": "Im Token/PPL-Pool handeln",
-        "sub": "Fairer Preis ab dem ersten Swap"
+        "sub": "Fairer Preis ab dem ersten Tausch"
       }
     ],
     "ctaWalletAuth": "Wallet erstellen",
@@ -48,7 +48,7 @@
     {
       "id": "creators",
       "title": "Für Creator",
-      "body": "Start in einer Minute: Name, Ticker, Bild, fertig. Eine eingebaute Bonding Curve bepreist ab dem ersten Trade – ohne Market Maker oder Presale. Ihr Anteil vestet über 180 Tage, damit die Community weiß, dass Sie nicht alles sofort verkaufen."
+      "body": "Start in einer Minute: Name, Kürzel, Bild, fertig. Eine eingebaute Preiskurve bepreist ab dem ersten Trade – ohne Market Maker oder Presale. Ihr Anteil vestet über 180 Tage, damit die Community weiß, dass Sie nicht alles sofort verkaufen."
     },
     {
       "id": "community",
@@ -58,7 +58,7 @@
     {
       "id": "everyone",
       "title": "Für alle",
-      "body": "Sie brauchen nur Handy oder Browser. Keine Mining-Rigs, kein großer Stake. Wallet in 30 Sekunden anlegen und im Testnet ausprobieren."
+      "body": "Sie brauchen nur Handy oder Browser. Keine Mining-Rigs, kein großer Delegation. Wallet in 30 Sekunden anlegen und im Testnetz ausprobieren."
     },
     {
       "id": "contracts",
@@ -71,7 +71,7 @@
   "footerCta": {
     "title": "PEOPLE Mainnet Beta · Startet am 10. Dezember",
     "body": "Seien Sie früh dabei, brechen Sie Dinge, sagen Sie uns, was nervt.",
-    "cta": "Im Testnet starten"
+    "cta": "im Testnetz starten"
   },
   "notInvestmentDisclaimer": "Das ist Teilnahme an einem Netzwerk, keine Anlage.",
   "visuals": {
@@ -105,12 +105,12 @@
         "body": "Grants, Abonnements und Dienstleistungen — innerhalb der von der Community festgelegten Limits."
       },
       {
-        "title": "Regeln, über die du abstimmen kannst",
+        "title": "Regeln, über die Sie abstimmen können",
         "body": "Limits, Allow-Lists und Einfrierungen ändern sich nur per Token-Abstimmung."
       },
       {
-        "title": "Sichtbar im Explorer",
-        "body": "Jede Auszahlung ist on-chain — dieselbe Transparenz wie bei jeder anderen Wallet."
+        "title": "Sichtbar im Blockexplorer",
+        "body": "Jede Auszahlung ist in der Kette — dieselbe Transparenz wie bei jeder anderen Wallet."
       },
       {
         "title": "Gebaut für Gruppen",
@@ -121,7 +121,7 @@
   },
   "foundersTeaser": {
     "eyebrow": "Eine Million Gründer",
-    "lead": "Verifizierte Teilnehmer erhalten ihre Nummer, einen Früheinstiegsbonus und Aktivitätspunkte im PEOPLE Blockchain-Testnet.",
+    "lead": "Verifizierte Teilnehmer erhalten ihre Nummer, einen Früheinstiegsbonus und Aktivitätspunkte im PEOPLE-Blockchain-Testnetz.",
     "cta": "Gründer werden",
     "href": "/founders",
     "titleWithNumber": "Werde Gründer Nr. {{n}} vor der PEOPLE Mainnet Beta",

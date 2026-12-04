@@ -5,6 +5,7 @@
   "searchHint": "Adres, işlem kimliği veya blok yüksekliği",
   "blocks": "Bloklar",
   "transactions": "İşlemler",
+  "recentTransactionsEmpty": "Son 40 blokta işlem yok.",
   "tokens": "Tokenlar",
   "nfts": "NFT’ler",
   "contracts": "Sözleşmeler",
@@ -18,7 +19,7 @@
   "amount": "Tutar",
   "fee": "Ücret",
   "empty": "Henüz gösterilecek bir şey yok.",
-  "testnet": "Testnet",
+  "testnet": "Test ağı",
   "notFound": "Bu düğümde bulunamadı (geçmiş budanmış olabilir).",
   "owner": "Sahip",
   "creator": "Oluşturan",
@@ -39,10 +40,10 @@
   "success": "Başarılı",
   "failed": "Başarısız",
   "collection": "Koleksiyon",
-  "tokenId": "Token kimliği",
+  "tokenId": "jeton kimliği",
   "minted": "Basılan",
   "totalSupply": "Toplam arz",
   "mintPrice": "Basım fiyatı",
   "pplBalance": "PPL bakiyesi",
-  "memo": "Not"
+  "memo": "İşlem notu"
 }

@@ -13,8 +13,7 @@
     ],
     "headlineAccent": "Il 10% va alla tua gente, non alle balene.",
     "headlineAccentLines": [
-      "Il 10% va alla tua gente,",
-      "non alle balene."
+      "Il 10% di ogni token va alla tua community, garantito."
     ],
     "sub": "Senza codice, senza competenze crypto. Basta un telefono o un browser: crea un wallet in 30 secondi.",
     "pitchLine": "Una blockchain per le persone comuni: il tuo token, tessere NFT del club e raccogliere fondi per un'idea — senza codice.",
@@ -23,7 +22,7 @@
     "card": {
       "badge": "Esempio",
       "tokenName": "Il token della tua community",
-      "ticker": "TICKER",
+      "ticker": "SIMBOLO",
       "price": "$0.005"
     },
     "stages": [
@@ -35,7 +34,7 @@
       {
         "id": "token",
         "label": "Il tuo token va live",
-        "sub": "Nome e ticker — la curva fissa il prezzo."
+        "sub": "Nome e simbolo — la curva fissa il prezzo."
       },
       {
         "id": "share",
@@ -56,7 +55,7 @@
       "minutes": "min",
       "seconds": "sec",
       "dateLabel": "Apre",
-      "open": "Mainnet Beta è attiva."
+      "open": "La beta della rete principale è attiva."
     }
   },
   "community": {
@@ -64,7 +63,7 @@
     "title": "Il 10% di ogni nuovo token va alla tua gente — garantito",
     "lead": "Al lancio il creatore può anche inviare l'invenduto sulla curva (fino a ~17 %) al pool invece di bruciarlo — fino al 27 % in totale.",
     "statLabel": "dell'offerta di ogni nuovo token va al suo pool della community",
-    "statNote": "Il pool è governato dal timelock PEOPLE e pagato a persone verificate nel tempo, non subito; non è una promessa di rendimento.",
+    "statNote": "Il pool è governato dal blocco temporale PEOPLE e pagato a persone verificate nel tempo, non subito; non è una promessa di rendimento.",
     "footnote": "Le commissioni di rete sono divise separatamente: {{community}}% al pool della community, {{validators}}% ai validatori.",
     "cta": "Dove vanno le commissioni",
     "href": "/how-it-works#hiw-fees"
@@ -78,7 +77,7 @@
       {
         "id": "token",
         "title": "Lancia il token del tuo club o community in un minuto",
-        "body": "Scegli un nome, un ticker, un'immagine e un'offerta. Paga il lancio in PPL e il token è live sulla sua bonding curve.",
+        "body": "Scegli un nome, un simbolo, un'immagine e un'offerta. Paga il lancio in PPL e il token è live sulla sua curva di prezzo.",
         "href": "/create/token"
       },
       {
@@ -128,7 +127,7 @@
   },
   "foundersTeaser": {
     "eyebrow": "Un milione di fondatori",
-    "title": "I posti Founding 1,000 sono aperti",
+    "title": "I posti Programma fondatori 1.000 sono aperti",
     "titleWithNumber": "Il founder #{{n}} è il prossimo",
     "lead": "Prenota ora un posto da founder. Elenco e ordine restano sigillati finché non si consolidano 1.000 wallet verificati.",
     "cta": "Diventa founder",
@@ -148,16 +147,16 @@
     "title": "Rete PEOPLE, live",
     "blockHeight": "Altezza del blocco",
     "chainLabel": "Chain",
-    "explorer": "Apri l'explorer",
+    "explorer": "Apri l'esploratore",
     "unavailable": "L'altezza del blocco non è disponibile in questo momento.",
     "collecting": "Lettura della rete…",
     "note": "Blocchi live dalla rete PEOPLE."
   },
   "final": {
-    "title": "PEOPLE Mainnet Beta apre il 10 dicembre. Blocca in anticipo il tuo posto in Founding 1,000.",
+    "title": "PEOPLE Mainnet Beta apre il 10 dicembre. Blocca in anticipo il tuo posto in Programma fondatori 1.000.",
     "body": "Ogni segnalazione di bug e ogni domanda confusa va dritta in quello che costruiamo dopo.",
     "ctaWallet": "Crea un wallet gratis",
-    "ctaExplore": "Guarda l'explorer",
+    "ctaExplore": "Guarda l'esploratore",
     "socialLabel": "Seguici",
     "ctaFounder": "Ottieni il mio numero da founder — gratis"
   }

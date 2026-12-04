@@ -8,20 +8,20 @@
     "done": "Attivo",
     "in_progress": "In corso",
     "planned_unapproved": "Pianificato",
-    "live_on_testnet": "In testnet",
+    "live_on_testnet": "In rete di test",
     "proposed_pending_vote": "Proposto / voto in sospeso"
   },
   "sectionTitles": {
     "done": "Attivo",
     "in_progress": "In corso",
     "planned_unapproved": "Pianificato",
-    "live_on_testnet": "In testnet",
+    "live_on_testnet": "In rete di test",
     "proposed_pending_vote": "Proposto / voto in sospeso"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "Testnet PEOPLE Blockchain (EVM)",
-      "summary": "Evoluzione del testnet PEOPLE Blockchain su EVM. Fase 1 (chain/) in corso; il testnet pubblico attuale è ancora sul nodo legacy people-node con RPC in sola lettura."
+      "title": "Rete di test PEOPLE Blockchain (EVM)",
+      "summary": "Evoluzione del rete di test PEOPLE Blockchain su EVM. Fase 1 (chain/) in corso; il rete di test pubblico attuale è ancora sul nodo legacy people-node con RPC in sola lettura."
     },
     "genesis-snapshot-0x": {
       "title": "Estado en genesis",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: fábrica, curva, AMM, NFT",
-      "summary": "I moduli di protocollo funzionano già sul nodo testnet; l'obiettivo è Solidity auditato sul testnet PEOPLE Blockchain, con AMM stile Uniswap V2."
+      "summary": "I moduli di protocollo funzionano già sul nodo rete di test; l'obiettivo è Solidity auditato sul rete di test PEOPLE Blockchain, con AMM stile Uniscambio V2."
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
@@ -53,7 +53,7 @@
     },
     "community-ai-agent-wallet": {
       "title": "Agenti IA della community",
-      "summary": "Tesoro multisig con limiti, whitelist e modifiche solo per voto — visibile nell’explorer."
+      "summary": "Tesoro multifirma con limiti, lista consentita e modifiche solo per voto — visibile nell’esploratore."
     },
     "oz-contract-builder": {
       "title": "Constructor de contratos",
@@ -65,7 +65,7 @@
     },
     "ai-governance-summaries": {
       "title": "Resúmenes IA de votos",
-      "summary": "Explicaciones breves y neutrales de votaciones on-chain."
+      "summary": "Explicaciones breves y neutrales de votaciones in catena."
     },
     "rewards-proof-of-humanity": {
       "title": "Recompensas con prueba de humanidad",
@@ -76,7 +76,7 @@
       "summary": "Registro de agentes y pagos compatibles con estándares emergentes."
     },
     "no-agent-memecoins": {
-      "title": "Sin memecoins para agentes",
+      "title": "Nessun token meme per agenti",
       "summary": "Los agentes sirven al trabajo comunitario, no a lanzar memes — política pendiente."
     },
     "site-wide-wallet-connect-modal": {
@@ -84,7 +84,7 @@
       "summary": "Collega o crea un wallet in un modal su ogni pagina, senza passare a un’altra schermata. Rollout su tutto il sito."
     },
     "cosmos-evm-smart-accounts": {
-      "title": "Smart account sul testnet",
+      "title": "Smart account sul rete di test",
       "summary": "ERC-4337 o equivalente: accesso con Google, email o passkey; wallet creato automaticamente, senza seed phrase (export chiave opzionale). All’iscrizione: «Crea wallet con Google/email» o «Collega il tuo». Gasless: le prime N transazioni dei nuovi utenti pagate da un paymaster del fondo community o progetto."
     },
     "ai-monthly-community-report": {
@@ -92,8 +92,8 @@
       "summary": "Sintesi mensile automatica dell’attività di progetto e rete — metriche e punti salienti per le community."
     },
     "discover-referral-growth-pool": {
-      "title": "Link referral sul feed (Growth Pool)",
-      "summary": "Ogni scheda progetto nel feed avrà un link referral dedicato, collegato alle ricompense Growth Pool (Model A)."
+      "title": "Link invito sul feed (Growth Pool)",
+      "summary": "Ogni scheda progetto nel feed avrà un link invito dedicato, collegato alle ricompense Growth Pool (Model A)."
     },
     "founders-stage1-founders-page": {
       "title": "Un milione di fondatori — fase 1: /founders",
@@ -101,15 +101,15 @@
     },
     "founders-stage2-points-antibot": {
       "title": "Un milione di fondatori — fase 2: punti e anti-bot",
-      "summary": "Punti giornalieri per azioni reali su testnet (swap, feed, token, NFT, pool, voto) e punteggio anti-Sybil; punti referral solo dopo verifica e azione dell’invitato."
+      "summary": "Punti giornalieri per azioni reali su rete di test (scambio, feed, token, NFT, pool, voto) e punteggio anti-Sybil; punti invito solo dopo verifica e azione dell’invitato."
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Un milione di fondatori — fase 3: registro e quota Growth",
-      "summary": "Registro on-chain su 97401; quota vitalizia Growth Pool (Preliminary 10% / 3%) — nuovi contratti, approvazione vs Beta 70/30."
+      "summary": "Registro in catena su 97401; quota vitalizia Growth Pool (Preliminary 10% / 3%) — nuovi contratti, approvazione vs Beta 70/30."
     },
     "founders-stage4-grants-mainnet-conversion": {
-      "title": "Un milione di fondatori — fase 4: grant e mainnet",
-      "summary": "Grant dal community pool a progetti con persone reali; traguardi 10k/100k/1M; conversione punti→PPL (Preliminary: bucket 35%, 20% subito, 12 mesi attivi, stake +25%)."
+      "title": "Un milione di fondatori — fase 4: grant e rete principale",
+      "summary": "Grant dal community pool a progetti con persone reali; traguardi 10k/100k/1M; conversione punti→PPL (Preliminary: bucket 35%, 20% subito, 12 mesi attivi, delega +25%)."
     },
     "founders-stage5-ambassadors-ai-bot": {
       "title": "Un milione di fondatori — fase 5: ambasciatori e bot IA",
@@ -125,7 +125,7 @@
     },
     "lavka-stage3-escrow-disputes": {
       "title": "Lavka — fase 3: escrow e dispute",
-      "summary": "Garanzie in escrow fino a evento o scadenza; reputazione pubblica; dispute votate da persone verificate; dati personali off-chain."
+      "summary": "Garanzie in escrow fino a evento o scadenza; reputazione pubblica; dispute votate da persone verificate; dati personali fuori catena."
     },
     "lavka-stage4-pilot-seller-ai": {
       "title": "Lavka — fase 4: pilota e IA commerciante",
@@ -136,24 +136,24 @@
       "summary": "Più tardi: l’IA negozia per un gruppo di acquirenti — solo roadmap, nessuna implementazione."
     },
     "token-project-pages-lightpaper": {
-      "title": "Token project pages & lightpaper",
-      "summary": "Launch form captures goal, distribution, vesting, team and links; the site builds a project page with a tokenomics chart and short lightpaper (extendable to a white paper), PDF download and embed. Planning only."
+      "title": "Pagine progetto token e lightpaper",
+      "summary": "Il modulo di lancio acquisisce obiettivo, distribuzione, sblocco graduale, team e link; il sito crea una pagina progetto con grafico tokenomics e lightpaper breve (estendibile a white paper), download PDF e incorporamento. Solo pianificazione."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Mainnet migration via testnet snapshot",
-      "summary": "Move projects to mainnet using a testnet balance snapshot; each project confirms its tokenomics before migration. Planning only."
+      "title": "Migrazione rete principale tramite snapshot rete di test",
+      "summary": "Sposta i progetti sulla rete principale usando uno snapshot dei saldi nel rete di test; ogni progetto conferma la tokenomics prima della migrazione. Solo pianificazione."
     },
     "ambassador-promo-kit": {
-      "title": "Ambassador promo kit",
-      "summary": "Promo materials for ambassadors and active founders after the Million Founders launch. Planning only."
+      "title": "Kit promozionale ambasciatori",
+      "summary": "Materiali promozionali per ambasciatori e fondatori attivi dopo il lancio Un milione di fondatori. Solo pianificazione."
     },
     "app-builder-audited-templates": {
       "title": "App Builder: template verificati per app (club con accesso NFT, voto DAO, abbonamento, negozio USDC, giveaway), senza codice",
-      "summary": "Dopo la mainnet: un App Builder con template no-code verificati per app comuni — club con accesso NFT, voto DAO, abbonamento, negozio USDC e giveaway. Solo pianificazione; non implementato."
+      "summary": "Dopo la rete principale: un App Builder con template no-code verificati per app comuni — club con accesso NFT, voto DAO, abbonamento, negozio USDC e giveaway. Solo pianificazione; non implementato."
     },
     "people-node-device": {
       "title": "PEOPLE Node",
-      "summary": "PEOPLE Node — un nodo software con un clic, poi un dispositivo plug-and-play pronto all'uso per chiunque voglia supportare la rete."
+      "summary": "PEOPLE Node — nodo software con un clic, poi dispositivo pronto da collegare e usare per chiunque voglia supportare la rete."
     }
   }
 }

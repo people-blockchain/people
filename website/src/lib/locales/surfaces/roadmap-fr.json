@@ -8,20 +8,20 @@
     "done": "En ligne",
     "in_progress": "En cours",
     "planned_unapproved": "Prévu",
-    "live_on_testnet": "En testnet",
+    "live_on_testnet": "En réseau de test",
     "proposed_pending_vote": "Proposé / vote en attente"
   },
   "sectionTitles": {
     "done": "En ligne",
     "in_progress": "En cours",
     "planned_unapproved": "Prévu",
-    "live_on_testnet": "En testnet",
+    "live_on_testnet": "En réseau de test",
     "proposed_pending_vote": "Proposé / vote en attente"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "Testnet PEOPLE Blockchain (EVM)",
-      "summary": "Faire évoluer le testnet PEOPLE Blockchain sur EVM. Étape 1 (chain/) en cours ; le testnet public actuel reste sur le nœud legacy people-node en RPC lecture seule."
+      "title": "Réseau de test PEOPLE Blockchain (EVM)",
+      "summary": "Faire évoluer le réseau de test PEOPLE Blockchain sur EVM. Étape 1 (chain/) en cours ; le réseau de test public actuel reste sur le nœud legacy people-node en RPC lecture seule."
     },
     "genesis-snapshot-0x": {
       "title": "Estado en genesis",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: fábrica, curva, AMM, NFT",
-      "summary": "Les modules protocole fonctionnent déjà sur le nœud testnet ; la cible est du Solidity audité sur le testnet PEOPLE Blockchain, avec un AMM type Uniswap V2."
+      "summary": "Les modules protocole fonctionnent déjà sur le nœud réseau de test ; la cible est du Solidity audité sur le réseau de test PEOPLE Blockchain, avec un AMM type Uniéchange V2."
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
@@ -53,7 +53,7 @@
     },
     "community-ai-agent-wallet": {
       "title": "Agents IA communautaires",
-      "summary": "Trésor multisig avec plafonds, liste blanche et changements par vote — visible dans l’explorer."
+      "summary": "Trésor multisignature avec plafonds, liste blanche et changements par vote — visible dans l’explorateur."
     },
     "oz-contract-builder": {
       "title": "Constructor de contratos",
@@ -65,7 +65,7 @@
     },
     "ai-governance-summaries": {
       "title": "Resúmenes IA de votos",
-      "summary": "Explicaciones breves y neutrales de votaciones on-chain."
+      "summary": "Explicaciones breves y neutrales de votaciones en chaîne."
     },
     "rewards-proof-of-humanity": {
       "title": "Recompensas con prueba de humanidad",
@@ -76,7 +76,7 @@
       "summary": "Registro de agentes y pagos compatibles con estándares emergentes."
     },
     "no-agent-memecoins": {
-      "title": "Sin memecoins para agentes",
+      "title": "Sin monnaies mèmes para agentes",
       "summary": "Los agentes sirven al trabajo comunitario, no a lanzar memes — política pendiente."
     },
     "site-wide-wallet-connect-modal": {
@@ -84,7 +84,7 @@
       "summary": "Connectez ou créez un portefeuille dans une fenêtre modale sur toute page, sans quitter l’écran. Déploiement sur tout le site."
     },
     "cosmos-evm-smart-accounts": {
-      "title": "Comptes intelligents sur le testnet",
+      "title": "Comptes intelligents sur le réseau de test",
       "summary": "ERC-4337 ou équivalent : connexion Google, e-mail ou passkey ; portefeuille créé automatiquement, sans phrase secrète (export de clé optionnel). À l’inscription : « Créer un portefeuille avec Google/e-mail » ou « Connecter le vôtre ». Sans gas : les N premières transactions des nouveaux couvertes par un paymaster alimenté par le fonds communautaire ou projet."
     },
     "ai-monthly-community-report": {
@@ -101,15 +101,15 @@
     },
     "founders-stage2-points-antibot": {
       "title": "Un million de fondateurs — étape 2 : points et anti-bot",
-      "summary": "Points quotidiens pour actions réelles sur testnet (swap, fil, token, NFT, pool, vote) et score anti-Sybil ; points parrainage seulement si l’invité est vérifié et agit."
+      "summary": "Points quotidiens pour actions réelles sur réseau de test (échange, fil, token, NFT, pool, vote) et score anti-Sybil ; points parrainage seulement si l’invité est vérifié et agit."
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Un million de fondateurs — étape 3 : registre et part Growth",
-      "summary": "Registre on-chain sur 97401 ; part à vie du Growth Pool (Preliminary 10 % / 3 %) — nouveaux contrats, validation vs Beta 70/30."
+      "summary": "Registre en chaîne sur 97401 ; part à vie du Growth Pool (Preliminary 10 % / 3 %) — nouveaux contrats, validation vs Beta 70/30."
     },
     "founders-stage4-grants-mainnet-conversion": {
-      "title": "Un million de fondateurs — étape 4 : subventions et mainnet",
-      "summary": "Subventions community pool aux projets avec de vraies personnes ; jalons 10k/100k/1M ; conversion points→PPL (Preliminary : bucket 35 %, 20 % immédiat, 12 mois actifs, stake +25 %)."
+      "title": "Un million de fondateurs — étape 4 : subventions et réseau principal",
+      "summary": "Subventions community pool aux projets avec de vraies personnes ; jalons 10k/100k/1M ; conversion points→PPL (Preliminary : bucket 35 %, 20 % immédiat, 12 mois actifs, délégation +25 %)."
     },
     "founders-stage5-ambassadors-ai-bot": {
       "title": "Un million de fondateurs — étape 5 : ambassadeurs et bot IA",
@@ -136,24 +136,24 @@
       "summary": "Plus tard : l’IA négocie pour un groupe d’acheteurs — roadmap seulement, pas d’implémentation."
     },
     "token-project-pages-lightpaper": {
-      "title": "Token project pages & lightpaper",
-      "summary": "Launch form captures goal, distribution, vesting, team and links; the site builds a project page with a tokenomics chart and short lightpaper (extendable to a white paper), PDF download and embed. Planning only."
+      "title": "Pages projet de jeton et document synthétique",
+      "summary": "Le formulaire de lancement capture objectif, distribution, déblocage progressif, équipe et liens ; le site construit une page projet avec graphique tokenomics et document synthétique court (extensible en livre blanc), téléchargement PDF et intégration. Planification uniquement."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Mainnet migration via testnet snapshot",
-      "summary": "Move projects to mainnet using a testnet balance snapshot; each project confirms its tokenomics before migration. Planning only."
+      "title": "Migration réseau principal via snapshot réseau de test",
+      "summary": "Déplacer les projets vers la réseau principal à partir d’un snapshot de soldes réseau de test ; chaque projet confirme sa tokenomics avant migration. Planification uniquement."
     },
     "ambassador-promo-kit": {
-      "title": "Ambassador promo kit",
-      "summary": "Promo materials for ambassadors and active founders after the Million Founders launch. Planning only."
+      "title": "Kit promo ambassadeurs",
+      "summary": "Supports promotionnels pour ambassadeurs et fondateurs actifs après le lancement Million Fondateurs. Planification uniquement."
     },
     "app-builder-audited-templates": {
       "title": "App Builder : modèles audités pour applications (club à accès NFT, vote DAO, abonnement, boutique USDC, giveaway), sans code",
-      "summary": "Après le mainnet : un App Builder avec des modèles no-code audités pour les applications courantes — club à accès NFT, vote DAO, abonnement, boutique USDC et giveaway. Planification uniquement ; non implémenté."
+      "summary": "Après le réseau principal : un App Builder avec des modèles no-code audités pour les applications courantes — club à accès NFT, vote DAO, abonnement, boutique USDC et giveaway. Planification uniquement ; non implémenté."
     },
     "people-node-device": {
       "title": "PEOPLE Node",
-      "summary": "PEOPLE Node — un nœud logiciel en un clic, puis un appareil plug-and-play prêt à l’emploi pour toutes les personnes qui souhaitent soutenir le réseau."
+      "summary": "PEOPLE Node — nœud logiciel en un clic, puis appareil prêt à brancher et utiliser pour toute personne qui souhaite soutenir le réseau."
     }
   }
 }

@@ -4,6 +4,7 @@ import Link from "next/link";
 import dynamic from "next/dynamic";
 import { useLanguage } from "@/context/LanguageContext";
 import { partnerCopy } from "@/lib/partner/copy";
+import { signInAgreementAfterPrefix, signInAgreementAndGap } from "@/lib/partner/sign-in-agreement";
 import { walletUxCopy } from "@/lib/wallet-ux-copy";
 import { isWeb3AuthActive } from "@/lib/web3auth-config";
 import { isCloudWalletEnabled } from "@/lib/cloud-wallet";
@@ -60,14 +61,16 @@ export function UnifiedWalletAuthPanel({
       ) : null}
       {showAgreement ? (
         <p className="text-center text-xs leading-relaxed text-ink-3">
-          {t.signInAgreementBefore}
+          {t.signInAgreementBefore}{" "}
           <Link href="/terms" className="text-brand hover:underline">
             {t.signInTermsLink}
-          </Link>
+          </Link>{" "}
           {t.signInAgreementAnd}
+          {signInAgreementAndGap(t.signInAgreementAnd) ? " " : null}
           <Link href="/privacy" className="text-brand hover:underline">
             {t.signInPrivacyLink}
           </Link>
+          {signInAgreementAfterPrefix(t.signInAgreementAfter)}
           {t.signInAgreementAfter}
         </p>
       ) : null}

@@ -2,7 +2,7 @@
   "navLabel": "Feed proyek",
   "tagline": "Temukan proyek baru. Bantu ide bagus menjangkau orang. Ikut dari awal.",
   "title": "Feed proyek",
-  "lead": "Setiap kartu terbuat dari teks Anda, ikon token, dan tangkapan layar. Video pendek opsional dan menaikkan kartu di feed.",
+  "lead": "Setiap kartu terbuat dari teks Anda, ikon aset, dan tangkapan layar. Video pendek opsional dan menaikkan kartu di feed.",
   "createCta": "Bagikan proyek Anda",
   "empty": "Belum ada apa pun. Jadilah yang pertama berbagi ide.",
   "signInHint": "Masuk dan hubungkan dompet untuk bereaksi atau bertanya.",
@@ -24,12 +24,12 @@
   "following": "Mengikuti",
   "tryProduct": "Coba produk",
   "readMore": "Baca selengkapnya",
-  "tokenLink": "Lihat token",
+  "tokenLink": "Lihat aset",
   "questionPlaceholder": "Apa yang ingin Anda ketahui?",
   "sendQuestion": "Kirim",
   "form": {
     "title": "Bagikan proyek Anda",
-    "lead": "Jelaskan proyek dengan bahasa sederhana dan pilih token. Kartu dibuat otomatis. Tambahkan tangkapan layar dan video pendek jika mau.",
+    "lead": "Jelaskan proyek dengan bahasa sederhana dan pilih aset. Kartu dibuat otomatis. Tambahkan tangkapan layar dan video pendek jika mau.",
     "name": "Nama proyek",
     "screenshots": "Tangkapan layar",
     "screenshotsHint": "PNG, JPEG, atau WebP — produk, aplikasi, atau mockup (hingga 8).",
@@ -37,14 +37,14 @@
     "videoTemplateTitle": "Di video, jawab tiga pertanyaan ini:",
     "videoQ1": "Apa yang Anda lakukan?",
     "videoQ2": "Untuk siapa?",
-    "videoQ3": "Mengapa token?",
+    "videoQ3": "Mengapa aset?",
     "video": "Berkas video",
     "videoHint": "MP4 atau WebM, 30–60 detik. Atau tempel tautan.",
     "videoUrl": "Tautan video",
     "idea": "Apa yang Anda lakukan",
     "audience": "Untuk siapa",
-    "whyToken": "Mengapa token",
-    "token": "Token di jaringan",
+    "whyToken": "Mengapa aset",
+    "token": "aset di jaringan",
     "productUrl": "Tautan produk (opsional)",
     "submit": "Terbitkan di lingkaran pertama",
     "durationError": "Video harus 30–60 detik.",
@@ -57,7 +57,7 @@
     "back": "Kembali ke feed",
     "idea": "Apa yang Anda lakukan",
     "audience": "Untuk siapa",
-    "whyToken": "Mengapa token",
+    "whyToken": "Mengapa aset",
     "feedback": "Reaksi pada versi ini",
     "questions": "Pertanyaan"
   },
@@ -77,8 +77,8 @@
   "seedCards": {
     "discover-seed-v1-roscash": {
       "title": "ROSCASH",
-      "summary": "Lingkaran tabungan bergilir dan uang saku komunitas on-chain.",
-      "idea": "Uang komunitas on-chain: tip, pembayaran kecil, dan hadiah lokal tanpa bank di tengah.",
+      "summary": "Lingkaran tabungan bergilir dan uang saku komunitas di rantai.",
+      "idea": "Uang komunitas di rantai: tip, pembayaran kecil, dan hadiah lokal tanpa bank di tengah.",
       "audience": "Grup lingkungan, kreator, dan siapa pun yang memindahkan jumlah kecil antar teman.",
       "whyToken": "Aset khusus memisahkan saldo komunitas dari biaya jaringan dan membuat aturan berbagi terlihat oleh semua.",
       "tags": [
@@ -90,7 +90,7 @@
     "discover-seed-v1-tpitp": {
       "title": "PEOPLE Tips",
       "summary": "Kirim tip terima kasih kecil ke kreator dan tim di jaringan PEOPLE.",
-      "idea": "Ucapkan terima kasih dengan token untuk dukungan mikro — konser, streaming, dan maintainer open source.",
+      "idea": "Ucapkan terima kasih dengan aset untuk dukungan mikro — konser, streaming, dan maintainer open source.",
       "audience": "Penggemar, patron, dan tim yang mengumpulkan banyak ucapan terima kasih kecil.",
       "whyToken": "Tip tetap di buku besar komunitas, bukan saldo aplikasi tertutup.",
       "tags": [
@@ -101,8 +101,8 @@
     },
     "discover-seed-v1-tmark": {
       "title": "TMARK",
-      "summary": "Lencana on-chain untuk tonggak yang dicapai bersama sebagai grup.",
-      "idea": "Tandai tonggak bersama — acara, peluncuran, dan tujuan bersama dengan token lencana on-chain.",
+      "summary": "Lencana di rantai untuk tonggak yang dicapai bersama sebagai grup.",
+      "idea": "Tandai tonggak bersama — acara, peluncuran, dan tujuan bersama dengan aset lencana di rantai.",
       "audience": "Klub, kohort, dan tim produk yang merayakan kemajuan secara publik.",
       "whyToken": "Pemegang dapat membuktikan partisipasi sejak hari pertama tanpa membuka data pribadi.",
       "tags": [
@@ -112,25 +112,25 @@
       ]
     },
     "discover-seed-v1-swap": {
-      "title": "PEOPLE Swap",
-      "summary": "Tukar token komunitas uji ke PPL langsung di browser.",
-      "idea": "Tukar token demo komunitas ke PPL di browser — tanpa akun exchange terpisah.",
-      "audience": "Orang yang mencoba aset testnet sebelum berkomitmen pada proyek.",
+      "title": "PEOPLE tukar",
+      "summary": "Tukar aset komunitas uji ke PPL langsung di browser.",
+      "idea": "Tukar aset demo komunitas ke PPL di browser — tanpa akun exchange terpisah.",
+      "audience": "Orang yang mencoba aset jaringan uji sebelum berkomitmen pada proyek.",
       "whyToken": "Pasangan likuiditas menunjukkan penemuan harga nyata untuk peluncuran baru di jaringan.",
       "tags": [
         "Tukar",
         "Likuiditas",
-        "Token demo"
+        "aset demo"
       ]
     },
     "discover-seed-v1-factory": {
-      "title": "Token Factory",
-      "summary": "Luncurkan token komunitas adil dengan nama, gambar, dan aturan bawaan.",
-      "idea": "Luncurkan token proyek dengan gambar, nama, dan aturan peluncuran adil — langsung dari situs.",
+      "title": "aset pabrik",
+      "summary": "Luncurkan aset komunitas adil dengan nama, gambar, dan aturan bawaan.",
+      "idea": "Luncurkan aset proyek dengan gambar, nama, dan aturan peluncuran adil — langsung dari situs.",
       "audience": "Pendiri yang ingin aset komunitas tanpa menulis smart contract manual.",
-      "whyToken": "Pabrik menerapkan vesting dan pembagian pool komunitas agar pendukung melihat aturan yang sama.",
+      "whyToken": "Pabrik menerapkan pembukaan bertahap dan pembagian kolam komunitas agar pendukung melihat aturan yang sama.",
       "tags": [
-        "Peluncuran token",
+        "Peluncuran aset",
         "Kreator",
         "Aturan adil"
       ]
@@ -140,7 +140,7 @@
       "summary": "Cetak koleksi visual untuk drop, acara, atau keanggotaan Anda.",
       "idea": "Cetak koleksi visual yang mewakili drop, acara, atau kartu keanggotaan Anda.",
       "audience": "Seniman dan komunitas yang ingin sesuatu langka namun mudah dibagikan.",
-      "whyToken": "NFT membawa metadata dan asal usul di rantai yang sama dengan token proyek.",
+      "whyToken": "NFT membawa metadata dan asal usul di rantai yang sama dengan aset proyek.",
       "tags": [
         "Pencetakan",
         "Visual",

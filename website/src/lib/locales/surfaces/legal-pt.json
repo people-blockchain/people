@@ -14,13 +14,13 @@
         "title": "A quem se destina esta política",
         "body": [
           "Esta política descreve o site www.peopleblockchain.network (o «site»), operado pelos operadores do projeto PEOPLE Blockchain («nós»). Ela se aplica quando você visita páginas públicas, usa a carteira no navegador, explora a rede de teste ou entra no portal de parceiros.",
-          "Esta política não altera o caráter público dos dados da blockchain. A atividade on-chain na rede de teste da PEOPLE Blockchain é visível a qualquer pessoa e não pode ser tornada privada depois de confirmada."
+          "Esta política não altera o caráter público dos dados da blockchain. A atividade na cadeia na rede de teste da PEOPLE Blockchain é visível a qualquer pessoa e não pode ser tornada privada depois de confirmada."
         ]
       },
       {
         "title": "Informações que coletamos",
         "body": [
-          "Login de parceiro com o Google: se você escolher «Continue with Google», o Google OAuth compartilha conosco seu nome, endereço de e-mail e foto de perfil para que possamos criar ou identificar sua conta.",
+          "Login de parceiro com o Google: se escolher «Continuar com o Google», o Google OAuth compartilha conosco o nome, o endereço de e-mail e a foto de perfil para podermos criar ou identificar a conta.",
           "Login de parceiro com e-mail: se você solicitar um link mágico, coletamos o endereço de e-mail que você digitar, enviamos um link de login de uso único por meio do Resend e armazenamos os tokens de verificação necessários para concluir o login.",
           "Registros da conta e do parceiro em nosso banco de dados (hospedado no Neon Postgres): seu identificador de usuário, os campos da conta OAuth vinculada (provedor, identificador da conta no provedor e tokens retornados por ele, quando aplicável), registros de sessão, carimbos de data e hora de verificação do e-mail, código de indicação do parceiro, quem indicou você (se registrado no cadastro), endereço público e chave pública da carteira depois que você vincular uma carteira, e carimbos de data e hora como o da criação do perfil de parceiro ou o da vinculação da carteira.",
           "Atribuição de indicações: se você chegar com um link ou código de indicação, podemos armazenar um cookie de indicação (people_partner_ref) por até 30 dias para associá-lo ao parceiro que o convidou quando você entrar pela primeira vez, aplicando a regra de que prevalece o primeiro.",
@@ -53,13 +53,13 @@
         "title": "Blockchain e rede de teste",
         "body": [
           "A PEOPLE Blockchain é oferecida como uma rede de teste pública (beta). Transações, endereços e saldos na cadeia são públicos e permanentes depois de incluídos. O PPL de teste não tem valor monetário e não é promessa de valor ou renda futura. As compras na venda de PPL são transações públicas na Base.",
-          "Excluir sua conta do site não remove nem altera o histórico on-chain."
+          "Excluir sua conta do site não remove nem altera o histórico na cadeia."
         ]
       },
       {
         "title": "Prestadores de serviços",
         "body": [
-          "Contamos com prestadores de serviços que tratam dados em nosso nome: Vercel (hospedagem), Neon (banco de dados), Google (login opcional com OAuth) e Resend (e-mail transacional para os links mágicos). Eles tratam os dados conforme seus próprios termos e nossas instruções para operar o site. Também participam a Human Passport e o Telegram (verificação), a LI.FI (widget de swap e bridge em /buy) e a WalletConnect (conexão de carteiras)."
+          "Contamos com prestadores de serviços que tratam dados em nosso nome: Vercel (hospedagem), Neon (banco de dados), Google (login opcional com OAuth) e Resend (e-mail transacional para os links mágicos). Eles tratam os dados conforme seus próprios termos e nossas instruções para operar o site. Também participam a Human Passport e o Telegram (verificação), a LI.FI (widget de troca e bridge em /buy) e a WalletConnect (conexão de carteiras)."
         ]
       },
       {
@@ -115,7 +115,7 @@
         "title": "Rede de teste e status beta",
         "body": [
           "A PEOPLE Blockchain é oferecida como uma rede de teste/beta. Os recursos podem mudar, falhar ou ser retirados sem aviso prévio. O site e a rede são fornecidos «no estado em que se encontram» e «conforme a disponibilidade».",
-          "Em 1 de dezembro de 2026, a rede PEOPLE abre como PEOPLE Mainnet Beta: é a rede principal real, em um estágio inicial. Você paga em USDC ou USDT na Base e os PPL são creditados imediatamente na PEOPLE Mainnet Beta. «Beta» marca esse estágio inicial e os limites que o acompanham, como as transferências entre pessoas abrirem após cerca de 1.000 participantes verificados. Uma rede de testes pública separada ainda pode ser oferecida para experimentar o produto; os tokens de teste nela não têm valor monetário."
+          "Em 10 de dezembro de 2026, a rede PEOPLE abre como PEOPLE Mainnet Beta: é a rede principal real, em um estágio inicial. Você paga em USDC ou USDT na Base e os PPL são creditados imediatamente na PEOPLE Mainnet Beta. «Beta» marca esse estágio inicial e os limites que o acompanham, como as transferências entre pessoas abrirem após cerca de 1.000 participantes verificados. Uma rede de testes pública separada ainda pode ser oferecida para experimentar o produto; os tokens de teste nela não têm valor monetário."
         ]
       },
       {
@@ -133,7 +133,7 @@
         "title": "Sem aconselhamento financeiro ou de investimento",
         "body": [
           "Nada neste site constitui aconselhamento de investimento, tributário ou jurídico. Não prometemos lucros, retornos, preço de token, listagem ou renda de qualquer tipo.",
-          "O PPL de teste e outros ativos da rede de teste não têm valor monetário. Possuir ou ganhar tokens de teste não dá direito a tokens da mainnet, dinheiro ou alocações futuras, a menos que publiquemos um programa separado e vinculante; nenhum é prometido aqui."
+          "O PPL de teste e outros ativos da rede de teste não têm valor monetário. Possuir ou ganhar tokens de teste não dá direito a tokens da rede principal, dinheiro ou alocações futuras, a menos que publiquemos um programa separado e vinculante; nenhum é prometido aqui."
         ]
       },
       {
@@ -141,7 +141,7 @@
         "body": [
           "PPL é o token utilitário da rede PEOPLE. Na curva o preço segue a fórmula publicada e, após a venda, é definido pelo mercado: pode subir ou cair. PPL não é título, participação em empresa, depósito nem produto de investimento; lucro, rendimento ou retorno não são prometidos nem garantidos.",
           "A participação pode ser restrita ou indisponível onde você mora; verificar as regras aplicáveis é sua responsabilidade. Use apenas dinheiro que pode perder.",
-          "As revisões de segurança com IA citadas no site foram feitas pela equipe do projeto. Não são auditoria externa; uma auditoria de segurança de terceiros é concluída antes do mainnet. O bug bounty reduz o risco, mas não o elimina."
+          "As revisões de segurança com IA citadas no site foram feitas pela equipe do projeto. Não são auditoria externa; uma auditoria de segurança de terceiros é concluída antes do rede principal. O bug incentivo reduz o risco, mas não o elimina."
         ]
       },
       {
@@ -161,15 +161,15 @@
       {
         "title": "Programa de parceiros e indicações",
         "body": [
-          "O portal de parceiros permite que você entre na conta, receba um código de indicação e um link de convite, veja em nosso banco de dados os parceiros diretos (L1) e de segunda linha (L2) que você indicou e vincule um endereço de carteira para consultar os números públicos on-chain relacionados ao Growth.",
-          "As relações de indicação são armazenadas fora da cadeia (off-chain) para o site quando você se cadastra com o link de convite de alguém, sujeitas a limites de profundidade (não há indicações de terceira linha no grafo de parceiros). O compartilhamento on-chain das taxas do Growth segue as regras do protocolo (incluindo L1 70% / L2 30% do orçamento de recompensas do Growth, quando aplicável na rede). Os valores acumulados exibidos dependem de dados da rede em tempo real e podem ficar indisponíveis se nenhum nó estiver conectado.",
+          "O portal de parceiros permite que você entre na conta, receba um código de indicação e um link de convite, veja em nosso banco de dados os parceiros diretos (L1) e de segunda linha (L2) que você indicou e vincule um endereço de carteira para consultar os números públicos na cadeia relacionados ao Growth.",
+          "As relações de indicação são armazenadas fora da cadeia (fora da cadeia) para o site quando você se cadastra com o link de convite de alguém, sujeitas a limites de profundidade (não há indicações de terceira linha no grafo de parceiros). O compartilhamento na cadeia das taxas do Growth segue as regras do protocolo (incluindo L1 70% / L2 30% do orçamento de recompensas do Growth, quando aplicável na rede). Os valores acumulados exibidos dependem de dados da rede em tempo real e podem ficar indisponíveis se nenhum nó estiver conectado.",
           "Os mecanismos de indicação e do Growth não garantem indicações, pagamentos, parceiros nem renda. Os resultados dependem da atividade real da rede, das regras de elegibilidade e de parâmetros do protocolo que podem mudar."
         ]
       },
       {
         "title": "Serviços de terceiros",
         "body": [
-          "O login pode usar o Google ou o envio de e-mail pelo Resend. Pagar a partir de outras redes usa a LI.FI (swap e bridge); as conexões de carteira podem usar a WalletConnect; a verificação usa a Human Passport ou o Telegram. O uso desses serviços também está sujeito aos termos deles."
+          "O login pode usar o Google ou o envio de e-mail pelo Resend. Pagar a partir de outras redes usa a LI.FI (troca e bridge); as conexões de carteira podem usar a WalletConnect; a verificação usa a Human Passport ou o Telegram. O uso desses serviços também está sujeito aos termos deles."
         ]
       },
       {

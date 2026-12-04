@@ -32,7 +32,7 @@
         "before": "عبارات استرداد ورسوم غاز وعشرات الخطوات قبل أول إجراء.",
         "after": "أنشئ محفظة أو اربطها.",
         "afterSocial": "سجّل الدخول عبر Google أو البريد الإلكتروني، كأي تطبيق عادي.",
-        "afterCloud": "سجّل الدخول عبر email أو البريد الإلكتروني، كأي تطبيق عادي."
+        "afterCloud": "سجّل الدخول عبر البريد الإلكتروني، كأي تطبيق عادي."
       },
       {
         "before": "روبوتات وحسابات مزيفة إلى جانب أشخاص حقيقيين.",
@@ -58,7 +58,7 @@
     "chartEnd": "{price} عند إغلاق المنحنى",
     "axisSold": "PPL المبيعة",
     "detailsToggle": "التفاصيل: الصيغة",
-    "details": "هذا منحنى سعر (bonding curve): السعر = {start} × e^(k·x)، حيث x عدد ملايين PPL المبيعة و k = ln(50)/100. كل عملية شراء تدفع السعر صعودًا على المنحنى، وكل إعادة بيع تدفعه نزولًا. على المنحنى {supply} PPL. يُغلق المنحنى عند جمع {graduation} (بسعر نحو {end} لكل PPL) أو بعد {term} من الافتتاح، أيّهما أسبق."
+    "details": "هذا منحنى سعر: السعر = {start} × e^(k·x)، حيث x عدد ملايين PPL المبيعة و k = ln(50)/100. كل عملية شراء تدفع السعر صعودًا على المنحنى، وكل إعادة بيع تدفعه نزولًا. على المنحنى {supply} PPL. يُغلق المنحنى عند جمع {graduation} (بسعر نحو {end} لكل PPL) أو بعد {term} من الافتتاح، أيّهما أسبق."
   },
   "how": {
     "eyebrow": "طريقة الشراء",
@@ -286,7 +286,7 @@
     "timingBody": "يُؤكَّد الشراء على Base خلال ثوانٍ. تصل المدفوعات من الشبكات الأخرى عادةً خلال 1–20 دقيقة. تُدفع مبالغ البيع للاحتياطي بعملة USDC على شبكة Base.",
     "getUsdc": "ليست لديك USDC بعد؟ اشترها من منصة تداول واسحبها إلى شبكة Base، أو ادفع من شبكة أخرى أدناه. تحتاج أيضًا إلى قليل من ETH على Base للرسوم.",
     "glossaryBase": "شبكة Base شبكة منخفضة الرسوم مبنية على Ethereum. عملتا USDC و USDT عملتان مستقرتان مرتبطتان بالدولار الأمريكي. خدمة LI.FI تبدّل الرموز وتنقلها بين الشبكات.",
-    "phishing": "العنوان الرسمي الوحيد للبيع معروض في هذه الصفحة. لا تطلب PEOPLE أبدًا عبارة الاسترداد (seed phrase) ولا ترسل روابط دفع في الرسائل الخاصة.",
+    "phishing": "العنوان الرسمي الوحيد للبيع معروض في هذه الصفحة. لا تطلب PEOPLE أبدًا عبارة الاسترداد السرية ولا ترسل روابط دفع في الرسائل الخاصة.",
     "stableUsdtDirectOption": "USDT على Base (عبر جسر)",
     "payFromNetworks": "يعمل من شبكات EVM (Ethereum و BNB Chain و Polygon و Arbitrum و Optimism و Avalanche وغيرها)، ومن Tron و Solana. شبكة TON غير مدعومة.",
     "bridgeSteps": "الخطوة 1: بدّل رموزك إلى USDC على Base في الأداة (عادةً 1–20 دقيقة). الخطوة 2: اشترِ PPL بالزر أدناه.",
@@ -294,7 +294,7 @@
     "bridgeClosed": "يُفتح الدفع من الشبكات الأخرى مع افتتاح البيع.",
     "bridgeStatus": "التبديل جارٍ. تابعه على {link}.",
     "bridgeFailed": "لم يكتمل التبديل. تحقّق من حالته على scan.li.fi أو حاول مرة أخرى.",
-    "bridgeFundsHint": "إذا ظهرت في الأداة عبارة “not enough funds”، فاشحن محفظتك على الشبكة المصدر أولًا — وإلا فلن يتم التبديل.",
+    "bridgeFundsHint": "إذا أظهر الأداة «رصيد غير كافٍ»، عبّئ المحفظة على الشبكة المصدر أولًا — وإلا لن تكتمل المبادلة.",
     "bridgeToAddressName": "محفظتك على Base",
     "wrongNetwork": "يتم الشراء على شبكة Base. محفظتك على شبكة أخرى.",
     "switchToBase": "التبديل إلى Base",
@@ -303,9 +303,9 @@
     "walletsSocial": "PEOPLE Wallet (تسجيل الدخول عبر Google أو البريد الإلكتروني) · MetaMask · Trust Wallet · WalletConnect",
     "noWalletHintSocial": "ليست لديك محفظة؟ اختر Google أو البريد الإلكتروني وستُنشأ لك محفظة PEOPLE Wallet. للدفع تحتاج إلى USDC على Base في هذه المحفظة أو في محفظة تربطها.",
     "solanaHintSocial": "تدفع من Solana أو Tron؟ تحتاج أيضًا إلى عنوان على Base لاستلام USDC: اربط MetaMask أو Trust Wallet أو WalletConnect، أو سجّل الدخول عبر Google.",
-    "walletsCloud": "PEOPLE Wallet (تسجيل الدخول عبر email أو البريد الإلكتروني) · MetaMask · Trust Wallet · WalletConnect",
-    "solanaHintCloud": "تدفع من Solana أو Tron؟ تحتاج أيضًا إلى عنوان على Base لاستلام USDC: اربط MetaMask أو Trust Wallet أو WalletConnect، أو سجّل الدخول عبر email.",
-    "noWalletHintCloud": "ليست لديك محفظة؟ اختر email أو البريد الإلكتروني وستُنشأ لك محفظة PEOPLE Wallet. للدفع تحتاج إلى USDC على Base في هذه المحفظة أو في محفظة تربطها."
+    "walletsCloud": "PEOPLE Wallet (تسجيل الدخول عبر البريد الإلكتروني) · MetaMask · Trust Wallet · WalletConnect",
+    "solanaHintCloud": "تدفع من Solana أو Tron؟ تحتاج أيضًا إلى عنوان على Base لاستلام USDC: اربط MetaMask أو Trust Wallet أو WalletConnect، أو سجّل الدخول عبر البريد الإلكتروني.",
+    "noWalletHintCloud": "ليست لديك محفظة؟ اختر البريد الإلكتروني وستُنشأ لك محفظة PEOPLE Wallet. للدفع تحتاج إلى USDC على Base في هذه المحفظة أو في محفظة تربطها."
   },
   "v2": {
     "banner": {

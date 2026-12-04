@@ -1,6 +1,6 @@
 {
   "navLabel": "Échange",
-  "tag": "SWAP",
+  "tag": "ÉCHANGE",
   "title": "Échanger des jetons",
   "lead": "Échangez un jeton utilisateur contre du PPL, ou du PPL contre un jeton, dans un pool de liquidité partagé. Les montants sont des unités entières. Des frais de 0,30 % restent dans le pool pour les apporteurs de liquidité. Les frais réseau habituels en PPL sont payés à part.",
   "walletHint": "Déverrouillez votre portefeuille pour signer. Le réseau doit être joignable.",

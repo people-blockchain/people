@@ -4,13 +4,13 @@
   "hero": {
     "eyebrow": "GUADAGNA PPL",
     "title": "Guadagna PPL con PEOPLE",
-    "lead": "Un unico posto per il tuo numero di fondatore, i punti, il link di invito personale, le bounty e il fondo ricompense della community.",
+    "lead": "Un unico posto per il tuo numero di fondatore, i punti, il link di invito personale, le incentivo e il fondo ricompense della community.",
     "ctaEarn": "Inizia a guadagnare",
     "ctaSale": "Vai alla vendita PPL",
     "disclaimer": "PEOPLE Mainnet Beta. Punti e ricompense sono preliminari, richiedono la verifica umana e non sono una promessa di reddito."
   },
   "countdown": {
-    "eyebrow": "VENDITA PPL · 1 DICEMBRE 2026",
+    "eyebrow": "VENDITA PPL · 10 DICEMBRE 2026",
     "title": "Conto alla rovescia per la vendita PPL",
     "lead": "La vendita pubblica PPL apre il 10 dicembre 2026 come PEOPLE Mainnet Beta. Paghi in USDC o USDT su Base e i PPL vengono accreditati subito al tuo indirizzo su PEOPLE Mainnet Beta.",
     "days": "giorni",
@@ -43,7 +43,7 @@
   "tasks": {
     "eyebrow": "PUNTI",
     "title": "I tuoi punti e compiti",
-    "lead": "I punti vengono assegnati per azioni reali dopo la verifica umana. Comprare PPL e partecipare agli airdrop non dà ricompense.",
+    "lead": "I punti vengono assegnati per azioni reali dopo la verifica umana. Comprare PPL e partecipare agli lancio aereo non dà ricompense.",
     "yourPoints": "I tuoi punti",
     "yourNumber": "Numero di fondatore",
     "notFounder": "Accedi e richiedi un numero di fondatore per iniziare a guadagnare punti.",
@@ -63,7 +63,7 @@
     },
     {
       "id": "stake",
-      "label": "Fai staking di PPL",
+      "label": "Fai delega di PPL",
       "href": "/staking"
     },
     {
@@ -78,7 +78,7 @@
     },
     {
       "id": "governance_vote",
-      "label": "Vota nella governance",
+      "label": "Vota nella governanza",
       "href": "/governance"
     },
     {
@@ -107,7 +107,7 @@
     "l2Value": "{{percent}} dei punti invito dell'invitato L1 (L2)",
     "poolLabel": "Fondo inviti della stagione 1",
     "poolValue": "6M PPL",
-    "vestingLabel": "Vesting",
+    "vestingLabel": "Sblocco graduale",
     "vestingValue": "10% subito, il resto in 52 settimane, condizionato all'attività.",
     "yourLink": "Il tuo link di invito personale",
     "signIn": "Accedi e richiedi un numero di fondatore per ottenere il tuo link personale.",
@@ -115,28 +115,28 @@
     "growthNote": "I pagamenti degli inviti Growth provengono dal Growth Pool: 15% delle commissioni di rete idonee. I pesi L1 e L2 sono 70/30 di quel budget."
   },
   "bounties": {
-    "eyebrow": "BOUNTY",
-    "title": "Bounty",
+    "eyebrow": "RICOMPENSE",
+    "title": "Ricompense",
     "lead": "Modi aggiuntivi per guadagnare PPL dal fondo Community e ricompense.",
-    "bugTitle": "Bug bounty",
+    "bugTitle": "Ricompensa per bug",
     "bugBody": "Segnala una vulnerabilità o un bug del prodotto con il pulsante bug presente su ogni pagina. Le segnalazioni accettate vengono ricompensate con punti fondatore.",
     "bugCta": "Segnala un bug",
-    "creatorTitle": "Bounty inviti del creatore",
-    "creatorBody": "Gli emittenti possono riservare facoltativamente il 5% dell'offerta (massimo 10%) per ricompense di invito, con una bounty predefinita del 5% dell'acquisto dell'invitato.",
+    "creatorTitle": "Ricompensa inviti del creatore",
+    "creatorBody": "Gli emittenti possono riservare facoltativamente il 5% dell'offerta (massimo 10%) per ricompense di invito, con una ricompensa predefinita del 5% dell'acquisto dell'invitato.",
     "creatorCta": "Lancia un token",
-    "contentTitle": "Bounty per contenuti e community",
-    "contentBody": "Segui la bacheca dei compiti e gli annunci. Una nuova bounty viene aggiunta solo quando ha un budget e regole reali."
+    "contentTitle": "Ricompense per contenuti e community",
+    "contentBody": "Segui la bacheca dei compiti e gli annunci. Una nuova ricompensa viene aggiunta solo quando ha un budget e regole reali."
   },
   "tokenomics": {
     "eyebrow": "FINANZIAMENTO",
     "title": "Da dove viene ogni ricompensa",
     "lead": "Le ricompense vengono pagate solo dal fondo Community e ricompense. Non viene coniato nuovo PPL per esse.",
     "communityLabel": "Community e ricompense",
-    "communityValue": "35% · 350M PPL",
+    "communityValue": "35% · 350 milioni PPL",
     "communityNote": "Rilasciato in 6 anni.",
     "seasonLabel": "Stagione 1 (proposta)",
     "seasonValue": "20M PPL in 3 mesi",
-    "vestingLabel": "Vesting",
+    "vestingLabel": "Sblocco graduale",
     "vestingValue": "10% subito, il resto in 12 mesi, condizionato all'attività.",
     "growthLabel": "Growth Pool",
     "growthValue": "15% delle commissioni di rete idonee",
@@ -144,7 +144,7 @@
   },
   "personal": {
     "eyebrow": "IL TUO ACCOUNT",
-    "title": "Dashboard del fondatore",
+    "title": "Pannello del fondatore",
     "lead": "Numero, punti, link di invito e compiti si aggiornano automaticamente."
   },
   "final": {

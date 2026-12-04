@@ -14,8 +14,8 @@ export type DocumentTitleKey = keyof DocumentTitlesLocale;
 
 function defaultDescription(lang: Language): string {
   if (lang === "ru") return SITE_OG_DESCRIPTION_RU;
-  if (lang === "es" || lang === "zh") return content[lang].hero.lead;
-  return SITE_OG_DESCRIPTION;
+  if (lang === "en") return SITE_OG_DESCRIPTION;
+  return content[lang].hero.lead;
 }
 
 /**

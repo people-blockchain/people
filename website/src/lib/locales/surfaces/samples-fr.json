@@ -2,7 +2,7 @@
   "title": "Modèles de contrats d'exemple",
   "lead": "Des contrats d'exemple prêts à lire et à déployer. Consultez le code source, puis déployez directement depuis votre portefeuille connecté.",
   "notDeployed": "Pas encore déployé",
-  "testnetAddress": "Adresse sur le testnet",
+  "testnetAddress": "Adresse sur le réseau de test",
   "viewSource": "Voir le code source",
   "hideSource": "Masquer le code source",
   "copy": "Copier",
@@ -26,7 +26,7 @@
       "description": "Un acheteur dépose des PPL pour un vendeur. Un arbitre neutre peut libérer les fonds vers le vendeur ou rembourser l'acheteur ; l'acheteur peut aussi libérer les fonds par anticipation. Accepte le PPL natif ou un stablecoin de test (tUSDC/tUSDT)."
     },
     "vesting": {
-      "title": "Verrou temporel avec vesting",
+      "title": "Verrou temporel avec déblocage progressif",
       "description": "Verrouille des PPL pour un seul bénéficiaire et les libère de façon linéaire entre une date de début et une date de fin."
     },
     "crowdfund": {

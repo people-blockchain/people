@@ -1,5 +1,13 @@
 import type { Language } from "./preferences";
+import transparencyAr from "./locales/surfaces/transparency-ar.json" with { type: "json" };
+import transparencyDe from "./locales/surfaces/transparency-de.json" with { type: "json" };
 import transparencyEs from "./locales/surfaces/transparency-es.json" with { type: "json" };
+import transparencyFr from "./locales/surfaces/transparency-fr.json" with { type: "json" };
+import transparencyId from "./locales/surfaces/transparency-id.json" with { type: "json" };
+import transparencyIt from "./locales/surfaces/transparency-it.json" with { type: "json" };
+import transparencyPt from "./locales/surfaces/transparency-pt.json" with { type: "json" };
+import transparencyTr from "./locales/surfaces/transparency-tr.json" with { type: "json" };
+import transparencyVi from "./locales/surfaces/transparency-vi.json" with { type: "json" };
 import transparencyZh from "./locales/surfaces/transparency-zh.json" with { type: "json" };
 import { resolveLocaleCopy } from "./locale-strict";
 
@@ -387,6 +395,14 @@ const base: Record<string, TransparencyCopy> = {
   ru,
   es: transparencyEs as TransparencyCopy,
   zh: transparencyZh as TransparencyCopy,
+  pt: transparencyPt as TransparencyCopy,
+  fr: transparencyFr as TransparencyCopy,
+  de: transparencyDe as TransparencyCopy,
+  it: transparencyIt as TransparencyCopy,
+  tr: transparencyTr as TransparencyCopy,
+  vi: transparencyVi as TransparencyCopy,
+  id: transparencyId as TransparencyCopy,
+  ar: transparencyAr as TransparencyCopy,
 };
 
 /** Other locales read the English page rather than a half-translated one. */

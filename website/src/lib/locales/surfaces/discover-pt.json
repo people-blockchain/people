@@ -77,10 +77,10 @@
   "seedCards": {
     "discover-seed-v1-roscash": {
       "title": "ROSCASH",
-      "summary": "Círculos de poupança rotativos e dinheiro de bolso comunitário on-chain.",
-      "idea": "Dinheiro comunitário on-chain: gorjetas, pagamentos pequenos e recompensas locais sem banco no meio.",
+      "summary": "Círculos de poupança rotativos e dinheiro de bolso comunitário na cadeia.",
+      "idea": "Dinheiro comunitário na cadeia: gorjetas, pagamentos pequenos e recompensas locais sem banco no meio.",
       "audience": "Grupos de vizinhança, criadores e quem move pequenas quantias entre amigos.",
-      "whyToken": "Um ativo dedicado separa saldos comunitários das taxas de rede e torna as regras de partilha visíveis.",
+      "whyToken": "Um ativo dedicado separa saldos comunitários das taxas de rede e torna as regras de compartilha visíveis.",
       "tags": [
         "Poupança rotativa",
         "Pagamentos locais",
@@ -89,9 +89,9 @@
     },
     "discover-seed-v1-tpitp": {
       "title": "PEOPLE Tips",
-      "summary": "Envie pequenas gorjetas de agradecimento a criadores e equipas na rede PEOPLE.",
+      "summary": "Envie pequenas gorjetas de agradecimento a criadores e equipes na rede PEOPLE.",
       "idea": "Agradeça com um token feito para microapoio — concertos, streams e mantenedores open source.",
-      "audience": "Fãs, patronos e equipas que recolhem muitos «obrigados» pequenos.",
+      "audience": "Fãs, patronos e equipes que recolhem muitos «obrigados» pequenos.",
       "whyToken": "As gorjetas ficam no livro-razão da comunidade, não num saldo fechado de app.",
       "tags": [
         "Gorjetas",
@@ -101,9 +101,9 @@
     },
     "discover-seed-v1-tmark": {
       "title": "TMARK",
-      "summary": "Distintivo on-chain para marcos que alcançam juntos em grupo.",
-      "idea": "Marquem marcos juntos — eventos, lançamentos e metas partilhadas com um token-distintivo on-chain.",
-      "audience": "Clubes, turmas e equipas de produto que celebram progresso em público.",
+      "summary": "Distintivo na cadeia para marcos que alcançam juntos em grupo.",
+      "idea": "Marquem marcos juntos — eventos, lançamentos e metas compartilhadas com um token-distintivo na cadeia.",
+      "audience": "Clubes, turmas e equipes de produto que celebram progresso em público.",
       "whyToken": "Os detentores provam que participaram desde o primeiro dia sem expor dados privados.",
       "tags": [
         "Marcos",
@@ -112,10 +112,10 @@
       ]
     },
     "discover-seed-v1-swap": {
-      "title": "PEOPLE Swap",
+      "title": "PEOPLE — Troca",
       "summary": "Troque tokens de teste da comunidade por PPL no navegador.",
       "idea": "Troque tokens demo da comunidade por PPL no navegador — sem conta de exchange separada.",
-      "audience": "Quem experimenta ativos de testnet antes de se comprometer com um projeto.",
+      "audience": "Quem experimenta ativos de rede de testes antes de se comprometer com um projeto.",
       "whyToken": "Os pares de liquidez mostram descoberta de preço real para novos lançamentos na rede.",
       "tags": [
         "Troca",
@@ -128,7 +128,7 @@
       "summary": "Lance um token comunitário justo com nome, imagem e regras integradas.",
       "idea": "Lance um token de projeto com imagem, nome e regras de lançamento justo — direto no site.",
       "audience": "Fundadores que querem um ativo comunitário sem escrever contratos inteligentes à mão.",
-      "whyToken": "A fábrica aplica vesting e divisões do pool comunitário para que todos vejam as mesmas regras.",
+      "whyToken": "A fábrica aplica desbloqueio gradual e divisões do pool comunitário para que todos vejam as mesmas regras.",
       "tags": [
         "Lançamento de token",
         "Criadores",
@@ -139,7 +139,7 @@
       "title": "Colecionáveis para criadores",
       "summary": "Cunhe um colecionável visual para o seu drop, evento ou adesão.",
       "idea": "Cunhe um colecionável visual que represente o seu drop, evento ou cartão de membro.",
-      "audience": "Artistas e comunidades que querem algo escasso e fácil de partilhar.",
+      "audience": "Artistas e comunidades que querem algo escasso e fácil de compartilhar.",
       "whyToken": "Os NFT trazem metadados e proveniência na mesma cadeia que o token do projeto.",
       "tags": [
         "Cunhagem",

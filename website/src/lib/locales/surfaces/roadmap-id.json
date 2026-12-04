@@ -8,20 +8,20 @@
     "done": "Sudah jalan",
     "in_progress": "Sedang dikerjakan",
     "planned_unapproved": "Direncanakan",
-    "live_on_testnet": "Di testnet",
+    "live_on_testnet": "Di jaringan uji",
     "proposed_pending_vote": "Diusulkan / menunggu voting"
   },
   "sectionTitles": {
     "done": "Sudah jalan",
     "in_progress": "Sedang dikerjakan",
     "planned_unapproved": "Direncanakan",
-    "live_on_testnet": "Di testnet",
+    "live_on_testnet": "Di jaringan uji",
     "proposed_pending_vote": "Diusulkan / menunggu voting"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "Testnet PEOPLE Blockchain (EVM)",
-      "summary": "Mengembangkan testnet PEOPLE Blockchain di EVM. Tahap 1 (chain/) berjalan; testnet publik saat ini masih di node legacy people-node dengan RPC baca-saja."
+      "title": "Jaringan uji PEOPLE Blockchain (EVM)",
+      "summary": "Mengembangkan jaringan uji PEOPLE Blockchain di EVM. Tahap 1 (chain/) berjalan; jaringan uji publik saat ini masih di node legacy people-node dengan RPC baca-saja."
     },
     "genesis-snapshot-0x": {
       "title": "Estado en genesis",
@@ -29,11 +29,11 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: fábrica, curva, AMM, NFT",
-      "summary": "Modul protokol sudah berjalan di node testnet; targetnya Solidity diaudit di testnet PEOPLE Blockchain, termasuk AMM gaya Uniswap V2."
+      "summary": "Modul protokol sudah berjalan di node jaringan uji; targetnya Solidity diaudit di jaringan uji PEOPLE Blockchain, termasuk AMM gaya Uniswap V2."
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
-      "summary": "Validadores 30%, pool comunitario 25%, tesoro 20%, liquidez 10%, Growth Pool 15%, quema 0%."
+      "summary": "Validadores 30%, kolam comunitario 25%, tesoro 20%, liquidez 10%, Growth Pool 15%, quema 0%."
     },
     "tokenomics-1b-ppl": {
       "title": "1 mil millones de PPL",
@@ -44,8 +44,8 @@
       "summary": "Kartu proyek, reaksi, pertanyaan, dan statistik."
     },
     "ai-token-icons": {
-      "title": "Iconos IA para tokens",
-      "summary": "Buat gambar token saat peluncuran."
+      "title": "Iconos IA para aset",
+      "summary": "Buat gambar aset saat peluncuran."
     },
     "evm-wallet-site-package": {
       "title": "Carteras EVM en el sitio",
@@ -53,7 +53,7 @@
     },
     "community-ai-agent-wallet": {
       "title": "Agen AI komunitas",
-      "summary": "Treasury multisig dengan batas, daftar putih, dan perubahan hanya lewat voting — terlihat di explorer."
+      "summary": "Treasury multi-tanda tangan dengan batas, daftar putih, dan perubahan hanya lewat voting — terlihat di penjelajah."
     },
     "oz-contract-builder": {
       "title": "Constructor de contratos",
@@ -65,7 +65,7 @@
     },
     "ai-governance-summaries": {
       "title": "Resúmenes IA de votos",
-      "summary": "Explicaciones breves y neutrales de votaciones on-chain."
+      "summary": "Explicaciones breves y neutrales de votaciones di rantai."
     },
     "rewards-proof-of-humanity": {
       "title": "Recompensas con prueba de humanidad",
@@ -76,7 +76,7 @@
       "summary": "Registro de agentes y pagos compatibles con estándares emergentes."
     },
     "no-agent-memecoins": {
-      "title": "Sin memecoins para agentes",
+      "title": "Tanpa aset meme untuk agen",
       "summary": "Los agentes sirven al trabajo comunitario, no a lanzar memes — política pendiente."
     },
     "site-wide-wallet-connect-modal": {
@@ -84,32 +84,32 @@
       "summary": "Hubungkan atau buat dompet lewat modal di halaman mana pun — tanpa pindah layar. Diluncurkan di seluruh situs."
     },
     "cosmos-evm-smart-accounts": {
-      "title": "Akun pintar di testnet",
-      "summary": "ERC-4337 atau setara: masuk dengan Google, email, atau passkey; dompet otomatis tanpa seed phrase (opsional ekspor kunci). Saat daftar: «Buat dompet dengan Google/email» atau «Hubungkan milik Anda». Tanpa gas: N transaksi pertama pengguna baru dibayar paymaster dari dana komunitas/proyek."
+      "title": "Akun pintar di jaringan uji",
+      "summary": "ERC-4337 atau setara: masuk dengan Google, surel, atau passkey; dompet otomatis tanpa pemulihan phrase (opsional ekspor kunci). Saat daftar: «Buat dompet dengan Google/surel» atau «Hubungkan milik Anda». Tanpa gas: N transaksi pertama pengguna baru dibayar paymaster dari dana komunitas/proyek."
     },
     "ai-monthly-community-report": {
       "title": "Laporan komunitas bulanan AI",
       "summary": "Ringkasan bulanan otomatis aktivitas proyek dan jaringan — metrik dan sorotan untuk komunitas."
     },
     "discover-referral-growth-pool": {
-      "title": "Tautan referral di feed (Growth Pool)",
-      "summary": "Setiap kartu proyek di feed mendapat tautan referral sendiri, terhubung ke hadiah Growth Pool (Model A)."
+      "title": "Tautan undangan di feed (Growth Pool)",
+      "summary": "Setiap kartu proyek di feed mendapat tautan undangan sendiri, terhubung ke hadiah Growth Pool (Model A)."
     },
     "founders-stage1-founders-page": {
-      "title": "Sejuta pendiri — tahap 1: /founders",
-      "summary": "Penghitung live, peta dunia dan papan peringkat negara, nomor pendiri, pengali awal (Preliminary: 10k×5, 100k×3, 1M×1,5). Login Google + proof of humanity; tanpa verifikasi tidak ada poin."
+      "title": "Sejuta pendiri — tahap 1: halaman program",
+      "summary": "Penghitung live, peta dunia dan papan peringkat negara, nomor pendiri, pengali awal (Preliminary: 10k×5, 100k×3, 1M×1,5). masuk Google + proof of humanity; tanpa verifikasi tidak ada poin."
     },
     "founders-stage2-points-antibot": {
       "title": "Sejuta pendiri — tahap 2: poin & anti-bot",
-      "summary": "Poin harian untuk aksi nyata di testnet (swap, feed, token, NFT, pool, vote) dan skor anti-Sybil; poin referral hanya setelah undangan terverifikasi dan bertindak."
+      "summary": "Poin harian untuk aksi nyata di jaringan uji (tukar, feed, aset, NFT, kolam, vote) dan skor anti-Sybil; poin undangan hanya setelah undangan terverifikasi dan bertindak."
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Sejuta pendiri — tahap 3: registri & bagian Growth",
-      "summary": "Registri on-chain di 97401; bagian seumur hidup Growth Pool (Preliminary 10% / 3%) — kontrak baru, persetujuan vs Beta 70/30."
+      "summary": "Registri di rantai di 97401; bagian seumur hidup Growth Pool (Preliminary 10% / 3%) — kontrak baru, persetujuan vs Beta 70/30."
     },
     "founders-stage4-grants-mainnet-conversion": {
-      "title": "Sejuta pendiri — tahap 4: hibah & mainnet",
-      "summary": "Hibah community pool untuk proyek dengan orang nyata; tonggak 10k/100k/1M; konversi poin→PPL (Preliminary: bucket 35%, 20% langsung, 12 bulan aktif, stake +25%)."
+      "title": "Sejuta pendiri — tahap 4: hibah & jaringan utama",
+      "summary": "Hibah community kolam untuk proyek dengan orang nyata; tonggak 10k/100k/1M; konversi poin→PPL (Preliminary: bucket 35%, 20% langsung, 12 bulan aktif, simpan +25%)."
     },
     "founders-stage5-ambassadors-ai-bot": {
       "title": "Sejuta pendiri — tahap 5: duta & bot AI",
@@ -125,7 +125,7 @@
     },
     "lavka-stage3-escrow-disputes": {
       "title": "Lavka — tahap 3: escrow & sengketa",
-      "summary": "Jaminan di escrow hingga acara atau tenggat; reputasi publik; sengketa diputus suara orang terverifikasi; data pribadi off-chain."
+      "summary": "Jaminan di escrow hingga acara atau tenggat; reputasi publik; sengketa diputus suara orang terverifikasi; data pribadi luar rantai."
     },
     "lavka-stage4-pilot-seller-ai": {
       "title": "Lavka — tahap 4: pilot & AI penjual",
@@ -136,24 +136,24 @@
       "summary": "Nanti: AI menegosiasikan untuk grup pembeli — hanya roadmap, belum diimplementasi."
     },
     "token-project-pages-lightpaper": {
-      "title": "Token project pages & lightpaper",
-      "summary": "Launch form captures goal, distribution, vesting, team and links; the site builds a project page with a tokenomics chart and short lightpaper (extendable to a white paper), PDF download and embed. Planning only."
+      "title": "Halaman proyek aset & lightpaper",
+      "summary": "Formulir peluncuran menangkap tujuan, distribusi, pembukaan bertahap, tim, dan tautan; situs membuat halaman proyek dengan grafik tokenomics dan lightpaper singkat (dapat diperluas ke white paper), unduhan PDF, dan sematan. Hanya perencanaan."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Mainnet migration via testnet snapshot",
-      "summary": "Move projects to mainnet using a testnet balance snapshot; each project confirms its tokenomics before migration. Planning only."
+      "title": "Migrasi jaringan utama via snapshot jaringan uji",
+      "summary": "Pindahkan proyek ke jaringan utama memakai snapshot saldo jaringan uji; setiap proyek mengonfirmasi tokenomics sebelum migrasi. Hanya perencanaan."
     },
     "ambassador-promo-kit": {
-      "title": "Ambassador promo kit",
-      "summary": "Promo materials for ambassadors and active founders after the Million Founders launch. Planning only."
+      "title": "Kit promo duta",
+      "summary": "Materi promo untuk duta dan founder aktif setelah peluncuran Sejuta Pendiri. Hanya perencanaan."
     },
     "app-builder-audited-templates": {
       "title": "App Builder: templat teraudit untuk aplikasi (klub dengan akses NFT, voting DAO, langganan, toko USDC, giveaway), tanpa kode",
-      "summary": "Setelah mainnet: App Builder dengan templat tanpa kode teraudit untuk aplikasi umum — klub dengan akses NFT, voting DAO, langganan, toko USDC, dan giveaway. Hanya perencanaan; belum diimplementasikan."
+      "summary": "Setelah jaringan utama: App Builder dengan templat tanpa kode teraudit untuk aplikasi umum — klub dengan akses NFT, voting DAO, langganan, toko USDC, dan giveaway. Hanya perencanaan; belum diimplementasikan."
     },
     "people-node-device": {
       "title": "PEOPLE Node",
-      "summary": "PEOPLE Node — node perangkat lunak sekali klik, lalu perangkat plug-and-play siap pakai bagi siapa saja yang ingin mendukung jaringan."
+      "summary": "PEOPLE Node — node perangkat lunak satu klik, lalu perangkat siap sambung dan pakai bagi siapa pun yang ingin mendukung jaringan."
     }
   }
 }

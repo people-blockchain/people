@@ -20,8 +20,8 @@
       {
         "title": "Welche Informationen wir erheben",
         "body": [
-          "Partner-Anmeldung mit Google: Wenn Sie „Continue with Google“ wählen, übermittelt Google OAuth uns Ihren Namen, Ihre E-Mail-Adresse und Ihr Profilbild, damit wir Ihr Konto anlegen oder erkennen können.",
-          "Partner-Anmeldung per E-Mail: Wenn Sie einen Magic Link anfordern, erheben wir die von Ihnen eingegebene E-Mail-Adresse, senden über Resend einen einmaligen Anmeldelink und speichern die Verifizierungstokens, die zum Abschluss der Anmeldung erforderlich sind.",
+          "Partner-Anmeldung mit Google: Wenn Sie «Mit Google fortfahren» wählen, übermittelt Google OAuth uns Ihren Namen, Ihre E-Mail-Adresse und Ihr Profilbild, damit wir Ihr Konto anlegen oder erkennen können.",
+          "Partner-Anmeldung per E-Mail: Wenn Sie einen Einmal-Link anfordern, erheben wir die von Ihnen eingegebene E-Mail-Adresse, senden über Resend einen einmaligen Anmeldelink und speichern die Verifizierungstokens, die zum Abschluss der Anmeldung erforderlich sind.",
           "Konto- und Partnerdaten in unserer Datenbank (gehostet bei Neon Postgres): Ihre Nutzer-ID, die Felder des verknüpften OAuth-Kontos (Anbieter, Konto-ID beim Anbieter und gegebenenfalls vom Anbieter zurückgegebene Tokens), Sitzungsdaten, Zeitstempel der E-Mail-Verifizierung, Ihr Partner-Empfehlungscode, wer Sie geworben hat (sofern bei der Registrierung erfasst), die öffentliche Wallet-Adresse und der öffentliche Schlüssel, nachdem Sie eine Wallet verknüpft haben, sowie Zeitstempel, etwa wann das Partnerprofil erstellt oder die Wallet verknüpft wurde.",
           "Zuordnung von Empfehlungen: Wenn Sie über einen Empfehlungslink oder -code kommen, speichern wir gegebenenfalls ein Empfehlungs-Cookie (people_partner_ref) für bis zu 30 Tage, um Sie bei Ihrer ersten Anmeldung dem einladenden Partner zuzuordnen, nach dem Prinzip „wer zuerst kommt“.",
           "Server-Logs und Sicherheitsdaten: Wie bei den meisten Websites kann unser Hosting-Anbieter (Vercel) Verbindungsmetadaten verarbeiten, die zur Auslieferung der Seiten und zum Schutz des Dienstes erforderlich sind. Im Anwendungscode dieser Website setzen wir keine Werbe- oder Analyse-Skripte von Drittanbietern ein."
@@ -45,7 +45,7 @@
       {
         "title": "Wie wir Informationen verwenden",
         "body": [
-          "Wir verwenden die genannten Daten, um die Website zu betreiben, Partner zu authentifizieren, von Ihnen angeforderte Magic-Link-E-Mails zu versenden, Ihren Partnerbereich anzuzeigen, Empfehlungen bei der Registrierung zuzuordnen, den Besitz einer Wallet beim Verknüpfen einer Adresse zu prüfen und öffentliche Testnetz-Daten für Guthaben zu lesen, die Sie einsehen möchten.",
+          "Wir verwenden die genannten Daten, um die Website zu betreiben, Partner zu authentifizieren, von Ihnen angeforderte Einmal-Link-E-Mails zu versenden, Ihren Partnerbereich anzuzeigen, Empfehlungen bei der Registrierung zuzuordnen, den Besitz einer Wallet beim Verknüpfen einer Adresse zu prüfen und öffentliche Testnetz-Daten für Guthaben zu lesen, die Sie einsehen möchten.",
           "Wir verkaufen Ihre personenbezogenen Daten nicht."
         ]
       },
@@ -53,19 +53,19 @@
         "title": "Blockchain und Testnetz",
         "body": [
           "PEOPLE Blockchain wird als öffentliches Testnetz (Beta) angeboten. Transaktionen, Adressen und Guthaben in der Chain sind öffentlich und dauerhaft, sobald sie aufgenommen wurden. Test-PPL haben keinen Geldwert und sind kein Versprechen auf künftigen Wert oder Einkommen. Käufe im Rahmen des PPL-Verkaufs sind öffentliche Transaktionen auf Base.",
-          "Die Löschung Ihres Website-Kontos entfernt oder ändert die On-Chain-Historie nicht."
+          "Die Löschung Ihres Website-Kontos entfernt oder ändert die in-der-Kette-Historie nicht."
         ]
       },
       {
         "title": "Dienstleister",
         "body": [
-          "Wir setzen Dienstleister ein, die Daten in unserem Auftrag verarbeiten: Vercel (Hosting), Neon (Datenbank), Google (optionale OAuth-Anmeldung) und Resend (Transaktions-E-Mails für Magic Links). Sie verarbeiten Daten gemäß ihren eigenen Bedingungen und unseren Weisungen für den Betrieb der Website. Hinzu kommen Human Passport und Telegram (Verifizierung), LI.FI (Swap- und Bridge-Widget auf /buy) sowie WalletConnect (Wallet-Verbindung)."
+          "Wir setzen Dienstleister ein, die Daten in unserem Auftrag verarbeiten: Vercel (Hosting), Neon (Datenbank), Google (optionale OAuth-Anmeldung) und Resend (Transaktions-E-Mails für Einmal-Links). Sie verarbeiten Daten gemäß ihren eigenen Bedingungen und unseren Weisungen für den Betrieb der Website. Hinzu kommen Human Passport und Telegram (Verifizierung), LI.FI (Tausch- und Bridge-Widget auf /buy) sowie WalletConnect (Wallet-Verbindung)."
         ]
       },
       {
         "title": "Speicherdauer",
         "body": [
-          "Wir speichern Partner- und Kontodaten, solange Ihr Konto besteht oder soweit dies für den Betrieb des Dienstes und die Erfüllung gesetzlicher Pflichten erforderlich ist. Magic-Link- und Verifizierungstokens laufen automatisch ab. Empfehlungs-Cookies laufen nach 30 Tagen ab, sofern sie nicht früher gelöscht werden."
+          "Wir speichern Partner- und Kontodaten, solange Ihr Konto besteht oder soweit dies für den Betrieb des Dienstes und die Erfüllung gesetzlicher Pflichten erforderlich ist. Einmal-Link- und Verifizierungstokens laufen automatisch ab. Empfehlungs-Cookies laufen nach 30 Tagen ab, sofern sie nicht früher gelöscht werden."
         ]
       },
       {
@@ -125,7 +125,7 @@
           "Für den Kauf ist kein KYC erforderlich. Der Rückverkauf setzt einen Nachweis der Menschlichkeit voraus (Human Passport oder Telegram), der kein KYC ist.",
           "Der Verkauf läuft, bis er ausverkauft ist (die Kurve schließt bei 4 Mio. $ eingeworbenem Betrag) oder 24 Monate ab Eröffnung – je nachdem, was zuerst eintritt. Keine Verlängerungen. Nicht verkaufte PPL gehen an den Community Pool. Keine Rückerstattungen: Jeder Kauf ist endgültig.",
           "Laufzeit des Verkaufs, Preisformel und Limits ändern sich nach der Eröffnung des Verkaufs nicht.",
-          "Der Rückverkauf ist keine Rückerstattung: Rückverkauf an die Reserve – nur für verifizierte Nutzer. Jedes Los kann nach einer Haltefrist von 30 Tagen zum Kurvenpreis im Moment des Verkaufs zurückverkauft werden. Die Rückverkäufe insgesamt sind auf 2 % der Reserve in beliebigen rollierenden 24 Stunden für alle zusammen und auf 2.000 $ pro Adresse in einem rollierenden 24-Stunden-Fenster begrenzt. Gebühr: 1,5 %, bzw. 3 % nur auf den Teil der Rückverkäufe dieser 24 Stunden über 1 % der Reserve. Endet nach der Graduation. Auszahlungen in USDC auf Base.",
+          "Der Rückverkauf ist keine Rückerstattung: Rückverkauf an die Reserve – nur für verifizierte Nutzer. Jedes Los kann nach einer Haltefrist von 30 Tagen zum Kurvenpreis im Moment des Verkaufs zurückverkauft werden. Die Rückverkäufe insgesamt sind auf 2 % der Reserve in beliebigen rollierenden 24 Stunden für alle zusammen und auf 2.000 $ pro Adresse in einem rollierenden 24-Stunden-Fenster begrenzt. Gebühr: 1,5 %, bzw. 3 % nur auf den Teil der Rückverkäufe dieser 24 Stunden über 1 % der Reserve. Endet nach der Marktreife. Auszahlungen in USDC auf Base.",
           "Nichts auf dieser Website ist ein Angebot oder ein Versprechen, PPL dort zu verkaufen, wo der Verkauf beschränkt ist; die Teilnahme kann in Ihrer Rechtsordnung nicht verfügbar sein."
         ]
       },
@@ -133,7 +133,7 @@
         "title": "Keine Anlage- oder Finanzberatung",
         "body": [
           "Nichts auf dieser Website stellt Anlage-, Steuer- oder Rechtsberatung dar. Wir versprechen weder Gewinne, Erträge, Tokenkurse, Börsennotierungen noch Einkommen irgendeiner Art.",
-          "Test-PPL und andere Testnetz-Vermögenswerte haben keinen Geldwert. Das Halten oder Verdienen von Test-Token berechtigt Sie nicht zu Mainnet-Token, Geld oder künftigen Zuteilungen, es sei denn, wir veröffentlichen ein gesondertes, verbindliches Programm – und ein solches wird hier nicht zugesagt."
+          "Test-PPL und andere Testnetz-Vermögenswerte haben keinen Geldwert. Das Halten oder Verdienen von Test-Token berechtigt Sie nicht zu Hauptnetz-Token, Geld oder künftigen Zuteilungen, es sei denn, wir veröffentlichen ein gesondertes, verbindliches Programm – und ein solches wird hier nicht zugesagt."
         ]
       },
       {
@@ -141,7 +141,7 @@
         "body": [
           "PPL ist der Utility-Token des PEOPLE-Netzwerks. Auf der Kurve folgt der Preis der veröffentlichten Formel; nach dem Verkauf setzt ihn der Markt – er kann steigen oder fallen. PPL ist kein Wertpapier, kein Unternehmensanteil, keine Einlage und kein Anlageprodukt; Gewinn, Rendite oder Rückzahlung werden nicht zugesichert.",
           "Die Teilnahme kann in Ihrer Region eingeschränkt oder nicht verfügbar sein; die für Sie geltenden Regeln zu prüfen liegt in Ihrer Verantwortung. Setzen Sie nur Geld ein, dessen Verlust Sie verkraften können.",
-          "Die auf der Website genannten KI-gestützten Sicherheitsprüfungen wurden vom Projektteam durchgeführt. Sie sind kein externes Audit; ein Sicherheitsaudit durch Dritte wird vor dem Mainnet abgeschlossen. Ein Bug Bounty mindert Risiken, beseitigt sie aber nicht."
+          "Die auf der Website genannten KI-gestützten Sicherheitsprüfungen wurden vom Projektteam durchgeführt. Sie sind kein externes Audit; ein Sicherheitsaudit durch Dritte wird vor dem Hauptnetz abgeschlossen. Ein Bug Belohnung mindert Risiken, beseitigt sie aber nicht."
         ]
       },
       {
@@ -161,15 +161,15 @@
       {
         "title": "Partnerprogramm und Empfehlungen",
         "body": [
-          "Im Partnerportal können Sie sich anmelden, einen Empfehlungscode und Einladungslink erhalten, die von Ihnen geworbenen direkten (L1) und Partner der zweiten Ebene (L2) in unserer Datenbank einsehen und eine Wallet-Adresse verknüpfen, um öffentliche On-Chain-Kennzahlen zu Growth einzusehen.",
-          "Empfehlungsbeziehungen werden für die Website off-chain gespeichert, wenn Sie sich über den Einladungslink einer anderen Person registrieren, vorbehaltlich der Tiefenbegrenzung (keine Empfehlungen dritter Ebene im Partnergraphen). Die On-Chain-Beteiligung an den Growth-Gebühren folgt den Protokollregeln (einschließlich L1 70 % / L2 30 % des Growth-Belohnungsbudgets, soweit im Netzwerk anwendbar). Angezeigte Ansprüche hängen von Live-Netzwerkdaten ab und können nicht verfügbar sein, wenn kein Node verbunden ist.",
+          "Im Partnerportal können Sie sich anmelden, einen Empfehlungscode und Einladungslink erhalten, die von Ihnen geworbenen direkten (L1) und Partner der zweiten Ebene (L2) in unserer Datenbank einsehen und eine Wallet-Adresse verknüpfen, um öffentliche in-der-Kette-Kennzahlen zu Growth einzusehen.",
+          "Empfehlungsbeziehungen werden für die Website außerhalb der Kette gespeichert, wenn Sie sich über den Einladungslink einer anderen Person registrieren, vorbehaltlich der Tiefenbegrenzung (keine Empfehlungen dritter Ebene im Partnergraphen). Die in-der-Kette-Beteiligung an den Growth-Gebühren folgt den Protokollregeln (einschließlich L1 70 % / L2 30 % des Growth-Belohnungsbudgets, soweit im Netzwerk anwendbar). Angezeigte Ansprüche hängen von Live-Netzwerkdaten ab und können nicht verfügbar sein, wenn kein Node verbunden ist.",
           "Empfehlungs- und Growth-Mechanismen garantieren weder Empfehlungen, Auszahlungen, Partner noch Einkommen. Die Ergebnisse hängen von der tatsächlichen Netzwerkaktivität, den Teilnahmeregeln und den Protokollparametern ab, die sich ändern können."
         ]
       },
       {
         "title": "Dienste Dritter",
         "body": [
-          "Für die Anmeldung können Google oder der E-Mail-Versand über Resend genutzt werden. Zahlungen aus anderen Netzwerken nutzen LI.FI (Swap und Bridge); Wallet-Verbindungen können WalletConnect nutzen; die Verifizierung erfolgt über Human Passport oder Telegram. Für Ihre Nutzung dieser Dienste gelten zusätzlich deren Bedingungen."
+          "Für die Anmeldung können Google oder der E-Mail-Versand über Resend genutzt werden. Zahlungen aus anderen Netzwerken nutzen LI.FI (Tausch und Bridge); Wallet-Verbindungen können WalletConnect nutzen; die Verifizierung erfolgt über Human Passport oder Telegram. Für Ihre Nutzung dieser Dienste gelten zusätzlich deren Bedingungen."
         ]
       },
       {

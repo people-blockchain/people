@@ -13,17 +13,16 @@
     ],
     "headlineAccent": "10 % gehen an Ihre Leute — garantiert, nicht an Wale.",
     "headlineAccentLines": [
-      "10 % gehen an Ihre Leute —",
-      "garantiert, nicht an Wale."
+      "10 % jedes Tokens gehen an Ihre Community, garantiert."
     ],
-    "sub": "Kein Code, keine Krypto-Kenntnisse nötig. Ein Smartphone oder ein Browser reicht: Wallet in 30 Sekunden erstellen und im Testnet ausprobieren.",
+    "sub": "Kein Code, keine Krypto-Kenntnisse nötig. Ein Smartphone oder ein Browser reicht: Wallet in 30 Sekunden erstellen und im Testnetz ausprobieren.",
     "pitchLine": "Eine Blockchain für ganz normale Menschen: ein eigener Token, NFT-Clubkarten und Geld für eine Idee sammeln — ohne Code.",
-    "ctaTestnet": "Testnet ausprobieren",
+    "ctaTestnet": "Testnetz ausprobieren",
     "ctaFounder": "Sitzplatz sichern",
     "card": {
       "badge": "Beispiel",
       "tokenName": "Der Token Ihrer Community",
-      "ticker": "TICKER",
+      "ticker": "Kürzel",
       "price": "$0.005"
     },
     "stages": [
@@ -35,7 +34,7 @@
       {
         "id": "token",
         "label": "Ihr Token geht live",
-        "sub": "Name und Ticker — die Kurve setzt den Preis."
+        "sub": "Name und Kürzel — die Kurve setzt den Preis."
       },
       {
         "id": "share",
@@ -56,15 +55,15 @@
       "minutes": "Min",
       "seconds": "Sek",
       "dateLabel": "Start",
-      "open": "Mainnet Beta ist live."
+      "open": "Hauptnetz-Beta ist live."
     }
   },
   "community": {
     "eyebrow": "10 % garantiert für die Community",
-    "title": "10 % jedes neuen Tokens gehen an deine Leute — garantiert",
+    "title": "10 % jedes neuen Tokens gehen an Ihre Leute — garantiert",
     "lead": "Beim Start kann der Ersteller den unverkauften Kurvenrest (bis ~17 %) statt Verbrennung in den Pool senden — insgesamt bis 27 %.",
     "statLabel": "des Angebots jedes neuen Tokens fließen in seinen Community-Pool",
-    "statNote": "Der Pool wird vom PEOPLE-Timelock gesteuert und an verifizierte Menschen über Zeit ausgezahlt, nicht sofort — kein Renditeversprechen.",
+    "statNote": "Der Pool wird vom PEOPLE-Zeitsperre gesteuert und an verifizierte Menschen über Zeit ausgezahlt, nicht sofort — kein Renditeversprechen.",
     "footnote": "Netzwerkgebühren werden separat aufgeteilt: {{community}} % an den Community-Pool, {{validators}} % an die Validatoren.",
     "cta": "Wohin die Gebühren fließen",
     "href": "/how-it-works#hiw-fees"
@@ -78,7 +77,7 @@
       {
         "id": "token",
         "title": "Starten Sie einen Club- oder Community-Token in einer Minute",
-        "body": "Wählen Sie Name, Ticker, Bild und Angebot. Zahlen Sie die Startgebühr in PPL und der Token läuft auf seiner eigenen Bonding Curve.",
+        "body": "Wählen Sie Name, Kürzel, Bild und Angebot. Zahlen Sie die Startgebühr in PPL und der Token läuft auf seiner eigenen Preiskurve.",
         "href": "/create/token"
       },
       {
@@ -113,7 +112,7 @@
         "body": "Beim Start kann der Ersteller den unverkauften Kurvenrest (bis ~17 %) statt Verbrennung in den Pool senden — insgesamt bis 27 %. Nicht ans Netzwerk, nicht an den Ersteller. Der eigene Pool des Tokens, geteilt mit den Menschen, die teilnehmen."
       },
       {
-        "id": "vesting",
+        "id": "Freischaltung",
         "stat": "180 Tage",
         "title": "bis der Anteil des Erstellers vollständig freigegeben ist",
         "body": "Die Zuteilung des Erstellers vestet linear über 180 Tage, es gibt also keinen Dump am ersten Tag."
@@ -128,7 +127,7 @@
   },
   "foundersTeaser": {
     "eyebrow": "Eine Million Gründer",
-    "title": "Founding-1.000-Plätze sind offen",
+    "title": "Gründung-1.000-Plätze sind offen",
     "titleWithNumber": "Gründer #{{n}} ist als Nächstes dran",
     "lead": "Sichern Sie sich jetzt einen Gründersitz. Liste und Reihenfolge bleiben versiegelt, bis 1.000 verifizierte Wallets feststehen.",
     "cta": "Gründer werden",
@@ -148,16 +147,16 @@
     "title": "PEOPLE-Netzwerk, live",
     "blockHeight": "Blockhöhe",
     "chainLabel": "Chain",
-    "explorer": "Explorer öffnen",
+    "explorer": "Blockexplorer öffnen",
     "unavailable": "Die Blockhöhe ist gerade nicht verfügbar.",
     "collecting": "Netzwerk wird gelesen…",
     "note": "Live-Blöcke vom PEOPLE-Netzwerk."
   },
   "final": {
-    "title": "PEOPLE Mainnet Beta startet am 10. Dezember. Sichern Sie sich früh Ihren Founding-1,000-Platz.",
+    "title": "PEOPLE Mainnet Beta startet am 10. Dezember. Sichern Sie sich früh Ihren Gründung-1,000-Platz.",
     "body": "Jeder Fehlerbericht und jede verwirrte Frage fließt direkt in das, was wir als Nächstes bauen.",
     "ctaWallet": "Kostenlose Wallet erstellen",
-    "ctaExplore": "Explorer ansehen",
+    "ctaExplore": "Blockexplorer ansehen",
     "socialLabel": "Folgen Sie uns",
     "ctaFounder": "Meine Gründernummer holen — kostenlos"
   }

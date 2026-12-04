@@ -8,7 +8,7 @@
   "hub": {
     "tag": "CONSTRUTOR NO-CODE",
     "title": "Construtor no-code",
-    "subtitle": "Token, NFT, escrow, crowdfunding, contratos em linguagem simples e Lavka — assistentes que já existem na testnet pública.",
+    "subtitle": "Token, NFT, escrow, crowdfunding, contratos em linguagem simples e Lavka — assistentes que já existem na rede de testes pública.",
     "tokenCta": "Lançar um token",
     "nftCta": "Cunhar um NFT",
     "contractCta": "Criar um contrato",
@@ -19,11 +19,11 @@
     "crowdfundLead": "Modelo de crowdfund de exemplo: definir uma meta e arrecadar em PPL ou uma stablecoin de teste.",
     "lavkaLead": "Passes de fidelidade e escrow para comerciantes locais.",
     "statusUnavailable": "Rede temporariamente indisponível",
-    "statusTestnet": "Testnet"
+    "statusTestnet": "Rede de testes"
   },
   "token": {
     "title": "Criar um token",
-    "lead": "Lançamento padrão da Token Factory: nome, ticker, oferta, imagem e depois pagar a taxa em PPL.",
+    "lead": "Lançamento padrão da Token Factory: nome, símbolo, oferta, imagem e depois pagar a taxa em PPL.",
     "steps": [
       "Imagem",
       "Dados",
@@ -52,7 +52,7 @@
     "imageUrl": "Ou cole um URL de imagem",
     "name": "Nome",
     "description": "Descrição",
-    "ticker": "Ticker",
+    "ticker": "Símbolo",
     "supply": "Oferta total",
     "decimals": "Casas decimais",
     "review": "Verifique antes de pagar",
@@ -87,7 +87,7 @@
     "payingStableFee": "Pagando a taxa…",
     "creatingAfterStableFee": "Criando…",
     "leftoverTitle": "Sobra da curva e não vendidos em 180 dias",
-    "leftoverHint": "Escolha o que acontece com os tokens que ainda estão na curva de ligação quando ela migra para o AMM, ou se a curva não esgotar em 180 dias. Nunca para você (o criador) e nunca para o tesouro do protocolo.",
+    "leftoverHint": "Escolha o que acontece com os tokens que ainda estão na curva de preço quando ela migra para o AMM, ou se a curva não esgotar em 180 dias. Nunca para você (o criador) e nunca para o tesouro do protocolo.",
     "leftoverBurnLabel": "Queimar (recomendado)",
     "leftoverBurnHint": "Padrão. Tokens restantes e não vendidos são queimados permanentemente.",
     "leftoverPoolLabel": "Para o pool comunitário",
@@ -96,7 +96,7 @@
   },
   "tokenDescribe": {
     "title": "Descreva com suas palavras",
-    "lead": "Ajuda opcional: sugerimos nome, ticker e oferta. Você revisa e assina o lançamento.",
+    "lead": "Ajuda opcional: sugerimos nome, símbolo e oferta. Você revisa e assina o lançamento.",
     "placeholder": "Quero um token para meu canal de café no Telegram, 1 milhão de tokens para os inscritos apoiarem o canal.",
     "submit": "Preencher o formulário",
     "busy": "Lendo…",
@@ -105,7 +105,7 @@
     "priceSpot": "≈ {{spot}} PPL por token inteiro",
     "priceExplain": "O protocolo define o preço inicial pelas reservas virtuais: {{virtual}} PPL ÷ {{curve}} tokens na curva no lançamento. Não dá para escolher preço em dólar diretamente.",
     "warnFundraising": "Nenhum valor de captação é garantido — só a curva e a demanda do mercado.",
-    "warnDollar": "Preço em dólar não é configurável; ajustamos a oferta à fórmula on-chain.",
+    "warnDollar": "Preço em dólar não é configurável; ajustamos a oferta à fórmula na cadeia.",
     "errorGeneric": "Não foi possível ler a descrição. Tente de novo ou preencha manualmente.",
     "errorRateLimited": "Muitas tentativas. Espere um minuto.",
     "errorTooShort": "Acrescente mais detalhe (pelo menos uma frase).",
@@ -113,7 +113,7 @@
     "nftLead": "Ajuda opcional: sugerimos nome, descrição e modo de coleção. Você revisa e faz o mint.",
     "nftPlaceholder": "Quero um NFT de membro do meu clube de café, um item único chamado Coffee Club Pass.",
     "contractLead": "Ajuda opcional: sugerimos um modelo revisado e valores do construtor. Você compila, revisa e implanta.",
-    "contractPlaceholder": "Preciso de vesting linear do meu token para um parceiro ao longo de um ano.",
+    "contractPlaceholder": "Preciso de desbloqueio gradual linear do meu token para um parceiro ao longo de um ano.",
     "contractTemplate": "Modelo sugerido: {{template}}",
     "discoverLead": "Ajuda opcional: sugerimos título, ideia, público e por que o token. Você revisa e envia.",
     "discoverPlaceholder": "Um projeto de recompensas de bairro para lojas locais com um token comunitário.",

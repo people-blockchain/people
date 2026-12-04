@@ -3,13 +3,13 @@
     "eyebrow": "PEOPLE Blockchain",
     "title": "Comment People fonctionne, en 1 minute.",
     "lead": "Un portefeuille, une vérification que vous êtes une personne, puis vous pouvez lancer, mint, échanger ou voter. Sans code ni bagage crypto.",
-    "betaBadge": "PEOPLE Mainnet Beta est lancé le 1er décembre 2026.",
-    "saleNote": "PEOPLE Mainnet Beta est lancé le 1er décembre 2026 — une vraie mainnet en phase initiale, avec des limites tant que moins de personnes sont vérifiées. Payez en USDC ou USDT sur Base ; le PPL est crédité sur PEOPLE Mainnet Beta."
+    "betaBadge": "PEOPLE Mainnet Beta est lancé le 10 décembre 2026.",
+    "saleNote": "PEOPLE Mainnet Beta est lancé le 10 décembre 2026 — une vraie réseau principal en phase initiale, avec des limites tant que moins de personnes sont vérifiées. Payez en USDC ou USDT sur Base ; le PPL est crédité sur PEOPLE Mainnet Beta."
   },
   "steps": {
     "eyebrow": "Trois étapes",
     "title": "Ce qu'une personne lambda fait vraiment",
-    "lead": "C'est tout l'onboarding. Le reste de cette page est du détail pour les curieux.",
+    "lead": "C'est tout l'intégration. Le reste de cette page est du détail pour les curieux.",
     "items": [
       {
         "title": "Obtenez un portefeuille en 30 secondes",
@@ -77,7 +77,7 @@
     "points": [
       {
         "title": "La courbe fixe le prix dès le premier trade",
-        "body": "Pas de tour privé ni de prix prédéfini. Le token démarre sur une bonding curve, donc le tout premier achat fixe le prix que tout le monde voit."
+        "body": "Pas de tour privé ni de prix prédéfini. Le token démarre sur une courbe de prix, donc le tout premier achat fixe le prix que tout le monde voit."
       },
       {
         "title": "10 % vont au pool communautaire de ce token — garanti",
@@ -96,19 +96,19 @@
         "body": "Au lancement, un créateur peut rejoindre un programme de parrainage émetteur : par défaut 5 % de l'offre (maximum 10 %) peuvent être réservés pour les récompenses d'invitation, avec une prime d'invitation par défaut de 5 % de l'achat de l'invité. Désactivé tant que le créateur n'a pas opté."
       }
     ],
-    "curveCaption": "Prix le long de la bonding curve",
+    "curveCaption": "Prix le long de la courbe de prix",
     "curveStartLabel": "Premier trade",
     "curveEndLabel": "Épuisé",
     "curveNote": "Forme illustrative de la courbe — c'est ainsi que le mécanisme fonctionne, pas une prévision de prix."
   },
   "founders": {
-    "eyebrow": "Million Founders",
+    "eyebrow": "Un million de fondateurs",
     "title": "Soyez en avance, et amenez votre monde",
     "lead": "Les numéros de fondateur sont encore ouverts. Deux niveaux de parrainage, et seules les personnes actives comptent.",
     "bullets": [
       "Deux niveaux : vous gagnez sur vos invités, et une part plus petite sur les leurs.",
       "Les comptes inactifs ne gagnent rien — cent faux comptes valent cent fois zéro.",
-      "Récompenses avec vesting : 10 % liquides tout de suite, le reste en parts hebdomadaires sur 52 semaines."
+      "Récompenses avec déblocage progressif : 10 % liquides tout de suite, le reste en parts hebdomadaires sur 52 semaines."
     ],
     "cta": "Devenir fondateur",
     "href": "/founders"
@@ -118,8 +118,8 @@
     "title": "Réponses nettes",
     "items": [
       {
-        "q": "Est-ce la mainnet ?",
-        "a": "PEOPLE Mainnet Beta est lancé le 1er décembre 2026. C'est la vraie mainnet PEOPLE en phase initiale, avec des limites tant que moins de personnes sont vérifiées. Vous payez en USDC ou USDT sur Base, et le PPL est crédité sur PEOPLE Mainnet Beta."
+        "q": "Est-ce la réseau principal ?",
+        "a": "PEOPLE Mainnet Beta est lancé le 10 décembre 2026. C'est la vraie réseau principal PEOPLE en phase initiale, avec des limites tant que moins de personnes sont vérifiées. Vous payez en USDC ou USDT sur Base, et le PPL est crédité sur PEOPLE Mainnet Beta."
       },
       {
         "q": "Faut-il savoir coder ?",

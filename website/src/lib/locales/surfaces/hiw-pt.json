@@ -5,17 +5,17 @@
   "blocks": [
     {
       "id": "live",
-      "title": "Já no testnet",
+      "title": "Já no rede de testes",
       "items": [
         {
           "title": "Carteira",
-          "text": "Crie uma carteira no telemóvel ou no navegador. Uma carteira de navegador com 12 palavras é não custodial: as chaves não saem do seu dispositivo. Uma carteira na nuvem é guardada cifrada nos servidores da PEOPLE, e a infraestrutura da PEOPLE consegue decifrá-la.",
-          "textSocial": "Crie uma carteira no telemóvel ou no navegador. Uma carteira de navegador com 12 palavras é não custodial: as chaves não saem do seu dispositivo. Uma carteira na nuvem (início de sessão com Google ou email) é guardada cifrada nos servidores da PEOPLE, e a infraestrutura da PEOPLE consegue decifrá-la.",
-          "textCloud": "Crie uma carteira no telemóvel ou no navegador. Uma carteira de navegador com 12 palavras é não custodial: as chaves não saem do seu dispositivo. Uma carteira na nuvem (início de sessão com email ou email) é guardada cifrada nos servidores da PEOPLE, e a infraestrutura da PEOPLE consegue decifrá-la."
+          "text": "Crie uma carteira no celular ou no navegador. Uma carteira de navegador com 12 palavras é não custodial: as chaves não saem do seu dispositivo. Uma carteira na nuvem é guardada cifrada nos servidores da PEOPLE, e a infraestrutura da PEOPLE consegue decifrá-la.",
+          "textSocial": "Crie uma carteira no celular ou no navegador. Uma carteira de navegador com 12 palavras é não custodial: as chaves não saem do seu dispositivo. Uma carteira na nuvem (início de sessão com Google ou email) é guardada cifrada nos servidores da PEOPLE, e a infraestrutura da PEOPLE consegue decifrá-la.",
+          "textCloud": "Crie uma carteira no celular ou no navegador. Uma carteira de navegador com 12 palavras é não custodial: as chaves não saem do seu dispositivo. Uma carteira na nuvem (início de sessão com email ou email) é guardada cifrada nos servidores da PEOPLE, e a infraestrutura da PEOPLE consegue decifrá-la."
         },
         {
           "title": "Criar token",
-          "text": "Nome, ticker, imagem e oferta, pague em PPL. Preço na curva desde a primeira negociação."
+          "text": "Nome, símbolo, imagem e oferta, pague em PPL. Preço na curva desde a primeira negociação."
         },
         {
           "title": "Negociar",
@@ -34,7 +34,7 @@
           "text": "No lançamento, um criador pode optar por um programa de indicação do emissor: por padrão, 5% do suprimento (máximo 10%) pode ser reservado para recompensas de convite, com uma recompensa de convite padrão de 5% da compra do convidado. Desativado até que o criador opte por participar."
         },
         {
-          "title": "Vesting do criador",
+          "title": "Desbloqueio gradual do criador",
           "text": "A parte do criador libera em 180 dias, sem dump no primeiro dia."
         }
       ]
@@ -44,7 +44,7 @@
       "title": "Participe como pessoa",
       "items": [
         {
-          "title": "Sessões de participação num toque no telemóvel.",
+          "title": "Sessões de participação num toque no celular.",
           "text": ""
         },
         {
@@ -64,9 +64,9 @@
       "bullets": [
         "Anos 1–4: 0% inflação — 1B PPL.",
         "Validadores: 200M PPL, 6% / 5% / 5% / 4% do supply (60M, 50M, 50M, 40M) + 30% taxas.",
-        "Fundadores, recompensas, embaixadores e airdrops: só fundo 35%.",
+        "Fundadores, recompensas, embaixadores e lançamentos aéreos: só fundo 35%.",
         "Do ano 5: máx. 2% emissão nova/ano, só voto comunitário.",
-        "Airdrop dos fundadores primeiro; a venda de PPL abre em 10 de dezembro de 2026 como PEOPLE Mainnet Beta (pagamento em USDC ou USDT na Base; os PPL são creditados na PEOPLE Mainnet Beta).",
+        "Lançamento aéreo dos fundadores primeiro; a venda de PPL abre em 10 de dezembro de 2026 como PEOPLE Mainnet Beta (pagamento em USDC ou USDT na Base; os PPL são creditados na PEOPLE Mainnet Beta).",
         "Cada taxa: 30% validadores, 25% comunidade, 20% tesouraria, 10% liquidez, 15% Growth, 0% queima."
       ]
     },
@@ -100,9 +100,9 @@
           "pct": 0
         }
       ],
-      "communityPoolExample": "O pool comunitário é partilhado entre participantes ativos proporcionalmente aos pontos. Exemplo: 600 tokens no pool, três pessoas com 1, 2 e 3 pontos recebem 100, 200 e 300.",
+      "communityPoolExample": "O pool comunitário é compartilhado entre participantes ativos proporcionalmente aos pontos. Exemplo: 600 tokens no pool, três pessoas com 1, 2 e 3 pontos recebem 100, 200 e 300.",
       "tokenPoolNote": "Separadamente, os 10% comunitários de cada token ficam no pool desse token. Nunca se misturam com taxas em PPL.",
-      "buybackNote": "100% das taxas de lançamento de tokens e NFTs (USDC/USDT) vão para recompras públicas de PPL. 30% das taxas de rede vão para recompras públicas de PPL (tesouraria 20% + liquidez 10%). Os 70% restantes vão para validadores (30%), o pool da comunidade (25%) e o Growth Pool (15%). Tudo acaba voltando para os participantes — as recompras são executadas através da multisig publicada e são visíveis no explorer.",
+      "buybackNote": "100% das taxas de lançamento de tokens e NFTs (USDC/USDT) vão para recompras públicas de PPL. 30% das taxas de rede vão para recompras públicas de PPL (tesouraria 20% + liquidez 10%). Os 70% restantes vão para validadores (30%), o pool da comunidade (25%) e o Growth Pool (15%). Tudo acaba voltando para os participantes — as recompras são executadas através da multifirma publicada e são visíveis no explorador.",
       "launchFeeNote": "Lançar um token ou NFT custa uma taxa de protocolo, pagável em PPL ou numa stablecoin suportada (USDC/USDT), à sua escolha. O gas é sempre pago em PPL."
     },
     {

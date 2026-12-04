@@ -32,7 +32,7 @@
         "before": "Kurtarma ifadeleri, gas ücretleri ve ilk işlemden önce bir düzine adım.",
         "after": "Cüzdan oluşturun veya bağlayın.",
         "afterSocial": "Sıradan bir uygulama gibi Google ya da e-posta ile giriş.",
-        "afterCloud": "Sıradan bir uygulama gibi email ya da e-posta ile giriş."
+        "afterCloud": "Sıradan bir uygulama gibi e-posta ya da e-posta ile giriş."
       },
       {
         "before": "Gerçek insanların yanında botlar ve sahte hesaplar.",
@@ -58,7 +58,7 @@
     "chartEnd": "Eğri kapanırken {price}",
     "axisSold": "Satılan PPL",
     "detailsToggle": "Ayrıntılar: formül",
-    "details": "Bu bir fiyat eğrisidir (bonding curve): fiyat = {start} × e^(k·x); burada x milyon cinsinden satılan PPL, k = ln(50)/100. Her alım fiyatı eğri boyunca yukarı, her geri satış aşağı taşır. Eğride {supply} PPL var. Eğri, {graduation} toplandığında (PPL başına yaklaşık {end}) ya da açılıştan {term} sonra, hangisi önce gelirse, kapanır."
+    "details": "Bu bir fiyat eğrisidir: fiyat = {start} × e^(k·x); burada x milyon cinsinden satılan PPL, k = ln(50)/100. Her alım fiyatı eğri boyunca yukarı, her geri satış aşağı taşır. Eğride {supply} PPL var. Eğri, {graduation} toplandığında (PPL başına yaklaşık {end}) ya da açılıştan {term} sonra, hangisi önce gelirse, kapanır."
   },
   "how": {
     "eyebrow": "Nasıl alınır",
@@ -128,7 +128,7 @@
       "Rezerv, satış sözleşmesinde tutulan USDC'dir. Geri satışlar buradan ödenir ve geri satış ücretleri burada kalır. Rezerv ne kadar küçükse günlük geri satış sınırı da o kadar küçüktür. Eğri kapandıktan sonra da geri satış, rezerv likiditeye aktarılana kadar çalışır.",
       "Rezerv sözleşmeden yalnızca PPL likiditesi olarak, eğri kapandığında ya da PEOPLE ağı başlatıldığında ve yalnızca {releaseDays} günlük herkese açık bir duyurunun ardından çıkar. Duyuru süresince yeni alımlar durur, geri satış ise çalışmaya devam eder.",
       "Hazine: her alımın kalan {treasuryPct} kadarını alan çoklu imza cüzdanı ({signersN} imzadan {signersM}).",
-      "Multisig alımları ve geri satışı duraklatabilir ve spam korumasını sabit sınırlar içinde, 48 saat gecikmeyle ayarlayabilir: günlük alım ve geri satış sayısı ile en düşük tutar. Rezervi kendine çekemez: rezerv yalnızca 30 gün önceden duyurulan bir PPL likidite sözleşmesine gidebilir. Formülü, adres başına sınırları veya ücretleri değiştiremez; satışı uzatamaz.",
+      "çoklu imza alımları ve geri satışı duraklatabilir ve spam korumasını sabit sınırlar içinde, 48 saat gecikmeyle ayarlayabilir: günlük alım ve geri satış sayısı ile en düşük tutar. Rezervi kendine çekemez: rezerv yalnızca 30 gün önceden duyurulan bir PPL likidite sözleşmesine gidebilir. Formülü, adres başına sınırları veya ücretleri değiştiremez; satışı uzatamaz.",
       "Satış, {graduation} toplanana ya da açılıştan itibaren {term} dolana kadar, hangisi önce gelirse, sürer. Satılmayan PPL Community Pool'a gider. Satın alımlar kesindir.",
       "Ekip: tüm PPL'nin {teamPct} kadarı. İlk {cliff} hiçbir şey yok, sonra {linear} boyunca her ay; tam ağ lansmanından itibaren sayılır."
     ]
@@ -143,7 +143,7 @@
       },
       {
         "q": "PPL'yi başkalarına ne zaman gönderebilirim?",
-        "a": "PPL, satın alımınızdan hemen sonra PEOPLE Mainnet Beta üzerinde kaydedilir. Bu, beta adını verdiğimiz erken bir aşamadaki gerçek PEOPLE ana ağıdır; bu nedenle bazı sınırlar geçerlidir. Başlangıçta ağ yalnızca PPL alır: kişiler arasındaki transferler yaklaşık 1000 doğrulanmış katılımcıdan sonra açılır. O zamana kadar PPL'yi yukarıdaki kurallarla rezerve geri satabilirsiniz."
+        "a": "PPL, satın alımınızdan hemen sonra PEOPLE Mainnet Beta üzerinde kaydedilir. Bu, beta adını verdiğimiz erken aşamadaki gerçek PEOPLE Mainnet Beta'dır; bu nedenle bazı sınırlar geçerlidir. Başlangıçta ağ yalnızca PPL alır: kişiler arasındaki transferler yaklaşık 1000 doğrulanmış katılımcıdan sonra açılır. O zamana kadar PPL'yi yukarıdaki kurallarla rezerve geri satabilirsiniz."
       },
       {
         "q": "Hangi ağlardan ödeme yapabilirim?",
@@ -186,13 +186,13 @@
     "price": "Güncel fiyat",
     "priceStartHint": "{start} ile başlar",
     "raised": "Toplanan",
-    "raisedTarget": "graduation hedefi: {target}",
+    "raisedTarget": "mezuniyet eşiği hedefi: {target}",
     "sold": "Satılan PPL",
     "soldTarget": "eğrideki {supply} içinden",
     "buyers": "Alıcılar",
     "none": "—",
     "notOpenYet": "Henüz açılmadı",
-    "progressLabel": "{target} graduation hedefine ilerleme",
+    "progressLabel": "{target} mezuniyet eşiği hedefine ilerleme",
     "saleStatus": "Satış durumu",
     "whitelistStatus": "Beyaz liste: yalnızca doğrulanmış kişiler",
     "openStatus": "Açık",
@@ -223,9 +223,9 @@
     "payOnBase": "Base'de öde",
     "payFromOther": "Başka bir ağdan öde",
     "basePayHint": "Satış Base'de. USDC veya USDT ile ödeyin — USDT önce USDC'ye dönüştürülür.",
-    "bridgeHint": "Aşağıdaki widget'ta ağınızı ve token'ınızı seçin. Otomatik olarak Base üzerinde USDC'ye takas edilir (LI.FI aracılığıyla); ardından alımı onaylayın.",
+    "bridgeHint": "Aşağıdaki widget'ta ağınızı ve jeton'ınızı seçin. Otomatik olarak Base üzerinde USDC'ye takas edilir (LI.FI aracılığıyla); ardından alımı onaylayın.",
     "stableUsdtOption": "USDT (USDC'ye dönüştürülür)",
-    "usdtConvertHint": "USDT ile ödeme: önce USDC'ye dönüşür, alım USDC ile yapılır. Küçük swap ücreti uygulanır.",
+    "usdtConvertHint": "USDT ile ödeme: önce USDC'ye dönüşür, alım USDC ile yapılır. Küçük takas ücreti uygulanır.",
     "usdtSwapTitle": "USDT'yi USDC'ye dönüştür",
     "usdtSwapAwaiting": "Satın alma düğmesini açmak için yukarıdaki USDT'yi dönüştürün.",
     "usdtSwapReady": "Dönüştürüldü. Alımı altta USDC ile tamamlayın.",
@@ -285,16 +285,16 @@
     "feesBody": "Ücretler: Base ağ ücreti (gas), ETH ile ödenir — genellikle yaklaşık $0,01; LI.FI takas veya köprü ücreti — onaylamadan önce widget'ta gösterilir; rezerve geri satış ücreti — %1,5, ve yalnızca kayan 24 saatteki geri satışlarda rezervin %1'ini aşan kısım için %3.",
     "timingBody": "Base'de bir alım saniyeler içinde onaylanır. Diğer ağlardan ödemeler genellikle 1–20 dakikada ulaşır. Geri satış ödemeleri Base ağında USDC olarak yapılır.",
     "getUsdc": "Henüz USDC'niz yok mu? Bir borsadan alıp Base ağına çekin ya da aşağıdan başka bir ağdan ödeyin. Ücretler için Base'de biraz ETH de gerekir.",
-    "glossaryBase": "Base, Ethereum üzerine kurulu düşük ücretli bir ağdır. USDC ve USDT, ABD dolarına sabitlenmiş stablecoin'lerdir. LI.FI, token'ları takas eden ve ağlar arasında taşıyan hizmettir.",
-    "phishing": "Satışın tek resmî adresi bu sayfada gösterilir. PEOPLE asla kurtarma ifadenizi (seed phrase) istemez ve özel mesajla ödeme bağlantısı göndermez.",
+    "glossaryBase": "Base, Ethereum üzerine kurulu düşük ücretli bir ağdır. USDC ve USDT, ABD dolarına sabitlenmiş stablecoin'lerdir. LI.FI, jeton'ları takas eden ve ağlar arasında taşıyan hizmettir.",
+    "phishing": "Satışın tek resmî adresi bu sayfada gösterilir. PEOPLE asla kurtarma ifadenizi (kurtarma phrase) istemez ve özel mesajla ödeme bağlantısı göndermez.",
     "stableUsdtDirectOption": "Base üzerinde USDT (köprülenmiş)",
     "payFromNetworks": "EVM ağlarından (Ethereum, BNB Chain, Polygon, Arbitrum, Optimism, Avalanche ve diğerleri), Tron ve Solana'dan çalışır. TON desteklenmez.",
-    "bridgeSteps": "Adım 1. Widget'ta token'larınızı Base üzerinde USDC'ye takas edin (genellikle 1–20 dakika). Adım 2. Aşağıdaki düğmeyle PPL satın alın.",
+    "bridgeSteps": "Adım 1. Widget'ta jeton'larınızı Base üzerinde USDC'ye takas edin (genellikle 1–20 dakika). Adım 2. Aşağıdaki düğmeyle PPL satın alın.",
     "solanaHint": "Solana veya Tron’dan mı ödüyorsunuz? USDC almak için Base’te de bir adres gerekir: MetaMask, Trust Wallet veya WalletConnect bağlayın ya da bir cüzdan oluşturun/bağlayın.",
     "bridgeClosed": "Diğer ağlardan ödeme, satışla birlikte açılacak.",
     "bridgeStatus": "Takas sürüyor. Durumu {link} üzerinden izleyin.",
     "bridgeFailed": "Takas tamamlanmadı. Durumu scan.li.fi üzerinden kontrol edin veya tekrar deneyin.",
-    "bridgeFundsHint": "Widget “not enough funds” diyorsa önce kaynak ağdaki cüzdanınıza bakiye yükleyin; aksi hâlde takas gerçekleşemez.",
+    "bridgeFundsHint": "Widget «yetersiz bakiye» gösterirse önce kaynak ağda cüzdanı doldurun — aksi halde takas tamamlanamaz.",
     "bridgeToAddressName": "Base'deki cüzdanınız",
     "wrongNetwork": "Satın alma Base ağında yapılır. Cüzdanınız başka bir ağda.",
     "switchToBase": "Base'e geç",
@@ -305,7 +305,7 @@
     "solanaHintSocial": "Solana veya Tron'dan mı ödüyorsunuz? USDC'yi almak için Base'de bir adresiniz de olmalı: MetaMask, Trust Wallet veya WalletConnect bağlayın ya da Google ile giriş yapın.",
     "walletsCloud": "PEOPLE Wallet (e-posta ile giriş) · MetaMask · Trust Wallet · WalletConnect",
     "solanaHintCloud": "Solana veya Tron'dan mı ödüyorsunuz? USDC'yi almak için Base'de bir adresiniz de olmalı: MetaMask, Trust Wallet veya WalletConnect bağlayın ya da E-posta ile giriş yapın.",
-    "noWalletHintCloud": "Cüzdanınız yok mu? email veya e-postayı seçin — sizin için bir PEOPLE Wallet oluşturulur. Ödeme için bu cüzdanda veya bağladığınız bir cüzdanda Base üzerinde USDC gerekir."
+    "noWalletHintCloud": "Cüzdanınız yok mu? e-posta veya e-postayı seçin — sizin için bir PEOPLE Wallet oluşturulur. Ödeme için bu cüzdanda veya bağladığınız bir cüzdanda Base üzerinde USDC gerekir."
   },
   "v2": {
     "banner": {
@@ -338,7 +338,7 @@
     "form": {
       "title": "PPL satın al",
       "network": "Ağ",
-      "token": "Token",
+      "token": "jeton",
       "amount": "Tutar",
       "networkBase": "Base",
       "networkOther": "Diğer ağ",

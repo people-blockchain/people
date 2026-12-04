@@ -8,7 +8,7 @@
     "relatedTerms": "Điều khoản Dịch vụ",
     "relatedPrivacy": "Chính sách Quyền riêng tư",
     "contactTitle": "Liên hệ",
-    "contactBody": "Nếu có câu hỏi về quyền riêng tư, yêu cầu truy cập hoặc chỉnh sửa dữ liệu, hay yêu cầu xóa tài khoản, vui lòng gửi email đến {email}. Chúng tôi phản hồi qua địa chỉ này đối với trang web này.",
+    "contactBody": "Nếu có câu hỏi về quyền riêng tư, yêu cầu truy cập hoặc chỉnh sửa dữ liệu, hay yêu cầu xóa tài khoản, vui lòng gửi thư điện tử đến {email}. Chúng tôi phản hồi qua địa chỉ này đối với trang web này.",
     "blocks": [
       {
         "title": "Chính sách này áp dụng cho ai",
@@ -20,10 +20,10 @@
       {
         "title": "Thông tin chúng tôi thu thập",
         "body": [
-          "Đăng nhập đối tác bằng Google: nếu bạn chọn \"Continue with Google\", Google OAuth sẽ chia sẻ với chúng tôi tên, địa chỉ email và ảnh hồ sơ của bạn để chúng tôi tạo hoặc nhận diện tài khoản của bạn.",
-          "Đăng nhập đối tác bằng email: nếu bạn yêu cầu liên kết đăng nhập (magic link), chúng tôi thu thập địa chỉ email bạn nhập, gửi liên kết đăng nhập dùng một lần thông qua Resend và lưu các mã xác minh cần thiết để hoàn tất đăng nhập.",
-          "Hồ sơ tài khoản và đối tác trong cơ sở dữ liệu của chúng tôi (lưu trữ trên Neon Postgres): mã người dùng (user id), các trường tài khoản OAuth được liên kết (nhà cung cấp, mã tài khoản tại nhà cung cấp và các token do nhà cung cấp trả về, nếu có), bản ghi phiên, thời điểm xác minh email, mã giới thiệu đối tác, người đã giới thiệu bạn (nếu được ghi nhận khi đăng ký), địa chỉ ví công khai và khóa công khai sau khi bạn liên kết ví, cùng các mốc thời gian như thời điểm tạo hồ sơ đối tác hoặc thời điểm liên kết ví.",
-          "Ghi nhận giới thiệu: nếu bạn truy cập bằng liên kết hoặc mã giới thiệu, chúng tôi có thể lưu một cookie giới thiệu (people_partner_ref) tối đa 30 ngày để gắn bạn với đối tác đã mời khi bạn đăng nhập lần đầu, theo nguyên tắc người đầu tiên được ghi nhận (first-wins).",
+          "Đăng nhập đối tác bằng Google: nếu chọn «Tiếp tục bằng Google», Google OAuth chia sẻ tên, e-mail và ảnh hồ sơ để chúng tôi tạo hoặc nhận diện tài khoản.",
+          "Đăng nhập đối tác bằng thư điện tử: nếu bạn yêu cầu liên kết đăng nhập (liên kết đăng nhập một lần), chúng tôi thu thập địa chỉ thư điện tử bạn nhập, gửi liên kết đăng nhập dùng một lần thông qua Resend và lưu các mã xác minh cần thiết để hoàn tất đăng nhập.",
+          "Hồ sơ tài khoản và đối tác trong cơ sở dữ liệu của chúng tôi (lưu trữ trên Neon Postgres): mã người dùng (user id), các trường tài khoản OAuth được liên kết (nhà cung cấp, mã tài khoản tại nhà cung cấp và các mã thông báo do nhà cung cấp trả về, nếu có), bản ghi phiên, thời điểm xác minh thư điện tử, mã giới thiệu đối tác, người đã giới thiệu bạn (nếu được ghi nhận khi đăng ký), địa chỉ ví công khai và khóa công khai sau khi bạn liên kết ví, cùng các mốc thời gian như thời điểm tạo hồ sơ đối tác hoặc thời điểm liên kết ví.",
+          "Ghi nhận giới thiệu: nếu bạn truy cập bằng liên kết hoặc mã giới thiệu, chúng tôi có thể lưu một tệp trình duyệt giới thiệu (people_partner_ref) tối đa 30 ngày để gắn bạn với đối tác đã mời khi bạn đăng nhập lần đầu, theo nguyên tắc người đầu tiên được ghi nhận (first-wins).",
           "Nhật ký máy chủ và dữ liệu bảo mật: giống hầu hết các trang web, nhà cung cấp lưu trữ của chúng tôi (Vercel) có thể xử lý siêu dữ liệu kết nối cần thiết để cung cấp trang và bảo vệ dịch vụ. Trong mã ứng dụng, chúng tôi không chạy các tập lệnh quảng cáo hoặc phân tích của bên thứ ba trên trang web này."
         ]
       },
@@ -31,21 +31,21 @@
         "title": "Thông tin chỉ được lưu trong trình duyệt của bạn",
         "body": [
           "Ví phi lưu ký: khóa ví được tạo và mã hóa ngay trong trình duyệt của bạn. Khóa riêng tư đã mã hóa và cụm từ ghi nhớ (mnemonic) tùy chọn được lưu trong localStorage dưới khóa ppl-web-wallets. Tùy chọn ngôn ngữ (people_lang) và giao diện màu (people_theme) cũng được lưu trong localStorage.",
-          "Chúng tôi không bao giờ nhận được khóa riêng tư của ví, cụm từ khôi phục (seed phrase) hay mật khẩu mã hóa ví của bạn. Chỉ địa chỉ công khai và khóa công khai được gửi đến máy chủ của chúng tôi khi bạn chọn liên kết ví với hồ sơ đối tác."
+          "Chúng tôi không bao giờ nhận được khóa riêng tư của ví, cụm từ khôi phục (khôi phục phrase) hay mật khẩu mã hóa ví của bạn. Chỉ địa chỉ công khai và khóa công khai được gửi đến máy chủ của chúng tôi khi bạn chọn liên kết ví với hồ sơ đối tác."
         ]
       },
       {
-        "title": "Cookie và các công nghệ tương tự",
+        "title": "Tệp trình duyệt và các công nghệ tương tự",
         "body": [
-          "Phiên đăng nhập: khi bạn sử dụng cổng thông tin đối tác, Auth.js / NextAuth đặt các cookie cần thiết để duy trì trạng thái đăng nhập và bảo vệ quá trình đăng nhập (ví dụ cookie phiên và cookie liên quan đến CSRF). Các cookie này được dùng để xác thực và bảo mật, không phải để quảng cáo.",
-          "Cookie giới thiệu: people_partner_ref ghi nhớ mã mời tối đa 30 ngày khi bạn chưa được gắn với đối tác nào.",
+          "Phiên đăng nhập: khi bạn sử dụng cổng thông tin đối tác, Auth.js / NextAuth đặt các tệp trình duyệt cần thiết để duy trì trạng thái đăng nhập và bảo vệ quá trình đăng nhập (ví dụ tệp trình duyệt phiên và tệp trình duyệt liên quan đến CSRF). Các tệp trình duyệt này được dùng để xác thực và bảo mật, không phải để quảng cáo.",
+          "tệp trình duyệt giới thiệu: people_partner_ref ghi nhớ mã mời tối đa 30 ngày khi bạn chưa được gắn với đối tác nào.",
           "Chúng tôi không dùng SMS để đăng nhập. Xác minh qua Telegram: nếu bạn chọn hình thức này, bạn chia sẻ số điện thoại một lần với bot Telegram của chúng tôi; chúng tôi lưu số này để đảm bảo mỗi người chỉ có một tài khoản."
         ]
       },
       {
         "title": "Cách chúng tôi sử dụng thông tin",
         "body": [
-          "Chúng tôi sử dụng dữ liệu nêu trên để vận hành trang web, xác thực đối tác, gửi email magic link mà bạn yêu cầu, hiển thị trang quản lý đối tác của bạn, ghi nhận giới thiệu khi đăng ký, xác minh quyền sở hữu ví khi bạn liên kết một địa chỉ và đọc dữ liệu công khai của mạng thử nghiệm để hiển thị số dư mà bạn chọn xem.",
+          "Chúng tôi sử dụng dữ liệu nêu trên để vận hành trang web, xác thực đối tác, gửi thư điện tử liên kết đăng nhập một lần mà bạn yêu cầu, hiển thị trang quản lý đối tác của bạn, ghi nhận giới thiệu khi đăng ký, xác minh quyền sở hữu ví khi bạn liên kết một địa chỉ và đọc dữ liệu công khai của mạng thử nghiệm để hiển thị số dư mà bạn chọn xem.",
           "Chúng tôi không bán thông tin cá nhân của bạn."
         ]
       },
@@ -59,21 +59,21 @@
       {
         "title": "Nhà cung cấp dịch vụ",
         "body": [
-          "Chúng tôi dựa vào các nhà cung cấp dịch vụ xử lý dữ liệu thay mặt chúng tôi: Vercel (lưu trữ), Neon (cơ sở dữ liệu), Google (đăng nhập OAuth tùy chọn) và Resend (email giao dịch cho magic link). Họ xử lý dữ liệu theo điều khoản riêng của họ và theo hướng dẫn của chúng tôi để vận hành trang web. Ngoài ra còn có Human Passport và Telegram (xác minh), LI.FI (tiện ích hoán đổi và cầu nối trên /buy) và WalletConnect (kết nối ví)."
+          "Chúng tôi dựa vào các nhà cung cấp dịch vụ xử lý dữ liệu thay mặt chúng tôi: Vercel (lưu trữ), Neon (cơ sở dữ liệu), Google (đăng nhập OAuth tùy chọn) và Resend (thư điện tử giao dịch cho liên kết đăng nhập một lần). Họ xử lý dữ liệu theo điều khoản riêng của họ và theo hướng dẫn của chúng tôi để vận hành trang web. Ngoài ra còn có Human Passport và Telegram (xác minh), LI.FI (tiện ích hoán đổi và cầu nối trên /buy) và WalletConnect (kết nối ví)."
         ]
       },
       {
         "title": "Thời hạn lưu giữ",
         "body": [
-          "Chúng tôi lưu dữ liệu đối tác và tài khoản trong thời gian tài khoản của bạn còn tồn tại hoặc khi cần thiết để vận hành dịch vụ và tuân thủ nghĩa vụ pháp lý. Token của magic link và token xác minh tự động hết hạn. Cookie giới thiệu hết hạn sau 30 ngày, trừ khi được xóa sớm hơn."
+          "Chúng tôi lưu dữ liệu đối tác và tài khoản trong thời gian tài khoản của bạn còn tồn tại hoặc khi cần thiết để vận hành dịch vụ và tuân thủ nghĩa vụ pháp lý. mã thông báo của liên kết đăng nhập một lần và mã thông báo xác minh tự động hết hạn. tệp trình duyệt giới thiệu hết hạn sau 30 ngày, trừ khi được xóa sớm hơn."
         ]
       },
       {
         "title": "Quyền của bạn",
         "body": [
           "Tùy theo nơi bạn sinh sống, bạn có thể có quyền truy cập, chỉnh sửa hoặc xóa dữ liệu cá nhân mà chúng tôi lưu giữ về bạn.",
-          "Bạn có thể yêu cầu chúng tôi cung cấp bản sao dữ liệu tài khoản đang lưu hoặc yêu cầu chỉnh sửa thông tin hồ sơ không chính xác bằng cách gửi email đến {email}.",
-          "Bạn có thể yêu cầu chúng tôi xóa tài khoản của bạn. Khi chúng tôi xóa bản ghi người dùng của bạn khỏi cơ sở dữ liệu, các dòng dữ liệu liên quan (liên kết tài khoản, phiên, token xác minh và hồ sơ đối tác) sẽ bị xóa theo quy tắc xóa dây chuyền (cascade) của cơ sở dữ liệu. Chúng tôi không thể xóa dữ liệu blockchain công khai gắn với địa chỉ ví của bạn.",
+          "Bạn có thể yêu cầu chúng tôi cung cấp bản sao dữ liệu tài khoản đang lưu hoặc yêu cầu chỉnh sửa thông tin hồ sơ không chính xác bằng cách gửi thư điện tử đến {email}.",
+          "Bạn có thể yêu cầu chúng tôi xóa tài khoản của bạn. Khi chúng tôi xóa bản ghi người dùng của bạn khỏi cơ sở dữ liệu, các dòng dữ liệu liên quan (liên kết tài khoản, phiên, mã thông báo xác minh và hồ sơ đối tác) sẽ bị xóa theo quy tắc xóa dây chuyền (cascade) của cơ sở dữ liệu. Chúng tôi không thể xóa dữ liệu blockchain công khai gắn với địa chỉ ví của bạn.",
           "Bạn có thể xóa localStorage của trình duyệt bất cứ lúc nào để gỡ bỏ ví và các tùy chọn được lưu trên thiết bị của bạn. Việc này không xóa dữ liệu tài khoản trên máy chủ."
         ]
       },
@@ -102,7 +102,7 @@
     "relatedTerms": "Điều khoản Dịch vụ",
     "relatedPrivacy": "Chính sách Quyền riêng tư",
     "contactTitle": "Liên hệ",
-    "contactBody": "Nếu có câu hỏi về các điều khoản này, vui lòng gửi email đến {email}.",
+    "contactBody": "Nếu có câu hỏi về các điều khoản này, vui lòng gửi thư điện tử đến {email}.",
     "blocks": [
       {
         "title": "Thỏa thuận",
@@ -115,7 +115,7 @@
         "title": "Mạng thử nghiệm và trạng thái beta",
         "body": [
           "PEOPLE Blockchain được cung cấp dưới dạng mạng thử nghiệm / beta. Các tính năng có thể thay đổi, gặp lỗi hoặc bị gỡ bỏ mà không cần báo trước. Trang web và mạng được cung cấp trên cơ sở \"nguyên trạng\" (\"as is\") và \"theo khả năng sẵn có\" (\"as available\").",
-          "Vào ngày 10 tháng 12 năm 2026, mạng PEOPLE mở dưới tên PEOPLE Mainnet Beta: đây là mạng chính thực sự ở giai đoạn đầu. Bạn thanh toán bằng USDC hoặc USDT trên Base và PPL được ghi có ngay lập tức trên PEOPLE Mainnet Beta. \"Beta\" biểu thị giai đoạn đầu đó cùng các giới hạn đi kèm, chẳng hạn như việc chuyển khoản giữa mọi người mở sau khoảng 1.000 người tham gia đã xác minh. Một mạng thử nghiệm công khai riêng biệt vẫn có thể được cung cấp để dùng thử sản phẩm; token thử nghiệm tại đó không có giá trị tiền tệ."
+          "Vào ngày 10 tháng 12 năm 2026, mạng PEOPLE mở dưới tên PEOPLE Mainnet Beta: đây là mạng chính thực sự ở giai đoạn đầu. Bạn thanh toán bằng USDC hoặc USDT trên Base và PPL được ghi có ngay lập tức trên PEOPLE Mainnet Beta. \"Beta\" biểu thị giai đoạn đầu đó cùng các giới hạn đi kèm, chẳng hạn như việc chuyển khoản giữa mọi người mở sau khoảng 1.000 người tham gia đã xác minh. Một mạng thử nghiệm công khai riêng biệt vẫn có thể được cung cấp để dùng thử sản phẩm; mã thông báo thử nghiệm tại đó không có giá trị tiền tệ."
         ]
       },
       {
@@ -125,29 +125,29 @@
           "Không yêu cầu KYC để mua. Việc bán lại yêu cầu bằng chứng về danh tính con người (Human Passport hoặc Telegram), và đây không phải là KYC.",
           "Đợt bán diễn ra cho đến khi bán hết (đường cong đóng khi huy động đạt 4 triệu USD) hoặc trong 24 tháng kể từ khi mở bán, tùy điều kiện nào đến trước. Không gia hạn. PPL chưa bán sẽ chuyển vào Community Pool. Không hoàn tiền: mọi giao dịch mua đều là cuối cùng.",
           "Thời hạn bán, công thức giá và các giới hạn không thay đổi sau khi đợt bán mở.",
-          "Bán lại không phải là hoàn tiền: Bán lại cho quỹ dự trữ — chỉ dành cho người dùng đã xác minh. Mỗi lô có thể được bán lại sau 30 ngày nắm giữ, theo giá trên đường cong tại thời điểm bạn bán. Tổng lượng bán lại được giới hạn ở mức 2% quỹ dự trữ trong bất kỳ 24 giờ trượt nào cho tất cả mọi người và 2.000 USD mỗi địa chỉ trong cửa sổ 24 giờ trượt. Phí: 1,5%, hoặc 3% chỉ trên phần bán lại trong 24 giờ đó vượt quá 1% quỹ dự trữ. Đóng lại sau graduation. Thanh toán bằng USDC trên Base.",
+          "Bán lại không phải là hoàn tiền: Bán lại cho quỹ dự trữ — chỉ dành cho người dùng đã xác minh. Mỗi lô có thể được bán lại sau 30 ngày nắm giữ, theo giá trên đường cong tại thời điểm bạn bán. Tổng lượng bán lại được giới hạn ở mức 2% quỹ dự trữ trong bất kỳ 24 giờ trượt nào cho tất cả mọi người và 2.000 USD mỗi địa chỉ trong cửa sổ 24 giờ trượt. Phí: 1,5%, hoặc 3% chỉ trên phần bán lại trong 24 giờ đó vượt quá 1% quỹ dự trữ. Đóng lại sau ngưỡng tốt nghiệp. Thanh toán bằng USDC trên Base.",
           "Không nội dung nào trên trang web này là lời chào bán hay cam kết bán PPL tại những nơi việc bán bị hạn chế, và việc tham gia có thể không khả dụng tại khu vực pháp lý của bạn."
         ]
       },
       {
         "title": "Không phải lời khuyên đầu tư hay tài chính",
         "body": [
-          "Không nội dung nào trên trang web này là lời khuyên về đầu tư, thuế hay pháp lý. Chúng tôi không cam kết lợi nhuận, lợi tức, giá token, việc niêm yết hay thu nhập dưới bất kỳ hình thức nào.",
-          "PPL thử nghiệm và các tài sản khác của mạng thử nghiệm không có giá trị tiền tệ. Việc nắm giữ hoặc kiếm được token thử nghiệm không cho bạn quyền nhận token mainnet, tiền hay các phần phân bổ trong tương lai, trừ khi chúng tôi công bố một chương trình riêng, có tính ràng buộc — và chương trình như vậy không được cam kết ở đây."
+          "Không nội dung nào trên trang web này là lời khuyên về đầu tư, thuế hay pháp lý. Chúng tôi không cam kết lợi nhuận, lợi tức, giá mã thông báo, việc niêm yết hay thu nhập dưới bất kỳ hình thức nào.",
+          "PPL thử nghiệm và các tài sản khác của mạng thử nghiệm không có giá trị tiền tệ. Việc nắm giữ hoặc kiếm được mã thông báo thử nghiệm không cho bạn quyền nhận mã thông báo mạng chính, tiền hay các phần phân bổ trong tương lai, trừ khi chúng tôi công bố một chương trình riêng, có tính ràng buộc — và chương trình như vậy không được cam kết ở đây."
         ]
       },
       {
         "title": "Công bố về bán PPL",
         "body": [
-          "PPL là token tiện ích của mạng PEOPLE. Trên đường cong giá theo công thức công bố; sau khi bán kết thúc thị trường quyết định và có thể tăng hoặc giảm. PPL không phải chứng khoán, cổ phần công ty, tiền gửi hay sản phẩm đầu tư; không hứa hẹn hay bảo đảm lợi nhuận hay hoàn vốn.",
+          "PPL là mã thông báo tiện ích của mạng PEOPLE. Trên đường cong giá theo công thức công bố; sau khi bán kết thúc thị trường quyết định và có thể tăng hoặc giảm. PPL không phải chứng khoán, cổ phần công ty, tiền gửi hay sản phẩm đầu tư; không hứa hẹn hay bảo đảm lợi nhuận hay hoàn vốn.",
           "Tham gia có thể bị hạn chế hoặc không khả dụng nơi bạn sống; kiểm tra quy định áp dụng là trách nhiệm của bạn. Chỉ dùng số tiền bạn có thể chấp nhận mất.",
-          "Các đánh giá bảo mật hỗ trợ AI trên trang web do đội dự án thực hiện. Không phải kiểm toán bên ngoài; kiểm toán bảo mật bên thứ ba hoàn tất trước mainnet. Bug bounty giảm rủi ro nhưng không loại bỏ hoàn toàn."
+          "Các đánh giá bảo mật hỗ trợ AI trên trang web do đội dự án thực hiện. Không phải kiểm toán bên ngoài; kiểm toán bảo mật bên thứ ba hoàn tất trước mạng chính. Bug thưởng giảm rủi ro nhưng không loại bỏ hoàn toàn."
         ]
       },
       {
         "title": "Ví và khóa của bạn",
         "body": [
-          "Các ví trên trang web này là ví phi lưu ký: bạn tạo và kiểm soát khóa ngay trong trình duyệt của mình. Bạn hoàn toàn chịu trách nhiệm bảo quản cụm từ khôi phục (seed phrase), khóa riêng tư và mật khẩu. Nếu bạn làm mất chúng, chúng tôi không thể khôi phục tiền hay quyền truy cập cho bạn.",
+          "Các ví trên trang web này là ví phi lưu ký: bạn tạo và kiểm soát khóa ngay trong trình duyệt của mình. Bạn hoàn toàn chịu trách nhiệm bảo quản cụm từ khôi phục (khôi phục phrase), khóa riêng tư và mật khẩu. Nếu bạn làm mất chúng, chúng tôi không thể khôi phục tiền hay quyền truy cập cho bạn.",
           "Tuyệt đối không chia sẻ thông tin bí mật với bất kỳ ai tự xưng là bộ phận hỗ trợ. Chúng tôi sẽ không bao giờ hỏi cụm từ khôi phục hay khóa riêng tư của bạn."
         ]
       },
@@ -169,13 +169,13 @@
       {
         "title": "Dịch vụ của bên thứ ba",
         "body": [
-          "Đăng nhập có thể sử dụng Google hoặc gửi email qua Resend. Thanh toán từ các mạng khác sử dụng LI.FI (hoán đổi và cầu nối); kết nối ví có thể sử dụng WalletConnect; xác minh sử dụng Human Passport hoặc Telegram. Việc bạn sử dụng các dịch vụ đó cũng tuân theo điều khoản của họ."
+          "Đăng nhập có thể sử dụng Google hoặc gửi thư điện tử qua Resend. Thanh toán từ các mạng khác sử dụng LI.FI (hoán đổi và cầu nối); kết nối ví có thể sử dụng WalletConnect; xác minh sử dụng Human Passport hoặc Telegram. Việc bạn sử dụng các dịch vụ đó cũng tuân theo điều khoản của họ."
         ]
       },
       {
         "title": "Tuyên bố miễn trừ trách nhiệm",
         "body": [
-          "Trong phạm vi tối đa mà pháp luật cho phép, chúng tôi từ chối mọi bảo đảm về khả năng thương mại, sự phù hợp cho một mục đích cụ thể và việc không vi phạm quyền của bên thứ ba. Chúng tôi không chịu trách nhiệm đối với các thiệt hại gián tiếp, ngẫu nhiên hoặc hệ quả phát sinh từ việc sử dụng trang web hoặc mạng thử nghiệm, bao gồm mất token, khóa hoặc dữ liệu.",
+          "Trong phạm vi tối đa mà pháp luật cho phép, chúng tôi từ chối mọi bảo đảm về khả năng thương mại, sự phù hợp cho một mục đích cụ thể và việc không vi phạm quyền của bên thứ ba. Chúng tôi không chịu trách nhiệm đối với các thiệt hại gián tiếp, ngẫu nhiên hoặc hệ quả phát sinh từ việc sử dụng trang web hoặc mạng thử nghiệm, bao gồm mất mã thông báo, khóa hoặc dữ liệu.",
           "Một số khu vực pháp lý không cho phép một số giới hạn nhất định; trong những trường hợp đó, trách nhiệm của chúng tôi được giới hạn ở mức tối đa mà pháp luật cho phép."
         ]
       },

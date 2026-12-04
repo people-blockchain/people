@@ -8,20 +8,20 @@
     "done": "Live",
     "in_progress": "In Arbeit",
     "planned_unapproved": "Geplant",
-    "live_on_testnet": "In der Testnet",
+    "live_on_testnet": "In der Testnetz",
     "proposed_pending_vote": "Vorgeschlagen / Abstimmung ausstehend"
   },
   "sectionTitles": {
     "done": "Live",
     "in_progress": "In Arbeit",
     "planned_unapproved": "Geplant",
-    "live_on_testnet": "In der Testnet",
+    "live_on_testnet": "In der Testnetz",
     "proposed_pending_vote": "Vorgeschlagen / Abstimmung ausstehend"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "PEOPLE Blockchain-Testnet (EVM)",
-      "summary": "Ausbau des PEOPLE Blockchain-Testnets auf EVM. Stufe 1 (chain/) läuft; das öffentliche Testnet nutzt noch den legacy people-node-Knoten mit Read-only-RPC."
+      "title": "PEOPLE-Blockchain-Testnetz (EVM)",
+      "summary": "Ausbau des PEOPLE-Blockchain-Testnetzs auf EVM. Stufe 1 (chain/) läuft; das öffentliche Testnetz nutzt noch den legacy people-node-Knoten mit Read-only-RPC."
     },
     "genesis-snapshot-0x": {
       "title": "Estado en genesis",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: fábrica, curva, AMM, NFT",
-      "summary": "Protokollmodule laufen bereits auf dem Testnet-Knoten; Ziel ist auditiertes Solidity im PEOPLE Blockchain-Testnet, inkl. Uniswap-V2-AMM."
+      "summary": "Protokollmodule laufen bereits im Testnetz-Knoten; Ziel ist auditiertes Solidity im PEOPLE-Blockchain-Testnetz, inkl. Uniswap-V2-AMM."
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
@@ -53,7 +53,7 @@
     },
     "community-ai-agent-wallet": {
       "title": "Community-KI-Agenten",
-      "summary": "Multisig-Tresor mit Limits, Whitelist und Änderungen nur per Token-Vote — im Explorer sichtbar."
+      "summary": "Mehrfachsignatur-Tresor mit Limits, Zulassungsliste und Änderungen nur per Token-Vote — im Blockexplorer sichtbar."
     },
     "oz-contract-builder": {
       "title": "Constructor de contratos",
@@ -65,7 +65,7 @@
     },
     "ai-governance-summaries": {
       "title": "Resúmenes IA de votos",
-      "summary": "Explicaciones breves y neutrales de votaciones on-chain."
+      "summary": "Explicaciones breves y neutrales de votaciones in der Kette."
     },
     "rewards-proof-of-humanity": {
       "title": "Recompensas con prueba de humanidad",
@@ -76,7 +76,7 @@
       "summary": "Registro de agentes y pagos compatibles con estándares emergentes."
     },
     "no-agent-memecoins": {
-      "title": "Sin memecoins para agentes",
+      "title": "Sin Meme-Token para agentes",
       "summary": "Los agentes sirven al trabajo comunitario, no a lanzar memes — política pendiente."
     },
     "site-wide-wallet-connect-modal": {
@@ -84,7 +84,7 @@
       "summary": "Wallet verbinden oder erstellen im Modal auf jeder Seite — ohne Umweg über einen separaten Bildschirm. Ausrollung siteweit."
     },
     "cosmos-evm-smart-accounts": {
-      "title": "Smart Accounts im Testnet",
+      "title": "Smart Accounts im Testnetz",
       "summary": "ERC-4337 oder gleichwertig: Anmeldung mit Google, E-Mail oder Passkey; Wallet automatisch, ohne Seed-Phrase (optionaler Schlüssel-Export). Bei Registrierung: „Wallet mit Google/E-Mail erstellen“ oder „Eigenes verbinden“. Gasless: die ersten N Transaktionen für Neue zahlt ein Paymaster aus Community- oder Projektfonds."
     },
     "ai-monthly-community-report": {
@@ -101,15 +101,15 @@
     },
     "founders-stage2-points-antibot": {
       "title": "Eine Million Gründer — Stufe 2: Punkte & Anti-Bot",
-      "summary": "Tägliche Punkte für echte Aktionen im Testnet (Swap, Feed, Token, NFT, Pool, Vote) und Anti-Sybil-Scoring; Referral-Punkte nur nach Verifizierung und Aktion des Eingeladenen."
+      "summary": "Tägliche Punkte für echte Aktionen im Testnetz (Tausch, Feed, Token, NFT, Pool, Vote) und Anti-Sybil-Scoring; Empfehlung-Punkte nur nach Verifizierung und Aktion des Eingeladenen."
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Eine Million Gründer — Stufe 3: Registry & Growth-Anteil",
-      "summary": "On-Chain-Registry auf 97401; lebenslanger Growth-Pool-Anteil (Preliminary 10% / 3%) — neue Contracts, Freigabe vs. Beta 70/30."
+      "summary": "in-der-Kette-Registry auf 97401; lebenslanger Growth-Pool-Anteil (Preliminary 10% / 3%) — neue Contracts, Freigabe vs. Beta 70/30."
     },
     "founders-stage4-grants-mainnet-conversion": {
-      "title": "Eine Million Gründer — Stufe 4: Grants & Mainnet",
-      "summary": "Community-Pool-Grants für Projekte mit echten Menschen; Meilensteine 10k/100k/1M; Punkte→PPL (Preliminary: 35%-Bucket, 20% sofort, 12 Monate aktiv, Stake +25%)."
+      "title": "Eine Million Gründer — Stufe 4: Grants & Hauptnetz",
+      "summary": "Community-Pool-Grants für Projekte mit echten Menschen; Meilensteine 10k/100k/1M; Punkte→PPL (Preliminary: 35%-Bucket, 20% sofort, 12 Monate aktiv, Delegation +25%)."
     },
     "founders-stage5-ambassadors-ai-bot": {
       "title": "Eine Million Gründer — Stufe 5: Botschafter & KI-Bot",
@@ -125,7 +125,7 @@
     },
     "lavka-stage3-escrow-disputes": {
       "title": "Lavka — Stufe 3: Escrow & Streitfälle",
-      "summary": "Garantien im Escrow bis Ereignis oder Frist; öffentliche Zuverlässigkeit; Streitentscheid durch verifizierte Nutzer; personenbezogene Daten off-chain."
+      "summary": "Garantien im Escrow bis Ereignis oder Frist; öffentliche Zuverlässigkeit; Streitentscheid durch verifizierte Nutzer; personenbezogene Daten außerhalb der Kette."
     },
     "lavka-stage4-pilot-seller-ai": {
       "title": "Lavka — Stufe 4: Pilot & Händler-KI",
@@ -136,24 +136,24 @@
       "summary": "Später: KI verhandelt für eine Käufergruppe — nur Roadmap, keine Umsetzung."
     },
     "token-project-pages-lightpaper": {
-      "title": "Token project pages & lightpaper",
-      "summary": "Launch form captures goal, distribution, vesting, team and links; the site builds a project page with a tokenomics chart and short lightpaper (extendable to a white paper), PDF download and embed. Planning only."
+      "title": "Token-Projektseiten und Litepaper",
+      "summary": "Das Launch-Formular erfasst Ziel, Verteilung, Freischaltung, Team und Links; die Website erstellt eine Projektseite mit Tokenomics-Diagramm und kurzem Litepaper (erweiterbar zum Whitepaper), PDF-Download und Einbettung. Nur Planung."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Mainnet migration via testnet snapshot",
-      "summary": "Move projects to mainnet using a testnet balance snapshot; each project confirms its tokenomics before migration. Planning only."
+      "title": "Hauptnetz-Migration per Testnetz-Snapshot",
+      "summary": "Projekte per Testnetz-Saldo-Snapshot auf die Hauptnetz verschieben; jedes Projekt bestätigt seine Tokenomics vor der Migration. Nur Planung."
     },
     "ambassador-promo-kit": {
-      "title": "Ambassador promo kit",
-      "summary": "Promo materials for ambassadors and active founders after the Million Founders launch. Planning only."
+      "title": "Promo-Kit für Botschafter",
+      "summary": "Werbematerial für Botschafter und aktive Gründer nach dem Million-Gründer-Start. Nur Planung."
     },
     "app-builder-audited-templates": {
       "title": "App Builder: audited Vorlagen für Apps (NFT-gated Club, DAO-Abstimmung, Abonnement, USDC-Shop, Giveaway), kein Code",
-      "summary": "Nach Mainnet: ein App Builder mit audited No-Code-Vorlagen für gängige Apps — NFT-gated Club, DAO-Abstimmung, Abonnement, USDC-Shop und Giveaway. Nur Planung; nicht implementiert."
+      "summary": "Nach Hauptnetz: ein App Builder mit audited No-Code-Vorlagen für gängige Apps — NFT-gated Club, DAO-Abstimmung, Abonnement, USDC-Shop und Giveaway. Nur Planung; nicht implementiert."
     },
     "people-node-device": {
       "title": "PEOPLE Node",
-      "summary": "PEOPLE Node — ein Software-Node mit einem Klick, danach ein fertiges plug-and-play-Gerät für alle, die das Netzwerk unterstützen möchten."
+      "summary": "PEOPLE Node — Software-Node mit einem Klick, danach ein fertiges Gerät zum Anschließen und Nutzen für alle, die das Netzwerk unterstützen möchten."
     }
   }
 }

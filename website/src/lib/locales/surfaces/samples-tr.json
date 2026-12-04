@@ -2,7 +2,7 @@
   "title": "Örnek sözleşme şablonları",
   "lead": "Okumaya ve dağıtmaya hazır örnek sözleşmeler. Kaynak kodu inceleyin, ardından bağlı cüzdanınızdan doğrudan dağıtın.",
   "notDeployed": "Henüz dağıtılmadı",
-  "testnetAddress": "Testnet adresi",
+  "testnetAddress": "Test ağı adresi",
   "viewSource": "Kaynak kodu görüntüle",
   "hideSource": "Kaynak kodu gizle",
   "copy": "Kopyala",
@@ -34,8 +34,8 @@
       "description": "Bir son tarihten önce bir hedefe yönelik PPL toplar. Hedefe ulaşılırsa sahibi fonları alır; ulaşılamazsa katkıda bulunanlara geri ödeme yapılır. Hem yerel PPL'yi hem de test stablecoin'ini (tUSDC/tUSDT) destekler."
     },
     "erc20": {
-      "title": "Sabit arzlı token",
-      "description": "Sözleşmeyi dağıtana tamamen basılan, sabit arzlı basit bir ERC-20 token."
+      "title": "Sabit arzlı jeton",
+      "description": "Sözleşmeyi dağıtana tamamen basılan, sabit arzlı basit bir ERC-20 jeton."
     }
   },
   "fields": {
@@ -47,10 +47,10 @@
     "duration": "Süre (gün)",
     "goal": "Hedef ({symbol})",
     "durationSeconds": "Süre (saniye)",
-    "name": "Token adı",
-    "symbol": "Token sembolü",
-    "supply": "Toplam arz (token olarak)",
-    "token": "Ödeme token adresi",
+    "name": "jeton adı",
+    "symbol": "jeton sembolü",
+    "supply": "Toplam arz (jeton olarak)",
+    "token": "Ödeme jeton adresi",
     "amount": "Yatırılacak tutar ({symbol})",
     "payIn": "Ödeme birimi"
   },
@@ -58,9 +58,9 @@
   "faucetMinting": "Basılıyor…",
   "faucetDone": "Basıldı",
   "faucetBalance": "Bakiye: {amount} {symbol}",
-  "faucetLimitHint": "Limit: 24 saatte en fazla 1000 token.",
+  "faucetLimitHint": "Limit: 24 saatte en fazla 1000 jeton.",
   "faucetCooldown": "Bu musluk için 24 saatlik limite ulaştınız. Daha sonra tekrar deneyin.",
-  "approveDepositLead": "İki cüzdan işlemi: önce token için approve, ardından yatırma.",
+  "approveDepositLead": "İki cüzdan işlemi: önce jeton için approve, ardından yatırma.",
   "approveAndDeposit": "Onayla ve yatır",
   "approving": "Onaylanıyor…",
   "depositing": "Yatırılıyor…",

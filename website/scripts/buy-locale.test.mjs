@@ -5,6 +5,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { test } from "node:test";
 import { languageFromRequest, localeFromBuyPath } from "../src/lib/locale-detect.ts";
+import { flattenStrings } from "./surface-i18n-audit.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const surfaces = join(root, "src/lib/locales/surfaces");
@@ -68,6 +69,24 @@ test("buy-*.json has the same keys as the English source in all 12 locales", () 
   const expected = shape(surface("buy", "en")).sort();
   for (const lang of LANGS) {
     assert.deepEqual(shape(surface("buy", lang)).sort(), expected, `buy-${lang}.json`);
+  }
+});
+
+function bracePlaceholders(value) {
+  const out = new Set();
+  for (const [, text] of flattenStrings(value)) {
+    for (const m of text.matchAll(/\{([^}]+)\}/g)) out.add(m[1].trim());
+  }
+  return [...out].sort();
+}
+
+test("buy locales: {placeholder} token names match buy-en.json (12 langs)", () => {
+  const en = surface("buy", "en");
+  const expected = bracePlaceholders(en);
+  for (const lang of LANGS) {
+    if (lang === "en") continue;
+    const actual = bracePlaceholders(surface("buy", lang));
+    assert.deepEqual(actual, expected, `buy-${lang}.json placeholders`);
   }
 });
 

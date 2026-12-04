@@ -8,7 +8,7 @@
     "lead": "Ajan, paylaşılan bir cüzdandan işlem gönderebilen bir yazılımdır — yalnızca topluluğunuzun belirlediği ve onayladığı kurallar içinde."
   },
   "liveAgent": {
-    "badge": "Testnet'te canlı",
+    "badge": "Test ağı'te canlı",
     "title": "Topluluk ajanı #1",
     "lead": "Gerçek bir CommunityAgentWallet v2, herkesin denetleyebileceği sıkı limitler dahilinde zaten zincir üzerinde küçük tutarlar harcıyor.",
     "walletLabel": "Cüzdan",
@@ -24,12 +24,12 @@
     "amountLabel": "Tutar",
     "recipientLabel": "Alıcı",
     "timeLabel": "Zaman",
-    "viewTx": "Explorer'da görüntüle"
+    "viewTx": "gezgin'da görüntüle"
   },
   "sections": {
     "how": {
       "title": "Nasıl çalışır",
-      "body": "Topluluk paylaşılan bir akıllı cüzdanı fonlar. Bir YZ ajanı ödemeler önerir — hibeler, araçlar veya hizmetler için. Her harcama günlük ve haftalık limitlere ve izinli alıcı listesine uymalıdır. Token sahipleri kuralları oyla değiştirebilir. Hiçbir şey gizli olmaz: her işlemin explorer'da açabileceğiniz bir hash'i vardır."
+      "body": "Topluluk paylaşılan bir akıllı cüzdanı fonlar. Bir YZ ajanı ödemeler önerir — hibeler, araçlar veya hizmetler için. Her harcama günlük ve haftalık limitlere ve izinli alıcı listesine uymalıdır. jeton sahipleri kuralları oyla değiştirebilir. Hiçbir şey gizli olmaz: her işlemin gezgin'da açabileceğiniz bir hash'i vardır."
     },
     "limits": {
       "title": "Limitler ve oylama",
@@ -44,7 +44,7 @@
         },
         {
           "title": "Governor oyu",
-          "text": "Limitleri, izin listesini veya ajanın kendisini değiştirmek zincir üstü token oyu gerektirir."
+          "text": "Limitleri, izin listesini veya ajanın kendisini değiştirmek zincir üstü jeton oyu gerektirir."
         },
         {
           "title": "Acil durdurma",
@@ -64,8 +64,8 @@
           "text": "Bir \"aktif ajanı\" nasıl saydığımızı (örneğin günde en az bir giden işlemi olan bir cüzdan) yayınlamayı planlıyoruz, böylece herkes rakamları yeniden hesaplayabilir."
         },
         {
-          "title": "Memecoin başlatıcısı değil",
-          "text": "Ajanlar gerçek topluluk işleri içindir — şaka token'ları çıkarmak için değil."
+          "title": "mizah jetonu başlatıcısı değil",
+          "text": "Ajanlar gerçek topluluk işleri içindir — şaka jeton'ları çıkarmak için değil."
         }
       ]
     },
@@ -79,11 +79,11 @@
         },
         {
           "title": "Yönetişim oyları için YZ özetleri",
-          "body": "Sitede on-chain oyların kısa, tarafsız açıklamaları."
+          "body": "Sitede zincir üstü oyların kısa, tarafsız açıklamaları."
         },
         {
           "title": "ERC-8004 ajan kaydı / x402 ödemeleri",
-          "body": "On-chain ajan kaydı ve gelişen standartlarla uyumlu ödeme altyapısı."
+          "body": "zincir üstü ajan kaydı ve gelişen standartlarla uyumlu ödeme altyapısı."
         }
       ]
     }
@@ -100,10 +100,10 @@
       },
       {
         "title": "Oylayabileceğiniz kurallar",
-        "body": "Limitler, izin listeleri ve dondurmalar yalnızca token oyuyla değişir."
+        "body": "Limitler, izin listeleri ve dondurmalar yalnızca jeton oyuyla değişir."
       },
       {
-        "title": "Explorer'da görünür",
+        "title": "gezgin'da görünür",
         "body": "Her ödeme zincir üstündedir — diğer her cüzdan kadar şeffaf."
       },
       {
@@ -133,7 +133,7 @@
       {
         "id": "confirm",
         "title": "Ağ",
-        "body": "Ağ on-chain onaylar."
+        "body": "Ağ zincir üstü onaylar."
       },
       {
         "id": "result",

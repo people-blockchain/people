@@ -66,7 +66,7 @@ export const id: LocaleContent = {
         "href": "/swap"
       },
       {
-        "label": "Staking",
+        "label": "penyimpanan",
         "href": "/staking"
       },
       {
@@ -74,7 +74,7 @@ export const id: LocaleContent = {
         "href": "/governance"
       },
       {
-        "label": "Buat token",
+        "label": "Buat aset",
         "href": "/create/token"
       },
       {
@@ -94,7 +94,7 @@ export const id: LocaleContent = {
         "href": "/transparency"
       },
       {
-        "label": "Litepaper",
+        "label": "ringkasan teknis",
         "href": "/litepaper"
       },
       {
@@ -104,16 +104,16 @@ export const id: LocaleContent = {
     ],
     "moreLabel": "Lainnya",
     "ctaJoin": "Bergabung",
-    "login": "Login mitra",
+    "login": "Masuk",
     "signIn": "Masuk",
-    "becomePartner": "Menjadi mitra",
+    "becomePartner": "Jadi mitra",
     "logoAlt": "Blockchain untuk komunitas",
     "brandAria": "Beranda Blockchain untuk komunitas",
     "buy": "Penjualan PPL"
   },
   "explainerVideo": {
     "eyebrow": "Tonton",
-    "title": "Luncurkan token dalam 60 detik",
+    "title": "Luncurkan aset dalam 60 detik",
     "playLabel": "Putar video penjelasan",
     "videoAria": "Video penjelasan Blockchain untuk komunitas, sekitar satu menit"
   },
@@ -128,7 +128,7 @@ export const id: LocaleContent = {
     "principles": [
       {
         "label": "Fondasi Buku Besar",
-        "value": "Testnet multi-aset"
+        "value": "Jaringan uji multi-aset"
       },
       {
         "label": "Mesin Konsensus",
@@ -144,21 +144,21 @@ export const id: LocaleContent = {
       {
         "id": "creators",
         "title": "Kreator",
-        "desc": "Luncurkan ekonomi token khusus dengan aturan standar & vesting",
+        "desc": "Luncurkan ekonomi aset khusus dengan aturan standar & pembukaan bertahap",
         "status": "Terimplementasi",
         "badgeColor": "emerald"
       },
       {
-        "id": "token-economy",
-        "title": "Ekonomi Token",
-        "desc": "Kurva ikatan virtual menyediakan likuiditas instan & penetapan harga berkelanjutan",
+        "id": "aset-economy",
+        "title": "Ekonomi aset",
+        "desc": "Kurva harga virtual menyediakan likuiditas instan & penetapan harga berkelanjutan",
         "status": "Terimplementasi",
         "badgeColor": "emerald"
       },
       {
-        "id": "community-pool",
+        "id": "community-kolam",
         "title": "Kolam Komunitas",
-        "desc": "25% dari biaya protokol (sementara) dan 10% pasokan token buatan pengguna dialirkan ke cadangan komunitas",
+        "desc": "25% dari biaya protokol (sementara) dan 10% pasokan aset buatan pengguna dialirkan ke cadangan komunitas",
         "status": "Terimplementasi",
         "badgeColor": "emerald"
       },
@@ -193,12 +193,12 @@ export const id: LocaleContent = {
       },
       {
         "title": "Ekonomi Komunitas",
-        "desc": "Setiap token yang dibuat di bawah templat testnet standar secara deterministik menyalurkan 10% dari pasokan awalnya dan sebagian biaya perdagangan ke Kolam Komunitas (parameter sementara).",
+        "desc": "Setiap aset yang dibuat di bawah templat jaringan uji standar secara deterministik menyalurkan 10% dari pasokan awalnya dan sebagian biaya perdagangan ke Kolam Komunitas (parameter sementara).",
         "tag": "Daur Ulang Nilai"
       },
       {
         "title": "Ekonomi Kreator",
-        "desc": "Kreator meluncurkan ekonomi token dengan kurva ikatan algoritmik bawaan, menghilangkan kebutuhan akan pembuat pasar pihak ketiga yang mahal atau presale spekulatif.",
+        "desc": "Kreator meluncurkan ekonomi aset dengan kurva harga algoritmik bawaan, menghilangkan kebutuhan akan pembuat pasar pihak ketiga yang mahal atau presale spekulatif.",
         "tag": "Likuiditas Algoritmik"
       },
       {
@@ -208,7 +208,7 @@ export const id: LocaleContent = {
       },
       {
         "title": "Pemisahan Peran",
-        "desc": "Peserta bukanlah validator. Keamanan konsensus jaringan dikelola oleh node validator Proof-of-Stake, memastikan aktivitas seluler tidak pernah mengorbankan finalitas blockchain.",
+        "desc": "Peserta bukanlah validator. Keamanan konsensus jaringan dikelola oleh node validator Proof-of-simpan, memastikan aktivitas seluler tidak pernah mengorbankan finalitas blockchain.",
         "tag": "Arsitektur Keamanan"
       },
       {
@@ -227,19 +227,19 @@ export const id: LocaleContent = {
       {
         "num": "01",
         "name": "Masyarakat",
-        "desc": "Peserta manusia terverifikasi bergabung dengan jaringan dari perangkat harian tanpa perangkat keras khusus atau persyaratan staking.",
+        "desc": "Peserta manusia terverifikasi bergabung dengan jaringan dari perangkat harian tanpa perangkat keras khusus atau persyaratan penyimpanan.",
         "highlight": "Jaringan Manusia"
       },
       {
         "num": "02",
         "name": "Aktivitas Ekonomi",
-        "desc": "Kreator meluncurkan token & proyek; pengguna berdagang, mentransfer, mengurasi, dan berinteraksi di on-chain.",
+        "desc": "Kreator meluncurkan aset & proyek; pengguna berdagang, mentransfer, mengurasi, dan berinteraksi di di rantai.",
         "highlight": "Utilitas Riil"
       },
       {
         "num": "03",
         "name": "Kolam Komunitas",
-        "desc": "Menampung 25% dari biaya protokol (dalam PPL, sementara) dan 10% dari pasokan token yang baru dibuat ke dalam cadangan khusus.",
+        "desc": "Menampung 25% dari biaya protokol (dalam PPL, sementara) dan 10% dari pasokan aset yang baru dibuat ke dalam cadangan khusus.",
         "highlight": "Cadangan Bersama"
       },
       {
@@ -252,7 +252,7 @@ export const id: LocaleContent = {
     "cta": "Jelajahi Cara Kerjanya",
     "ctaSubtext": "Baca penjelasan visual lengkap 10 bab yang mencakup Daya Partisipasi, jalur imbalan ganda, perlindungan anti-farming, dan roda gila ekonomi.",
     "sourcesBadge": "JALUR IMBALAN GANDA",
-    "sourcesText": "Akuntansi terpisah secara ketat untuk biaya jaringan PPL (bagian 25%) dan cadangan token pengguna (10% pasokan).",
+    "sourcesText": "Akuntansi terpisah secara ketat untuk biaya jaringan PPL (bagian 25%) dan cadangan aset pengguna (10% pasokan).",
     "noFaucet": "Tanpa keran inflasi"
   },
   "audiences": {
@@ -262,12 +262,12 @@ export const id: LocaleContent = {
     "cards": [
       {
         "role": "Kreator",
-        "headline": "Luncurkan & Kelola Ekonomi Token",
-        "desc": "Bagi kreator digital, pengembang, proyek, dan pendiri yang ingin menerbitkan token komunitas tanpa smart contract yang rumit, penyedia likuiditas predator, atau peluncuran yang tidak adil.",
+        "headline": "Luncurkan & Kelola Ekonomi aset",
+        "desc": "Bagi kreator digital, pengembang, proyek, dan pendiri yang ingin menerbitkan aset komunitas tanpa smart contract yang rumit, penyedia likuiditas predator, atau peluncuran yang tidak adil.",
         "features": [
-          "Pembuatan token tingkat protokol 1-klik",
-          "Kurva ikatan algoritmik sejak blok nol",
-          "Vesting 180 hari yang ditegakkan secara kriptografis",
+          "Pembuatan aset tingkat protokol 1-klik",
+          "Kurva harga algoritmik sejak blok nol",
+          "pembukaan bertahap 180 hari yang ditegakkan secara kriptografis",
           "Migrasi otomatis ke kolam likuiditas AMM terkunci"
         ],
         "cta": "Lihat Lapisan Ekonomi Fase 2",
@@ -279,10 +279,10 @@ export const id: LocaleContent = {
         "headline": "Bangun Partisipasi Ekonomi Bersama",
         "desc": "Bagi komunitas terdesentralisasi, kelompok sosial, dan organisasi yang mencari struktur keuangan selaras di mana pertumbuhan proyek secara langsung memperkaya kolam komunitas bersama.",
         "features": [
-          "Alokasi 10% Kolam Komunitas — Standar testnet (sementara)",
+          "Alokasi 10% Kolam Komunitas — Standar jaringan uji (sementara)",
           "Arus masuk berkelanjutan dari biaya perdagangan protokol 1,00%",
-          "Pelacakan perbendaharaan multi-aset di seluruh token",
-          "Akuntansi alokasi transparan di on-chain"
+          "Pelacakan perbendaharaan multi-aset di seluruh aset",
+          "Akuntansi alokasi transparan di di rantai"
         ],
         "cta": "Lihat Infrastruktur Inti Fase 1",
         "anchor": "#phase-1",
@@ -340,17 +340,17 @@ export const id: LocaleContent = {
       "tag": "02 // ROUTER",
       "title": "Mesin FeeSplitter",
       "desc": "Mesin perutean deterministik yang mendistribusikan biaya transaksi dan perdagangan ke validator, kolam komunitas, perbendaharaan, dan pembakaran deflasi.",
-      "f1": "Nol Penciptaan/Pemusnahan Token: Konservasi pembulatan matematis yang ketat terjamin.",
+      "f1": "Nol Penciptaan/Pemusnahan aset: Konservasi pembulatan matematis yang ketat terjamin.",
       "f2": "Alokasi Floor Bilangan Bulat: Sisa pembagian dialokasikan secara deterministik ke kolam validator.",
       "f3": "Pembagian disetujui: 30% Validator, 25% Komunitas, 20% Perbendaharaan, 10% Likuiditas & Ekosistem, 15% Growth Pool, 0% Pembakaran.",
       "code": "∑(shares) ≡ totalFee (kesetaraan bilangan bulat eksak)"
     },
     "card3": {
-      "tag": "03 // POOL",
+      "tag": "03 // kolam",
       "title": "Kolam Komunitas",
       "desc": "Modul akuntansi tingkat protokol yang menyimpan bagian komunitas di semua aset untuk melacak arus masuk biaya dan alokasi peluncuran (Distribusi peserta didefinisikan dalam desain Fase 3).",
       "f1": "TERIMPLEMENTASI: Buku besar seumur hidup multi-aset yang melacak saldo dialokasikan, didistribusikan, dan tersisa.",
-      "f2": "TERIMPLEMENTASI: Arus masuk otomatis dari pembagian biaya transaksi dan alokasi peluncuran token.",
+      "f2": "TERIMPLEMENTASI: Arus masuk otomatis dari pembagian biaya transaksi dan alokasi peluncuran aset.",
       "f3": "Fase 3 (desain): Penilaian kelayakan peserta dan mekanisme distribusi imbalan epoch.",
       "code": "totalAllocated = totalDistributed + remaining"
     }
@@ -358,20 +358,20 @@ export const id: LocaleContent = {
   "phase2": {
     "tag": "FASE 2 // SPESIFIKASI EKONOMI",
     "title": "Lapisan Ekonomi",
-    "subtitle": "Mesin ekonomi otonom terdesentralisasi yang dibangun tepat di atas primitif buku besar Fase 1, menyediakan penerbitan token tanpa izin, likuiditas algoritmik, dan vesting kreator anti-rug.",
+    "subtitle": "Mesin ekonomi otonom terdesentralisasi yang dibangun tepat di atas primitif buku besar Fase 1, menyediakan penerbitan aset tanpa izin, likuiditas algoritmik, dan pembukaan bertahap kreator anti-rug.",
     "status": "STATUS: TERIMPLEMENTASI & TERVERIFIKASI",
     "card1": {
-      "tag": "01 // FACTORY",
-      "title": "Pabrik Token (Token Factory)",
-      "desc": "Transaksi tingkat protokol yang menstandarisasi pembuatan token dengan alokasi pasokan anti-manipulasi.",
+      "tag": "01 // pabrik",
+      "title": "Pabrik aset (aset pabrik)",
+      "desc": "Transaksi tingkat protokol yang menstandarisasi pembuatan aset dengan alokasi pasokan anti-manipulasi.",
       "f1": "Pembagian 5 Arah: 60% Kurva, 10% Komunitas, 15% Kreator, 10% Likuiditas, 5% Ekosistem.",
       "f2": "Biaya Peluncuran: Biaya minimum 1 PPL disalurkan langsung ke penampung biaya protokol.",
       "f3": "Invarian Pasokan: Sisa dialokasikan ke kurva untuk memastikan konservasi jumlah yang eksak.",
       "code": "60% Kurva • 10% Kolam • 15% Kreator"
     },
     "card2": {
-      "tag": "02 // CURVE",
-      "title": "Kurva Ikatan Virtual",
+      "tag": "02 // kurva",
+      "title": "Kurva Harga Virtual",
       "desc": "Kolam likuiditas produk konstan otonom yang menyediakan penetapan harga algoritmik berkelanjutan dari blok nol tanpa pembuat pasar eksternal.",
       "f1": "Formula: Invarian virtual K = X · Y dengan Y₀ = 60 PPL.",
       "f2": "Floor Deterministik: Nol pembulatan float, pembagian bilangan bulat floor eksak.",
@@ -379,21 +379,21 @@ export const id: LocaleContent = {
       "code": "K = (X_virt) × (Y_virt)"
     },
     "card3": {
-      "tag": "03 // VESTING",
-      "title": "Vesting Kreator",
+      "tag": "03 // pembukaan bertahap",
+      "title": "pembukaan bertahap Kreator",
       "desc": "Jadwal pembukaan kunci linear yang ditegakkan secara kriptografis untuk menyelaraskan insentif kreator dengan pertumbuhan ekosistem jangka panjang.",
       "f1": "10% di Muka: Likuiditas langsung untuk biaya penerapan.",
       "f2": "Pembukaan Linear 180 Hari: 5.184.000 blok pada tolok ukur 3 detik/blok.",
-      "f3": "Klaim On-Chain: Transaksi klaim yang dapat diverifikasi dan dibatasi oleh tinggi blok yang telah berlalu.",
+      "f3": "Klaim di rantai: Transaksi klaim yang dapat diverifikasi dan dibatasi oleh tinggi blok yang telah berlalu.",
       "code": "10% terbuka • 90% selama 180 hari"
     },
     "card4": {
       "tag": "04 // MIGRATION",
       "title": "Migrasi Likuiditas AMM",
-      "desc": "Pemicu protokol otomatis yang meluluskan kurva ikatan matang ke dalam kolam likuiditas terkunci permanen Swap AMM hasil kali konstan sudah aktif.",
+      "desc": "Pemicu protokol otomatis yang meluluskan kurva harga matang ke dalam kolam likuiditas terkunci permanen tukar AMM hasil kali konstan sudah aktif.",
       "f1": "TERIMPLEMENTASI: Ambang batas pemicu aktif saat persediaan kurva ≤ 1/3 alokasi awal.",
-      "f2": "TERIMPLEMENTASI: LiquidityPoolState terkunci dibuat memasangkan cadangan native dengan token cadangan.",
-      "f3": "TERIMPLEMENTASI: Kontinuitas harga spot awal ($P_{\\text{AMM}} \\approx P_{\\text{final}}$); swap AMM hasil kali konstan, saham LP, dan kolam token/PPL sudah aktif.",
+      "f2": "TERIMPLEMENTASI: LiquidityPoolState terkunci dibuat memasangkan cadangan native dengan aset cadangan.",
+      "f3": "TERIMPLEMENTASI: Kontinuitas harga spot awal ($P_{\\text{AMM}} \\approx P_{\\text{final}}$); tukar AMM hasil kali konstan, saham LP, dan kolam aset/PPL sudah aktif.",
       "code": "Pemicu: cadangan ≤ 1/3 alokasi"
     }
   },
@@ -414,7 +414,7 @@ export const id: LocaleContent = {
       "desc": "Sesi partisipasi untuk ponsel dan tablet. Secara eksplisit BUKAN teka-teki hash proof-of-work dan BUKAN produksi blok konsensus (Implementasi didefinisikan dalam desain Fase 3).",
       "f1": "Nol perangkat keras khusus atau pemborosan energi",
       "f2": "Sesi aktivitas terencana dan telemetri konektivitas (Protokol dalam tahap perancangan)",
-      "f3": "Ketidakaktifan mengurangi imbalan, tidak pernah memotong stake validator",
+      "f3": "Ketidakaktifan mengurangi imbalan, tidak pernah memotong simpan validator",
       "code": "Partisipasi ≠ Penambangan PoW (spesifikasi desain)"
     },
     "card2": {
@@ -423,7 +423,7 @@ export const id: LocaleContent = {
       "desc": "Kerangka verifikasi manusia multi-sinyal. Model identitas eksak tunduk pada penelitian dan simulasi di masa mendatang.",
       "f1": "Usia akun & ritme interaksi (Tunduk pada penelitian)",
       "f2": "Kontinuitas perangkat dan atestasi kriptografis (TBD)",
-      "f3": "Nol PII atau data biometrik mentah yang disimpan di on-chain",
+      "f3": "Nol PII atau data biometrik mentah yang disimpan di di rantai",
       "code": "Verifikasi menjaga privasi (spesifikasi desain)"
     },
     "card3": {
@@ -448,12 +448,12 @@ export const id: LocaleContent = {
   "invariants": {
     "tag": "INTEGRITAS PROTOKOL & DETERMINISME",
     "title": "Invarian Matematis",
-    "subtitle": "Ini adalah invarian sasaran testnet eksperimental. Akuntansi bilangan bulat penuh dan konservasi pasokan memerlukan verifikasi lebih lanjut.",
+    "subtitle": "Ini adalah invarian sasaran jaringan uji eksperimental. Akuntansi bilangan bulat penuh dan konservasi pasokan memerlukan verifikasi lebih lanjut.",
     "inv1Title": "Ketelitian akuntansi",
     "inv1Desc": "Akuntansi Growth dan pembagian biaya menggunakan mikro-PPL bilangan bulat. Saldo masih memakai angka JavaScript; akuntansi sepenuhnya berbasis bilangan bulat direncanakan.",
     "inv1Formula": "div(n, d) = ⌊n / d⌋; rem = n % d",
     "inv2Title": "Invarian Konservasi Pasokan",
-    "inv2Desc": "Ini adalah invarian sasaran testnet eksperimental. Akuntansi bilangan bulat penuh dan konservasi pasokan memerlukan verifikasi lebih lanjut.",
+    "inv2Desc": "Ini adalah invarian sasaran jaringan uji eksperimental. Akuntansi bilangan bulat penuh dan konservasi pasokan memerlukan verifikasi lebih lanjut.",
     "inv2Formula": "∑(balances) + reserves ≡ TotalSupply",
     "inv3Title": "Invarian Konsensus Terpisah",
     "inv3Desc": "Daya Partisipasi dipisahkan secara struktural dari daya pemungutan suara validator. Telemetri peserta dan check-in konsumen tidak akan pernah dapat membahayakan keamanan konsensus BFT atau kuorum finalitas blok.",
@@ -491,7 +491,7 @@ export const id: LocaleContent = {
     "phase1Title": "Fase 1 — Infrastruktur Inti",
     "phase1Subtitle": "Buku Besar, Registri Aset & Distribusi Biaya",
     "phase2Title": "Fase 2 — Lapisan Ekonomi",
-    "phase2Subtitle": "Penerbitan Token, Kurva Ikatan & Vesting",
+    "phase2Subtitle": "Penerbitan aset, Kurva Harga & pembukaan bertahap",
     "phase3Title": "Fase 3 — Jaringan Manusia",
     "phase3Subtitle": "Partisipasi Seluler, Proof of Humanity & Anti-Sybil",
     "inspectorHeading": "Spesifikasi Teknis",
@@ -499,7 +499,7 @@ export const id: LocaleContent = {
     "tapToInspect": "Ketuk untuk melihat spesifikasi teknis",
     "closeDrawer": "Tutup Pemeriksa",
     "explorerEyebrow": "Penjelajah Modul Interaktif",
-    "explorerLead": "Klik modul apa pun untuk memeriksa perannya di on-chain, jaminan keamanan konsensus, dan invarian matematis deterministiknya.",
+    "explorerLead": "Klik modul apa pun untuk memeriksa perannya di di rantai, jaminan keamanan konsensus, dan invarian matematis deterministiknya.",
     "governsAndBuilds": "mengatur & membangun",
     "layerSequence": "urutan implementasi berlapis",
     "selectPrompt": "Pilih modul...",
@@ -578,7 +578,7 @@ export const id: LocaleContent = {
       },
       {
         "num": "06",
-        "id": "community-pool",
+        "id": "community-kolam",
         "short": "Cara kerja Kolam Komunitas"
       },
       {
@@ -640,7 +640,7 @@ export const id: LocaleContent = {
           "sub": "fungsi jaringan"
         },
         {
-          "id": "pool",
+          "id": "kolam",
           "label": "Kolam Komunitas",
           "sub": "cadangan bersama"
         },
@@ -656,7 +656,7 @@ export const id: LocaleContent = {
           "label": "Validator"
         },
         {
-          "id": "pool",
+          "id": "kolam",
           "label": "Kolam Komunitas"
         },
         {
@@ -701,7 +701,7 @@ export const id: LocaleContent = {
         {
           "num": "05",
           "stations": [
-            "pool"
+            "kolam"
           ],
           "statement": "Sebagian dari nilai jaringan mengalir ke Kolam Komunitas."
         },
@@ -723,13 +723,13 @@ export const id: LocaleContent = {
       "coreMessage": "Blockchain untuk komunitas adalah jaringan di mana masyarakat berpartisipasi dalam ekosistem, menciptakan aktivitas ekonomi, dan dapat menerima bagian dari imbalan yang dihasilkan oleh jaringan.",
       "notPowBadge": "NOT PROOF-OF-WORK",
       "notPowTitle": "Mobile Mining bukan penambangan Proof-of-Work.",
-      "notPowExplanation": "Ponsel atau klien ringan Anda tidak melakukan kalkulasi komputasi yang rumit dan menguras baterai untuk memvalidasi blok. Keamanan konsensus blockchain dikelola secara terpisah oleh node validator Proof-of-Stake khusus.",
+      "notPowExplanation": "Ponsel atau klien ringan Anda tidak melakukan kalkulasi komputasi yang rumit dan menguras baterai untuk memvalidasi blok. Keamanan konsensus blockchain dikelola secara terpisah oleh node validator Proof-of-simpan khusus.",
       "participationTitle": "Apa arti Partisipasi sebenarnya:",
-      "participationExplanation": "Partisipasi merepresentasikan kehadiran manusia yang terverifikasi dan aktivitas jaringan yang tulen — mengurasi proyek, berpartisipasi dalam komunitas token, dan memperkuat grafik jaringan manusia."
+      "participationExplanation": "Partisipasi merepresentasikan kehadiran manusia yang terverifikasi dan aktivitas jaringan yang tulen — mengurasi proyek, berpartisipasi dalam komunitas aset, dan memperkuat grafik jaringan manusia."
     },
     "section2": {
       "id": "how-to-participate",
-      "tag": "02 // ONBOARDING FLOW",
+      "tag": "02 // bergabung FLOW",
       "title": "Bagaimana Seseorang Berpartisipasi?",
       "subtitle": "Memulai tidak memerlukan perangkat keras khusus atau modal di muka.",
       "steps": [
@@ -754,7 +754,7 @@ export const id: LocaleContent = {
         {
           "num": "04",
           "title": "Terlibat dalam Jaringan",
-          "desc": "Temukan token, dukung kreator, ambil bagian dalam aksi komunitas, dan pertahankan status aktif.",
+          "desc": "Temukan aset, dukung kreator, ambil bagian dalam aksi komunitas, dan pertahankan status aktif.",
           "highlight": "Kontribusi ekosistem"
         }
       ],
@@ -766,7 +766,7 @@ export const id: LocaleContent = {
       "tag": "03 // ACCOUNTING METRIC",
       "title": "Daya Partisipasi (Participation Power)",
       "subtitle": "Ukuran akuntansi non-finansial yang mencerminkan keterlibatan pengguna yang autentik.",
-      "coreDefinition": "Daya Partisipasi bukan token dan tidak dapat dialihkan.",
+      "coreDefinition": "Daya Partisipasi bukan aset dan tidak dapat dialihkan.",
       "roleExplanation": "Ini adalah ukuran akuntansi internal yang digunakan oleh protokol untuk menentukan kelayakan relatif peserta dan bagian pro-rata dalam imbalan komunitas yang berlaku.",
       "conceptFormula": {
         "label": "Arsitektur Konseptual: Power ∝ Base × Activity × Reputation × Contribution (PowerCap, TBD)",
@@ -821,12 +821,12 @@ export const id: LocaleContent = {
         },
         {
           "title": "Kemanusiaan sebagai Lapisan Kelayakan & Batas",
-          "desc": "Kemanusiaan berfungsi secara ketat sebagai gerbang kelayakan, tingkat kepercayaan, dan batas atas PowerCap — tidak pernah menjadi pengganda token skalar tanpa batas."
+          "desc": "Kemanusiaan berfungsi secara ketat sebagai gerbang kelayakan, tingkat kepercayaan, dan batas atas PowerCap — tidak pernah menjadi pengganda aset skalar tanpa batas."
         }
       ],
       "techDetailsTitle": "Catatan Implementasi Teknis",
       "techDetailsText": "Model konseptualnya adalah Power ∝ Base × Activity × Reputation × Contribution dengan imbal hasil yang berkurang dan PowerCap batas keras. Dalam simulasi, model representatif Power = min(Base × sqrt(Activity) × sqrt(Contribution) × Reputation, PowerCap) diuji. Semua eksponen, batas atas, dan jadwal peluruhan eksak tetap bersifat sementara (TBD).",
-      "notToken": "Bukan token, tidak untuk dijual",
+      "notToken": "Bukan aset, tidak untuk dijual",
       "notTokenDesc": "Metrik akuntansi internal non-transferabel",
       "internalMetric": "METRIK AKUNTANSI INTERNAL",
       "participationPowerBadge": "DAYA PARTISIPASI",
@@ -838,10 +838,10 @@ export const id: LocaleContent = {
       "tag": "04 // THE VALUE PIPELINE",
       "title": "Dari Mana Asal Imbalan?",
       "subtitle": "Pusat visual Blockchain untuk komunitas: imbalan terhubung langsung ke aktivitas ekonomi yang nyata dan produktif dengan akuntansi ketat khusus aset.",
-      "coreMessage": "Imbalan terhubung dengan aktivitas jaringan nyata. Protokol tidak pernah mencetak token tanpa jaminan untuk mendanai imbal hasil artifisial.",
+      "coreMessage": "Imbalan terhubung dengan aktivitas jaringan nyata. Protokol tidak pernah mencetak aset tanpa jaminan untuk mendanai imbal hasil artifisial.",
       "dualPipelineTitle": "Dua Jalur Imbalan Terpisah Khusus Aset",
       "networkPipelineHeading": "1. Jalur Ekonomi Jaringan (Nilai Protokol PPL)",
-      "networkPipelineSubtitle": "Biaya protokol dari transaksi, swap, dan operasi (didenominasikan dalam PPL)",
+      "networkPipelineSubtitle": "Biaya protokol dari transaksi, tukar, dan operasi (didenominasikan dalam PPL)",
       "feeSplitTitle": "Pembagian biaya deterministik",
       "feeSplitProvisional": "Pembagian biaya protokol disetujui",
       "feeSplit": [
@@ -885,17 +885,17 @@ export const id: LocaleContent = {
         {
           "step": "02",
           "name": "BUAT / GUNAKAN",
-          "desc": "Kreator meluncurkan dan pengguna memperdagangkan token, NFT & aplikasi"
+          "desc": "Kreator meluncurkan dan pengguna memperdagangkan aset, NFT & aplikasi"
         },
         {
           "step": "03",
-          "name": "TOKEN / NFT / PROYEK",
+          "name": "aset / NFT / PROYEK",
           "desc": "Beragam aset digital membentuk ekonomi mikro lokal yang aktif"
         },
         {
           "step": "04",
           "name": "AKTIVITAS",
-          "desc": "Swap on-chain, transfer, pencetakan & keterlibatan kreator"
+          "desc": "tukar di rantai, transfer, pencetakan & keterlibatan kreator"
         },
         {
           "step": "05",
@@ -923,23 +923,23 @@ export const id: LocaleContent = {
           "desc": "Distribusi deterministik dan pro-rata dalam PPL dari biaya jaringan"
         }
       ],
-      "tokenPipelineHeading": "2. Jalur Ekonomi Token (Distribusi Token Buatan Pengguna)",
-      "tokenPipelineSubtitle": "Alokasi peluncuran standar wajib dari token buatan pengguna (khusus aset)",
+      "tokenPipelineHeading": "2. Jalur Ekonomi aset (Distribusi aset Buatan Pengguna)",
+      "tokenPipelineSubtitle": "Alokasi peluncuran standar wajib dari aset buatan pengguna (khusus aset)",
       "tokenFlow": [
         {
           "step": "01",
-          "name": "TOKEN PENGGUNA",
-          "desc": "Kreator meluncurkan token khusus standar melalui Token Factory"
+          "name": "aset PENGGUNA",
+          "desc": "Kreator meluncurkan aset khusus standar melalui aset pabrik"
         },
         {
           "step": "02",
-          "name": "10% PASOKAN TOKEN",
-          "desc": "Alokasi wajib 10% dari total pasokan token untuk distribusi komunitas"
+          "name": "10% PASOKAN aset",
+          "desc": "Alokasi wajib 10% dari total pasokan aset untuk distribusi komunitas"
         },
         {
           "step": "03",
-          "name": "KOLAM KOMUNITAS TOKEN",
-          "desc": "Kolam khusus aset yang menampung token ini (tidak pernah digabung ke kolam global)"
+          "name": "KOLAM KOMUNITAS aset",
+          "desc": "Kolam khusus aset yang menampung aset ini (tidak pernah digabung ke kolam global)"
         },
         {
           "step": "04",
@@ -956,17 +956,17 @@ export const id: LocaleContent = {
         {
           "step": "02",
           "name": "BUAT / GUNAKAN",
-          "desc": "Kreator meluncurkan dan pengguna memperdagangkan token, NFT & aplikasi"
+          "desc": "Kreator meluncurkan dan pengguna memperdagangkan aset, NFT & aplikasi"
         },
         {
           "step": "03",
-          "name": "TOKEN / NFT / PROYEK",
+          "name": "aset / NFT / PROYEK",
           "desc": "Beragam aset digital membentuk ekonomi mikro lokal yang aktif"
         },
         {
           "step": "04",
           "name": "TRANSAKSI & AKTIVITAS",
-          "desc": "Swap on-chain, transfer, pencetakan & keterlibatan kreator"
+          "desc": "tukar di rantai, transfer, pencetakan & keterlibatan kreator"
         },
         {
           "step": "05",
@@ -995,15 +995,15 @@ export const id: LocaleContent = {
         }
       ],
       "assetSpecificBadge": "AKUNTANSI KHUSUS ASET",
-      "assetSpecificNotice": "Biaya jaringan PPL dan imbalan token pengguna dijaga secara ketat khusus untuk masing-masing aset. Alokasi token 10% adalah alokasi pasokan proyek, BUKAN biaya jaringan. Kolam Komunitas Token tidak pernah digabungkan, diswap, atau dikonversi menjadi satu kolam global.",
-      "nftRuleBadge": "ATURAN TOKEN VS. NFT",
-      "nftRuleNotice": "Hanya token buatan pengguna standar yang memiliki cadangan pasokan Kolam Komunitas wajib sebesar 10%. NFT tidak secara otomatis mengalokasikan 10% pasokannya ke Kolam Komunitas.",
+      "assetSpecificNotice": "Biaya jaringan PPL dan imbalan aset pengguna dijaga secara ketat khusus untuk masing-masing aset. Alokasi aset 10% adalah alokasi pasokan proyek, BUKAN biaya jaringan. Kolam Komunitas aset tidak pernah digabungkan, diswap, atau dikonversi menjadi satu kolam global.",
+      "nftRuleBadge": "ATURAN aset VS. NFT",
+      "nftRuleNotice": "Hanya aset buatan pengguna standar yang memiliki cadangan pasokan Kolam Komunitas wajib sebesar 10%. NFT tidak secara otomatis mengalokasikan 10% pasokannya ke Kolam Komunitas.",
       "zeroPoolBadge": "INVARIAN KOLAM-NOL",
       "zeroPoolText": "Jika aktivitas jaringan dalam suatu epoch adalah nol, arus masuk kolam peserta baru adalah nol. Imbalan mencerminkan perputaran ekonomi nyata, bukan inflasi sewenang-wenang.",
       "separateMechanism": "MEKANISME TERPISAH",
       "flowNotes": {
         "0": "Asal jaringan",
-        "3": "Aktivitas on-chain",
+        "3": "Aktivitas di rantai",
         "4": "Pembagian deterministik",
         "5": "25% Kolam Komunitas",
         "6": "Porsi epoch",
@@ -1017,15 +1017,15 @@ export const id: LocaleContent = {
       "subtitle": "Primitif tingkat protokol memungkinkan siapa saja membangun ekonomi mikro nyata tanpa penerapan smart contract yang rumit.",
       "cards": [
         {
-          "type": "TOKENS",
-          "title": "Token yang Ditentukan Pengguna",
-          "desc": "Luncurkan token komunitas atau proyek khusus dengan kurva ikatan deterministik, likuiditas blok nol, alokasi pasokan wajib 10% untuk Kolam Komunitas, dan vesting kreator yang ditegakkan.",
+          "type": "aset",
+          "title": "aset yang Ditentukan Pengguna",
+          "desc": "Luncurkan aset komunitas atau proyek khusus dengan kurva harga deterministik, likuiditas blok nol, alokasi pasokan wajib 10% untuk Kolam Komunitas, dan pembukaan bertahap kreator yang ditegakkan.",
           "badge": "Likuiditas Otomatis & Kolam 10%"
         },
         {
           "type": "NFTs",
           "title": "Koleksi & Aset Digital",
-          "desc": "Cetak keanggotaan digital, kredensial komunitas, dan aset kreatif dengan asal-usul on-chain yang transparan dan perutean royalti. (Catatan: pencetakan NFT standar tidak mengalokasikan 10% pasokan ke kolam komunitas).",
+          "desc": "Cetak keanggotaan digital, kredensial komunitas, dan aset kreatif dengan asal-usul di rantai yang transparan dan perutean royalti. (Catatan: pencetakan NFT standar tidak mengalokasikan 10% pasokan ke kolam komunitas).",
           "badge": "Asal-Usul Digital"
         },
         {
@@ -1044,7 +1044,7 @@ export const id: LocaleContent = {
       ]
     },
     "section6": {
-      "id": "community-pool",
+      "id": "community-kolam",
       "tag": "06 // SHARED TREASURY",
       "title": "Cara Kerja Kolam Komunitas",
       "subtitle": "Jembatan tingkat protokol yang menghubungkan pertumbuhan kreator, biaya transaksi, dan peserta sehari-hari.",
@@ -1053,12 +1053,12 @@ export const id: LocaleContent = {
         {
           "source": "Biaya Jaringan (PPL)",
           "share": "25% dari biaya protokol",
-          "desc": "Setiap transaksi, swap, dan operasi jaringan mengarahkan 25% biaya dalam PPL ke Kolam Komunitas (pembagian disetujui: Validator 30%, Perbendaharaan 20%, Likuiditas 10%, Growth Pool 15%, Pembakaran 0%)."
+          "desc": "Setiap transaksi, tukar, dan operasi jaringan mengarahkan 25% biaya dalam PPL ke Kolam Komunitas (pembagian disetujui: Validator 30%, Perbendaharaan 20%, Likuiditas 10%, Growth Pool 15%, Pembakaran 0%)."
         },
         {
-          "source": "Alokasi Peluncuran Token",
-          "share": "10% dari total pasokan token",
-          "desc": "Token standar buatan pengguna secara otomatis mengalokasikan 10% dari pasokan awal ke kolam token khusus mereka. Ini adalah cadangan token proyek, bukan biaya jaringan, dan dihitung per ID aset."
+          "source": "Alokasi Peluncuran aset",
+          "share": "10% dari total pasokan aset",
+          "desc": "aset standar buatan pengguna secara otomatis mengalokasikan 10% dari pasokan awal ke kolam aset khusus mereka. Ini adalah cadangan aset proyek, bukan biaya jaringan, dan dihitung per ID aset."
         }
       ],
       "outflowsTitle": "Alokasi Kolam Komunitas",
@@ -1073,7 +1073,7 @@ export const id: LocaleContent = {
         },
         {
           "label": "Ekosistem & Likuiditas",
-          "desc": "Mendukung pasangan likuiditas terdesentralisasi dan bounty pengembang"
+          "desc": "Mendukung pasangan likuiditas terdesentralisasi dan hadiah pengembang"
         },
         {
           "label": "Komunitas & Pertumbuhan",
@@ -1087,7 +1087,7 @@ export const id: LocaleContent = {
       "simulationNotice": {
         "badge": "STATUS SIMULASI — BUKAN ATURAN FINAL",
         "headline": "Rasio Alokasi Sedang Dievaluasi dalam Simulasi",
-        "body": "Dalam simulasi protokol (v0.1), alokasi dari Kolam Komunitas ke dalam Kolam Peserta Dinamis sedang diuji di seluruh rasio 50%, 60%, dan 70% (dengan 60% sebagai kandidat utama). Angka 60% BUKAN aturan protokol yang sudah final. Nilai akhir tetap bergantung pada uji beban testnet langsung dan tata kelola protokol."
+        "body": "Dalam simulasi protokol (v0.1), alokasi dari Kolam Komunitas ke dalam Kolam Peserta Dinamis sedang diuji di seluruh rasio 50%, 60%, dan 70% (dengan 60% sebagai kandidat utama). Angka 60% BUKAN aturan protokol yang sudah final. Nilai akhir tetap bergantung pada uji beban jaringan uji langsung dan tata kelola protokol."
       }
     },
     "section7": {
@@ -1096,10 +1096,10 @@ export const id: LocaleContent = {
       "title": "Bagaimana Imbalan Dihitung?",
       "subtitle": "Distribusi proporsional sederhana berdasarkan bagian relatif masing-masing peserta dari total Daya aktif.",
       "exampleTitle": "Contoh Pro-Rata Sederhana",
-      "exampleSubtitle": "Misalkan Kolam Peserta Dinamis memiliki 600 token yang tersedia dalam suatu epoch, dan ada tiga peserta aktif:",
+      "exampleSubtitle": "Misalkan Kolam Peserta Dinamis memiliki 600 aset yang tersedia dalam suatu epoch, dan ada tiga peserta aktif:",
       "poolLabel": "Kolam Peserta Dinamis",
       "poolAmount": "600",
-      "poolUnit": "token",
+      "poolUnit": "aset",
       "powerLabel": "Daya",
       "shareLabel": "Pangsa kolam",
       "rewardLabel": "Imbalan epoch",
@@ -1109,21 +1109,21 @@ export const id: LocaleContent = {
           "power": 1,
           "pct": 16.7,
           "share": "1/6 (16.7%)",
-          "reward": "100 token"
+          "reward": "100 aset"
         },
         {
           "name": "Peserta B",
           "power": 2,
           "pct": 33.3,
           "share": "2/6 (33.3%)",
-          "reward": "200 token"
+          "reward": "200 aset"
         },
         {
           "name": "Peserta C",
           "power": 3,
           "pct": 50,
           "share": "3/6 (50.0%)",
-          "reward": "300 token"
+          "reward": "300 aset"
         }
       ],
       "totalLabel": "Total Daya yang Memenuhi Syarat",
@@ -1132,7 +1132,7 @@ export const id: LocaleContent = {
       "techDetailsTitle": "Detail Implementasi Teknis",
       "techDetails": [
         "Snapshot Epoch: Daya dievaluasi pada batas blok epoch yang diskrit dan dapat diverifikasi untuk mencegah serangan pinjaman kilat (flash-loan) atau waktu.",
-        "Spesifisitas Aset yang Ketat: Imbalan PPL hanya berasal dari biaya PPL; imbalan token pengguna hanya berasal dari kolam token spesifik tersebut.",
+        "Spesifisitas Aset yang Ketat: Imbalan PPL hanya berasal dari biaya PPL; imbalan aset pengguna hanya berasal dari kolam aset spesifik tersebut.",
         "Aritmetika Floor Bilangan Bulat: Semua akuntansi imbalan menggunakan matematika floor bilangan bulat 64-bit untuk mencegah kebocoran pembulatan pecahan.",
         "Perlindungan Konsentrasi Imbalan: Batas atas yang ketat mencegah akun berdaya tinggi menguras lebih dari sebagian kecil kolam epoch yang ditentukan protokol."
       ]
@@ -1210,12 +1210,12 @@ export const id: LocaleContent = {
         {
           "num": "2",
           "title": "Lebih Banyak Kreator",
-          "desc": "Pendiri meluncurkan token, NFT, dan aplikasi untuk menjangkau orang-orang nyata"
+          "desc": "Pendiri meluncurkan aset, NFT, dan aplikasi untuk menjangkau orang-orang nyata"
         },
         {
           "num": "3",
           "title": "Lebih Banyak Aset & Proyek",
-          "desc": "Ekonomi dan utilitas digital baru muncul di on-chain"
+          "desc": "Ekonomi dan utilitas digital baru muncul di di rantai"
         },
         {
           "num": "4",
@@ -1229,8 +1229,8 @@ export const id: LocaleContent = {
         },
         {
           "num": "6",
-          "title": "Biaya Jaringan & Alokasi Token",
-          "desc": "Biaya protokol dalam PPL dan cadangan peluncuran token 10% terkumpul di kolam komunitas khusus"
+          "title": "Biaya Jaringan & Alokasi aset",
+          "desc": "Biaya protokol dalam PPL dan cadangan peluncuran aset 10% terkumpul di kolam komunitas khusus"
         },
         {
           "num": "7",
@@ -1265,11 +1265,11 @@ export const id: LocaleContent = {
         },
         {
           "title": "Volatilitas Pasar",
-          "desc": "Harga token dapat berfluktuasi, dan aset buatan pengguna dapat kehilangan nilai atau menjadi tidak likuid. Imbalan partisipasi dalam token komunitas membawa risiko pasar yang melekat pada aset digital."
+          "desc": "Harga aset dapat berfluktuasi, dan aset buatan pengguna dapat kehilangan nilai atau menjadi tidak likuid. Imbalan partisipasi dalam aset komunitas membawa risiko pasar yang melekat pada aset digital."
         },
         {
           "title": "Perilaku Kolam-Nol",
-          "desc": "Jika aktivitas jaringan dalam suatu epoch menghasilkan nol biaya atau alokasi peluncuran, Kolam Peserta Dinamis menerima nol aset masuk. Jaringan tidak pernah membuat token palsu untuk mensimulasikan hasil artifisial."
+          "desc": "Jika aktivitas jaringan dalam suatu epoch menghasilkan nol biaya atau alokasi peluncuran, Kolam Peserta Dinamis menerima nol aset masuk. Jaringan tidak pernah membuat aset palsu untuk mensimulasikan hasil artifisial."
         }
       ],
       "summary": "Partisipasi adalah peran aktif yang didorong oleh komunitas dalam ekonomi terdesentralisasi yang hidup — bukan skema investasi pasif berimbal hasil tinggi."
@@ -1289,7 +1289,7 @@ export const id: LocaleContent = {
     "mainnet": "Jaringan utama",
     "mainnetTitle": "PEOPLE Mainnet Beta: bayar dengan USDC atau USDT di Base; PPL dikreditkan di jaringan PEOPLE.",
     "testnet": "Jaringan uji",
-    "testnetTitle": "Jaringan uji: jaringan uji PEOPLE untuk membuat token dan NFT"
+    "testnetTitle": "Jaringan uji: jaringan uji PEOPLE untuk membuat aset dan NFT"
   },
   "a11y": {
     "skipToContent": "Lewati ke konten",

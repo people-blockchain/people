@@ -6,11 +6,11 @@
     "headlineSecondary": "",
     "slogan": "İnsanlar tarafından oluşturuldu. Topluluk için.",
     "valueLine": "Topluluk, ağın yarattığı değere katılır.",
-    "lead": "Topluluk tarafından inşa edildi. Toplulukla paylaşılır. Sıradan insanlar ihraca, ağ ücreti yönlendirmesine ve Growth-referralsına katılır — özel doğrulayıcılar mutabakatı korur. Katılımcılar doğrulayıcı değildir.",
+    "lead": "Topluluk tarafından inşa edildi. Toplulukla paylaşılır. Sıradan insanlar ihraca, ağ ücreti yönlendirmesine ve Growth referanslarına katılır — özel doğrulayıcılar mutabakatı korur. Katılımcılar doğrulayıcı değildir.",
     "unlike": "Tipik bir zincirde kullanıcılar çoğunlukla ücret öder. Burada topluluk katılımı ekonominin içine tasarlanmıştır.",
     "ctaJoin": "Katıl",
     "ctaHow": "Nasıl çalışır",
-    "ctaCreate": "Token oluştur",
+    "ctaCreate": "jeton oluştur",
     "pillars": [
       {
         "id": "allocation",
@@ -27,7 +27,7 @@
       {
         "id": "partner",
         "value": "70/30",
-        "title": "Growth-referral",
+        "title": "Growth-referans",
         "note": "İki ücretli hat: Growth ödül bütçesinin L1 %70 · L2 %30’u."
       }
     ],
@@ -37,7 +37,7 @@
     "flowSteps": [
       {
         "id": "created",
-        "label": "Token oluşturuldu",
+        "label": "jeton oluşturuldu",
         "sub": "Bir proje ağda başlar"
       },
       {
@@ -52,8 +52,8 @@
       },
       {
         "id": "lines",
-        "label": "L1 70% → L2 30%",
-        "sub": "İki ücretli Growth-referral hattı"
+        "label": "İki hat: L1 %70 → L2 %30",
+        "sub": "İki ücretli Growth-referans hattı"
       }
     ]
   },
@@ -61,54 +61,54 @@
     "id": "community-value",
     "tag": "NEDEN KATILMALI",
     "title": "Topluluğun katıldığı üç ayrı yol",
-    "subtitle": "Token ihracı, ağ ücretleri ve Growth-referral üç ayrı mekanizmadır. Asla tek kişisel ödemede birleştirilmez.",
+    "subtitle": "jeton ihracı, ağ ücretleri ve Growth-referans üç ayrı mekanizmadır. Asla tek kişisel ödemede birleştirilmez.",
     "cards": [
       {
         "id": "allocation",
-        "kicker": "TOKEN FACTORY",
+        "kicker": "jeton fabrika",
         "title": "Her yeni tokenin arzının 10%ı topluluk havuzuna gider",
-        "body": "Lansmanda kurucu, satılmayan eğri artığını (~17%'ye kadar) yakmak yerine havuza gönderebilir — toplamda %27'ye kadar. Her yeni token'ın %10'u lansmanda topluluk havuzuna gider — garanti. Eğri artığı (~%17) topluluk havuzuna gider veya yakılır — kurucu lansmanda bir kez seçer.",
+        "body": "Lansmanda kurucu, satılmayan eğri artığını (~17%'ye kadar) yakmak yerine havuza gönderebilir — toplamda %27'ye kadar. Her yeni jeton'ın %10'u lansmanda topluluk havuzuna gider — garanti. Eğri artığı (~%17) topluluk havuzuna gider veya yakılır — kurucu lansmanda bir kez seçer.",
         "href": "/create/token",
-        "cta": "Token oluştur"
+        "cta": "jeton oluştur"
       },
       {
         "id": "fees",
         "kicker": "AĞ EKONOMİSİ",
         "title": "Ücretler yok olmaz — yönlendirilir",
-        "body": "Uygun ağ ücretleri onaylı the fee split’yı izler. Bu ağ ekonomisi yönlendirmesidir; her katılımcının her ücretten ödeneceği sözü değildir.",
+        "body": "Uygun ağ ücretleri onaylı protokol ücret paylaşımı’yı izler. Bu ağ ekonomisi yönlendirmesidir; her katılımcının her ücretten ödeneceği sözü değildir.",
         "href": "#economics",
         "cta": "Ücret yönlendirme"
       },
       {
         "id": "partner",
-        "kicker": "GROWTH REFERRAL",
+        "kicker": "GROWTH referans",
         "title": "Growth ödül bütçesinin L1 %70 · L2 %30’u",
-        "body": "Growth Pool (uygun ücretlerin %15’i) iki ücretli referral hattını finanse eder: Growth ödül bütçesinin L1 %70 ve L2 %30’u. Token Factory arzından ve the fee split ücret bölüşümünden ayrıdır.",
+        "body": "Growth Pool (uygun ücretlerin %15’i) iki ücretli referans hattını finanse eder: Growth ödül bütçesinin L1 %70 ve L2 %30’u. jeton fabrika arzından ve protokol ücret paylaşımı ücret bölüşümünden ayrıdır.",
         "href": "#partner",
-        "cta": "Growth-referral"
+        "cta": "Growth-referans"
       }
     ]
   },
   "partner": {
     "id": "partner",
-    "tag": "GROWTH REFERRAL",
+    "tag": "GROWTH referans",
     "title": "You → L1 → L2",
-    "subtitle": "Aktif Beta Growth ödemesi: Growth ödül bütçesinin L1 %70 · L2 %30’u. Growth Pool, uygun ücretlerin %15’idir. Ağ ücreti the fee split hedeflerinden ve her yeni tokenin topluluk havuzuna giden %27'ye kadarından ayrıdır.",
+    "subtitle": "Aktif Beta Growth ödemesi: Growth ödül bütçesinin L1 %70 · L2 %30’u. Growth Pool, uygun ücretlerin %15’idir. Ağ ücreti protokol ücret paylaşımı hedeflerinden ve her yeni tokenin topluluk havuzuna giden %27'ye kadarından ayrıdır.",
     "you": "Sen",
-    "budgetNote": "Yüzdeler, the fee split uygun ücretlerin %15’ini Growth Pool’a yönlendirdikten sonra Growth ödül bütçesinin paylarıdır — her ağ ücretinin payı değildir.",
-    "detailsTitle": "Growth-referral nasıl çalışır",
+    "budgetNote": "Yüzdeler, protokol ücret paylaşımı uygun ücretlerin %15’ini Growth Pool’a yönlendirdikten sonra Growth ödül bütçesinin paylarıdır — her ağ ücretinin payı değildir.",
+    "detailsTitle": "Growth-referans nasıl çalışır",
     "details": [
       {
         "title": "İki ücretli hat",
-        "body": "L1 (doğrudan referral) %70, L2 (ikinci düzey) aktif Growth ödül bütçesinin %30’unu alır."
+        "body": "L1 (doğrudan referans) %70, L2 (ikinci düzey) aktif Growth ödül bütçesinin %30’unu alır."
       },
       {
         "title": "Ücretlerden ve tokenlardan ayrı",
-        "body": "L1/L2 Growth ağırlıkları the fee split ağ ücreti bölüşümü değildir ve her yeni tokenin topluluk havuzu için %27'ye kadarı da değildir. Growth Pool, kendi mutabakat kuralları olan bir the fee split ücret hedefidir."
+        "body": "L1/L2 Growth ağırlıkları protokol ücret paylaşımı ağ ücreti bölüşümü değildir ve her yeni tokenin topluluk havuzu için %27'ye kadarı da değildir. Growth Pool, kendi mutabakat kuralları olan bir protokol ücret paylaşımı ücret hedefidir."
       },
       {
         "title": "Bu site",
-        "body": "Bu kamuya açık sitede referral girişi veya panosu yoktur. Growth-referral ağ katılımıyla yaşar."
+        "body": "Bu kamuya açık sitede referans girişi veya panosu yoktur. Growth-referans ağ katılımıyla yaşar."
       }
     ]
   },
@@ -142,7 +142,7 @@
       {
         "num": "04",
         "title": "Ekonomiye katıl",
-        "body": "Token Factory ve NFT mint ücretlerini aynı cüzdandan ödeyin. Yeni tokenlerdeki %27'ye kadar topluluk havuzu payı, ağ ücretleri ve Growth-referral üç ayrı mekanizma olarak kalır.",
+        "body": "jeton fabrika ve NFT basım ücretlerini aynı cüzdandan ödeyin. Yeni tokenlerdeki %27'ye kadar topluluk havuzu payı, ağ ücretleri ve Growth-referans üç ayrı mekanizma olarak kalır.",
         "href": "/create",
         "cta": "Oluştur"
       }
@@ -154,7 +154,7 @@
     "id": "what-is",
     "tag": "WHAT",
     "title": "Topluluk için blokzincir nedir?",
-    "summary": "Topluluk için blokzincir topluluk altyapısıdır: katılım için sıradan cihazlar, protokol düzeyinde token ve proje oluşturma ve blok üretimi için Proof-of-Stake doğrulayıcıları. Katılımcılar doğrulayıcı değildir.",
+    "summary": "Topluluk için blokzincir topluluk altyapısıdır: katılım için sıradan cihazlar, protokol düzeyinde jeton ve proje oluşturma ve blok üretimi için Proof-of-kilitle doğrulayıcıları. Katılımcılar doğrulayıcı değildir.",
     "items": [
       {
         "id": "consensus",
@@ -164,7 +164,7 @@
       {
         "id": "economics",
         "title": "Ekonomi",
-        "summary": "Uygun ağ ücretleri onaylı the fee split’yı izler. Kullanıcı token piyasaları ayrı bir kanaldır."
+        "summary": "Uygun ağ ücretleri onaylı protokol ücret paylaşımı’yı izler. Kullanıcı jeton piyasaları ayrı bir kanaldır."
       },
       {
         "id": "participation",
@@ -189,7 +189,7 @@
       {
         "id": "build",
         "title": "BUILD",
-        "summary": "Protokol kurallarıyla token, proje ve topluluk ekonomileri başlatın.",
+        "summary": "Protokol kurallarıyla jeton, proje ve topluluk ekonomileri başlatın.",
         "href": "/create"
       },
       {
@@ -207,13 +207,13 @@
       {
         "id": "grow",
         "title": "GROW",
-        "summary": "Growth Pool bir the fee split ücret hedefidir — garantili veya pasif gelir değildir.",
+        "summary": "Growth Pool bir protokol ücret paylaşımı ücret hedefidir — garantili veya pasif gelir değildir.",
         "href": "#economics"
       },
       {
         "id": "explore",
         "title": "EXPLORE",
-        "summary": "Blok, işlem, token ve NFT’lere bakın.",
+        "summary": "Blok, işlem, jeton ve NFT’lere bakın.",
         "href": "/explorer"
       }
     ]
@@ -239,7 +239,7 @@
       {
         "id": "validator",
         "title": "VALIDATOR",
-        "summary": "Öneren ve tasdik eden stake destekli düğümler.",
+        "summary": "Öneren ve tasdik eden kilitle destekli düğümler.",
         "detail": "Doğrulayıcılar özel altyapıdır. Telefonlar ve tarayıcılar blok üretmez."
       },
       {
@@ -258,32 +258,32 @@
         "id": "community",
         "title": "COMMUNITY",
         "summary": "Ağ ücretleri ve her tokenin topluluk payı ayrı kanallarda kalır.",
-        "detail": "PPL cinsinden ağ ücretleri the fee split’yı izler. Standart kullanıcı tokenleri o tokenin arzının %27'ye kadarını kendi topluluk havuzuna gönderir — bu bir ağ ücreti değildir."
+        "detail": "PPL cinsinden ağ ücretleri protokol ücret paylaşımı’yı izler. Standart kullanıcı tokenleri o tokenin arzının %27'ye kadarını kendi topluluk havuzuna gönderir — bu bir ağ ücreti değildir."
       }
     ],
     "storyCta": "Tam görsel hikâye"
   },
   "ppl": {
     "id": "ppl",
-    "tag": "NATIVE ASSET",
+    "tag": "YEREL VARLIK",
     "title": "People (PPL)",
-    "summary": "People, Topluluk için blokzincir’in yerel varlığıdır. Ticker: PPL.",
+    "summary": "People, Topluluk için blokzincir’in yerel varlığıdır. sembol: PPL.",
     "cards": [
       {
         "title": "UTILITY",
-        "body": "Ağ işlemleri için mutabakat varlığı: ücretler, token oluşturma ve spesifikasyonlarda anlatılan protokol hizmetleri."
+        "body": "Ağ işlemleri için mutabakat varlığı: ücretler, jeton oluşturma ve spesifikasyonlarda anlatılan protokol hizmetleri."
       },
       {
         "title": "NETWORK",
-        "body": "Canlı ücret ayırıcının the fee split’ya göre yönlendirdiği uygun protokol ücretlerini ifade eder."
+        "body": "Canlı ücret ayırıcının protokol ücret paylaşımı’ya göre yönlendirdiği uygun protokol ücretlerini ifade eder."
       },
       {
-        "title": "FEES",
+        "title": "KOMİSYONLAR",
         "body": "Uygun işlemlerde PPL ile ödenir. Kesin ücret tarifeleri protokol/yapılandırmada kalır — bu sayfa oran uydurmaz."
       },
       {
         "title": "PARTICIPATION",
-        "body": "Ağ ekonomisi muhasebesinde kullanılır. Participation Power devredilebilir bir token değildir ve doğrulayıcı oy gücü değildir."
+        "body": "Ağ ekonomisi muhasebesinde kullanılır. Participation Power devredilebilir bir jeton değildir ve doğrulayıcı oy gücü değildir."
       }
     ],
     "notMarket": "Bu site fiyat, piyasa değeri, listeler, ROI, APY, likidite derinliği veya gelecek fiyat yayımlamaz."
@@ -292,7 +292,7 @@
     "id": "network",
     "tag": "NETWORK",
     "title": "Ağ ve doğrulayıcılar",
-    "summary": "Mutabakat, bir lider ve onay quorumlu Proof-of-Stake’dir. Telefonlar katılımcıdır, doğrulayıcı değil.",
+    "summary": "Mutabakat, bir lider ve onay quorumlu Proof-of-kilitle’dir. Telefonlar katılımcıdır, doğrulayıcı değil.",
     "facts": [
       {
         "label": "Rol",
@@ -304,14 +304,14 @@
       },
       {
         "label": "Genel ağ",
-        "value": "Genel testnet v2 çalışıyor. PEOPLE Mainnet Beta 10 Aralık 2026'da açılıyor."
+        "value": "Genel test ağı v2 çalışıyor. PEOPLE Mainnet Beta 10 Aralık 2026'da açılıyor."
       }
     ],
     "caveat": ""
   },
   "economics": {
     "id": "economics",
-    "tag": "NETWORK FEES",
+    "tag": "NETWORK KOMİSYONLAR",
     "title": "Ağ ücreti ekonomisi",
     "summary": "Her protokol ücreti bölünür: %30 doğrulayıcılar, %25 topluluk, %20 hazine, %10 likidite, %15 Growth, %0 yakma — kesirli ücretler dahil.",
     "splits": [
@@ -321,7 +321,7 @@
         "tone": "brand"
       },
       {
-        "label": "Community Pool",
+        "label": "Topluluk havuzu",
         "pct": 25,
         "tone": "value"
       },
@@ -352,18 +352,18 @@
     "storyLink": "Ödüller nasıl açıklanır"
   },
   "tokenMarket": {
-    "id": "token-market",
-    "tag": "TOKEN MARKET",
+    "id": "jeton-market",
+    "tag": "jeton MARKET",
     "title": "Oluştur → Lansman → Keşfet → İşlem",
-    "subtitle": "Bir token oluşturun, yerleşik fiyatlamayla başlatın, başkalarının bulmasına izin verin ve lansman eğrisinde işlem yapın.",
+    "subtitle": "Bir jeton oluşturun, yerleşik fiyatlamayla başlatın, başkalarının bulmasına izin verin ve lansman eğrisinde işlem yapın.",
     "steps": [
       {
         "title": "Oluştur",
-        "body": "Token Factory formunu kullanın: görsel, ad, ticker, arz, sonra PPL ile ödeyin."
+        "body": "jeton fabrika formunu kullanın: görsel, ad, sembol, arz, sonra PPL ile ödeyin."
       },
       {
         "title": "Lansman",
-        "body": "Sanal bir bonding curve ilk bloktan itibaren sürekli fiyat sağlar."
+        "body": "Sanal bir fiyat eğrisi ilk bloktan itibaren sürekli fiyat sağlar."
       },
       {
         "title": "Proje akışı",
@@ -371,17 +371,17 @@
       },
       {
         "title": "İşlem",
-        "body": "Lansman eğrisinde alıp satın, ardından canlı token/PPL AMM havuzunda takas edin."
+        "body": "Lansman eğrisinde alıp satın, ardından canlı jeton/PPL AMM havuzunda takas edin."
       }
     ],
-    "expandTitle": "Lansman eğrisi, likidite, vesting",
+    "expandTitle": "Lansman eğrisi, likidite, kademeli açılım",
     "expandItems": [
       "Lansman fiyatı tam tam sayı matematiğiyle constant-product eğrisi kullanır.",
       "Eğrideki protokol işlem ücreti ağ ücreti ekonomisi üzerinden yönlendirilir.",
       "Standart lansman bölüşümü, o tokenin arzının %27'ye kadarını kendi topluluk havuzuna içerir (PPL ağ ücreti değildir).",
-      "Oluşturucu vesting’i, oluşturucu payının çoğunu zamanla açar ki topluluk birinci günde dump edilmesin."
+      "Oluşturucu kademeli açılım’i, oluşturucu payının çoğunu zamanla açar ki topluluk birinci günde dump edilmesin."
     ],
-    "createCta": "Token Factory’yi aç",
+    "createCta": "jeton fabrika’yi aç",
     "nftCta": "NFT oluştur",
     "swapCta": "Takası aç"
   },
@@ -393,7 +393,7 @@
     "cards": [
       {
         "title": "Mutabakat",
-        "summary": "Proof-of-Stake doğrulayıcıları blok önerir ve onaylar. Telefonlar oy kullanmaz."
+        "summary": "Proof-of-kilitle doğrulayıcıları blok önerir ve onaylar. Telefonlar oy kullanmaz."
       },
       {
         "title": "Durum",
@@ -430,16 +430,16 @@
         "title": "CURRENT",
         "items": [
           "Defter, topluluk muhasebesi ve ağ ücreti yönlendirme.",
-          "Token oluşturma ve lansman eğrisi piyasaları.",
-          "Emisyon, ücretler ve Growth-referral’da topluluk katılımı."
+          "jeton oluşturma ve lansman eğrisi piyasaları.",
+          "Emisyon, ücretler ve Growth-referans’da topluluk katılımı."
         ]
       },
       {
-        "id": "testnet",
-        "title": "TESTNET",
+        "id": "test ağı",
+        "title": "TEST AĞI",
         "items": [
-          "Bir genel testnet çalışıyor.",
-          "PEOPLE Mainnet Beta 10 Aralık 2026'da açılıyor; test token'larının değeri yoktur."
+          "Bir genel test ağı çalışıyor.",
+          "PEOPLE Mainnet Beta 10 Aralık 2026'da açılıyor; test jeton'larının değeri yoktur."
         ]
       },
       {
@@ -473,7 +473,7 @@
       {
         "href": "#economics",
         "label": "Ağ ücretleri",
-        "hint": "Uygun PPL ücretlerinin the fee split yönlendirmesi"
+        "hint": "Uygun PPL ücretlerinin protokol ücret paylaşımı yönlendirmesi"
       }
     ]
   }

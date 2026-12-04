@@ -8,9 +8,9 @@
     "lead": "Un agent est un logiciel capable d'envoyer des transactions depuis un portefeuille partagé — uniquement dans les règles que votre communauté définit et approuve."
   },
   "liveAgent": {
-    "badge": "Live sur testnet",
+    "badge": "Live sur réseau de test",
     "title": "Agent communautaire nº 1",
-    "lead": "Un vrai CommunityAgentWallet v2 dépense déjà de petites sommes on-chain, sous des limites strictes que tout le monde peut vérifier.",
+    "lead": "Un vrai CommunityAgentWallet v2 dépense déjà de petites sommes en chaîne, sous des limites strictes que tout le monde peut vérifier.",
     "walletLabel": "Portefeuille",
     "executorLabel": "Exécuteur",
     "guardianLabel": "Guardian (gel instantané)",
@@ -29,7 +29,7 @@
   "sections": {
     "how": {
       "title": "Comment ça marche",
-      "body": "La communauté finance un smart-wallet partagé. Un agent IA propose des paiements — subventions, outils ou services. Chaque dépense doit respecter des plafonds quotidiens et hebdomadaires ainsi qu'une liste d'adresses autorisées. Les détenteurs du token peuvent changer les règles par vote. Rien ne se passe en secret : chaque action a un hash que vous pouvez ouvrir dans l'explorer."
+      "body": "La communauté finance un smart-wallet partagé. Un agent IA propose des paiements — subventions, outils ou services. Chaque dépense doit respecter des plafonds quotidiens et hebdomadaires ainsi qu'une liste d'adresses autorisées. Les détenteurs du token peuvent changer les règles par vote. Rien ne se passe en secret : chaque action a un hash que vous pouvez ouvrir dans l'explorateur."
     },
     "limits": {
       "title": "Plafonds et vote",
@@ -44,7 +44,7 @@
         },
         {
           "title": "Vote du Governor",
-          "text": "Changer les plafonds, la liste autorisée ou l'agent lui-même requiert un vote on-chain du token."
+          "text": "Changer les plafonds, la liste autorisée ou l'agent lui-même requiert un vote en chaîne du token."
         },
         {
           "title": "Gel d'urgence",
@@ -64,7 +64,7 @@
           "text": "Nous prévoyons de publier comment nous comptons un « agent actif » (par exemple, un portefeuille avec au moins une transaction sortante par jour) pour que chacun puisse reproduire les chiffres."
         },
         {
-          "title": "Pas un lanceur de memecoins",
+          "title": "Pas un lanceur de monnaies mèmes",
           "text": "Les agents servent le travail réel de la communauté — pas le lancement de tokens pour rire."
         }
       ]
@@ -79,11 +79,11 @@
         },
         {
           "title": "Résumés IA des votes de gouvernance",
-          "body": "Brèves explications neutres des votes on-chain sur le site."
+          "body": "Brèves explications neutres des votes en chaîne sur le site."
         },
         {
           "title": "Registre d’agents ERC-8004 / paiements x402",
-          "body": "Registre on-chain et rails de paiement compatibles avec les standards émergents."
+          "body": "Registre en chaîne et rails de paiement compatibles avec les standards émergents."
         }
       ]
     }
@@ -103,8 +103,8 @@
         "body": "Plafonds, listes autorisées et gels ne changent que par vote du token."
       },
       {
-        "title": "Visible dans l'explorer",
-        "body": "Chaque paiement est on-chain — la même transparence que tout autre portefeuille."
+        "title": "Visible dans l'explorateur",
+        "body": "Chaque paiement est en chaîne — la même transparence que tout autre portefeuille."
       },
       {
         "title": "Conçu pour les groupes",
@@ -133,7 +133,7 @@
       {
         "id": "confirm",
         "title": "Réseau",
-        "body": "Le réseau confirme on-chain."
+        "body": "Le réseau confirme en chaîne."
       },
       {
         "id": "result",

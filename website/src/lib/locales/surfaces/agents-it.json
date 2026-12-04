@@ -8,15 +8,15 @@
     "lead": "Un agente è un software che può inviare transazioni da un wallet condiviso — solo nei limiti delle regole che la tua community stabilisce e approva."
   },
   "liveAgent": {
-    "badge": "Live on testnet",
+    "badge": "In diretta",
     "title": "Agente comunitario n. 1",
-    "lead": "Un vero CommunityAgentWallet v2 sta già spendendo piccole somme on-chain, entro limiti rigidi che chiunque può verificare.",
+    "lead": "Un vero CommunityAgentWallet v2 sta già spendendo piccole somme in catena, entro limiti rigidi che chiunque può verificare.",
     "walletLabel": "Portafoglio",
     "executorLabel": "Esecutore",
     "guardianLabel": "Guardian (blocco istantaneo)",
     "balanceLabel": "Saldo attuale",
     "limitsLabel": "Limiti",
-    "limitsText": "1 PPL per transazione · 5 PPL ogni 24h scorrevoli · 20 PPL ogni 7 giorni scorrevoli · whitelist dei destinatari attiva",
+    "limitsText": "1 PPL per transazione · 5 PPL ogni 24h scorrevoli · 20 PPL ogni 7 giorni scorrevoli · lista consentita dei destinatari attiva",
     "eventsTitle": "Spese recenti",
     "eventsEmpty": "Nessuna spesa registrata finora.",
     "eventsLoading": "Caricamento delle spese recenti…",
@@ -24,12 +24,12 @@
     "amountLabel": "Importo",
     "recipientLabel": "Destinatario",
     "timeLabel": "Ora",
-    "viewTx": "Vedi nell'explorer"
+    "viewTx": "Vedi nell'esploratore"
   },
   "sections": {
     "how": {
       "title": "Come funziona",
-      "body": "La community finanzia uno smart-wallet condiviso. Un agente IA propone pagamenti — per grant, strumenti o servizi. Ogni spesa deve rientrare in limiti giornalieri e settimanali e in una allow-list di destinatari. I possessori del token possono cambiare le regole tramite voto. Nulla avviene in segreto: ogni azione ha un hash che puoi aprire nell'explorer."
+      "body": "La community finanzia uno smart-wallet condiviso. Un agente IA propone pagamenti — per grant, strumenti o servizi. Ogni spesa deve rientrare in limiti giornalieri e settimanali e in una allow-list di destinatari. I possessori del token possono cambiare le regole tramite voto. Nulla avviene in segreto: ogni azione ha un hash che puoi aprire nell'esploratore."
     },
     "limits": {
       "title": "Limiti e voto",
@@ -44,7 +44,7 @@
         },
         {
           "title": "Voto del Governor",
-          "text": "Cambiare i limiti, la allow-list o l'agente stesso richiede un voto on-chain del token."
+          "text": "Cambiare i limiti, la allow-list o l'agente stesso richiede un voto in catena del token."
         },
         {
           "title": "Blocco di emergenza",
@@ -64,7 +64,7 @@
           "text": "Prevediamo di pubblicare come contiamo un «agente attivo» (ad esempio, un wallet con almeno una transazione in uscita al giorno), così chiunque può ricalcolare i numeri."
         },
         {
-          "title": "Non è un launcher di memecoin",
+          "title": "Non è un launcher di token meme",
           "text": "Gli agenti servono per il lavoro reale della community, non per lanciare token scherzosi."
         }
       ]
@@ -78,12 +78,12 @@
           "body": "Avvisi prima di trasferimenti e contratti rischiosi, per l’uso quotidiano."
         },
         {
-          "title": "Sintesi IA dei voti di governance",
-          "body": "Spiegazioni brevi e neutrali dei voti on-chain sul sito."
+          "title": "Sintesi IA dei voti di governanza",
+          "body": "Spiegazioni brevi e neutrali dei voti in catena sul sito."
         },
         {
           "title": "Registro agenti ERC-8004 / pagamenti x402",
-          "body": "Registro on-chain e pagamenti compatibili con standard emergenti."
+          "body": "Registro in catena e pagamenti compatibili con standard emergenti."
         }
       ]
     }
@@ -103,8 +103,8 @@
         "body": "Limiti, allow-list e blocchi cambiano solo tramite voto del token."
       },
       {
-        "title": "Visibile nell'explorer",
-        "body": "Ogni pagamento è on-chain — la stessa trasparenza di qualsiasi altro wallet."
+        "title": "Visibile nell'esploratore",
+        "body": "Ogni pagamento è in catena — la stessa trasparenza di qualsiasi altro wallet."
       },
       {
         "title": "Pensato per i gruppi",
@@ -133,7 +133,7 @@
       {
         "id": "confirm",
         "title": "Rete",
-        "body": "La rete conferma on-chain."
+        "body": "La rete conferma in catena."
       },
       {
         "id": "result",

@@ -117,17 +117,21 @@ const COPY: Record<Language, CopyShape> = {
     subtitle: "Wir antworten normalerweise innerhalb weniger Stunden",
     open: "Support-Chat öffnen",
     close: "Support-Chat schließen",
-    greeting: "Hallo! 👋 Frag uns alles über PEOPLE und wir antworten dir hier.",
+    greeting:
+      "Hallo! 👋 Fragen Sie uns alles über PEOPLE — wir antworten Ihnen hier.",
     placeholder: "Nachricht schreiben…",
     send: "Senden",
     guestTitle: "Anmelden, um mit uns zu chatten",
     guestBody: "Der Live-Support ist für registrierte Benutzer kostenlos. Melden Sie sich an und wir sind da.",
     guestCta: "Anmelden",
-    loadError: "Chat konnte nicht geladen werden. Bitte versuche es erneut.",
-    sendError: "Nachricht nicht gesendet. Bitte versuche es erneut.",
-    rateLimited: "Zu viele Nachrichten. Bitte warte einen Moment.",
+    loadError:
+      "Chat konnte nicht geladen werden. Bitte versuchen Sie es erneut.",
+    sendError:
+      "Nachricht nicht gesendet. Bitte versuchen Sie es erneut.",
+    rateLimited:
+      "Zu viele Nachrichten. Bitte warten Sie einen Moment.",
     escalated: "Ein Teammitglied wurde benachrichtigt und wird hier antworten.",
-    you: "Du",
+    you: "Sie",
   },
   it: {
     title: "PEOPLE Support",

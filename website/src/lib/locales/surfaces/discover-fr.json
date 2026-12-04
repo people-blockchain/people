@@ -77,8 +77,8 @@
   "seedCards": {
     "discover-seed-v1-roscash": {
       "title": "ROSCASH",
-      "summary": "Cercles d’épargne rotatifs et argent de poche communautaire on-chain.",
-      "idea": "Argent communautaire on-chain : pourboires, petits paiements et récompenses locales sans banque intermédiaire.",
+      "summary": "Cercles d’épargne rotatifs et argent de poche communautaire en chaîne.",
+      "idea": "Argent communautaire en chaîne : pourboires, petits paiements et récompenses locales sans banque intermédiaire.",
       "audience": "Groupes de quartier, créateurs et tous ceux qui échangent de petites sommes entre amis.",
       "whyToken": "Un actif dédié sépare les soldes communautaires des frais réseau et rend les règles de partage visibles.",
       "tags": [
@@ -101,8 +101,8 @@
     },
     "discover-seed-v1-tmark": {
       "title": "TMARK",
-      "summary": "Badge on-chain pour les jalons atteints ensemble en groupe.",
-      "idea": "Marquez les jalons ensemble — événements, lancements et objectifs partagés avec un jeton-badge on-chain.",
+      "summary": "Badge en chaîne pour les jalons atteints ensemble en groupe.",
+      "idea": "Marquez les jalons ensemble — événements, lancements et objectifs partagés avec un jeton-badge en chaîne.",
       "audience": "Clubs, cohortes et équipes produit qui célèbrent les progrès en public.",
       "whyToken": "Les détenteurs prouvent une participation dès le premier jour sans exposer de données privées.",
       "tags": [
@@ -112,10 +112,10 @@
       ]
     },
     "discover-seed-v1-swap": {
-      "title": "PEOPLE Swap",
+      "title": "PEOPLE — Échange",
       "summary": "Échangez des jetons communautaires de test contre des PPL dans le navigateur.",
       "idea": "Échangez des jetons démo communautaires contre des PPL dans le navigateur, sans compte d’exchange séparé.",
-      "audience": "Ceux qui essaient des actifs testnet avant de s’engager dans un projet.",
+      "audience": "Ceux qui essaient des actifs réseau de test avant de s’engager dans un projet.",
       "whyToken": "Les paires de liquidité montrent une découverte de prix réelle pour les nouveaux lancements sur le réseau.",
       "tags": [
         "Échange",
@@ -128,7 +128,7 @@
       "summary": "Lancez un jeton communautaire équitable avec nom, image et règles intégrées.",
       "idea": "Lancez un jeton de projet avec image, nom et règles de lancement équitable — directement depuis le site.",
       "audience": "Fondateurs qui veulent un actif communautaire sans écrire des smart contracts à la main.",
-      "whyToken": "L’usine applique le vesting et les parts du pool communautaire pour que tout le monde voie les mêmes règles.",
+      "whyToken": "L’usine applique le déblocage progressif et les parts du pool communautaire pour que tout le monde voie les mêmes règles.",
       "tags": [
         "Lancement de jeton",
         "Créateurs",

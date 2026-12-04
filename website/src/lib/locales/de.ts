@@ -23,7 +23,7 @@ export const de: LocaleContent = {
         "href": "/docs#product-phases"
       },
       {
-        "label": "Gründer & Bounty",
+        "label": "Gründer & Prämien",
         "href": "/founders"
       },
       {
@@ -58,7 +58,7 @@ export const de: LocaleContent = {
         "href": "/agents"
       },
       {
-        "label": "Explorer",
+        "label": "Blockansicht",
         "href": "/explorer"
       },
       {
@@ -66,11 +66,11 @@ export const de: LocaleContent = {
         "href": "/swap"
       },
       {
-        "label": "Staking",
+        "label": "Delegation",
         "href": "/staking"
       },
       {
-        "label": "Governance",
+        "label": "Steuerung",
         "href": "/governance"
       },
       {
@@ -128,7 +128,7 @@ export const de: LocaleContent = {
     "principles": [
       {
         "label": "Ledger-Fundament",
-        "value": "Testnetz mit mehreren Assets"
+        "value": "Testnetzzz mit mehreren Assets"
       },
       {
         "label": "Konsens-Engine",
@@ -144,14 +144,14 @@ export const de: LocaleContent = {
       {
         "id": "creators",
         "title": "Creators",
-        "desc": "Starten maßgeschneiderte Token-Ökonomien mit standardisierten Regeln & Vesting",
+        "desc": "Starten maßgeschneiderte Token-Ökonomien mit standardisierten Regeln & Freigabe",
         "status": "Implementiert",
         "badgeColor": "emerald"
       },
       {
         "id": "token-economy",
         "title": "Token-Ökonomie",
-        "desc": "Virtuelle Bonding-Kurve bietet sofortige Liquidität & kontinuierliche Preisfindung",
+        "desc": "Virtuelle Preiskurve bietet sofortige Liquidität & kontinuierliche Preisfindung",
         "status": "Implementiert",
         "badgeColor": "emerald"
       },
@@ -193,12 +193,12 @@ export const de: LocaleContent = {
       },
       {
         "title": "Community-Ökonomie",
-        "desc": "Jeder Token, der nach der standardmäßigen Testnet-Vorlage erstellt wird, leitet deterministisch 10% seines anfänglichen Angebots und einen Teil der Handelsgebühren an den Community-Pool weiter (vorläufiger Parameter).",
+        "desc": "Jeder Token, der nach der standardmäßigen Testnetzz-Vorlage erstellt wird, leitet deterministisch 10% seines anfänglichen Angebots und einen Teil der Handelsgebühren an den Community-Pool weiter (vorläufiger Parameter).",
         "tag": "Wert-Recycling"
       },
       {
         "title": "Creator-Ökonomien",
-        "desc": "Creators starten Token-Ökonomien mit integrierten algorithmischen Bonding-Kurven, wodurch teure Drittanbieter-Market-Maker oder spekulative Vorverkäufe überflüssig werden.",
+        "desc": "Creators starten Token-Ökonomien mit integrierten algorithmischen Preiskurven, wodurch teure Drittanbieter-Market-Maker oder spekulative Vorverkäufe überflüssig werden.",
         "tag": "Algorithmische Liquidität"
       },
       {
@@ -208,7 +208,7 @@ export const de: LocaleContent = {
       },
       {
         "title": "Rollentrennung",
-        "desc": "Teilnehmer sind keine Validatoren. Die Sicherheit des Netzwerkkonsenses wird von Proof-of-Stake-Validator-Nodes gewährleistet, sodass mobile Aktivitäten niemals die Finalität der Blockchain gefährden.",
+        "desc": "Teilnehmer sind keine Validatoren. Die Sicherheit des Netzwerkkonsenses wird von Proof-of-Delegation-Validator-Nodes gewährleistet, sodass mobile Aktivitäten niemals die Finalität der Blockchain gefährden.",
         "tag": "Sicherheitsarchitektur"
       },
       {
@@ -227,13 +227,13 @@ export const de: LocaleContent = {
       {
         "num": "01",
         "name": "Menschen (People)",
-        "desc": "Verifizierte menschliche Teilnehmer treten dem Netzwerk über alltägliche Geräte bei – ohne Spezialhardware oder Staking-Voraussetzungen.",
+        "desc": "Verifizierte menschliche Teilnehmer treten dem Netzwerk über alltägliche Geräte bei – ohne Spezialhardware oder Delegation-Voraussetzungen.",
         "highlight": "Menschliches Netzwerk"
       },
       {
         "num": "02",
         "name": "Wirtschaftliche Aktivität",
-        "desc": "Creators stellen Token & Projekte bereit; Nutzer handeln, transferieren, kuratieren und interagieren On-Chain.",
+        "desc": "Creators stellen Token & Projekte bereit; Nutzer handeln, transferieren, kuratieren und interagieren In der Kette.",
         "highlight": "Realer Nutzen"
       },
       {
@@ -299,7 +299,7 @@ export const de: LocaleContent = {
       {
         "num": "03",
         "id": "participation-power",
-        "short": "Participation Power"
+        "short": "Teilnahme-Power"
       },
       {
         "num": "04",
@@ -458,13 +458,13 @@ export const de: LocaleContent = {
       "coreMessage": "Blockchain für die Gemeinschaft ist ein Netzwerk, in dem Menschen am Ökosystem teilhaben, wirtschaftliche Aktivität schaffen und an den vom Netzwerk erwirtschafteten Erträgen partizipieren können.",
       "notPowBadge": "NOT PROOF-OF-WORK",
       "notPowTitle": "Mobile Mining ist kein Proof-of-Work-Mining.",
-      "notPowExplanation": "Ihr Smartphone oder schlanker Client führt keine energieintensiven, akkuschädlichen Hash-Berechnungen durch, um Blöcke zu validieren. Die Konsenssicherheit der Blockchain wird separat von dedizierten Proof-of-Stake-Validator-Nodes gewährleistet.",
+      "notPowExplanation": "Ihr Smartphone oder schlanker Client führt keine energieintensiven, akkuschädlichen Hash-Berechnungen durch, um Blöcke zu validieren. Die Konsenssicherheit der Blockchain wird separat von dedizierten Proof-of-Delegation-Validator-Nodes gewährleistet.",
       "participationTitle": "Was Partizipation tatsächlich bedeutet:",
       "participationExplanation": "Partizipation steht für verifizierte menschliche Präsenz und echte Netzwerkaktivität – wie das Kuratieren von Projekten, das Mitwirken in Token-Communities und die Stärkung des menschlichen Graphen."
     },
     "section2": {
       "id": "how-to-participate",
-      "tag": "02 // ONBOARDING FLOW",
+      "tag": "02 // EINSTIEG FLOW",
       "title": "Wie nimmt ein Mensch teil?",
       "subtitle": "Der Einstieg erfordert weder spezialisierte Hardware noch Startkapital.",
       "steps": [
@@ -576,7 +576,7 @@ export const de: LocaleContent = {
       "coreMessage": "Belohnungen sind an reale Netzwerkaktivität gekoppelt. Das Protokoll druckt niemals ungedeckte Token, um künstliche Renditen zu finanzieren.",
       "dualPipelineTitle": "Zwei getrennte, vermögenswertspezifische Belohnungspipelines",
       "networkPipelineHeading": "1. Netzwerkökonomie-Pipeline (PPL-Protokollwert)",
-      "networkPipelineSubtitle": "Protokollgebühren aus Transaktionen, Swaps und Operationen (in PPL denominiert)",
+      "networkPipelineSubtitle": "Protokollgebühren aus Transaktionen, Tausche und Operationen (in PPL denominiert)",
       "feeSplitTitle": "Deterministische Gebührenaufteilung",
       "feeSplitProvisional": "Genehmigte Protokollgebührenaufteilung",
       "feeSplit": [
@@ -624,13 +624,13 @@ export const de: LocaleContent = {
         },
         {
           "step": "03",
-          "name": "TOKENS / NFTs / PROJECTS",
+          "name": "TOKEN / NFTs / PROJEKTE",
           "desc": "Vielfältige digitale Assets bilden aktive lokale Mikroökonomien"
         },
         {
           "step": "04",
           "name": "ACTIVITY",
-          "desc": "On-Chain-Swaps, Transfers, Mints & Creator-Interaktionen"
+          "desc": "In der Kette-Tausche, Transfers, Mints & Creator-Interaktionen"
         },
         {
           "step": "05",
@@ -668,7 +668,7 @@ export const de: LocaleContent = {
         },
         {
           "step": "02",
-          "name": "10% TOKEN SUPPLY",
+          "name": "10 % TOKEN-ANGEBOT",
           "desc": "Obligatorische Allokation von 10% des gesamten Token-Angebots für die Community-Distribution"
         },
         {
@@ -695,13 +695,13 @@ export const de: LocaleContent = {
         },
         {
           "step": "03",
-          "name": "TOKENS / NFTs / PROJECTS",
+          "name": "TOKEN / NFTs / PROJEKTE",
           "desc": "Vielfältige digitale Assets bilden aktive lokale Mikroökonomien"
         },
         {
           "step": "04",
-          "name": "TRANSACTIONS & ACTIVITY",
-          "desc": "On-Chain-Swaps, Transfers, Mints & Creator-Interaktionen"
+          "name": "TRANSAKTIONEN UND AKTIVITÄT",
+          "desc": "In der Kette-Tausche, Transfers, Mints & Creator-Interaktionen"
         },
         {
           "step": "05",
@@ -730,7 +730,7 @@ export const de: LocaleContent = {
         }
       ],
       "assetSpecificBadge": "ASSET-SPEZIFISCHE BUCHFÜHRUNG",
-      "assetSpecificNotice": "PPL-Netzwerkgebühren und Nutzertoken-Belohnungen werden strikt vermögenswertspezifisch geführt. Die 10%-Token-Zuweisung ist eine Projektangebots-Allokation, KEINE Netzwerkgebühr. Token-Community-Pools werden niemals zusammengelegt, geswappt oder in einen einzigen globalen Pool überführt.",
+      "assetSpecificNotice": "PPL-Netzwerkgebühren und Nutzertoken-Belohnungen werden strikt vermögenswertspezifisch geführt. Die 10%-Token-Zuweisung ist eine Projektangebots-Allokation, KEINE Netzwerkgebühr. Token-Community-Pools werden niemals zusammengelegt, getauscht oder in einen einzigen globalen Pool überführt.",
       "nftRuleBadge": "TOKEN VS. NFT REGEL",
       "nftRuleNotice": "Nur reguläre nutzererstellte Token besitzen die obligatorische 10%-Community-Pool-Angebotsreserve. NFTs weisen nicht automatisch 10% ihres Angebots einem Community-Pool zu.",
       "zeroPoolBadge": "ZERO-POOL-INVARIANTE",
@@ -738,7 +738,7 @@ export const de: LocaleContent = {
       "separateMechanism": "GETRENNTER MECHANISMUS",
       "flowNotes": {
         "0": "Netzwerkursprung",
-        "3": "On-Chain-Aktivität",
+        "3": "In der Kette-Aktivität",
         "4": "Deterministische Aufteilung",
         "5": "25% Community-Pool",
         "6": "Epochenscheibe",
@@ -754,13 +754,13 @@ export const de: LocaleContent = {
         {
           "type": "TOKENS",
           "title": "Benutzerdefinierte Token",
-          "desc": "Starten Sie maßgeschneiderte Community- oder Projekt-Token mit deterministischen Bonding-Kurven, Liquidität ab Block null, obligatorischer 10%-Community-Pool-Zuweisung und durchgesetztem Creator-Vesting.",
+          "desc": "Starten Sie maßgeschneiderte Community- oder Projekt-Token mit deterministischen Preiskurven, Liquidität ab Block null, obligatorischer 10%-Community-Pool-Zuweisung und durchgesetztem Creator-Freigabe.",
           "badge": "Automatisierte Liquidität & 10%-Pool"
         },
         {
           "type": "NFTs",
           "title": "Digitale Sammlerstücke & Werte",
-          "desc": "Prägen Sie digitale Mitgliedschaften, Community-Nachweise und kreative Assets mit transparenter On-Chain-Provenienz und Lizenzgebühren-Routing (Hinweis: Standardmäßiges NFT-Minting weist keine 10% an einen Pool zu).",
+          "desc": "Prägen Sie digitale Mitgliedschaften, Community-Nachweise und kreative Assets mit transparenter In der Kette-Provenienz und Lizenzgebühren-Routing (Hinweis: Standardmäßiges NFT-Minting weist keine 10% an einen Pool zu).",
           "badge": "Digitale Provenienz"
         },
         {
@@ -808,7 +808,7 @@ export const de: LocaleContent = {
         },
         {
           "label": "Ökosystem & Liquidität",
-          "desc": "Unterstützung dezentraler Liquiditätspaare und Entwickler-Bounties"
+          "desc": "Unterstützung dezentraler Liquiditätspaare und Entwickler-Prämien"
         },
         {
           "label": "Community & Wachstum",
@@ -822,7 +822,7 @@ export const de: LocaleContent = {
       "simulationNotice": {
         "badge": "SIMULATIONSSTATUS — KEINE FINALE REGEL",
         "headline": "Allokationsverhältnisse werden in Simulationen evaluiert",
-        "body": "In der Protokollsimulation (v0.1) werden Zuweisungen aus dem Community-Pool in den dynamischen Teilnehmerpool über Raten von 50%, 60% und 70% getestet (mit 60% als zentralem Kandidaten). Der 60%-Wert ist KEINE finale Protokollregel. Die endgültigen Werte unterliegen Belastungstests im Testnet und der Protokoll-Governance."
+        "body": "In der Protokollsimulation (v0.1) werden Zuweisungen aus dem Community-Pool in den dynamischen Teilnehmerpool über Raten von 50%, 60% und 70% getestet (mit 60% als zentralem Kandidaten). Der 60%-Wert ist KEINE finale Protokollregel. Die endgültigen Werte unterliegen Belastungstests im Testnetzz und der Protokoll-Steuerung."
       }
     },
     "section7": {
@@ -950,7 +950,7 @@ export const de: LocaleContent = {
         {
           "num": "3",
           "title": "Mehr Werte & Projekte",
-          "desc": "Neue digitale Ökonomien und Anwendungsfälle entstehen On-Chain"
+          "desc": "Neue digitale Ökonomien und Anwendungsfälle entstehen In der Kette"
         },
         {
           "num": "4",
@@ -1030,8 +1030,8 @@ export const de: LocaleContent = {
         "desc": "Für digitale Creators, Entwickler, Projekte und Gründer, die Community-Token ohne komplexe Smart Contracts, räuberische Liquiditätsprovider oder unfaire Launches herausgeben möchten.",
         "features": [
           "1-Klick-Token-Erstellung auf Protokollebene",
-          "Algorithmische Bonding-Kurven ab Block null",
-          "180 Tage kryptografisch erzwungenes Vesting",
+          "Algorithmische Preiskurven ab Block null",
+          "180 Tage kryptografisch erzwungenes Freigabe",
           "Automatische Migration in gesperrte AMM-Pools"
         ],
         "cta": "Phase 2 Ökonomische Schicht ansehen",
@@ -1043,10 +1043,10 @@ export const de: LocaleContent = {
         "headline": "Gemeinsame wirtschaftliche Teilhabe aufbauen",
         "desc": "Für dezentrale Gemeinschaften, soziale Gruppen und Organisationen, die eine abgestimmte finanzielle Struktur suchen, bei der Projektwachstum direkt dem gemeinsamen Community-Pool zugutekommt.",
         "features": [
-          "10% Community-Pool-Allokation – Testnet-Baseline (vorläufig)",
+          "10% Community-Pool-Allokation – Testnetzz-Baseline (vorläufig)",
           "Kontinuierliche Zuflüsse aus 1,00% Protokollhandelsgebühr",
           "Multi-Asset-Treasury-Tracking über alle Token hinweg",
-          "Transparente On-Chain-Allokationsbuchführung"
+          "Transparente In der Kette-Allokationsbuchführung"
         ],
         "cta": "Phase 1 Kerninfrastruktur ansehen",
         "anchor": "#phase-1",
@@ -1055,7 +1055,7 @@ export const de: LocaleContent = {
       {
         "role": "Teilnehmer",
         "headline": "Teil des menschlichen Netzwerks werden",
-        "desc": "Für alltägliche Nutzer, die über Smartphones, Tablets oder Computer zur Blockchain beitragen möchten, ohne teure Mining-Rigs zu kaufen oder massives Kapital zu staken.",
+        "desc": "Für alltägliche Nutzer, die über Smartphones, Tablets oder Computer zur Blockchain beitragen möchten, ohne teure Mining-Rigs zu kaufen oder massives Kapital zu Delegationn.",
         "features": [
           "Design mobile Check-in-Partizipationssitzungen",
           "Proof of Humanity – Designs mehrschichtiges Rahmenwerk",
@@ -1083,15 +1083,15 @@ export const de: LocaleContent = {
     "phase1Title": "Phase 1 — Kerninfrastruktur",
     "phase1Subtitle": "Ledger, Asset-Register & Gebührenverteilung",
     "phase2Title": "Phase 2 — Ökonomische Schicht",
-    "phase2Subtitle": "Token-Ausgabe, Bonding-Kurven & Vesting",
+    "phase2Subtitle": "Token-Ausgabe, Preiskurven & Freigabe",
     "phase3Title": "Phase 3 — Menschliches Netzwerk",
     "phase3Subtitle": "Mobile Partizipation, Proof of Humanity & Anti-Sybil",
     "inspectorHeading": "Technische Spezifikationen",
     "invariantsHeading": "Protokoll-Invarianten",
     "tapToInspect": "Tippen, um Spezifikation anzuzeigen",
     "closeDrawer": "Inspektor schließen",
-    "explorerEyebrow": "Interaktiver Modul-Explorer",
-    "explorerLead": "Klicken Sie auf ein Modul, um dessen On-Chain-Rolle, Konsenssicherheitsgarantien und deterministische mathematische Invarianten einzusehen.",
+    "explorerEyebrow": "Interaktiver Modul-Blockansicht",
+    "explorerLead": "Klicken Sie auf ein Modul, um dessen In der Kette-Rolle, Konsenssicherheitsgarantien und deterministische mathematische Invarianten einzusehen.",
     "governsAndBuilds": "verwaltet & entwickelt",
     "layerSequence": "geschichtete Implementierungsabfolge",
     "selectPrompt": "Modul auswählen...",
@@ -1103,7 +1103,7 @@ export const de: LocaleContent = {
       "token-factory": "Standardmäßige 5-Wege-Teilung",
       "bonding-curve": "K = X · Y (integer)",
       "creator-vesting": "180 Tage lineare Freigabe",
-      "liquidity-migration": "Gesperrte Graduation",
+      "liquidity-migration": "Gesperrte Abschluss",
       "mobile-mining": "Menschliche Aktivitätsschleife",
       "proof-of-humanity": "Mehrschichtige Verifikation",
       "anti-sybil": "Schutz vor Bot-Clustern",
@@ -1166,7 +1166,7 @@ export const de: LocaleContent = {
   "phase2": {
     "tag": "PHASE 2 // ÖKONOMISCHE SPEZIFIKATION",
     "title": "Die ökonomische Schicht",
-    "subtitle": "Eine autonome, dezentrale Wirtschafts-Engine, die direkt auf den Ledger-Primitiven von Phase 1 aufsetzt und erlaubnisfreie Token-Ausgabe, algorithmische Liquidität sowie Anti-Rug-Creator-Vesting bereitstellt.",
+    "subtitle": "Eine autonome, dezentrale Wirtschafts-Engine, die direkt auf den Ledger-Primitiven von Phase 1 aufsetzt und erlaubnisfreie Token-Ausgabe, algorithmische Liquidität sowie Anti-Rug-Creator-Freigabe bereitstellt.",
     "status": "STATUS: IMPLEMENTIERT & VERIFIZIERT",
     "card1": {
       "tag": "01 // FACTORY",
@@ -1179,7 +1179,7 @@ export const de: LocaleContent = {
     },
     "card2": {
       "tag": "02 // CURVE",
-      "title": "Virtuelle Bonding-Kurve",
+      "title": "Virtuelle Preiskurve",
       "desc": "Autonomer Konstant-Produkt-Liquiditätspool, der ab Block null kontinuierliche algorithmische Bepreisung ohne externe Market Maker bietet.",
       "f1": "Formel: Virtuelle Invariante K = X · Y mit Y₀ = 60 PPL.",
       "f2": "Deterministischer Floor: Keine Rundungsfehler durch Gleitkommazahlen, exakte ganzzahlige Abrundungsdivision.",
@@ -1187,21 +1187,21 @@ export const de: LocaleContent = {
       "code": "K = (X_virt) × (Y_virt)"
     },
     "card3": {
-      "tag": "03 // VESTING",
-      "title": "Creator-Vesting",
+      "tag": "03 // FREIGABE",
+      "title": "Creator-Freigabe",
       "desc": "Kryptografisch durchgesetzter linearer Freischaltplan, um Anreize der Creator auf langfristiges Ökosystemwachstum auszurichten.",
       "f1": "10% sofort frei: Unmittelbare Liquidität zur Deckung von Bereitstellungsausgaben.",
       "f2": "180 Tage lineare Freischaltung: 5.184.000 Blöcke bei einem Benchmark von 3s/Block.",
-      "f3": "On-Chain-Ansprüche: Verifizierbare Abruftransaktion, gedeckelt durch die verstrichene Blockhöhe.",
+      "f3": "In der Kette-Ansprüche: Verifizierbare Abruftransaktion, gedeckelt durch die verstrichene Blockhöhe.",
       "code": "10% freigeschaltet • 90% über 180 Tage"
     },
     "card4": {
       "tag": "04 // MIGRATION",
       "title": "Liquiditätsmigration",
-      "desc": "Automatischer Protokoll-Trigger, der ausgereifte Bonding-Kurven in dauerhaft gesperrte Liquiditätspools überführt Konstantprodukt-AMM-Swaps sind live.",
+      "desc": "Automatischer Protokoll-Trigger, der ausgereifte Preiskurven in dauerhaft gesperrte Liquiditätspools überführt Konstantprodukt-AMM-Tausche sind live.",
       "f1": "IMPLEMENTIERT: Auslöseschwelle aktiviert, wenn Kurvenbestand ≤ 1/3 der anfänglichen Zuteilung erreicht.",
       "f2": "IMPLEMENTIERT: Gesperrter LiquidityPoolState erstellt, der native Reserven mit reservierten Token paart.",
-      "f3": "IMPLEMENTIERT: Kontinuität des anfänglichen Kassapreises ($P_{\\text{AMM}} \\approx P_{\\text{final}}$); Konstantprodukt-AMM-Swaps, LP-Anteile und Token/PPL-Pools sind live.",
+      "f3": "IMPLEMENTIERT: Kontinuität des anfänglichen Kassapreises ($P_{\\text{AMM}} \\approx P_{\\text{final}}$); Konstantprodukt-AMM-Tausche, LP-Anteile und Token/PPL-Pools sind live.",
       "code": "Trigger: Reserve ≤ 1/3 Allokation"
     }
   },
@@ -1222,7 +1222,7 @@ export const de: LocaleContent = {
       "desc": "Partizipationssitzungen für Smartphones und Tablets. Ausdrücklich KEINE Proof-of-Work-Hash-Rätsel und KEINE Konsens-Blockproduktion (Umsetzung im Phase-3-Design).",
       "f1": "Keine spezialisierte Hardware oder Energieverschwendung",
       "f2": "Design Aktivitätssitzungen und Konnektivitäts-Telemetrie (Protokoll im Design)",
-      "f3": "Inaktivität mindert Belohnungen, niemals Validator-Staking",
+      "f3": "Inaktivität mindert Belohnungen, niemals Validator-Delegation",
       "code": "Partizipation ≠ PoW-Mining (Design)"
     },
     "card2": {
@@ -1231,7 +1231,7 @@ export const de: LocaleContent = {
       "desc": "Mehrschichtiges Rahmenwerk zur menschlichen Verifikation. Das exakte Identitätsmodell unterliegt künftiger Forschung und Simulation.",
       "f1": "Kontobeständigkeit & Interaktionsrhythmus (Gegenstand der Forschung)",
       "f2": "Gerätekontinuität und kryptografische Attestierungen (TBD)",
-      "f3": "Keine personenbezogenen Daten (PII) oder biometrischen Rohdaten On-Chain gespeichert",
+      "f3": "Keine personenbezogenen Daten (PII) oder biometrischen Rohdaten In der Kette gespeichert",
       "code": "Privatsphärenwahrende Verifikation (Design)"
     },
     "card3": {
@@ -1256,12 +1256,12 @@ export const de: LocaleContent = {
   "invariants": {
     "tag": "PROTOKOLLINTEGRITÄT & DETERMINISMUS",
     "title": "Mathematische Invarianten",
-    "subtitle": "Dies sind angestrebte Invarianten eines experimentellen Testnetzes. Ganzzahlige Buchführung und Erhaltung der Gesamtmenge müssen weiter geprüft werden.",
+    "subtitle": "Dies sind angestrebte Invarianten eines experimentellen Testnetzzzes. Ganzzahlige Buchführung und Erhaltung der Gesamtmenge müssen weiter geprüft werden.",
     "inv1Title": "Genauigkeit der Buchführung",
     "inv1Desc": "Growth-Buchführung und Gebührenverteilung verwenden ganzzahlige Mikro-PPL. Kontostände verwenden noch JavaScript-Zahlen; eine vollständig ganzzahlige Buchführung ist geplant.",
     "inv1Formula": "div(n, d) = ⌊n / d⌋; rem = n % d",
     "inv2Title": "Invariante der Angebotskonservierung",
-    "inv2Desc": "Dies sind angestrebte Invarianten eines experimentellen Testnetzes. Ganzzahlige Buchführung und Erhaltung der Gesamtmenge müssen weiter geprüft werden.",
+    "inv2Desc": "Dies sind angestrebte Invarianten eines experimentellen Testnetzzzes. Ganzzahlige Buchführung und Erhaltung der Gesamtmenge müssen weiter geprüft werden.",
     "inv2Formula": "∑(balances) + reserves ≡ TotalSupply",
     "inv3Title": "Invariante des entkoppelten Konsenses",
     "inv3Desc": "Participation Power ist strukturell von der Stimmkraft der Validatoren getrennt. Teilnehmer-Telemetrie und mobile Check-ins können niemals die BFT-Konsenssicherheit oder Quoren der Blockfinalität gefährden.",

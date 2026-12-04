@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Address, Hex } from "viem";
-import { useLanguage } from "@/context/LanguageContext";
+import type { MultisigCopy } from "@/lib/multisig-copy";
 import {
   createBrowserPublicClient,
   createInjectedWalletClient,
@@ -141,143 +141,6 @@ function decodeRevert(e: unknown): string {
 const BTN_PRIMARY =
   "cursor-pointer rounded-xl bg-brand px-3 py-1.5 text-sm font-medium text-brand-ink shadow-sm transition hover:bg-brand/85 hover:shadow-md active:brightness-95 disabled:cursor-not-allowed disabled:opacity-50 disabled:shadow-none disabled:hover:bg-brand";
 
-const COPY = {
-  en: {
-    pick: "Choose a wallet",
-    switchWallet: "Switch wallet",
-    expected: "Expected owner addresses:",
-    searching: "Looking for wallets…",
-    title: "Testnet multisig",
-    lead: "PEOPLE's own 2-of-3 multisig contract on the PEOPLE testnet. Owners can submit, confirm and execute transactions here.",
-    connect: "Connect wallet",
-    openInApp: "Open in the MetaMask app",
-    connected: "Connected",
-    noWallet:
-      "No browser wallet was found. Install MetaMask (or another wallet extension) and reload.",
-    owners: "Owners",
-    threshold: "Confirmations needed",
-    txs: "Transactions",
-    none: "No transactions yet.",
-    to: "To",
-    data: "Data",
-    confirmations: "Confirmations",
-    executed: "Executed",
-    executedAt: "Executed at",
-    created: "Created",
-    pending: "Pending",
-    submitAccept: "Submit: accept fee gateway ownership",
-    confirm: "Confirm",
-    execute: "Execute",
-    notOwner: "This address is not a multisig owner, so actions are hidden.",
-    sent: "Transaction sent",
-    loading: "Loading…",
-    step1Heading: "Step 1 · Connect wallet",
-    step2Heading: "Step 2 · Pending transactions",
-    connectToSign: "Connect a wallet (Step 1) to sign.",
-    historyHeading: "History",
-  },
-  ru: {
-    pick: "Выберите кошелёк",
-    switchWallet: "Сменить кошелёк",
-    expected: "Ожидаемые адреса владельцев:",
-    searching: "Ищем кошельки…",
-    title: "Мультисиг тестовой сети",
-    lead: "Собственный мультисиг-контракт PEOPLE 2-из-3 в тестнете PEOPLE. Владельцы могут здесь создавать, подтверждать и исполнять транзакции.",
-    connect: "Подключить кошелёк",
-    openInApp: "Открыть в приложении MetaMask",
-    connected: "Подключено",
-    noWallet:
-      "Кошелёк в браузере не найден. Установите MetaMask (или другое расширение) и перезагрузите страницу.",
-    owners: "Владельцы",
-    threshold: "Нужно подтверждений",
-    txs: "Транзакции",
-    none: "Транзакций пока нет.",
-    to: "Кому",
-    data: "Данные",
-    confirmations: "Подтверждения",
-    executed: "Исполнена",
-    executedAt: "Исполнена в",
-    created: "Создана",
-    pending: "Ожидает",
-    submitAccept: "Создать: принять владение fee gateway",
-    confirm: "Подтвердить",
-    execute: "Исполнить",
-    notOwner: "Этот адрес не владелец мультисига, поэтому действия скрыты.",
-    sent: "Транзакция отправлена",
-    loading: "Загрузка…",
-    step1Heading: "Шаг 1 · Подключить кошелёк",
-    step2Heading: "Шаг 2 · Ожидающие транзакции",
-    connectToSign: "Подключите кошелёк (шаг 1), чтобы подписать.",
-    historyHeading: "История",
-  },
-  es: {
-    pick: "Elegir cartera",
-    switchWallet: "Cambiar cartera",
-    expected: "Direcciones de propietarios esperadas:",
-    searching: "Buscando carteras…",
-    title: "Multisig de red de prueba",
-    lead: "Multisig 2-de-3 de PEOPLE en la testnet. Los propietarios pueden enviar, confirmar y ejecutar transacciones aquí.",
-    connect: "Conectar cartera",
-    openInApp: "Abrir en la app MetaMask",
-    connected: "Conectada",
-    noWallet: "No se encontró cartera en el navegador. Instala MetaMask (u otra extensión) y recarga.",
-    owners: "Propietarios",
-    threshold: "Confirmaciones necesarias",
-    txs: "Transacciones",
-    none: "Aún no hay transacciones.",
-    to: "Para",
-    data: "Datos",
-    confirmations: "Confirmaciones",
-    executed: "Ejecutada",
-    executedAt: "Ejecutada a las",
-    created: "Creada",
-    pending: "Pendiente",
-    submitAccept: "Enviar: aceptar propiedad del fee gateway",
-    confirm: "Confirmar",
-    execute: "Ejecutar",
-    notOwner: "Esta dirección no es propietaria del multisig; las acciones están ocultas.",
-    sent: "Transacción enviada",
-    loading: "Cargando…",
-    step1Heading: "Paso 1 · Conectar cartera",
-    step2Heading: "Paso 2 · Transacciones pendientes",
-    connectToSign: "Conecta una cartera (paso 1) para firmar.",
-    historyHeading: "Historial",
-  },
-  zh: {
-    pick: "选择钱包",
-    switchWallet: "切换钱包",
-    expected: "预期的所有者地址：",
-    searching: "正在查找钱包…",
-    title: "测试网多签",
-    lead: "PEOPLE 测试网上的 2/3 多签合约。所有者可在此提交、确认并执行交易。",
-    connect: "连接钱包",
-    openInApp: "在 MetaMask 应用中打开",
-    connected: "已连接",
-    noWallet: "未找到浏览器钱包。请安装 MetaMask（或其他扩展）并刷新页面。",
-    owners: "所有者",
-    threshold: "所需确认数",
-    txs: "交易",
-    none: "尚无交易。",
-    to: "转至",
-    data: "数据",
-    confirmations: "确认",
-    executed: "已执行",
-    executedAt: "执行时间",
-    created: "已创建",
-    pending: "待处理",
-    submitAccept: "提交：接受 fee gateway 所有权",
-    confirm: "确认",
-    execute: "执行",
-    notOwner: "此地址不是多签所有者，操作已隐藏。",
-    sent: "交易已发送",
-    loading: "加载中…",
-    step1Heading: "第 1 步 · 连接钱包",
-    step2Heading: "第 2 步 · 待处理交易",
-    connectToSign: "请先连接钱包（第 1 步）再签名。",
-    historyHeading: "历史",
-  },
-} as const;
-
 type Tx = {
   id: number;
   to: Address;
@@ -374,12 +237,8 @@ async function loadTimes(
   return times;
 }
 
-export function MultisigPanel() {
-  const { lang } = useLanguage();
-  const t =
-    lang === "ru" || lang === "es" || lang === "zh"
-      ? COPY[lang]
-      : COPY.en;
+export function MultisigPanel({ copy }: { copy: MultisigCopy }) {
+  const t = copy;
   const [owners, setOwners] = useState<Address[]>([]);
   const [threshold, setThreshold] = useState<bigint | null>(null);
   const [txs, setTxs] = useState<Tx[]>([]);
@@ -707,7 +566,7 @@ export function MultisigPanel() {
         {isOwner ? (
           <div className="mt-3">
             <button type="button" onClick={() => setShowNew((v) => !v)} className="text-xs text-ink-3 underline hover:text-ink">
-              {showNew ? "− New transaction" : "+ New transaction"}
+              {showNew ? t.showNewClose : t.showNewOpen}
             </button>
             {showNew ? (
           <button

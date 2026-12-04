@@ -4,7 +4,7 @@
     "subtitle": "Come il sito web di PEOPLE Blockchain tratta le informazioni quando navighi, accedi o utilizzi gli strumenti per i partner.",
     "effectiveLabel": "Data di entrata in vigore",
     "effectiveDate": "23 ottobre 2026",
-    "backHome": "Torna alla home",
+    "backHome": "Torna all'inizio",
     "relatedTerms": "Termini di servizio",
     "relatedPrivacy": "Informativa sulla privacy",
     "contactTitle": "Contatti",
@@ -14,16 +14,16 @@
         "title": "A chi si rivolge questa informativa",
         "body": [
           "Questa informativa descrive il sito web www.peopleblockchain.network (il \"sito\"), gestito dagli operatori del progetto PEOPLE Blockchain (\"noi\"). Si applica quando visiti le pagine pubbliche, utilizzi il wallet nel browser, esplori la rete di test o accedi al portale partner.",
-          "Questa informativa non modifica la natura pubblica dei dati della blockchain. L'attività on-chain sulla rete di test di PEOPLE Blockchain è visibile a chiunque e, una volta confermata, non può essere resa privata."
+          "Questa informativa non modifica la natura pubblica dei dati della blockchain. L'attività in catena sulla rete di test di PEOPLE Blockchain è visibile a chiunque e, una volta confermata, non può essere resa privata."
         ]
       },
       {
         "title": "Informazioni che raccogliamo",
         "body": [
-          "Accesso partner con Google: se scegli \"Continue with Google\", Google OAuth ci trasmette il tuo nome, il tuo indirizzo email e la tua immagine del profilo, così da poter creare o identificare il tuo account.",
-          "Accesso partner con email: se richiedi un magic link, raccogliamo l'indirizzo email che inserisci, inviamo un link di accesso monouso tramite Resend e conserviamo i token di verifica necessari per completare l'accesso.",
+          "Accesso partner con Google: se scegli «Continua con Google», Google OAuth ci trasmette nome, e-mail e immagine del profilo per creare o identificare l'account.",
+          "Accesso partner con email: se richiedi un link magico, raccogliamo l'indirizzo email che inserisci, inviamo un link di accesso monouso tramite Resend e conserviamo i token di verifica necessari per completare l'accesso.",
           "Account e dati dei partner nel nostro database (ospitato su Neon Postgres): il tuo id utente, i campi dell'account OAuth collegato (provider, id dell'account presso il provider e, ove applicabile, i token restituiti dal provider), i record di sessione, le date di verifica dell'email, il codice di riferimento del partner, la persona che ti ha invitato (se registrata al momento dell'iscrizione), l'indirizzo pubblico e la chiave pubblica del wallet dopo che lo hai collegato, nonché marcature temporali come quelle di creazione del profilo partner o di collegamento del wallet.",
-          "Attribuzione dei referral: se arrivi tramite un link o un codice di invito, possiamo salvare un cookie di referral (people_partner_ref) per un massimo di 30 giorni, così da associarti al partner che ti ha invitato al tuo primo accesso, secondo la regola del primo che arriva.",
+          "Attribuzione dei invito: se arrivi tramite un link o un codice di invito, possiamo salvare un cookie di invito (people_partner_ref) per un massimo di 30 giorni, così da associarti al partner che ti ha invitato al tuo primo accesso, secondo la regola del primo che arriva.",
           "Log del server e dati di sicurezza: come la maggior parte dei siti web, il nostro provider di hosting (Vercel) può trattare i metadati di connessione necessari per erogare le pagine e proteggere il servizio. Nel codice dell'applicazione di questo sito non utilizziamo script pubblicitari o di analisi di terze parti."
         ]
       },
@@ -38,14 +38,14 @@
         "title": "Cookie e tecnologie simili",
         "body": [
           "Sessione di accesso: quando usi il portale partner, Auth.js / NextAuth imposta i cookie necessari per mantenerti connesso e proteggere l'accesso (ad esempio cookie di sessione e cookie legati al CSRF). Sono usati per l'autenticazione e la sicurezza, non per la pubblicità.",
-          "Cookie di referral: people_partner_ref ricorda un codice di invito per un massimo di 30 giorni, se non ti è già stato attribuito un partner.",
+          "Cookie di invito: people_partner_ref ricorda un codice di invito per un massimo di 30 giorni, se non ti è già stato attribuito un partner.",
           "Non utilizziamo gli SMS per l'accesso. Verifica tramite Telegram: se scegli questa opzione, condividi una sola volta il tuo numero di telefono con il nostro bot Telegram; lo conserviamo per far rispettare il limite di un account per persona."
         ]
       },
       {
         "title": "Come utilizziamo le informazioni",
         "body": [
-          "Utilizziamo i dati sopra indicati per gestire il sito, autenticare i partner, inviare le email con magic link che richiedi, mostrare la tua area partner, attribuire i referral al momento della registrazione, verificare la titolarità del wallet quando colleghi un indirizzo e leggere i dati pubblici della rete di test relativi ai saldi che scegli di visualizzare.",
+          "Utilizziamo i dati sopra indicati per gestire il sito, autenticare i partner, inviare le email con link magico che richiedi, mostrare la tua area partner, attribuire i invito al momento della registrazione, verificare la titolarità del wallet quando colleghi un indirizzo e leggere i dati pubblici della rete di test relativi ai saldi che scegli di visualizzare.",
           "Non vendiamo le tue informazioni personali."
         ]
       },
@@ -53,19 +53,19 @@
         "title": "Blockchain e rete di test",
         "body": [
           "PEOPLE Blockchain è offerta come rete di test pubblica (beta). Le transazioni, gli indirizzi e i saldi sulla chain sono pubblici e permanenti una volta inclusi. I PPL di test non hanno alcun valore monetario e non costituiscono una promessa di valore o di reddito futuri. Gli acquisti nella vendita di PPL sono transazioni pubbliche su Base.",
-          "L'eliminazione del tuo account sul sito web non rimuove né modifica la cronologia on-chain."
+          "L'eliminazione del tuo account sul sito web non rimuove né modifica la cronologia in catena."
         ]
       },
       {
         "title": "Fornitori di servizi",
         "body": [
-          "Ci avvaliamo di fornitori di servizi che trattano i dati per nostro conto: Vercel (hosting), Neon (database), Google (accesso OAuth facoltativo) e Resend (email transazionali per i magic link). Trattano i dati in conformità ai propri termini e alle nostre istruzioni per la gestione del sito. Ci avvaliamo inoltre di Human Passport e Telegram (verifica), LI.FI (widget di swap e bridge su /buy) e WalletConnect (connessione del wallet)."
+          "Ci avvaliamo di fornitori di servizi che trattano i dati per nostro conto: Vercel (hosting), Neon (database), Google (accesso OAuth facoltativo) e Resend (email transazionali per i link magico). Trattano i dati in conformità ai propri termini e alle nostre istruzioni per la gestione del sito. Ci avvaliamo inoltre di Human Passport e Telegram (verifica), LI.FI (widget di scambio e bridge su /buy) e WalletConnect (connessione del wallet)."
         ]
       },
       {
         "title": "Conservazione",
         "body": [
-          "Conserviamo i dati del partner e dell'account finché l'account esiste oppure per il tempo necessario a gestire il servizio e a rispettare gli obblighi di legge. I token dei magic link e di verifica scadono automaticamente. I cookie di referral scadono dopo 30 giorni, salvo cancellazione anticipata."
+          "Conserviamo i dati del partner e dell'account finché l'account esiste oppure per il tempo necessario a gestire il servizio e a rispettare gli obblighi di legge. I token dei link magico e di verifica scadono automaticamente. I cookie di invito scadono dopo 30 giorni, salvo cancellazione anticipata."
         ]
       },
       {
@@ -98,7 +98,7 @@
     "subtitle": "Regole per l'utilizzo del sito web di PEOPLE Blockchain e degli strumenti per i partner mentre la rete è in fase di test/beta.",
     "effectiveLabel": "Data di entrata in vigore",
     "effectiveDate": "23 ottobre 2026",
-    "backHome": "Torna alla home",
+    "backHome": "Torna all'inizio",
     "relatedTerms": "Termini di servizio",
     "relatedPrivacy": "Informativa sulla privacy",
     "contactTitle": "Contatti",
@@ -125,7 +125,7 @@
           "Per acquistare non è richiesto alcun KYC. La rivendita richiede una prova di umanità (Human Passport o Telegram), che non è KYC.",
           "La vendita dura fino all'esaurimento (la curva si chiude a 4 milioni di dollari raccolti) oppure per 24 mesi dall'apertura, a seconda di quale evento si verifichi per primo. Nessuna proroga. I PPL invenduti vanno alla Community Pool. Nessun rimborso: ogni acquisto è definitivo.",
           "La durata della vendita, la formula del prezzo e i limiti non cambiano dopo l'apertura della vendita.",
-          "La rivendita non è un rimborso: rivendita alla riserva — solo per utenti verificati. Ogni lotto può essere rivenduto dopo un periodo di detenzione di 30 giorni, al prezzo della curva nel momento in cui vendi. Il totale delle rivendite è limitato al 2% della riserva in qualsiasi finestra mobile di 24 ore per tutti e a 2.000 $ per indirizzo in una finestra mobile di 24 ore. Commissione: 1,5%, oppure 3% solo sulla parte delle rivendite di quelle 24 ore sopra l'1% della riserva. Si chiude dopo la graduation. Pagamenti in USDC su Base.",
+          "La rivendita non è un rimborso: rivendita alla riserva — solo per utenti verificati. Ogni lotto può essere rivenduto dopo un periodo di detenzione di 30 giorni, al prezzo della curva nel momento in cui vendi. Il totale delle rivendite è limitato al 2% della riserva in qualsiasi finestra mobile di 24 ore per tutti e a 2.000 $ per indirizzo in una finestra mobile di 24 ore. Commissione: 1,5%, oppure 3% solo sulla parte delle rivendite di quelle 24 ore sopra l'1% della riserva. Si chiude dopo la graduazione. Pagamenti in USDC su Base.",
           "Nulla su questo sito costituisce un'offerta o una promessa di vendere PPL nei luoghi in cui la vendita è soggetta a restrizioni, e la partecipazione potrebbe non essere disponibile nella tua giurisdizione."
         ]
       },
@@ -133,7 +133,7 @@
         "title": "Nessuna consulenza di investimento o finanziaria",
         "body": [
           "Nulla su questo sito costituisce una consulenza di investimento, fiscale o legale. Non promettiamo profitti, rendimenti, prezzo del token, quotazione né reddito di alcun tipo.",
-          "I PPL di test e gli altri asset della rete di test non hanno alcun valore monetario. Detenere o guadagnare token di test non ti dà diritto a token della mainnet, a denaro né ad assegnazioni future, salvo che non pubblichiamo un programma distinto e vincolante, e qui non ne viene promesso alcuno."
+          "I PPL di test e gli altri asset della rete di test non hanno alcun valore monetario. Detenere o guadagnare token di test non ti dà diritto a token della rete principale, a denaro né ad assegnazioni future, salvo che non pubblichiamo un programma distinto e vincolante, e qui non ne viene promesso alcuno."
         ]
       },
       {
@@ -141,7 +141,7 @@
         "body": [
           "PPL è il token di utilità della rete PEOPLE. Sulla curva il prezzo segue la formula pubblicata; dopo la vendita è fissato dal mercato e può salire o scendere. PPL non è un titolo, una quota societaria, un deposito né un prodotto d'investimento; non sono promessi né garantiti profitto, rendimento o rimborso.",
           "La partecipazione può essere limitata o non disponibile dove vivi; verificare le regole applicabili è tua responsabilità. Usa solo denaro che puoi permetterti di perdere.",
-          "Le revisioni di sicurezza assistite da IA indicate sul sito sono state svolte dal team del progetto. Non sono un audit esterno; un audit di sicurezza di terze parti viene completato prima del mainnet. Il bug bounty riduce il rischio ma non lo elimina."
+          "Le revisioni di sicurezza assistite da IA indicate sul sito sono state svolte dal team del progetto. Non sono un audit esterno; un audit di sicurezza di terze parti viene completato prima del rete principale. Il bug incentivo riduce il rischio ma non lo elimina."
         ]
       },
       {
@@ -159,17 +159,17 @@
         ]
       },
       {
-        "title": "Programma partner e referral",
+        "title": "Programma partner e invito",
         "body": [
-          "Il portale partner ti consente di accedere, ricevere un codice di referral e un link di invito, vedere nel nostro database i partner diretti (L1) e di secondo livello (L2) che hai segnalato e collegare un indirizzo di wallet per consultare i dati pubblici on-chain relativi al Growth.",
-          "Quando ti registri con il link di invito di qualcuno, le relazioni di referral vengono memorizzate off-chain per il sito web, nel rispetto dei limiti di profondità (nessun referral di terzo livello nel grafo dei partner). La ripartizione on-chain delle commissioni Growth segue le regole del protocollo (incluso, ove applicabile sulla rete, 70% a L1 / 30% a L2 del budget di ricompensa Growth). Le maturazioni mostrate dipendono dai dati in tempo reale della rete e possono non essere disponibili se un nodo non è connesso.",
-          "I meccanismi di referral e Growth non garantiscono referral, pagamenti, partner né reddito. I risultati dipendono dall'effettiva attività della rete, dalle regole di idoneità e dai parametri del protocollo, che possono cambiare."
+          "Il portale partner ti consente di accedere, ricevere un codice di invito e un link di invito, vedere nel nostro database i partner diretti (L1) e di secondo livello (L2) che hai segnalato e collegare un indirizzo di wallet per consultare i dati pubblici in catena relativi al Growth.",
+          "Quando ti registri con il link di invito di qualcuno, le relazioni di invito vengono memorizzate fuori catena per il sito web, nel rispetto dei limiti di profondità (nessun invito di terzo livello nel grafo dei partner). La ripartizione in catena delle commissioni Growth segue le regole del protocollo (incluso, ove applicabile sulla rete, 70% a L1 / 30% a L2 del budget di ricompensa Growth). Le maturazioni mostrate dipendono dai dati in tempo reale della rete e possono non essere disponibili se un nodo non è connesso.",
+          "I meccanismi di invito e Growth non garantiscono invito, pagamenti, partner né reddito. I risultati dipendono dall'effettiva attività della rete, dalle regole di idoneità e dai parametri del protocollo, che possono cambiare."
         ]
       },
       {
         "title": "Servizi di terze parti",
         "body": [
-          "L'accesso può avvenire tramite Google o tramite l'invio di email con Resend. I pagamenti da altre reti utilizzano LI.FI (swap e bridge); le connessioni dei wallet possono utilizzare WalletConnect; la verifica utilizza Human Passport o Telegram. L'utilizzo di tali servizi è soggetto anche ai rispettivi termini."
+          "L'accesso può avvenire tramite Google o tramite l'invio di email con Resend. I pagamenti da altre reti utilizzano LI.FI (scambio e bridge); le connessioni dei wallet possono utilizzare WalletConnect; la verifica utilizza Human Passport o Telegram. L'utilizzo di tali servizi è soggetto anche ai rispettivi termini."
         ]
       },
       {

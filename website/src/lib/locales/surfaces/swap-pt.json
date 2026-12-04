@@ -1,8 +1,8 @@
 {
   "navLabel": "Troca",
-  "tag": "SWAP",
+  "tag": "TROCA",
   "title": "Trocar tokens",
-  "lead": "Troque um token de usuário por PPL, ou PPL por um token, num pool de liquidez partilhado. As quantidades são unidades inteiras. Uma taxa de 0,30% permanece no pool para quem fornece liquidez. A taxa de rede usual em PPL é paga à parte.",
+  "lead": "Troque um token de usuário por PPL, ou PPL por um token, num pool de liquidez compartilhado. As quantidades são unidades inteiras. Uma taxa de 0,30% permanece no pool para quem fornece liquidez. A taxa de rede usual em PPL é paga à parte.",
   "walletHint": "Desbloqueie a carteira para assinar. A rede precisa estar acessível.",
   "openWallet": "Abrir carteira",
   "poolsTitle": "Pools",
@@ -35,9 +35,9 @@
   "needWallet": "Crie ou desbloqueie uma carteira primeiro.",
   "helpK": "O pool mantém x × y = k com matemática inteira exata. A saída é arredondada para baixo, a favor do pool.",
   "helpLock": "Uma pequena quantidade mínima de cotas LP permanece bloqueada para o pool não poder ser esvaziado. A liquidez vinda da curva de lançamento também permanece bloqueada.",
-  "tokensEmpty": "Ainda não há tokens na rede. Lance um no Token Factory — pools de swap surgem após liquidez.",
+  "tokensEmpty": "Ainda não há tokens na rede. Lance um no Token Factory — pools de troca surgem após liquidez.",
   "searchTokens": "Pesquisar por nome ou símbolo",
-  "networkBadge": "Rede PEOPLE · chain 97401",
+  "networkBadge": "Rede PEOPLE · cadeia 97401",
   "selectToken": "Selecionar token",
   "closePicker": "Fechar",
   "gasFeeNote": "Pago como gas em PPL ao assinar"

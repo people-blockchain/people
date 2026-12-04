@@ -38,7 +38,7 @@
       {
         "id": "trade",
         "label": "Scambia nel pool token/PPL",
-        "sub": "Prezzo equo dal primo swap"
+        "sub": "Prezzo equo dal primo scambio"
       }
     ],
     "ctaWalletAuth": "Crea wallet",
@@ -48,7 +48,7 @@
     {
       "id": "creators",
       "title": "Per i creator",
-      "body": "Lancio in un minuto: nome, ticker, immagine, fatto. Una curva integrata fissa il prezzo dal primo scambio, senza market maker o prevendita. La tua quota si sblocca in 180 giorni, così la community sa che non scarichi tutto subito."
+      "body": "Lancio in un minuto: nome, simbolo, immagine, fatto. Una curva integrata fissa il prezzo dal primo scambio, senza market maker o prevendita. La tua quota si sblocca in 180 giorni, così la community sa che non scarichi tutto subito."
     },
     {
       "id": "community",
@@ -58,7 +58,7 @@
     {
       "id": "everyone",
       "title": "Per tutti",
-      "body": "Basta un telefono o un browser. Niente rig di mining né grandi stake. Crea un wallet in 30 secondi e prova sul testnet."
+      "body": "Basta un telefono o un browser. Niente rig di mining né grandi delega. Crea un wallet in 30 secondi e prova sul rete di test."
     },
     {
       "id": "contracts",
@@ -71,7 +71,7 @@
   "footerCta": {
     "title": "PEOPLE Mainnet Beta · Apre il 10 dicembre",
     "body": "Arriva per primo, rompi cose, dicci cosa non va.",
-    "cta": "Inizia sul testnet"
+    "cta": "Inizia sul rete di test"
   },
   "notInvestmentDisclaimer": "È partecipazione a una rete, non un investimento.",
   "visuals": {
@@ -109,8 +109,8 @@
         "body": "Limiti, allow-list e blocchi cambiano solo tramite voto del token."
       },
       {
-        "title": "Visibile nell'explorer",
-        "body": "Ogni pagamento è on-chain — la stessa trasparenza di qualsiasi altro wallet."
+        "title": "Visibile nell'esploratore",
+        "body": "Ogni pagamento è in catena — la stessa trasparenza di qualsiasi altro wallet."
       },
       {
         "title": "Pensato per i gruppi",
@@ -121,7 +121,7 @@
   },
   "foundersTeaser": {
     "eyebrow": "Un milione di fondatori",
-    "lead": "I partecipanti verificati ottengono il proprio numero, bonus di ingresso anticipato e punti attività sul testnet PEOPLE Blockchain.",
+    "lead": "I partecipanti verificati ottengono il proprio numero, bonus di ingresso anticipato e punti attività sul rete di test PEOPLE Blockchain.",
     "cta": "Unisciti ai fondatori",
     "href": "/founders",
     "titleWithNumber": "Diventa fondatore n. {{n}} prima di PEOPLE Mainnet Beta",
