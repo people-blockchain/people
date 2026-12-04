@@ -1,7 +1,7 @@
 {
   "tag": "KURUCULAR",
   "title": "Bir milyon kurucu",
-  "lead": "PEOPLE Mainnet Beta öncesi PEOPLE Blockchain'i inşa eden bir milyon doğrulanmış insana katılın. Kurucu numaranız ve aktivite puanlarınız bugün testnette kaydedilir.",
+  "lead": "PEOPLE Mainnet Beta öncesi PEOPLE Blockchain'i inşa eden bir milyon doğrulanmış insana katılın. Kurucu numaranız ve aktivite puanlarınız bugün Mainnet Beta'da kaydedilir.",
   "preliminaryBanner": "Ön çalışma — puan ağırlıkları, çarpanlar ve günlük limitler PEOPLE Mainnet Beta öncesi değişebilir.",
   "counterLabel": "Doğrulanmış kurucular",
   "goalLabel": "PEOPLE Mainnet Beta öncesi hedef",
@@ -56,13 +56,13 @@
     },
     {
       "id": "takas",
-      "label": "PEOPLE Blockchain test ağı (97401), min {{swapMin}} PPL takası",
+      "label": "PEOPLE Blockchain Mainnet Beta (97401), min {{swapMin}} PPL takası",
       "base": "50",
       "limit": "3/day"
     },
     {
       "id": "kilitle",
-      "label": "PEOPLE Blockchain test ağında PPL kilitle et (yeni delegasyon), min. {{stakeMin}} PPL",
+      "label": "PEOPLE Blockchain Mainnet Beta'da PPL kilitle et (yeni delegasyon), min. {{stakeMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
@@ -134,18 +134,18 @@
   "visibilityError": "Kaydedilemedi.",
   "loading": "Yükleniyor…",
   "discoverCta": "Proje akışı",
-  "swapCta": "Testnette takas",
+  "swapCta": "Mainnet Beta'da takas",
   "createTokenCta": "jeton başlat",
   "refresh": "Yenile",
   "live": "Canlı",
   "mainnetRulesTitle": "ana ağ ödül kuralları (ön çalışma)",
-  "mainnetRulesPoh": "İnsan kanıtı olmadan hiçbir şey birikmez: hesap doğrulanıp cüzdan bağlanana kadar testnette kurucu puanı ve mainnette kişisel PPL ödülü yok.",
+  "mainnetRulesPoh": "İnsan kanıtı olmadan hiçbir şey birikmez: hesap doğrulanıp cüzdan bağlanana kadar Mainnet Beta'da kurucu puanı ve mainnette kişisel PPL ödülü yok.",
   "mainnetRulesVestingTitle": "Kişisel ödülün açılması",
   "mainnetRulesVestingBullets": [
     "ana ağ'in ilk gününde dönüştürülen kişisel ödülün %10'u açılır (yalnızca doğrulanmış kurucular).",
     "Kalan %90 tam 12 ay boyunca eşit haftalık dilimlerle açılır.",
     "Her takvim ayında en az bir nitelikli zincir üstü veya Proje akışı eylemi gerekir. Aktivite olmayan ayda haftalık açılım durur; kaçırılan haftalar ileri atlanmaz.",
-    "Test ağı puanları ayrıdır; bu kurallar mainnette PPL için geçerlidir."
+    "Mainnet Beta puanları ayrıdır; bu kurallar mainnette PPL için geçerlidir."
   ],
   "mainnetRulesSaleFeeTitle": "Erken satış ücreti (ana ağ'in ilk 30 günü)",
   "mainnetRulesSaleFeeBody": "Ağın açılışından sonraki ilk 30 günde açılmış PPL satışında PPL cinsinden ücret kesilir: birinci gün %10, 30. güne kadar doğrusal olarak %0. Topluluk havuzuna gider.",
@@ -158,8 +158,8 @@
   "heroEyebrow": "STAND",
   "heroTitleWithNumber": "PEOPLE Mainnet Beta öncesi {{n}}. kurucu olun",
   "heroTitleFallback": "PEOPLE Mainnet Beta başlamadan ilk kuruculardan biri olun",
-  "heroSub": "Doğrulanmış katılımcılar numara, erken giriş bonusu ve PEOPLE Blockchain test ağı aktivite puanları alır.",
-  "demoAirdropTitle": "Test ağı demo tokenları",
+  "heroSub": "Doğrulanmış katılımcılar numara, erken giriş bonusu ve PEOPLE Blockchain Mainnet Beta aktivite puanları alır.",
+  "demoAirdropTitle": "Mainnet Beta demo tokenları",
   "demoAirdropReceived": "Alındı: 100 × 6 jeton",
   "demoAirdropPending": "Demo tokenlar seviye 1 doğrulamasından sonra otomatik gönderilir.",
   "demoAirdropClaiming": "Demo tokenlar gönderiliyor…",

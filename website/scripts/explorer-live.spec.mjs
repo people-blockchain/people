@@ -28,11 +28,11 @@ test('Cosmos EVM explorer streams blocks over WebSocket, preserves rows offline 
   });
   await page.goto('/explorer');
   await expect(page.getByRole('link', { name: '#10', exact: true })).toBeVisible();
-  await expect(page.getByTestId('network-status')).toContainText('Testnet');
+  await expect(page.getByTestId('network-status')).toContainText('PEOPLE Mainnet Beta');
   await expect(page.getByTestId('people-loader')).toHaveCount(0);
   // Covers the former four-second phase reset, even if no new block arrives.
   await page.waitForTimeout(4500);
-  await expect(page.getByTestId('network-status')).toContainText('Testnet');
+  await expect(page.getByTestId('network-status')).toContainText('PEOPLE Mainnet Beta');
   socket.send(JSON.stringify({ method: 'eth_subscription', params: {
     subscription: 'subscription', result: { number: '0xb' },
   } }));
@@ -43,6 +43,6 @@ test('Cosmos EVM explorer streams blocks over WebSocket, preserves rows offline 
   await expect(page.getByTestId('network-status')).toContainText(/unavailable/i);
   await expect(page.getByRole('link', { name: '#11', exact: true })).toBeVisible();
   await expect(page.getByRole('link', { name: '#15', exact: true })).toBeVisible();
-  await expect(page.getByTestId('network-status')).toContainText('Testnet');
+  await expect(page.getByTestId('network-status')).toContainText('PEOPLE Mainnet Beta');
   expect(httpLists).toEqual([]);
 });

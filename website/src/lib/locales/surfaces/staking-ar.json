@@ -1,9 +1,9 @@
 {
-  "tag": "التكديس على الشبكة التجريبية",
+  "tag": "التكديس على PEOPLE Mainnet Beta",
   "title": "التكديس",
-  "lead": "فوّض PPL تجريبية إلى مُصادق، واكسب حصة من المكافآت، وساهم في تأمين الشبكة التجريبية PEOPLE Blockchain (people_97401-1).",
-  "networkBadge": "الشبكة التجريبية PEOPLE Blockchain · السلسلة 97401",
-  "notReady": "التكديس غير نشط بعد على هذه الشبكة التجريبية — لم يُفعَّل عقد التكديس على السلسلة. عد لاحقًا.",
+  "lead": "فوّض PPL تجريبية إلى مُصادق، واكسب حصة من المكافآت، وساهم في تأمين PEOPLE Blockchain Mainnet Beta (people_97401-1).",
+  "networkBadge": "PEOPLE Blockchain Mainnet Beta · السلسلة 97401",
+  "notReady": "التكديس غير نشط بعد على هذه PEOPLE Mainnet Beta — لم يُفعَّل عقد التكديس على السلسلة. عد لاحقًا.",
   "connectPrompt": "اربط محفظتك للتفويض وطلب المكافآت ورؤية تكديسك.",
   "validatorsTitle": "المُصادقون",
   "validatorsEmpty": "لم يُعثر على مُصادقين.",

@@ -2,7 +2,7 @@
   "title": "Örnek sözleşme şablonları",
   "lead": "Okumaya ve dağıtmaya hazır örnek sözleşmeler. Kaynak kodu inceleyin, ardından bağlı cüzdanınızdan doğrudan dağıtın.",
   "notDeployed": "Henüz dağıtılmadı",
-  "testnetAddress": "Test ağı adresi",
+  "testnetAddress": "Mainnet Beta adresi",
   "viewSource": "Kaynak kodu görüntüle",
   "hideSource": "Kaynak kodu gizle",
   "copy": "Kopyala",

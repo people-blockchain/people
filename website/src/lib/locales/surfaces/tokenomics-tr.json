@@ -5,7 +5,7 @@
   "banner": "Ön çalışma — topluluk yönetimi oylamasına tabidir.",
   "supplyTitle": "Sabit arz",
   "supplyBody": "Sabit arz: 1.000.000.000 PPL (bir milyar). Yıl 1–4: %0 enflasyon — planlı açılımlar dışında yeni coin yok. 5. yıldan itibaren ek emisyon yılda en fazla %2 ve yalnızca topluluk oyuyla.",
-  "testnetNote": "İç test ağı deneyler için 1M PPL premine kullandı. Devredilmez — PEOPLE Mainnet Beta muhasebesi sıfırdan başlar.",
+  "testnetNote": "İç Mainnet Beta deneyler için 1M PPL premine kullandı. Devredilmez — PEOPLE Mainnet Beta muhasebesi sıfırdan başlar.",
   "allocationTitle": "Genesis dağılımı",
   "allocationLead": "Lansmanda altı havuz. Dokunun veya üzerine gelin: pay, miktar ve açılış yolu.",
   "bucketLabels": {
@@ -45,7 +45,7 @@
   "feeLead": "PEOPLE’daki her protokol ücreti onaylı Model A’yı izler:",
   "feeNote": "Her protokol ücreti: %30 doğrulayıcı, %25 topluluk havuzu, %20 hazine, %10 likidite, %15 Growth, %0 yakım.",
   "buybackTitle": "Geri alımlar",
-  "buybackBody": "jeton ve NFT lansman ücretlerinin %100'ü (USDC/USDT) halka açık PPL geri alımlarına gider. StableFeeGateway sözleşmesi test ağı'te uygulanmış ve dağıtılmıştır: her stablecoin lansman ücreti halka açık geri alım alıcısına gider. Ağ ücretlerinin %30'u halka açık PPL geri alımlarına gider (hazine %20 + likidite %10). Ağ ücretlerinin kalan %70'i doğrulayıcılara (%30), topluluk havuzuna (%25) ve Growth Pool'a (%15) gider — ve hepsi nihayetinde katılımcılara geri döner. Geri alınan PPL daha sonra 2/3 hazine çoklu imza'i tarafından 30/25/20/10/15 olarak bölünür — bu bölünme yayınlanmış bir çoklu imza politikasıdır, zincir üzerinde uygulanan bir kural değildir.",
+  "buybackBody": "jeton ve NFT lansman ücretlerinin %100'ü (USDC/USDT) halka açık PPL geri alımlarına gider. StableFeeGateway sözleşmesi Mainnet Beta'da uygulanmış ve dağıtılmıştır: her stablecoin lansman ücreti halka açık geri alım alıcısına gider. Ağ ücretlerinin %30'u halka açık PPL geri alımlarına gider (hazine %20 + likidite %10). Ağ ücretlerinin kalan %70'i doğrulayıcılara (%30), topluluk havuzuna (%25) ve Growth Pool'a (%15) gider — ve hepsi nihayetinde katılımcılara geri döner. Geri alınan PPL daha sonra 2/3 hazine çoklu imza'i tarafından 30/25/20/10/15 olarak bölünür — bu bölünme yayınlanmış bir çoklu imza politikasıdır, zincir üzerinde uygulanan bir kural değildir.",
   "contractsTitle": "Sözleşme adresleri",
   "contractsLead": "Her adres, sözleşme oluşturulduğunda burada yayımlanır — yer tutucu yok.",
   "contractRows": [

@@ -25,7 +25,7 @@ status: public-draft
 | Phí mạng bị đốt cháy | **0%** — mỗi phí được chia sẻ |
 | Ai kiếm được phần thưởng | **Những con người được xác minh** (số điện thoại Telegram hoặc Human Passport) |
 | Tài trợ | **Tự trợ cấp.** Không VC. Không phân bổ nhà đầu tư. |
-| Mạng hôm nay | Mạng thử nghiệm công cộng **mạng thử nghiệm** — Cosmos EVM, mã chuỗi `people_97401-1` / EVM `97401` |
+| Mạng hôm nay | PEOPLE Mainnet Beta **PEOPLE Mainnet Beta** — Cosmos EVM, mã chuỗi `people_97401-1` / EVM `97401` |
 
 ---
 
@@ -53,11 +53,11 @@ Những gì bạn có thể làm mà không cần mã:
 
 | Công cụ | Nó làm gì | Trạng thái |
 |---|---|---|
-| **mã thông báo không cần mã** | Tên, mã, hình ảnh, nguồn cung. mã thông báo ra mắt trên đường cong định giá riêng; giao dịch đầu tiên đặt giá. 10% nguồn cung vào quỹ cộng đồng của mã thông báo khi ra mắt (thêm tới ~17% từ phần còn lại chưa bán trên đường cong nếu người tạo chọn); cổ phần người tạo mở khóa dần trong 180 ngày. | Hoạt động trên mạng thử nghiệm |
-| **Thẻ câu lạc bộ NFT** | Thẻ thành viên cho một câu lạc bộ, một quán cà phê hoặc một cộng đồng — một cho mỗi thành viên, với hình ảnh bạn tải lên hoặc tạo. | Hoạt động trên mạng thử nghiệm |
-| **Gây quỹ** | Thu thập sự hỗ trợ cho một dự án với các mẫu hợp đồng được xem xét: ký quỹ, phân bổ, quyết định có trọng số mã thông báo. Cộng đồng của bạn mua vào trên đường cong, do đó nhu cầu đặt giá — không phải một vòng riêng tư. | Hoạt động trên mạng thử nghiệm |
-| **Hợp đồng AI** | Mô tả một hợp đồng thông minh bằng từ thường. Nó được lắp ráp từ các mẫu OpenZeppelin và bạn thấy kết quả trước khi triển khai. | Hoạt động trên mạng thử nghiệm |
-| **Agent AI Cộng đồng** | Agent làm việc cho một nhóm: ví tiền cộng đồng dựa trên Safe với giới hạn chi tiêu, danh sách trắng và đóng băng khẩn cấp. Các tham số chỉ thay đổi theo quyết định mã thông báo; mỗi hành động đều hiển thị trong trình khám phá. | Mạng thử nghiệm: 1 agent cộng đồng đang hoạt động |
+| **mã thông báo không cần mã** | Tên, mã, hình ảnh, nguồn cung. mã thông báo ra mắt trên đường cong định giá riêng; giao dịch đầu tiên đặt giá. 10% nguồn cung vào quỹ cộng đồng của mã thông báo khi ra mắt (thêm tới ~17% từ phần còn lại chưa bán trên đường cong nếu người tạo chọn); cổ phần người tạo mở khóa dần trong 180 ngày. | Hoạt động trên PEOPLE Mainnet Beta |
+| **Thẻ câu lạc bộ NFT** | Thẻ thành viên cho một câu lạc bộ, một quán cà phê hoặc một cộng đồng — một cho mỗi thành viên, với hình ảnh bạn tải lên hoặc tạo. | Hoạt động trên PEOPLE Mainnet Beta |
+| **Gây quỹ** | Thu thập sự hỗ trợ cho một dự án với các mẫu hợp đồng được xem xét: ký quỹ, phân bổ, quyết định có trọng số mã thông báo. Cộng đồng của bạn mua vào trên đường cong, do đó nhu cầu đặt giá — không phải một vòng riêng tư. | Hoạt động trên PEOPLE Mainnet Beta |
+| **Hợp đồng AI** | Mô tả một hợp đồng thông minh bằng từ thường. Nó được lắp ráp từ các mẫu OpenZeppelin và bạn thấy kết quả trước khi triển khai. | Hoạt động trên PEOPLE Mainnet Beta |
+| **Agent AI Cộng đồng** | Agent làm việc cho một nhóm: ví tiền cộng đồng dựa trên Safe với giới hạn chi tiêu, danh sách trắng và đóng băng khẩn cấp. Các tham số chỉ thay đổi theo quyết định mã thông báo; mỗi hành động đều hiển thị trong trình khám phá. | PEOPLE Mainnet Beta: 1 agent cộng đồng đang hoạt động |
 
 ---
 
@@ -71,15 +71,15 @@ Những gì bạn có thể làm mà không cần mã:
 | EVM mã chuỗi | `97401` |
 | Đồng tiền asli | PPL (denom cơ sở `appl`, 18 chữ số thập phân) |
 | Tiền tố địa chỉ | `people1…` (và cùng một tài khoản như `0x…` trong EVM) |
-| Trạng thái mạng | Mạng thử nghiệm công khai đang chạy; PEOPLE Mainnet Beta mở vào ngày 10 tháng 12 năm 2026 |
+| Trạng thái mạng | PEOPLE Mainnet Beta đang chạy; PEOPLE Mainnet Beta mở vào ngày 10 tháng 12 năm 2026 |
 
-**Trình xác thực.** Các trình xác thực chạy mạng và được trả tiền từ nhóm xác thực được phân bổ trước cộng với 30% của mỗi phí mạng. Các trình xác thực mạng thử nghiệm chạy cho mục đích thử nghiệm; mở xác thực và cược cho công chúng là một giai đoạn lộ trình sau này.
+**Trình xác thực.** Các trình xác thực chạy mạng và được trả tiền từ nhóm xác thực được phân bổ trước cộng với 30% của mỗi phí mạng. Các trình xác thực PEOPLE Mainnet Beta chạy cho mục đích thử nghiệm; mở xác thực và cược cho công chúng là một giai đoạn lộ trình sau này.
 
 **Xác minh — một bài kiểm tra rằng bạn là một người.** Miễn phí, làm một lần:
 
 - **Cấp 1 — Telegram:** chia sẻ số điện thoại của bạn một lần trong bot Telegram của chúng tôi. Một số cho mỗi nhà sáng lập. Kiếm được 50% điểm cơ sở.
 - **Cấp 2 — Human Passport:** xác minh với Human Passport. Kiếm được 100% điểm cơ sở.
-- **Không xác minh, không có điểm.** Không có điểm nhà sáng lập trên mạng thử nghiệm và không có phần thưởng PPL cá nhân trên mạng chính mà không có nó.
+- **Không xác minh, không có điểm.** Không có điểm nhà sáng lập trên PEOPLE Mainnet Beta và không có phần thưởng PPL cá nhân trên mạng chính mà không có nó.
 
 ---
 
@@ -117,7 +117,7 @@ Mỗi phí giao thức, bao gồm phí phân số, được chia theo cách tư�
 
 **Mua lại.** Cổ phần của kho tài sản (20%) và tính thanh khoản (10%) được sử dụng cho các mua lại PPL công cộng. Không có gì bị đốt cháy để giả lập hiếm — phí quay trở lại mạng và con người của nó.
 
-**Phí khởi chạy mã thông báo.** Hoạt động trên mạng thử nghiệm: các nhà máy đã triển khai vẫn thu phí cố định bằng PPL — 1,045005 PPL để ra mắt mã thông báo và 2,925 PPL để đúc NFT. Kế hoạch đã được phê duyệt là mức phí cố định **5 USD cho mỗi lần ra mắt mã thông báo và 10 USD cho mỗi lần đúc NFT**, trả bằng PPL, USDT hoặc USDC, với ưu đãi 20% khi trả bằng PPL theo giá TWAP. Tùy chọn stablecoin và ưu đãi TWAP chưa có trong mã đã triển khai. 100% phí khởi chạy được chuyển vào quỹ mua lại PPL công khai, và PPL mua lại được chia 30/25/20/10/15 bởi đa chữ ký của ngân khố, giống như mọi lần mua lại khác.
+**Phí khởi chạy mã thông báo.** Hoạt động trên PEOPLE Mainnet Beta: các nhà máy đã triển khai vẫn thu phí cố định bằng PPL — 1,045005 PPL để ra mắt mã thông báo và 2,925 PPL để đúc NFT. Kế hoạch đã được phê duyệt là mức phí cố định **5 USD cho mỗi lần ra mắt mã thông báo và 10 USD cho mỗi lần đúc NFT**, trả bằng PPL, USDT hoặc USDC, với ưu đãi 20% khi trả bằng PPL theo giá TWAP. Tùy chọn stablecoin và ưu đãi TWAP chưa có trong mã đã triển khai. 100% phí khởi chạy được chuyển vào quỹ mua lại PPL công khai, và PPL mua lại được chia 30/25/20/10/15 bởi đa chữ ký của ngân khố, giống như mọi lần mua lại khác.
 
 ---
 
@@ -125,7 +125,7 @@ Mỗi phí giao thức, bao gồm phí phân số, được chia theo cách tư�
 
 **Trở thành một trong triệu người đầu tiên được xác minh.** Nhận một số nhà sáng lập, mời bạn bè và kiếm được điểm khi *họ* làm những điều thực sự trên mạng.
 
-**Điểm đến từ những hành động thực sự, không phải đăng ký.** Bạn chỉ kiếm được điểm mời sau khi người mời của bạn đã xác minh, tạo ví và thực hiện ít nhất một hành động mạng thử nghiệm thực sự (hoán đổi, nhóm thanh khoản, NFT đúc, khởi chạy mã thông báo hoặc bỏ phiếu quản trị). Chỉ đăng ký = 0.
+**Điểm đến từ những hành động thực sự, không phải đăng ký.** Bạn chỉ kiếm được điểm mời sau khi người mời của bạn đã xác minh, tạo ví và thực hiện ít nhất một hành động PEOPLE Mainnet Beta thực sự (hoán đổi, nhóm thanh khoản, NFT đúc, khởi chạy mã thông báo hoặc bỏ phiếu quản trị). Chỉ đăng ký = 0.
 
 **Làm thế nào điểm trở thành PPL:**
 
@@ -143,7 +143,7 @@ Mỗi phí giao thức, bao gồm phí phân số, được chia theo cách tư�
 
 | Giai đoạn | Điều gì xảy ra | Cổng |
 |---|---|---|
-| **Mùa 0 — Mạng thử nghiệm công cộng** | Ví, xác minh, khởi chạy mã thông báo, thẻ NFT, hoán đổi, điểm Triệu nhà sáng lập. | Bây giờ |
+| **Mùa 0 — PEOPLE Mainnet Beta** | Ví, xác minh, khởi chạy mã thông báo, thẻ NFT, hoán đổi, điểm Triệu nhà sáng lập. | Bây giờ |
 | **PEOPLE Mainnet Beta + bán PPL** | PEOPLE Mainnet Beta mở vào ngày 10 tháng 12 năm 2026: bạn thanh toán bằng USDC hoặc USDT trên Base (PplCurveHub) và PPL được ghi có ngay trên PEOPLE Mainnet Beta. Tham số công bố (đường cong mũ từ **$0.005**/PPL, tối đa **100M PPL** trên đường cong, ngưỡng tốt nghiệp **$4M**) trên `/buy`. Chuyển khoản giữa mọi người mở sau khoảng 1.000 người tham gia đã xác minh. | 10 tháng 12 năm 2026 · PplCurveHub trên Base và đa chữ ký nhận tiền được công bố |
 | **Cược & trình xác thực** | Cược và tham gia trình xác thực mở ra ngoài dự án. | Sau mạng chính |
 
@@ -174,7 +174,7 @@ Không có ngày được hứa hẹn. Mỗi giai đoạn bắt đầu khi cổn
 
 - **Không cam kết lợi tức.** PPL, điểm và phần thưởng không phải là một sản phẩm đầu tư. Không có gì ở đây hứa lợi nhuận, năng suất hoặc lợi tức.
 - **Giá có thể xuống số không.** Giá mã thông báo có thể đi lên, xuống hoặc về không.
-- **Mạng thử nghiệm không phải mạng chính.** Các mã thông báo mạng thử nghiệm và số dư không có giá trị. Điểm là một bản ghi của hoạt động, không phải một bảo đảm thanh toán.
+- **PEOPLE Mainnet Beta không phải mạng chính.** Các mã thông báo PEOPLE Mainnet Beta và số dư không có giá trị. Điểm là một bản ghi của hoạt động, không phải một bảo đảm thanh toán.
 - **Mọi thứ đều sơ bộ.** Các số liệu, lịch trình và quy tắc có thể thay đổi trước mạng chính và được tùy thuộc vào quản trị cộng đồng.
 - **Rủi ro công nghệ.** Phần mềm có thể có lỗi. Kiểm toán làm giảm rủi ro; nó không loại bỏ nó.
 - **Quy định.** Quy tắc khác nhau theo quốc gia và có thể thay đổi. Tham số bán PPL được công bố trên `/buy` (đường cong từ **$0.005**/PPL); mua hàng vẫn tắt cho đến khi hub được triển khai. Để mua cần một lần xác minh con người miễn phí (Telegram hoặc Human Passport); không thu thập giấy tờ tùy thân (KYC).
@@ -224,5 +224,5 @@ Chỉ các sự kiện công cộng có thể xác minh về các mạng khác. 
 - **Bán PPL cộng đồng** dùng đường cong mũ công bố trên `/buy` (bắt đầu **$0.005**/PPL; giá và giới hạn công khai; mua tắt đến khi có hub). Để mua cần một lần xác minh con người miễn phí (Telegram hoặc Human Passport); không thu thập giấy tờ tùy thân (KYC).
 - Bảo mật: Được các mô hình AI xem xét: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (do đội ngũ dự án chạy). Đây không phải là kiểm toán bảo mật. Chưa có kiểm toán độc lập bên ngoài.; bug thưởng on every page.
 - đa chữ ký. Kho bạc phí mạng: một đa chữ ký 2/3 trên mạng PEOPLE. Tiền bán: đa chữ ký của dự án trên Base; địa chỉ và ngưỡng chữ ký được công bố trước khi mở bán.
-- Nếu đường cong của một mã thông báo không bán hết trong **180 ngày** kể từ khi ra mắt, bất kỳ ai cũng có thể kết thúc nó và các mã thông báo chưa bán sẽ vào quỹ cộng đồng của mã thông báo đó. Đường cong bán hết vẫn chuyển sang thanh khoản như trước. (Đang chạy trên mạng thử nghiệm.)
+- Nếu đường cong của một mã thông báo không bán hết trong **180 ngày** kể từ khi ra mắt, bất kỳ ai cũng có thể kết thúc nó và các mã thông báo chưa bán sẽ vào quỹ cộng đồng của mã thông báo đó. Đường cong bán hết vẫn chuyển sang thanh khoản như trước. (Đang chạy trên PEOPLE Mainnet Beta.)
 - Đợt bán kéo dài đến khi bán hết (đường cong đóng khi gom đủ $4M) hoặc 24 tháng kể từ ngày mở, tùy mốc nào đến trước. Không gia hạn. PPL chưa bán sẽ chuyển vào Community Pool. Không hoàn tiền: mọi giao dịch mua đều là cuối cùng.

@@ -1,7 +1,7 @@
 {
   "eyebrow": "Million Gründer · Saison 1",
   "heroTitle": "Sei einer der ersten Million Menschen, die eine Blockchain für alle bauen.",
-  "heroSub": "Kein Code, keine Krypto-Kenntnisse. Holen Sie sich Ihre Gründernummer, laden Sie Freunde ein und verdienen Sie Punkte, wenn sie Tokens, NFT und Clubkarten im PEOPLE-Testnetz starten.",
+  "heroSub": "Kein Code, keine Krypto-Kenntnisse. Holen Sie sich Ihre Gründernummer, laden Sie Freunde ein und verdienen Sie Punkte, wenn sie Tokens, NFT und Clubkarten im PEOPLE Mainnet Beta starten.",
   "ctaClaim": "Meine Gründernummer beanspruchen",
   "ctaHow": "So funktioniert's",
   "disclaimer": "Vorläufig. Punkte, Sätze und Saisonbudget können sich vor PEOPLE Mainnet Beta ändern. Kein Einkommensversprechen.",
@@ -9,7 +9,7 @@
   "stripGoal": "Ziel",
   "cardFounder": "Gründer",
   "cardNumberPlaceholder": "Wird bei 1.000 Wallets enthüllt",
-  "cardNetwork": "PEOPLE-Testnetz",
+  "cardNetwork": "PEOPLE-Mainnet-Beta",
   "cardFlipHint": "Tippen zum Umdrehen",
   "cardBackTitle": "Ihre Gründerkarte",
   "cardBackLines": [
@@ -51,8 +51,8 @@
       "bodyCloud": "Melden Sie sich mit E-Mail an und verknüpfen Sie Ihre PEOPLE-Wallet mit wenigen Taps."
     },
     {
-      "title": "Eine Testnetz-Aktion ausführen",
-      "body": "Ein Tausch, ein NFT-Mint oder ein Token-Launch im PEOPLE-Testnetz."
+      "title": "Eine Mainnet Beta-Aktion ausführen",
+      "body": "Ein Tausch, ein NFT-Mint oder ein Token-Launch im PEOPLE Mainnet Beta."
     }
   ],
   "inviteLine": "Freunde einladen: Sie verdienen, wenn SIE Schritt 3 machen.",
@@ -84,13 +84,13 @@
       "body": "Bis genug verifizierte Gründer da sind, entscheidet die 2-von-3-Mehrfachsignatur über Batches und Timing. Danach gehen Entscheidungen an die DAO-Abstimmung der gPPL-Inhaber."
     }
   ],
-  "gpplNote": "Testnetz: gPPL hat keinen Preis und ist kein Einkommen. Der Betrag pro Gründer wird pro Batch bekannt gegeben.",
+  "gpplNote": "Mainnet Beta: gPPL hat keinen Preis und ist kein Einkommen. Der Betrag pro Gründer wird pro Batch bekannt gegeben.",
   "activeEyebrow": "Wer als aktiv zählt",
   "activeTitle": "Alle drei, sonst zählt es nicht",
   "activeChecklist": [
     "Verifiziert (Telegram-Telefon oder Human Passport)",
     "Wallet erstellt",
-    "Mindestens 1 echte Testnetz-Aktion"
+    "Mindestens 1 echte Mainnet Beta-Aktion"
   ],
   "activeActionsHint": "Echte Aktionen: Tausch, Delegation, Liquiditätspool, NFT-Mint, Token-Launch, Protokoll-Abstimmungen. Likes und Follows zählen nicht.",
   "signupZero": "Nur Anmeldung = 0",
@@ -101,7 +101,7 @@
   "build": [
     {
       "title": "Token starten",
-      "body": "Name, Kürzel, Vorrat — ein kurzes Formular, kein Code. Geht live im Testnetz.",
+      "body": "Name, Kürzel, Vorrat — ein kurzes Formular, kein Code. Geht live in PEOPLE Mainnet Beta.",
       "href": "/create/token",
       "cta": "Token starten"
     },
@@ -118,7 +118,7 @@
       "cta": "Vorlagen öffnen"
     }
   ],
-  "buildTestnet": "PEOPLE-Testnetz öffnen",
+  "buildTestnet": "PEOPLE Mainnet Beta öffnen",
   "ranksEyebrow": "Früheinstieg",
   "ranksTitle": "Frühere Gründer erhalten einen höheren Multiplikator",
   "ranksHint": "Gilt für Aktivitätspunkte des Inhabers der Gründernummer. Vorläufig.",
@@ -154,7 +154,7 @@
   "faq": [
     {
       "q": "Ist das ein Einkommensversprechen?",
-      "a": "Nein. Alles hier ist vorläufig: Punkte, PPL-pro-Punkt-Satz und Saisonbudget können sich vor PEOPLE Mainnet Beta ändern. Punkte sind Aufzeichnung echter Aktivität im Testnetz, keine Auszahlungsgarantie."
+      "a": "Nein. Alles hier ist vorläufig: Punkte, PPL-pro-Punkt-Satz und Saisonbudget können sich vor PEOPLE Mainnet Beta ändern. Punkte sind Aufzeichnung echter Aktivität in PEOPLE Mainnet Beta, keine Auszahlungsgarantie."
     },
     {
       "q": "Warum nur 2 Ebenen?",
@@ -162,11 +162,11 @@
     },
     {
       "q": "Wer zählt als aktiv?",
-      "a": "Wer verifiziert hat (Telegram-Telefon oder Human Passport), eine Wallet hat und mindestens eine echte Testnetz-Aktion ausgeführt hat: Tausch, Delegation, Pool, NFT, Token-Launch oder Protokoll-Abstimmungen. Allein die Anmeldung bringt nichts."
+      "a": "Wer verifiziert hat (Telegram-Telefon oder Human Passport), eine Wallet hat und mindestens eine echte Mainnet Beta-Aktion ausgeführt hat: Tausch, Delegation, Pool, NFT, Token-Launch oder Protokoll-Abstimmungen. Allein die Anmeldung bringt nichts."
     },
     {
       "q": "Wann kann ich verkaufen?",
-      "a": "Nicht im Testnetz. Nach Live-Gang der Hauptnetz-Verteilung sind 10% Ihres gutgeschriebenen PPL sofort liquid und 90% werden wöchentlich über 52 Wochen freigeschaltet. In den ersten 30 Hauptnetz-Tagen gilt eine Frühverkaufsgebühr, fallend von 10% auf 0%."
+      "a": "Nicht in PEOPLE Mainnet Beta. Nach Live-Gang der Hauptnetz-Verteilung sind 10% Ihres gutgeschriebenen PPL sofort liquid und 90% werden wöchentlich über 52 Wochen freigeschaltet. In den ersten 30 Hauptnetz-Tagen gilt eine Frühverkaufsgebühr, fallend von 10% auf 0%."
     },
     {
       "q": "Was wenn der Pool leer ist?",

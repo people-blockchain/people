@@ -30,16 +30,16 @@ export function buildLlmsTxt(): string {
 - ${SITE_URL}/tokenomics — ${tokenomics.lead}
 - ${SITE_URL}/help — Short answer-first FAQ linked to docs, fees, wallet and the sale.
 - ${SITE_URL}/litepaper — Product overview, roadmap and risks (localized).
-- ${SITE_URL}/founders — Participation program and referrals (testnet points; not investment).
+- ${SITE_URL}/founders — Participation program and referrals (activity points; not investment).
 - ${SITE_URL}/bounty — Partner / growth program overview and tasks.
-- ${SITE_URL}/docs — Participant documentation for the public testnet and planned Mainnet Beta.
+- ${SITE_URL}/docs — Participant documentation for PEOPLE Mainnet Beta.
 
 ## PPL sale FAQ (from /buy)
 ${buyFaq}
 
 ## Policies
-- Testnet tokens and demo balances are not income. See risk sections on /buy and /tokenomics.
-- The 10 December 2026 opening is PEOPLE Mainnet Beta (mainnet at an early stage), not a testnet.
+- Test tokens and demo balances are not income. See risk sections on /buy and /tokenomics.
+- The 10 December 2026 opening is PEOPLE Mainnet Beta: the real mainnet at an early stage. "Beta" means early limits; person-to-person transfers open after about 1,000 verified people.
 - Canonical origin: ${SITE_URL}
 `;
 }

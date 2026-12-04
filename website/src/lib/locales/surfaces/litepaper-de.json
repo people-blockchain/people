@@ -11,7 +11,7 @@
   "versionLabel": "Version",
   "changelogTitle": "Änderungsprotokoll",
   "changelogInitial": "Erstveröffentlichung",
-  "changelogAgentLive": "Community-Agent Nr. 1 ist im Testnetz live (CommunityAgentWallet v2 mit gleitenden Tages-/Wochenlimits und sofortigem Einfrieren durch den Guardian).",
+  "changelogAgentLive": "Community-Agent Nr. 1 ist in PEOPLE Mainnet Beta live (CommunityAgentWallet v2 mit gleitenden Tages-/Wochenlimits und sofortigem Einfrieren durch den Guardian).",
   "heroStat": {
     "supplyLabel": "PPL, feste Versorgung",
     "communityLabel": "von jedem gestarteten Token für seine Community",
@@ -45,7 +45,7 @@
     "roadmapNowBadge": "Jetzt",
     "roadmapStages": [
       {
-        "title": "Season 0 · Öffentliches Testnetz",
+        "title": "Season 0 · PEOPLE Mainnet Beta",
         "body": "Wallets, Verifizierung, Token-Starts, NFT-Karten, Tausch, Million Gründer-Punkte.",
         "gate": "Jetzt"
       },

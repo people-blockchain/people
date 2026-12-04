@@ -5,7 +5,7 @@
   "banner": "Vorläufig — Gegenstand einer Community-Protokollsteuerung-Abstimmung.",
   "supplyTitle": "Festes Angebot",
   "supplyBody": "Festes Angebot: 1.000.000.000 PPL (eine Milliarde). Jahre 1–4: 0 % Inflation — keine neuen Coins außerhalb der Freigabepläne. Ab Jahr 5 höchstens 2 % Emission pro Jahr nur per Community-Vote.",
-  "testnetNote": "Das interne Testnetz nutzte ein 1M-PPL-Premine für Experimente. Es wird nicht übernommen — die Buchführung der Hauptnetz-Beta startet bei null.",
+  "testnetNote": "Das interne Mainnet Beta nutzte ein 1M-PPL-Premine für Experimente. Es wird nicht übernommen — die Buchführung der Hauptnetz-Beta startet bei null.",
   "allocationTitle": "Genesis-Zuteilung",
   "allocationLead": "Sechs Buckets beim Start. Tippen oder Hover zeigt Anteil, Menge und Freigabe.",
   "bucketLabels": {
@@ -45,7 +45,7 @@
   "feeLead": "Jede Protokollgebühr auf PEOPLE folgt der genehmigten Model A:",
   "feeNote": "Jede Protokollgebühr: 30 % Validatoren, 25 % Community-Pool, 20 % Treasury, 10 % Liquidität, 15 % Growth, 0 % verbrannt.",
   "buybackTitle": "Rückkäufe",
-  "buybackBody": "100% der Token- und NFT-Launch-Gebühren (USDC/USDT) fließen in öffentliche PPL-Rückkäufe. Der StableFeeGateway-Vertrag ist implementiert und im Testnetz bereitgestellt: Jede Stablecoin-Launch-Gebühr geht an den öffentlichen Rückkauf-Empfänger. 30% der Netzwerkgebühren fließen in öffentliche PPL-Rückkäufe (Treasury 20% + Liquidität 10%). Die verbleibenden 70% der Netzwerkgebühren gehen an Validatoren (30%), den Community Pool (25%) und den Growth Pool (15%) — und alles fließt letztendlich an die Teilnehmer zurück. Zurückgekaufte PPL werden dann vom 2-von-3-Treasury-Mehrfachsignatur im Verhältnis 30/25/20/10/15 aufgeteilt — diese Aufteilung ist eine veröffentlichte Mehrfachsignatur-Richtlinie, keine in der Kette erzwungene Regel.",
+  "buybackBody": "100% der Token- und NFT-Launch-Gebühren (USDC/USDT) fließen in öffentliche PPL-Rückkäufe. Der StableFeeGateway-Vertrag ist implementiert und in PEOPLE Mainnet Beta bereitgestellt: Jede Stablecoin-Launch-Gebühr geht an den öffentlichen Rückkauf-Empfänger. 30% der Netzwerkgebühren fließen in öffentliche PPL-Rückkäufe (Treasury 20% + Liquidität 10%). Die verbleibenden 70% der Netzwerkgebühren gehen an Validatoren (30%), den Community Pool (25%) und den Growth Pool (15%) — und alles fließt letztendlich an die Teilnehmer zurück. Zurückgekaufte PPL werden dann vom 2-von-3-Treasury-Mehrfachsignatur im Verhältnis 30/25/20/10/15 aufgeteilt — diese Aufteilung ist eine veröffentlichte Mehrfachsignatur-Richtlinie, keine in der Kette erzwungene Regel.",
   "contractsTitle": "Vertragsadressen",
   "contractsLead": "Jede Adresse wird hier veröffentlicht, sobald der Vertrag existiert — ohne Platzhalter.",
   "contractRows": [

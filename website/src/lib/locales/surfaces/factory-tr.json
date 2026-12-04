@@ -8,7 +8,7 @@
   "hub": {
     "tag": "KODSUZ OLUŞTURUCU",
     "title": "Kodsuz oluşturucu",
-    "subtitle": "jeton, NFT, emanet, kitle fonlaması, sade dilli sözleşmeler ve Lavka — genel test ağında zaten mevcut olan sihirbazlar.",
+    "subtitle": "jeton, NFT, emanet, kitle fonlaması, sade dilli sözleşmeler ve Lavka — genel Mainnet Beta'da zaten mevcut olan sihirbazlar.",
     "tokenCta": "jeton başlat",
     "nftCta": "NFT bas",
     "contractCta": "Sözleşme oluştur",
@@ -19,7 +19,7 @@
     "crowdfundLead": "Örnek kitle fonlama şablonu: bir hedef belirle ve PPL veya bir test stablecoin ile topla.",
     "lavkaLead": "Yerel mağazalar için sadakat kartları ve satıcı emaneti.",
     "statusUnavailable": "Ağ geçici olarak kullanılamıyor",
-    "statusTestnet": "Test ağı"
+    "statusTestnet": "Mainnet Beta"
   },
   "token": {
     "title": "jeton oluştur",

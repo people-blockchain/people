@@ -1,7 +1,7 @@
 {
   "tag": "FUNDADORES",
   "title": "Un millón de fundadores",
-  "lead": "Únete a un millón de personas verificadas que construyen PEOPLE Blockchain antes de PEOPLE Mainnet Beta. Tu número de fundador y los puntos de actividad se registran hoy en la red de prueba.",
+  "lead": "Únete a un millón de personas verificadas que construyen PEOPLE Blockchain antes de PEOPLE Mainnet Beta. Tu número de fundador y los puntos de actividad se registran hoy en la PEOPLE Mainnet Beta.",
   "preliminaryBanner": "Preliminar: los pesos de puntos, multiplicadores y límites diarios pueden cambiar antes de PEOPLE Mainnet Beta.",
   "counterLabel": "Fundadores verificados",
   "goalLabel": "Meta antes de PEOPLE Mainnet Beta",
@@ -56,13 +56,13 @@
     },
     {
       "id": "swap",
-      "label": "Intercambiar en la red de prueba PEOPLE Blockchain (97401), mín. {{swapMin}} PPL",
+      "label": "Intercambiar en PEOPLE Mainnet Beta Blockchain (97401), mín. {{swapMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
     {
       "id": "stake",
-      "label": "Delegar PPL en la red de prueba de PEOPLE Blockchain (nueva delegación), mín. {{stakeMin}} PPL",
+      "label": "Delegar PPL en la PEOPLE Mainnet Beta de PEOPLE Blockchain (nueva delegación), mín. {{stakeMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
@@ -134,18 +134,18 @@
   "visibilityError": "No se pudo guardar.",
   "loading": "Cargando…",
   "discoverCta": "Feed de proyectos",
-  "swapCta": "Intercambiar en la red de prueba",
+  "swapCta": "Intercambiar en la PEOPLE Mainnet Beta",
   "createTokenCta": "Lanzar un token",
   "refresh": "Actualizar",
   "live": "En vivo",
   "mainnetRulesTitle": "Reglas de recompensa en la red principal (preliminar)",
-  "mainnetRulesPoh": "Sin prueba de humanidad no se acumula nada: ni puntos de fundador en la red de prueba ni recompensas personales en PPL en la red principal hasta que la cuenta esté verificada y la cartera vinculada.",
+  "mainnetRulesPoh": "Sin prueba de humanidad no se acumula nada: ni puntos de fundador en la PEOPLE Mainnet Beta ni recompensas personales en PPL en la red principal hasta que la cuenta esté verificada y la cartera vinculada.",
   "mainnetRulesVestingTitle": "Desbloqueo de la recompensa personal",
   "mainnetRulesVestingBullets": [
     "El primer día de la red principal se desbloquea el 10% de tu recompensa personal convertida (solo fundadores verificados).",
     "El 90% restante se desbloquea en tramos semanales iguales durante exactamente 12 meses.",
     "Cada mes natural necesitas al menos una acción válida en cadena o en Feed de proyectos. Si un mes pasa sin actividad, el desbloqueo semanal se pausa hasta que vuelvas; las semanas perdidas no se adelantan.",
-    "Los puntos de la red de prueba son aparte; estas reglas aplican al PPL en la red principal."
+    "Los puntos de la PEOPLE Mainnet Beta son aparte; estas reglas aplican al PPL en la red principal."
   ],
   "mainnetRulesSaleFeeTitle": "Comisión por venta temprana (primeros 30 días de la red principal)",
   "mainnetRulesSaleFeeBody": "Al vender PPL desbloqueado en los primeros 30 días tras el lanzamiento, se retiene una comisión en PPL: 10% el día uno, bajando linealmente a 0% el día 30. Va al pool de la comunidad.",
@@ -158,8 +158,8 @@
   "heroEyebrow": "STAND",
   "heroTitleWithNumber": "Sé fundador n.º {{n}} antes de PEOPLE Mainnet Beta",
   "heroTitleFallback": "Sé de los primeros fundadores antes de PEOPLE Mainnet Beta",
-  "heroSub": "Las personas verificadas obtienen su número, bonificación por entrada temprana y puntos de actividad en la red de prueba de PEOPLE Blockchain.",
-  "demoAirdropTitle": "Tokens de demostración en la red de prueba",
+  "heroSub": "Las personas verificadas obtienen su número, bonificación por entrada temprana y puntos de actividad en la PEOPLE Mainnet Beta de PEOPLE Blockchain.",
+  "demoAirdropTitle": "Tokens de demostración en la PEOPLE Mainnet Beta",
   "demoAirdropReceived": "Recibido: 100 × 6 tokens",
   "demoAirdropPending": "Los tokens de demostración se envían automáticamente tras la verificación de nivel 1.",
   "demoAirdropClaiming": "Enviando tokens de demostración…",

@@ -304,7 +304,7 @@
       },
       {
         "label": "Jaringan publik",
-        "value": "Jaringan uji publik v2 sedang berjalan. PEOPLE Mainnet Beta dibuka 10 Desember 2026."
+        "value": "PEOPLE Mainnet Beta v2 sedang berjalan. PEOPLE Mainnet Beta dibuka 10 Desember 2026."
       }
     ],
     "caveat": ""
@@ -436,9 +436,9 @@
       },
       {
         "id": "jaringan uji",
-        "title": "JARINGAN UJI",
+        "title": "MAINNET BETA",
         "items": [
-          "Sebuah jaringan uji publik sedang berjalan.",
+          "Sebuah PEOPLE Mainnet Beta sedang berjalan.",
           "PEOPLE Mainnet Beta dibuka 10 Desember 2026; aset uji tidak memiliki nilai."
         ]
       },

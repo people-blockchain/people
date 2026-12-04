@@ -17,16 +17,16 @@ export const OG_IMAGE_BY_LANG: Partial<Record<Language, string>> = {
 
 const FOUNDERS_DESCRIPTION: Partial<Record<Language, string>> = {
   en: "Join the Founding 1,000 Vault. Seats are open now; roster and order stay sealed until 1,000 verified wallets lock in.",
-  ru: "Станьте одним из первых миллиона людей, строящих блокчейн для всех. Получите номер основателя, приглашайте друзей и зарабатывайте баллы в тестовой сети PEOPLE.",
-  es: "Únete al programa de fundadores: número de fundador, invitaciones y puntos en la red de prueba PEOPLE.",
-  pt: "Junte-se ao programa de fundadores: número de fundador, convites e pontos na rede de testes PEOPLE.",
-  fr: "Rejoignez le programme fondateurs : numéro, invitations et points sur le testnet PEOPLE.",
-  de: "Machen Sie beim Gründerprogramm mit: Gründernummer, Einladungen und Punkte im PEOPLE-Testnetz.",
-  it: "Unisciti al programma fondatori: numero, inviti e punti sulla rete di prova PEOPLE.",
-  tr: "Kurucu programına katılın: kurucu numarası, davetler ve PEOPLE test ağında puanlar.",
-  vi: "Tham gia chương trình người sáng lập: số thành viên, lời mời và điểm trên mạng thử nghiệm PEOPLE.",
-  id: "Ikuti program pendiri: nomor pendiri, undangan, dan poin di testnet PEOPLE.",
-  zh: "加入创始人计划：获得创始人编号、邀请好友并在 PEOPLE 测试网上赚取积分。",
+  ru: "Станьте одним из первых миллиона людей, строящих блокчейн для всех. Получите номер основателя, приглашайте друзей и зарабатывайте баллы в PEOPLE Mainnet Beta.",
+  es: "Únete al programa de fundadores: número de fundador, invitaciones y puntos en PEOPLE Mainnet Beta.",
+  pt: "Junte-se ao programa de fundadores: número de fundador, convites e pontos em PEOPLE Mainnet Beta.",
+  fr: "Rejoignez le programme fondateurs : numéro, invitations et points sur PEOPLE Mainnet Beta.",
+  de: "Machen Sie beim Gründerprogramm mit: Gründernummer, Einladungen und Punkte im PEOPLE Mainnet Beta.",
+  it: "Unisciti al programma fondatori: numero, inviti e punti su PEOPLE Mainnet Beta.",
+  tr: "Kurucu programına katılın: kurucu numarası, davetler ve PEOPLE Mainnet Beta'da puanlar.",
+  vi: "Tham gia chương trình người sáng lập: số thành viên, lời mời và điểm trên PEOPLE Mainnet Beta.",
+  id: "Ikuti program pendiri: nomor pendiri, undangan, dan poin di PEOPLE Mainnet Beta.",
+  zh: "加入创始人计划：获得创始人编号、邀请好友并在 PEOPLE Mainnet Beta 上赚取积分。",
   ar: "انضم إلى برنامج المؤسسين: رقم المؤسس والدعوات والنقاط على شبكة اختبار PEOPLE.",
 };
 

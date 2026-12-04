@@ -55,7 +55,7 @@ export const SITE_TITLE = homeTitle(NETWORK_NAME_EN);
 
 /** Meta description used by the root layout. */
 export const SITE_DESCRIPTION =
-  "PEOPLE — the blockchain for communities. Launch a token for your community: 10% of every new token goes to its community pool at launch, guaranteed (up to 27% in total). Public testnet, fees in PPL.";
+  "PEOPLE — the blockchain for communities. Launch a token for your community: 10% of every new token goes to its community pool at launch, guaranteed (up to 27% in total). PEOPLE Mainnet Beta, fees in PPL.";
 
 /** Open Graph / Twitter title shared by routes that do not override it. */
 export const SITE_OG_TITLE = SITE_TITLE;
@@ -67,7 +67,7 @@ export const SITE_OG_DESCRIPTION =
 /** Russian locale metadata equivalents — localized title leads. */
 export const SITE_TITLE_RU = homeTitle(NETWORK_NAME_BY_LANG.ru);
 export const SITE_DESCRIPTION_RU =
-  "PEOPLE — блокчейн для сообществ. Запустите токен для своего сообщества: 10% каждого нового токена гарантированно в пул сообщества (до 27% суммарно). Публичная тестовая сеть, комиссии в PPL.";
+  "PEOPLE — блокчейн для сообществ. Запустите токен для своего сообщества: 10% каждого нового токена гарантированно в пул сообщества (до 27% суммарно). PEOPLE Mainnet Beta, комиссии в PPL.";
 export const SITE_OG_TITLE_RU = SITE_TITLE_RU;
 export const SITE_OG_DESCRIPTION_RU =
   "Запустите токен для своего сообщества в PEOPLE. 10% каждого нового токена гарантированно в пул сообщества — до 27% суммарно.";

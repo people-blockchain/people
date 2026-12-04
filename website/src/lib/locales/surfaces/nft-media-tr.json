@@ -68,7 +68,7 @@
   "errNotCollection": "Bu adres bu fabrikanın oluşturduğu bir koleksiyon değil. Kontrol edin veya tek öğeye geçin.",
   "errInvalidAddress": "Geçerli bir 0x adresi girin.",
   "errFactoryMissing": "NFT fabrikası bu ağda henüz dağıtılmadı.",
-  "errWrongNetwork": "Cüzdanınız başka bir ağda. PEOPLE Blockchain test ağına geçip tekrar deneyin.",
+  "errWrongNetwork": "Cüzdanınız başka bir ağda. PEOPLE Blockchain Mainnet Betana geçip tekrar deneyin.",
   "errTimeout": "İşlem çok uzun sürüyor. Yeniden gönderilmedi; denetlemek için «Basıma devam et» seçeneğini kullanın.",
   "errUnknown": "Bir şeyler ters gitti. İki kez basım yapılmadı. Tekrar deneyin.",
   "errStableFeeUnavailable": "Stablecoin ödemesi geçici olarak kullanılamıyor. Lütfen PPL ile ödeyin.",

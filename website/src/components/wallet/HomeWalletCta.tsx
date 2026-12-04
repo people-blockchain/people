@@ -10,7 +10,7 @@ import { OpenSignInModalButton } from "@/components/wallet/OpenSignInModalButton
  * Homepage hero / footer: sign-in modal or /wallet when already connected.
  *
  * `label` overrides the default home copy (the redesigned homepage calls the
- * same action "Try the testnet"); omitting it keeps the original wording used
+ * same action "Try PEOPLE Mainnet Beta"); omitting it keeps the original wording used
  * elsewhere on the site.
  */
 export function HomeWalletCta({

@@ -21,8 +21,8 @@ export const docsContentBase: Record<Language, Guide> = {
     "eyebrow": "KNOWLEDGE BASE / PEOPLE",
     "title": "Understand.\nTry it.\nTake part.",
     "description": "From your first wallet to your own node — a practical guide to PEOPLE Blockchain.",
-    "notice": "Test network",
-    "noticeText": "This documentation covers the public testnet. PEOPLE Mainnet Beta opens on 10 December 2026: you pay in USDC or USDT on Base, and PPL are credited immediately on PEOPLE Mainnet Beta. Available operations depend on the site connection and network version. Test coins are not a promise of income.",
+    "notice": "Mainnet Beta",
+    "noticeText": "This documentation covers the PEOPLE Mainnet Beta. PEOPLE Mainnet Beta opens on 10 December 2026: you pay in USDC or USDT on Base, and PPL are credited immediately on PEOPLE Mainnet Beta. Available operations depend on the site connection and network version. Test coins are not a promise of income.",
     "contents": "In this guide",
     "search": "Search documentation",
     "empty": "No results. Try “wallet”, “rewards” or “node”.",
@@ -31,11 +31,11 @@ export const docsContentBase: Record<Language, Guide> = {
     "read": "Read the guide",
     "nodeQuickStart": {
       "title": "Your node — one command",
-      "intro": "Install and start Docker. The command below runs a verifying follower node with persistent storage on the public testnet. No wallet, bond or private keys are required.",
+      "intro": "Install and start Docker. The command below runs a verifying follower node with persistent storage on PEOPLE Mainnet Beta. No wallet, bond or private keys are required.",
       "copy": "Copy",
       "copied": "Copied",
       "copyManual": "Select the command and copy it manually.",
-      "hint": "Check: curl http://127.0.0.1:4001/health should return ok:true and chainId people-public-testnet-v2-2026-09-30. Logs: docker logs people-node. Stop: docker stop people-node. Start again: docker start people-node. Update image: docker stop people-node && docker rm people-node, then run the command again (keep volume people-node-data)."
+      "hint": "Check: curl http://127.0.0.1:4001/health should return ok:true and chainId people-public-Mainnet Beta-v2-2026-09-30. Logs: docker logs people-node. Stop: docker stop people-node. Start again: docker start people-node. Update image: docker stop people-node && docker rm people-node, then run the command again (keep volume people-node-data)."
     },
     "cards": [
       {
@@ -115,7 +115,7 @@ export const docsContentBase: Record<Language, Guide> = {
           },
           {
             "title": "02 · Check the connection",
-            "text": "The wallet should show Testnet status. If the network seems unavailable, wait a moment and refresh the page."
+            "text": "The wallet should show Mainnet Beta status. If the network seems unavailable, wait a moment and refresh the page."
           },
           {
             "title": "03 · Get test PPL",
@@ -176,7 +176,7 @@ export const docsContentBase: Record<Language, Guide> = {
       },
       {
         "id": "create",
-        "title": "Build on the test network",
+        "title": "Build on the Mainnet Beta",
         "lead": "Choose a tool and verify the result in the explorer.",
         "items": [
           {
@@ -243,7 +243,7 @@ export const docsContentBase: Record<Language, Guide> = {
           },
           {
             "title": "02 · Check the panel above",
-            "text": "Use the command in the panel above. It is pinned to the current public testnet release. Do not substitute other images or network URLs."
+            "text": "Use the command in the panel above. It is pinned to the current PEOPLE Mainnet Beta release. Do not substitute other images or network URLs."
           },
           {
             "title": "03 · Copy and run the command",
@@ -292,7 +292,7 @@ export const docsContentBase: Record<Language, Guide> = {
           }
         ],
         "links": [],
-        "code": "curl http://127.0.0.1:4001/health\n# {\"ok\":true,\"chainId\":\"people-public-testnet-v2-2026-09-30\",...}\ncurl http://127.0.0.1:4001/chain/head"
+        "code": "curl http://127.0.0.1:4001/health\n# {\"ok\":true,\"chainId\":\"people-public-Mainnet Beta-v2-2026-09-30\",...}\ncurl http://127.0.0.1:4001/chain/head"
       },
       {
         "id": "node-manual",
@@ -404,10 +404,10 @@ export const docsContentBase: Record<Language, Guide> = {
       {
         "id": "product-phases",
         "title": "What you can use",
-        "lead": "What already works on the test network and what comes next. PEOPLE Mainnet Beta opens on 10 December 2026.",
+        "lead": "What already works on the Mainnet Beta and what comes next. PEOPLE Mainnet Beta opens on 10 December 2026.",
         "items": [
           {
-            "title": "Available now · test network",
+            "title": "Available now · Mainnet Beta",
             "text": "Wallet, token and NFT factory, swaps for test PPL, contracts and fee routing."
           },
           {

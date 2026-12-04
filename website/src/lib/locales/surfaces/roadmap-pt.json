@@ -8,20 +8,20 @@
     "done": "No ar",
     "in_progress": "Em curso",
     "planned_unapproved": "Planejado",
-    "live_on_testnet": "Na rede de testes",
+    "live_on_testnet": "Na PEOPLE Mainnet Beta",
     "proposed_pending_vote": "Proposto / voto pendente"
   },
   "sectionTitles": {
     "done": "No ar",
     "in_progress": "Em curso",
     "planned_unapproved": "Planejado",
-    "live_on_testnet": "Na rede de testes",
+    "live_on_testnet": "Na PEOPLE Mainnet Beta",
     "proposed_pending_vote": "Proposto / voto pendente"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "Rede de testes PEOPLE Blockchain (EVM)",
-      "summary": "Evolução do rede de testes PEOPLE Blockchain em EVM. Etapa 1 (chain/) em curso; o rede de testes público atual ainda no nó legacy people-node com RPC só leitura."
+      "title": "PEOPLE Blockchain Mainnet Beta (EVM)",
+      "summary": "Evolução do PEOPLE Blockchain Mainnet Beta em EVM. Etapa 1 (chain/) em curso; o PEOPLE Mainnet Beta atual ainda no nó legacy people-node com RPC só leitura."
     },
     "genesis-snapshot-0x": {
       "title": "Estado en genesis",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: fábrica, curva, AMM, NFT",
-      "summary": "Os módulos de protocolo já funcionam no nó rede de testes; o alvo é Solidity auditado no rede de testes PEOPLE Blockchain, incluindo AMM estilo Unitroca V2."
+      "summary": "Os módulos de protocolo já funcionam no nó PEOPLE Mainnet Beta; o alvo é Solidity auditado no PEOPLE Blockchain Mainnet Beta, incluindo AMM estilo Unitroca V2."
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
@@ -84,7 +84,7 @@
       "summary": "Conecte ou crie uma carteira em um modal em qualquer página, sem sair da tela atual. Integração em todo o site."
     },
     "cosmos-evm-smart-accounts": {
-      "title": "Contas inteligentes no rede de testes",
+      "title": "Contas inteligentes no PEOPLE Mainnet Beta",
       "summary": "ERC-4337 ou equivalente: login com Google, e-mail ou passkey; carteira criada automaticamente, sem frase semente (exportação opcional). No cadastro: «Criar carteira com Google/e-mail» ou «Conectar a sua». Sem gas: as primeiras N transações de novatos pagas por paymaster do fundo da comunidade ou do projeto."
     },
     "ai-monthly-community-report": {
@@ -101,7 +101,7 @@
     },
     "founders-stage2-points-antibot": {
       "title": "Um milhão de fundadores — etapa 2: pontos e anti-bot",
-      "summary": "Pontos diários por ações reais na rede de testes (troca, feed, token, NFT, pool, voto) e pontuação anti-Sybil; pontos de indicação só após o convidado verificar e agir."
+      "summary": "Pontos diários por ações reais na PEOPLE Mainnet Beta (troca, feed, token, NFT, pool, voto) e pontuação anti-Sybil; pontos de indicação só após o convidado verificar e agir."
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Um milhão de fundadores — etapa 3: registro e parte Growth",
@@ -140,8 +140,8 @@
       "summary": "O formulário de lançamento recolhe objetivo, distribuição, desbloqueio gradual, equipe e ligações; o site constrói uma página de projeto com gráfico de tokenomics e lightpaper curto (extensível a white paper), descarga PDF e incorporação. Apenas planeamento."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Migração para rede principal via snapshot do rede de testes",
-      "summary": "Mover projetos para a rede principal usando um snapshot de saldos no rede de testes; cada projeto confirma a tokenomics antes da migração. Apenas planeamento."
+      "title": "Migração para rede principal via snapshot do PEOPLE Mainnet Beta",
+      "summary": "Mover projetos para a rede principal usando um snapshot de saldos no PEOPLE Mainnet Beta; cada projeto confirma a tokenomics antes da migração. Apenas planeamento."
     },
     "ambassador-promo-kit": {
       "title": "Kit promocional para embaixadores",

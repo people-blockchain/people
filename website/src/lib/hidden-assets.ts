@@ -120,10 +120,11 @@ export function displayAssetSymbol(assetId: string, symbol: string | undefined):
   return raw.replace(/\s*v?2$/i, "") || DISPLAY_NAME_OVERRIDES[id].symbol;
 }
 
-/** Displayed name: "ROSCASH v2 (Testnet demo)" -> "ROSCASH (Testnet demo)". */
+/** Displayed name: "ROSCASH v2 (Demo)" -> "ROSCASH (Demo)". */
 export function displayAssetName(assetId: string, name: string | undefined): string {
   const id = assetId.toLowerCase();
-  const raw = name ?? assetId;
+  // Older on-chain names still say "(Mainnet Beta demo)"; public copy never calls the network a testnet.
+  const raw = (name ?? assetId).replace(/\(testnet demo\)/i, "(Demo)");
   const rule = DISPLAY_NAME_OVERRIDES[id];
   if (!rule?.stripName) return raw;
   return raw.replace(/\s+v2(?=\s*\(|\s*$)/i, "").replace(/(\D)2$/, "$1").trim() || raw;

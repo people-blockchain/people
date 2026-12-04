@@ -11,7 +11,7 @@
   "versionLabel": "Versão",
   "changelogTitle": "Registro de alterações",
   "changelogInitial": "Lançamento inicial",
-  "changelogAgentLive": "O agente comunitário nº 1 está ativo na rede de testes (CommunityAgentWallet v2 com limites diários/semanais deslizantes e congelamento instantâneo pelo guardião).",
+  "changelogAgentLive": "O agente comunitário nº 1 está ativo na PEOPLE Mainnet Beta (CommunityAgentWallet v2 com limites diários/semanais deslizantes e congelamento instantâneo pelo guardião).",
   "heroStat": {
     "supplyLabel": "PPL, oferta fixa",
     "communityLabel": "de cada token lançado vai para sua comunidade",
@@ -45,7 +45,7 @@
     "roadmapNowBadge": "Agora",
     "roadmapStages": [
       {
-        "title": "Season 0 · Rede de testes pública",
+        "title": "Season 0 · PEOPLE Mainnet Beta pública",
         "body": "Carteiras, verificação, lançamentos de tokens, cartas NFT, trocas, pontos Um milhão de fundadores.",
         "gate": "Agora"
       },

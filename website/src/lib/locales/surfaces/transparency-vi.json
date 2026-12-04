@@ -67,12 +67,12 @@
   },
   "launch": {
     "eyebrow": "KẾ HOẠCH RA MẮT",
-    "title": "Một triệu người sáng lập, mạng thử nghiệm, PEOPLE Mainnet Beta",
+    "title": "Một triệu người sáng lập, PEOPLE Mainnet Beta, PEOPLE Mainnet Beta",
     "lead": "Thứ tự cố định; mỗi bước chỉ mở khi bước trước hoàn tất.",
     "steps": [
       {
-        "title": "Mạng thử nghiệm công khai có điểm",
-        "body": "Mạng đã mở cho mọi người. Người sáng lập nhận số, mời người và kiếm điểm cho hành động thật trên mạng thử nghiệm."
+        "title": "PEOPLE Mainnet Beta có điểm",
+        "body": "Mạng đã mở cho mọi người. Người sáng lập nhận số, mời người và kiếm điểm cho hành động thật trên PEOPLE Mainnet Beta."
       },
       {
         "title": "1.000 người đã xác minh",

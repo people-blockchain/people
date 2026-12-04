@@ -8,7 +8,7 @@
   "hub": {
     "tag": "TRÌNH TẠO KHÔNG CẦN CODE",
     "title": "Trình tạo không cần code",
-    "subtitle": "mã thông báo, NFT, escrow, crowdfunding, hợp đồng ngôn ngữ tự nhiên và Lavka — các trình hướng dẫn đã có trên public mạng thử nghiệm.",
+    "subtitle": "mã thông báo, NFT, escrow, crowdfunding, hợp đồng ngôn ngữ tự nhiên và Lavka — các trình hướng dẫn đã có trên public PEOPLE Mainnet Beta.",
     "tokenCta": "Khởi chạy mã thông báo",
     "nftCta": "đúc NFT",
     "contractCta": "Tạo hợp đồng",
@@ -19,7 +19,7 @@
     "crowdfundLead": "Mẫu crowdfund: đặt mục tiêu và gây quỹ bằng PPL hoặc stablecoin thử nghiệm.",
     "lavkaLead": "Thẻ khách hàng thân thiết và escrow thương nhân cho cửa hàng địa phương.",
     "statusUnavailable": "Mạng tạm thời không khả dụng",
-    "statusTestnet": "Mạng thử nghiệm"
+    "statusTestnet": "PEOPLE Mainnet Beta"
   },
   "token": {
     "title": "Tạo mã thông báo",

@@ -28,8 +28,8 @@ export interface FactoryPublicConfig {
   publicSubmit: boolean;
   mediaPersist: boolean;
   aiIconEnabled: boolean;
-  /** `testnet` when a node URL resolves; `unavailable` only if RPC is explicitly invalid. */
-  networkStatus: "testnet" | "unavailable";
+  /** `live` when a node URL resolves; `unavailable` only if RPC is explicitly invalid. */
+  networkStatus: "live" | "unavailable";
 }
 
 export function getFactoryPublicConfig(): FactoryPublicConfig {
@@ -54,11 +54,11 @@ export function getFactoryPublicConfig(): FactoryPublicConfig {
     publicSubmit: connected,
     mediaPersist,
     aiIconEnabled: isAiIconFeatureEnabled(),
-    networkStatus: connected ? "testnet" : "unavailable",
+    networkStatus: connected ? "live" : "unavailable",
   };
 }
 
-/** Server-side node origin. Env overrides built-in public testnet default. */
+/** Server-side node origin. Env overrides the built-in public node default. */
 export function getNodeRpcUrl(): string {
   return resolveNodeRpcUrl();
 }

@@ -67,12 +67,12 @@
   },
   "launch": {
     "eyebrow": "LANSMAN PLANI",
-    "title": "Milyon kurucu, test ağı, PEOPLE Mainnet Beta",
+    "title": "Milyon kurucu, Mainnet Beta, PEOPLE Mainnet Beta",
     "lead": "Sıra sabittir; her adım yalnızca önceki tamamlandığında açılır.",
     "steps": [
       {
-        "title": "Puanlı herkese açık test ağı",
-        "body": "Ağ bugün herkese açıktır. Kurucular numaralarını alır, insan davet eder ve test ağındaki gerçek eylemler için puan kazanır."
+        "title": "Puanlı herkese açık Mainnet Beta",
+        "body": "Ağ bugün herkese açıktır. Kurucular numaralarını alır, insan davet eder ve Mainnet Beta'daki gerçek eylemler için puan kazanır."
       },
       {
         "title": "1.000 doğrulanmış kişi",

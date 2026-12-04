@@ -67,12 +67,12 @@
   },
   "launch": {
     "eyebrow": "上线计划",
-    "title": "百万创始人、测试网、PEOPLE Mainnet Beta",
+    "title": "百万创始人、Mainnet Beta、PEOPLE Mainnet Beta",
     "lead": "顺序固定，每一步仅在上一步完成后开放。",
     "steps": [
       {
-        "title": "带积分的公开测试网",
-        "body": "网络今日已向所有人开放。创始人获得编号、邀请他人，并在测试网上因真实操作赚取积分。"
+        "title": "带积分的公开Mainnet Beta",
+        "body": "网络今日已向所有人开放。创始人获得编号、邀请他人，并在Mainnet Beta 上因真实操作赚取积分。"
       },
       {
         "title": "1,000 名已验证用户",

@@ -1,6 +1,6 @@
 {
   "title": "浏览器",
-  "lead": "公共测试网上的区块、交易、地址、代币和 NFT。",
+  "lead": "公共Mainnet Beta 上的区块、交易、地址、代币和 NFT。",
   "search": "搜索",
   "searchHint": "地址、交易 id 或区块高度",
   "blocks": "区块",
@@ -19,7 +19,7 @@
   "amount": "数量",
   "fee": "手续费",
   "empty": "暂无内容可显示。",
-  "testnet": "测试网",
+  "testnet": "Mainnet Beta",
   "notFound": "在此节点上未找到（历史可能已被修剪）。",
   "owner": "持有人",
   "creator": "创建者",

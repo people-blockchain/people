@@ -68,7 +68,7 @@
   "errNotCollection": "Cette adresse n'est pas une collection créée par cette fabrique. Vérifiez-la ou passez à un seul objet.",
   "errInvalidAddress": "Saisissez une adresse 0x valide.",
   "errFactoryMissing": "La fabrique de NFT n'est pas encore déployée sur ce réseau.",
-  "errWrongNetwork": "Votre portefeuille est sur un autre réseau. Passez sur le réseau de test PEOPLE Blockchain et réessayez.",
+  "errWrongNetwork": "Votre portefeuille est sur un autre réseau. Passez sur le PEOPLE Blockchain Mainnet Beta et réessayez.",
   "errTimeout": "La transaction prend trop de temps. Elle n'a pas été renvoyée ; utilisez « Poursuivre l'émission » pour la vérifier.",
   "errUnknown": "Un problème est survenu. Aucune émission en double. Réessayez.",
   "errStableFeeUnavailable": "Le paiement en stablecoins est temporairement indisponible. Payez en PPL.",

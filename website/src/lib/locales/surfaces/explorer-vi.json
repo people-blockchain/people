@@ -1,6 +1,6 @@
 {
   "title": "Trình khám phá",
-  "lead": "Khối, giao dịch, địa chỉ, mã thông báo và NFT trên mạng thử nghiệm công khai.",
+  "lead": "Khối, giao dịch, địa chỉ, mã thông báo và NFT trên PEOPLE Mainnet Beta.",
   "search": "Tìm",
   "searchHint": "Địa chỉ, id giao dịch hoặc chiều cao khối",
   "blocks": "Khối",
@@ -19,7 +19,7 @@
   "amount": "Số lượng",
   "fee": "Phí",
   "empty": "Chưa có gì để hiện.",
-  "testnet": "Mạng thử nghiệm",
+  "testnet": "PEOPLE Mainnet Beta",
   "notFound": "Không tìm thấy trên nút này (lịch sử có thể đã bị cắt).",
   "owner": "Chủ sở hữu",
   "creator": "Người tạo",

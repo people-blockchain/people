@@ -18,7 +18,7 @@
   "activeRules": [
     "Verificato tramite il bot telefono Telegram o Human Passport.",
     "Wallet creato.",
-    "Almeno un'azione reale sul rete di test: scambio, delega, pool, NFT, lancio token o voto governanza.",
+    "Almeno un'azione reale sul PEOPLE Mainnet Beta: scambio, delega, pool, NFT, lancio token o voto governanza.",
     "Sola registrazione: 0 punti."
   ],
   "extraTitle": "Punti extra dall'attività dell'invitato",
@@ -63,7 +63,7 @@
   "loadError": "Impossibile caricare i dati invito.",
   "launchTitle": "Programma invito emittente (opzionale)",
   "launchLabel": "Aggiungi +{{pct}}% dell'offerta per il mio programma invito",
-  "launchHint": "Disattivato di default. Oltre alla quota community obbligatoria del token. Pagato a chi invita sugli acquisti dei loro invitati di questo token, stessi due livelli (L2 = 30% di L1), stesso sblocco graduale. Contabilità fuori catena su questo rete di test; la quota riservata proviene dalla tua allocazione.",
+  "launchHint": "Disattivato di default. Oltre alla quota community obbligatoria del token. Pagato a chi invita sugli acquisti dei loro invitati di questo token, stessi due livelli (L2 = 30% di L1), stesso sblocco graduale. Contabilità fuori catena su questo PEOPLE Mainnet Beta; la quota riservata proviene dalla tua allocazione.",
   "launchRegistered": "Programma invito registrato per questo token.",
   "launchFailed": "Il token è stato creato, ma il programma invito non è stato registrato."
 }

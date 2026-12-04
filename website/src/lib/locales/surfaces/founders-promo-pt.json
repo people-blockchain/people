@@ -1,7 +1,7 @@
 {
   "eyebrow": "Um milhão de fundadores · Temporada 1",
   "heroTitle": "Seja uma das primeiras um milhão de pessoas a construir uma blockchain para todos.",
-  "heroSub": "Sem código, sem conhecimento de cripto. Obtenha o seu número de fundador, convide amigos e ganhe pontos quando lançarem tokens, NFT e cartões de clube na rede de testes PEOPLE.",
+  "heroSub": "Sem código, sem conhecimento de cripto. Obtenha o seu número de fundador, convide amigos e ganhe pontos quando lançarem tokens, NFT e cartões de clube em PEOPLE Mainnet Beta.",
   "ctaClaim": "Reivindicar o meu número de fundador",
   "ctaHow": "Como funciona",
   "disclaimer": "Preliminar. Pontos, taxas e orçamento da temporada podem mudar antes do PEOPLE Mainnet Beta. Não é promessa de rendimento.",
@@ -9,7 +9,7 @@
   "stripGoal": "meta",
   "cardFounder": "Fundador",
   "cardNumberPlaceholder": "Revelado com 1.000 carteiras",
-  "cardNetwork": "rede de testes PEOPLE",
+  "cardNetwork": "Rede PEOPLE Mainnet Beta",
   "cardFlipHint": "Toque para virar",
   "cardBackTitle": "O seu cartão de fundador",
   "cardBackLines": [
@@ -51,8 +51,8 @@
       "bodyCloud": "Inicie sessão com email e associe a sua carteira PEOPLE em poucos toques."
     },
     {
-      "title": "Fazer uma ação na rede de testes",
-      "body": "Um troca, um mint de NFT ou um lançamento de token na rede de testes PEOPLE."
+      "title": "Fazer uma ação na PEOPLE Mainnet Beta",
+      "body": "Um troca, um mint de NFT ou um lançamento de token em PEOPLE Mainnet Beta."
     }
   ],
   "inviteLine": "Convide amigos: ganha quando ELES fazem o passo 3.",
@@ -84,13 +84,13 @@
       "body": "Até haver fundadores verificados suficientes, o multifirma 2-de-3 decide lotes e prazos. Depois, as decisões passam para votação do DAO pelos detentores de gPPL."
     }
   ],
-  "gpplNote": "Rede de testes: gPPL não tem preço e não é rendimento. O montante por fundador é anunciado por lote.",
+  "gpplNote": "PEOPLE Mainnet Beta: gPPL não tem preço e não é rendimento. O montante por fundador é anunciado por lote.",
   "activeEyebrow": "Quem conta como ativo",
   "activeTitle": "Os três, ou não conta",
   "activeChecklist": [
     "Verificado (telefone no Telegram ou Human Passport)",
     "Carteira criada",
-    "Pelo menos 1 ação real na rede de testes"
+    "Pelo menos 1 ação real na PEOPLE Mainnet Beta"
   ],
   "activeActionsHint": "Ações reais: troca, delegação, pool de liquidez, mint de NFT, lançamento de token, voto de governação. Gostos e follows não contam.",
   "signupZero": "Só cadastro = 0",
@@ -101,7 +101,7 @@
   "build": [
     {
       "title": "Lançar um token",
-      "body": "Nome, símbolo, oferta — um formulário curto, sem código. Fica ativo na rede de testes.",
+      "body": "Nome, símbolo, oferta — um formulário curto, sem código. Fica ativo na PEOPLE Mainnet Beta.",
       "href": "/create/token",
       "cta": "Lançar um token"
     },
@@ -118,7 +118,7 @@
       "cta": "Abrir modelos"
     }
   ],
-  "buildTestnet": "Abrir a rede de testes PEOPLE",
+  "buildTestnet": "Abrir a PEOPLE Mainnet Beta",
   "ranksEyebrow": "Entrada antecipada",
   "ranksTitle": "Fundadores mais cedo obtêm um multiplicador maior",
   "ranksHint": "Aplica-se aos pontos de atividade do titular do número de fundador. Preliminar.",
@@ -154,7 +154,7 @@
   "faq": [
     {
       "q": "Isto é promessa de rendimento?",
-      "a": "Não. Tudo aqui é preliminar: pontos, a taxa PPL por ponto e o orçamento da temporada podem mudar antes do PEOPLE Mainnet Beta. Os pontos são cadastro de atividade real na rede de testes, não garantia de pagamento."
+      "a": "Não. Tudo aqui é preliminar: pontos, a taxa PPL por ponto e o orçamento da temporada podem mudar antes do PEOPLE Mainnet Beta. Os pontos são cadastro de atividade real na PEOPLE Mainnet Beta, não garantia de pagamento."
     },
     {
       "q": "Por que só 2 níveis?",
@@ -162,11 +162,11 @@
     },
     {
       "q": "Quem conta como ativo?",
-      "a": "Quem verificou (telefone no Telegram ou Human Passport), tem carteira e fez pelo menos uma ação real na rede de testes: troca, delegação, pool, NFT, lançamento de token ou voto de governação. Só cadastro não rende nada."
+      "a": "Quem verificou (telefone no Telegram ou Human Passport), tem carteira e fez pelo menos uma ação real na PEOPLE Mainnet Beta: troca, delegação, pool, NFT, lançamento de token ou voto de governação. Só cadastro não rende nada."
     },
     {
       "q": "Quando posso vender?",
-      "a": "Não na rede de testes. Após a distribuição na rede principal estar ativa, 10% do PPL creditado é líquido de imediato e 90% desbloqueia semanalmente ao longo de 52 semanas. Nos primeiros 30 dias da rede principal aplica-se taxa de venda antecipada, de 10% a 0%."
+      "a": "Não na PEOPLE Mainnet Beta. Após a distribuição na rede principal estar ativa, 10% do PPL creditado é líquido de imediato e 90% desbloqueia semanalmente ao longo de 52 semanas. Nos primeiros 30 dias da rede principal aplica-se taxa de venda antecipada, de 10% a 0%."
     },
     {
       "q": "E se o pool esgotar?",

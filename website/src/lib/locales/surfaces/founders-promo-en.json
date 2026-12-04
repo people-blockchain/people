@@ -1,7 +1,7 @@
 {
   "eyebrow": "Million Founders · Season 1",
   "heroTitle": "Be one of the first million people building a blockchain for everyone.",
-  "heroSub": "No code, no crypto skills. Get your founder number, invite friends, and earn points when they launch tokens, NFTs and club cards on the PEOPLE testnet.",
+  "heroSub": "No code, no crypto skills. Get your founder number, invite friends, and earn points when they launch tokens, NFTs and club cards on PEOPLE Mainnet Beta.",
   "ctaClaim": "Claim my founder number",
   "ctaHow": "How it works",
   "disclaimer": "Preliminary. Points, rates and season budget may change before PEOPLE Mainnet Beta. Not a promise of income.",
@@ -9,7 +9,7 @@
   "stripGoal": "goal",
   "cardFounder": "Founder",
   "cardNumberPlaceholder": "Revealed at 1,000 wallets",
-  "cardNetwork": "PEOPLE testnet",
+  "cardNetwork": "PEOPLE Mainnet Beta",
   "cardFlipHint": "Tap to flip",
   "cardBackTitle": "Your founder card",
   "cardBackLines": [
@@ -51,8 +51,8 @@
       "bodyCloud": "Sign in with email and link your PEOPLE wallet in a few taps."
     },
     {
-      "title": "Do one testnet action",
-      "body": "A swap, an NFT mint or a token launch on the PEOPLE testnet."
+      "title": "Do one Mainnet Beta action",
+      "body": "A swap, an NFT mint or a token launch on PEOPLE Mainnet Beta."
     }
   ],
   "inviteLine": "Invite friends: you earn when THEY do step 3.",
@@ -84,13 +84,13 @@
       "body": "Until there are enough verified founders, the 2-of-3 multisig decides batches and timing. After that, decisions move to DAO voting by gPPL holders."
     }
   ],
-  "gpplNote": "Testnet: gPPL has no price and is not income. The amount per founder is announced per batch.",
+  "gpplNote": "Mainnet Beta: gPPL has no price and is not income. The amount per founder is announced per batch.",
   "activeEyebrow": "Who counts as active",
   "activeTitle": "All three, or it doesn't count",
   "activeChecklist": [
     "Verified (Telegram phone or Human Passport)",
     "Wallet created",
-    "At least 1 real testnet action"
+    "At least 1 real Mainnet Beta action"
   ],
   "activeActionsHint": "Real actions: swap, stake, liquidity pool, NFT mint, token launch, governance vote. Likes and follows don't count.",
   "signupZero": "Sign-up alone = 0",
@@ -101,7 +101,7 @@
   "build": [
     {
       "title": "Launch a token",
-      "body": "Name, ticker, supply — a short form, no code. It goes live on the testnet.",
+      "body": "Name, ticker, supply — a short form, no code. It goes live on PEOPLE Mainnet Beta.",
       "href": "/create/token",
       "cta": "Launch a token"
     },
@@ -118,7 +118,7 @@
       "cta": "Open templates"
     }
   ],
-  "buildTestnet": "Open the PEOPLE testnet",
+  "buildTestnet": "Open PEOPLE Mainnet Beta",
   "ranksEyebrow": "Early entry",
   "ranksTitle": "Earlier founders get a bigger multiplier",
   "ranksHint": "Applies to activity points of the founder number holder. Preliminary.",
@@ -154,7 +154,7 @@
   "faq": [
     {
       "q": "Is this a promise of income?",
-      "a": "No. Everything here is preliminary: points, the PPL-per-point rate and the season budget may change before PEOPLE Mainnet Beta. Points are a record of real activity on the testnet, not a payout guarantee."
+      "a": "No. Everything here is preliminary: points, the PPL-per-point rate and the season budget may change before PEOPLE Mainnet Beta. Points are a record of real activity on PEOPLE Mainnet Beta, not a payout guarantee."
     },
     {
       "q": "Why only 2 levels?",
@@ -162,11 +162,11 @@
     },
     {
       "q": "Who counts as active?",
-      "a": "Someone who verified (Telegram phone or Human Passport), has a wallet and did at least one real testnet action: swap, stake, pool, NFT, token launch or governance vote. Sign-up alone earns nothing."
+      "a": "Someone who verified (Telegram phone or Human Passport), has a wallet and did at least one real Mainnet Beta action: swap, stake, pool, NFT, token launch or governance vote. Sign-up alone earns nothing."
     },
     {
       "q": "When can I sell?",
-      "a": "Not on the testnet. After mainnet distribution is live, 10% of your credited PPL is liquid at once and 90% unlocks weekly over 52 weeks. During the first 30 mainnet days an early sale fee applies, falling from 10% to 0%."
+      "a": "Not on PEOPLE Mainnet Beta. After mainnet distribution is live, 10% of your credited PPL is liquid at once and 90% unlocks weekly over 52 weeks. During the first 30 mainnet days an early sale fee applies, falling from 10% to 0%."
     },
     {
       "q": "What if the pool runs out?",

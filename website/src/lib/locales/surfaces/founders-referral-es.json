@@ -18,7 +18,7 @@
   "activeRules": [
     "Verificado con el bot de teléfono de Telegram o Human Passport.",
     "Wallet creada.",
-    "Al menos una acción real en la red de prueba: intercambio, participación, fondo, NFT, lanzamiento de token o voto de gobernanza.",
+    "Al menos una acción real en la PEOPLE Mainnet Beta: intercambio, participación, fondo, NFT, lanzamiento de token o voto de gobernanza.",
     "Solo registrarse da 0 puntos."
   ],
   "extraTitle": "Puntos extra por actividad del invitado",
@@ -63,7 +63,7 @@
   "loadError": "No se pudieron cargar los datos de referidos.",
   "launchTitle": "Programa de referidos del emisor (opcional)",
   "launchLabel": "Añadir +{{pct}}% del suministro para mi programa de referidos",
-  "launchHint": "Desactivado por defecto. Además de la parte comunitaria obligatoria del token. Se paga a quien invita por las compras de ese token de sus invitados, mismos dos niveles (L2 = 30% de L1), mismo calendario de desbloqueo. La contabilidad es fuera de cadena en esta red de prueba; la parte reservada sale de tu asignación.",
+  "launchHint": "Desactivado por defecto. Además de la parte comunitaria obligatoria del token. Se paga a quien invita por las compras de ese token de sus invitados, mismos dos niveles (L2 = 30% de L1), mismo calendario de desbloqueo. La contabilidad es fuera de cadena en esta PEOPLE Mainnet Beta; la parte reservada sale de tu asignación.",
   "launchRegistered": "Programa de referidos registrado para este token.",
   "launchFailed": "El token se creó, pero no se pudo registrar el programa de referidos."
 }

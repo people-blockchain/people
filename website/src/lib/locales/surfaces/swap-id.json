@@ -37,7 +37,7 @@
   "helpLock": "Sejumlah kecil saham LP minimum tetap terkunci agar kolam tidak dapat dikosongkan. Likuiditas dari migrasi kurva peluncuran juga tetap terkunci.",
   "tokensEmpty": "Belum ada aset di jaringan. Luncurkan di aset pabrik — kolam tukar muncul setelah likuiditas.",
   "searchTokens": "Cari nama atau simbol",
-  "networkBadge": "Jaringan uji PEOPLE Blockchain · rantai 97401",
+  "networkBadge": "PEOPLE Blockchain Mainnet Beta · rantai 97401",
   "selectToken": "Pilih aset",
   "closePicker": "Tutup",
   "gasFeeNote": "Dibayar sebagai gas PPL saat menandatangani"

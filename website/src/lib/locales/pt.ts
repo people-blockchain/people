@@ -128,7 +128,7 @@ export const pt: LocaleContent = {
     "principles": [
       {
         "label": "Base do livro-razão",
-        "value": "Rede de testes multiativo"
+        "value": "PEOPLE Mainnet Beta multiativo"
       },
       {
         "label": "Motor de consenso",
@@ -193,7 +193,7 @@ export const pt: LocaleContent = {
       },
       {
         "title": "Economia comunitária",
-        "desc": "Cada token criado no modelo padrão da rede de testes direciona deterministicamente 10% do seu fornecimento inicial e uma fatia das taxas de negociação para a Community Pool (parâmetro provisório).",
+        "desc": "Cada token criado no modelo padrão da PEOPLE Mainnet Beta direciona deterministicamente 10% do seu fornecimento inicial e uma fatia das taxas de negociação para a Community Pool (parâmetro provisório).",
         "tag": "Reciclagem de valor"
       },
       {
@@ -822,7 +822,7 @@ export const pt: LocaleContent = {
       "simulationNotice": {
         "badge": "STATUS DE SIMULAÇÃO — NÃO É UMA REGRA FINAL",
         "headline": "As taxas de alocação estão sendo avaliadas em simulação",
-        "body": "Na simulação do protocolo (v0.1), as alocações da Community Pool para a Dynamic Participant Pool estão sendo testadas nas proporções de 50%, 60% e 70% (com 60% como candidata central). A taxa de 60% NÃO é uma regra finalizada de protocolo. Os valores finais permanecem sujeitos a testes de estresse na rede de testes ativa e à governação do protocolo."
+        "body": "Na simulação do protocolo (v0.1), as alocações da Community Pool para a Dynamic Participant Pool estão sendo testadas nas proporções de 50%, 60% e 70% (com 60% como candidata central). A taxa de 60% NÃO é uma regra finalizada de protocolo. Os valores finais permanecem sujeitos a testes de estresse na PEOPLE Mainnet Beta ativa e à governação do protocolo."
       }
     },
     "section7": {
@@ -1043,7 +1043,7 @@ export const pt: LocaleContent = {
         "headline": "Construa participação econômica compartilhada",
         "desc": "Para comunidades descentralizadas, grupos sociais e organizações que buscam uma estrutura financeira alinhada onde o crescimento do projeto enriquece diretamente a pool comunitária compartilhada.",
         "features": [
-          "Alocação de 10% para Community Pool — Linha de base da rede de testes (provisório)",
+          "Alocação de 10% para Community Pool — Linha de base da PEOPLE Mainnet Beta (provisório)",
           "Entradas contínuas da taxa de negociação de protocolo de 1.00%",
           "Rastreamento de tesouraria multi-ativos em todos os tokens",
           "Contabilidade transparente de alocações na cadeia"
@@ -1256,12 +1256,12 @@ export const pt: LocaleContent = {
   "invariants": {
     "tag": "INTEGRIDADE E DETERMINISMO DO PROTOCOLO",
     "title": "Invariantes matemáticos",
-    "subtitle": "São invariantes pretendidos de uma rede de testes experimental. A contabilidade totalmente inteira e a conservação da oferta precisam de mais verificação.",
+    "subtitle": "São invariantes pretendidos de uma PEOPLE Mainnet Beta experimental. A contabilidade totalmente inteira e a conservação da oferta precisam de mais verificação.",
     "inv1Title": "Precisão contábil",
     "inv1Desc": "A contabilidade Growth e a divisão de taxas usam micro-PPL inteiros. Os saldos ainda usam números JavaScript; a contabilidade totalmente inteira está planejada.",
     "inv1Formula": "div(n, d) = ⌊n / d⌋; rem = n % d",
     "inv2Title": "Invariante de conservação de fornecimento",
-    "inv2Desc": "São invariantes pretendidos de uma rede de testes experimental. A contabilidade totalmente inteira e a conservação da oferta precisam de mais verificação.",
+    "inv2Desc": "São invariantes pretendidos de uma PEOPLE Mainnet Beta experimental. A contabilidade totalmente inteira e a conservação da oferta precisam de mais verificação.",
     "inv2Formula": "∑(balances) + reserves ≡ TotalSupply",
     "inv3Title": "Invariante de consenso desacoplado",
     "inv3Desc": "O Poder de Participação é estruturalmente separado do poder de voto dos validadores. Telemetria e check-ins de participantes nunca podem comprometer a segurança do consenso BFT ou os quóruns de finalidade de bloco.",
@@ -1286,10 +1286,10 @@ export const pt: LocaleContent = {
   },
   "networkMode": {
     "label": "Modo de rede",
-    "mainnet": "Rede principal",
+    "mainnet": "Venda de PPL",
     "mainnetTitle": "PEOPLE Mainnet Beta: pague em USDC ou USDT na Base; os PPL são creditados na rede PEOPLE.",
-    "testnet": "Rede de testes",
-    "testnetTitle": "Rede de testes: a rede de testes PEOPLE para criar tokens e NFTs"
+    "testnet": "Criar",
+    "testnetTitle": "PEOPLE Mainnet Beta: crie tokens e NFTs"
   },
   "a11y": {
     "skipToContent": "Pular para o conteúdo",

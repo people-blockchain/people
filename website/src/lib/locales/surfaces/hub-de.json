@@ -304,7 +304,7 @@
       },
       {
         "label": "Öffentliches Netz",
-        "value": "Das öffentliche Testnetz v2 läuft. Die PEOPLE Mainnet Beta startet am 10. Dezember 2026."
+        "value": "Das öffentliche Mainnet Beta v2 läuft. Die PEOPLE Mainnet Beta startet am 10. Dezember 2026."
       }
     ],
     "caveat": ""
@@ -436,9 +436,9 @@
       },
       {
         "id": "Testnetz",
-        "title": "Testnetz",
+        "title": "Mainnet Beta",
         "items": [
-          "Ein öffentliches Testnetz läuft.",
+          "Ein PEOPLE Mainnet Beta läuft.",
           "Die PEOPLE Mainnet Beta startet am 10. Dezember 2026; Test-Token haben keinen Wert."
         ]
       },

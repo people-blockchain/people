@@ -37,11 +37,11 @@
   "factory": "jeton veya NFT oluştur",
   "submitted": "İşlem düğüm tarafından kabul edildi.",
   "error": "Tamamlanamadı",
-  "testnet": "Test ağı",
+  "testnet": "Mainnet Beta",
   "minPassword": "En az 8 karakter kullanın.",
-  "faucet": "Test ağı PPL al",
-  "faucetHint": "Yalnızca test ağı musluğu — gerçek değer yok. Hız sınırlı.",
-  "faucetOk": "Test ağı PPL bu adrese gönderildi.",
+  "faucet": "Mainnet Beta PPL al",
+  "faucetHint": "Yalnızca Mainnet Beta musluğu — gerçek değer yok. Hız sınırlı.",
+  "faucetOk": "Mainnet Beta PPL bu adrese gönderildi.",
   "createdConnected": "Cüzdan oluşturuldu ve ağa bağlandı.",
   "registrationPending": "Ağa bağlanılıyor — otomatik yeniden denenecek.",
   "networkChecking": "Bağlanıyor…",
@@ -65,5 +65,5 @@
   "signInHeadingCloud": "e-posta ile giriş yapın",
   "signInGoogleCloud": "E-posta ile devam et",
   "signInMagicCtaCloud": "Send giriş bağlantı",
-  "faucetExternalLink": "PEOPLE Blockchain testneti · PPL · 97401 ↗"
+  "faucetExternalLink": "PEOPLE Blockchain Mainnet Beta ağı · PPL · 97401 ↗"
 }

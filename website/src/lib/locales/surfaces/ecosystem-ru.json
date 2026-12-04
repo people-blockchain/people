@@ -4,7 +4,7 @@
     "description": "Продукты и инструменты, созданные на PEOPLE Blockchain и для него."
   },
   "eyebrow": "Экосистема PEOPLE",
-  "intro": "Продукты и инструменты на PEOPLE Blockchain. Статусы показывают, что уже доступно в тестовой сети.",
+  "intro": "Продукты и инструменты на PEOPLE Blockchain. Статусы показывают, что уже доступно в PEOPLE Mainnet Beta.",
   "openLabel": "Открыть",
   "categories": {
     "payments": "Платежи",
@@ -12,7 +12,7 @@
     "tools": "Инструменты"
   },
   "statusLabels": {
-    "testnet": "Тестнет",
+    "testnet": "PEOPLE Mainnet Beta",
     "in_development": "В разработке",
     "live": "Доступно"
   },
@@ -39,10 +39,10 @@
       "summaryCloud": "Некастодиальный кошелёк PPL в браузере с необязательным входом по почте."
     },
     "people-explorer": {
-      "summary": "Блоки, транзакции, адреса, токены и NFT в публичной тестовой сети."
+      "summary": "Блоки, транзакции, адреса, токены и NFT в публичной PEOPLE Mainnet Beta."
     },
     "people-peoplescan": {
-      "summary": "Независимый блок-эксплорер PEOPLE от сообщества: просмотр блоков, транзакций, токенов, NFT и контрактов в тестовой сети."
+      "summary": "Независимый блок-эксплорер PEOPLE от сообщества: просмотр блоков, транзакций, токенов, NFT и контрактов в PEOPLE Mainnet Beta."
     }
   }
 }

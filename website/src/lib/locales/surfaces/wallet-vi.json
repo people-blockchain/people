@@ -37,11 +37,11 @@
   "factory": "Tạo mã thông báo hoặc NFT",
   "submitted": "Giao dịch đã được nút chấp nhận.",
   "error": "Không thể hoàn tất",
-  "testnet": "Mạng thử nghiệm",
+  "testnet": "PEOPLE Mainnet Beta",
   "minPassword": "Dùng ít nhất 8 ký tự.",
-  "faucet": "Nhận PPL mạng thử nghiệm",
-  "faucetHint": "Chỉ vòi mạng thử nghiệm — không có giá trị thật. Có giới hạn tốc độ.",
-  "faucetOk": "PPL mạng thử nghiệm đã gửi tới địa chỉ này.",
+  "faucet": "Nhận PPL PEOPLE Mainnet Beta",
+  "faucetHint": "Chỉ vòi PEOPLE Mainnet Beta — không có giá trị thật. Có giới hạn tốc độ.",
+  "faucetOk": "PPL PEOPLE Mainnet Beta đã gửi tới địa chỉ này.",
   "createdConnected": "Ví đã tạo và kết nối mạng.",
   "registrationPending": "Đang kết nối mạng — sẽ thử lại tự động.",
   "networkChecking": "Đang kết nối…",
@@ -65,5 +65,5 @@
   "signInHeadingCloud": "Đăng nhập bằng thư điện tử",
   "signInGoogleCloud": "Tiếp tục với thư điện tử",
   "signInMagicCtaCloud": "Send đăng nhập liên kết",
-  "faucetExternalLink": "Mạng thử nghiệm PEOPLE Blockchain · PPL · 97401 ↗"
+  "faucetExternalLink": "Mạng PEOPLE Blockchain Mainnet Beta · PPL · 97401 ↗"
 }

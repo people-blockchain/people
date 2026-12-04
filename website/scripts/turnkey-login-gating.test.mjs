@@ -9,11 +9,10 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 test("turnkey autoConnect does not surface createFailed for guests", () => {
   const signIn = readFileSync(join(root, "src/components/wallet/WalletTurnkeySignIn.tsx"), "utf8");
   assert.doesNotMatch(signIn, /if \(autoConnect\) void start\(\)/);
-  const auto = signIn.slice(signIn.indexOf("if (!autoConnect) return;"));
-  const autoBlock = auto.slice(0, auto.indexOf("}, [autoConnect, start]);"));
-  assert.match(autoBlock, /fetchAuthSessionUser/);
-  assert.match(autoBlock, /if \(!user\?\.id \|\| cancelled\) return/);
-  assert.doesNotMatch(autoBlock, /turnkeyCreateFailed/);
+  assert.match(signIn, /if \(autoConnect\) void start\("auto"\)/);
+  assert.match(signIn, /turnkeyStartWithoutSession\(trigger\)/);
+  const noSession = signIn.slice(signIn.indexOf("if (!user?.id) {"), signIn.indexOf("const status = await fetchTurnkeyStatus()"));
+  assert.doesNotMatch(noSession, /turnkeyCreateFailed/);
 });
 
 test("turnkey login surfaces Google/email even when social/cloud flags are off", () => {

@@ -337,7 +337,7 @@ const rawHub = {
         },
         {
           label: "Public network",
-          value: "Public testnet v2 is running. PEOPLE Mainnet Beta opens 10 December 2026.",
+          value: "PEOPLE Mainnet Beta v2 is running. PEOPLE Mainnet Beta opens 10 December 2026.",
         },
       ],
       caveat: "",
@@ -439,9 +439,9 @@ const rawHub = {
         },
         {
           id: "testnet",
-          title: "TESTNET",
+          title: "MAINNET BETA",
           items: [
-            "A public testnet is running.",
+            "A PEOPLE Mainnet Beta is running.",
             "PEOPLE Mainnet Beta opens 10 December 2026; test tokens carry no value.",
           ],
         },

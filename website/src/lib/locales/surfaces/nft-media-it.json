@@ -68,7 +68,7 @@
   "errNotCollection": "Questo indirizzo non è una collezione creata da questa factory. Controllalo o passa a un singolo oggetto.",
   "errInvalidAddress": "Inserisci un indirizzo 0x valido.",
   "errFactoryMissing": "La factory NFT non è ancora distribuita su questa rete.",
-  "errWrongNetwork": "Il tuo portafoglio è su un'altra rete. Passa alla rete di test di PEOPLE Blockchain e riprova.",
+  "errWrongNetwork": "Il tuo portafoglio è su un'altra rete. Passa alla PEOPLE Mainnet Beta di PEOPLE Blockchain e riprova.",
   "errTimeout": "La transazione sta impiegando troppo tempo. Non è stata reinviata; usa «Continua l'emissione» per verificarla.",
   "errUnknown": "Qualcosa è andato storto. Nessuna doppia emissione. Riprova.",
   "errStableFeeUnavailable": "Il pagamento in stablecoin non è disponibile temporaneamente. Paga in PPL.",

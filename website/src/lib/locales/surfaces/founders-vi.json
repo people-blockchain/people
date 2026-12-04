@@ -1,7 +1,7 @@
 {
   "tag": "NHÀ SÁNG LẬP",
   "title": "Một triệu nhà sáng lập",
-  "lead": "Tham gia cùng một triệu người đã xác minh đang xây PEOPLE Blockchain trước PEOPLE Mainnet Beta. Số nhà sáng lập và điểm hoạt động của bạn được ghi trên mạng thử nghiệm ngay hôm nay.",
+  "lead": "Tham gia cùng một triệu người đã xác minh đang xây PEOPLE Blockchain trước PEOPLE Mainnet Beta. Số nhà sáng lập và điểm hoạt động của bạn được ghi trên PEOPLE Mainnet Beta ngay hôm nay.",
   "preliminaryBanner": "Sơ bộ — trọng số điểm, hệ số nhân và giới hạn ngày có thể thay đổi trước PEOPLE Mainnet Beta.",
   "counterLabel": "Nhà sáng lập đã xác minh",
   "goalLabel": "Mục tiêu trước PEOPLE Mainnet Beta",
@@ -56,13 +56,13 @@
     },
     {
       "id": "hoán đổi",
-      "label": "Hoán đổi trên mạng thử nghiệm PEOPLE Blockchain (97401), min {{swapMin}} PPL",
+      "label": "Hoán đổi trên PEOPLE Mainnet Beta Blockchain (97401), min {{swapMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
     {
       "id": "ủy thác",
-      "label": "ủy thác PPL trên mạng thử nghiệm PEOPLE Blockchain (ủy quyền mới), tối thiểu {{stakeMin}} PPL",
+      "label": "ủy thác PPL trên PEOPLE Mainnet Beta Blockchain (ủy quyền mới), tối thiểu {{stakeMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
@@ -134,18 +134,18 @@
   "visibilityError": "Không lưu được.",
   "loading": "Đang tải…",
   "discoverCta": "Bảng tin dự án",
-  "swapCta": "Hoán đổi trên mạng thử nghiệm",
+  "swapCta": "Hoán đổi trên PEOPLE Mainnet Beta",
   "createTokenCta": "Phát hành mã thông báo",
   "refresh": "Làm mới",
   "live": "Trực tiếp",
   "mainnetRulesTitle": "Quy tắc thưởng mạng chính (sơ bộ)",
-  "mainnetRulesPoh": "Không có chứng minh con người thì không tích lũy gì: không điểm nhà sáng lập trên mạng thử nghiệm và không thưởng PPL cá nhân trên mạng chính cho đến khi tài khoản được xác minh và ví được liên kết.",
+  "mainnetRulesPoh": "Không có chứng minh con người thì không tích lũy gì: không điểm nhà sáng lập trên PEOPLE Mainnet Beta và không thưởng PPL cá nhân trên mạng chính cho đến khi tài khoản được xác minh và ví được liên kết.",
   "mainnetRulesVestingTitle": "Mở khóa phần thưởng cá nhân",
   "mainnetRulesVestingBullets": [
     "Ngày đầu mạng chính, 10% phần thưởng cá nhân đã quy đổi được mở khóa (chỉ nhà sáng lập đã xác minh).",
     "90% còn lại mở khóa theo từng tuần bình đều trong đúng 12 tháng.",
     "Mỗi tháng dương lịch cần ít nhất một hành động đủ điều kiện trên chuỗi hoặc trên Bảng tin dự án. Tháng không hoạt động thì mở khóa hàng tuần tạm dừng đến khi quay lại; các tuần bỏ lỡ không được nhảy cóc.",
-    "Điểm mạng thử nghiệm tách biệt; các quy tắc này áp dụng cho PPL trên mạng chính."
+    "Điểm PEOPLE Mainnet Beta tách biệt; các quy tắc này áp dụng cho PPL trên mạng chính."
   ],
   "mainnetRulesSaleFeeTitle": "Phí bán sớm (30 ngày đầu mạng chính)",
   "mainnetRulesSaleFeeBody": "Khi bán PPL đã mở khóa trong 30 ngày đầu sau khi mạng ra mắt, phí khấu trừ bằng PPL: 10% ngày đầu, giảm tuyến tính về 0% vào ngày 30. Phí vào quỹ cộng đồng.",
@@ -158,8 +158,8 @@
   "heroEyebrow": "STAND",
   "heroTitleWithNumber": "Trở thành nhà sáng lập số {{n}} trước PEOPLE Mainnet Beta",
   "heroTitleFallback": "Trở thành một trong những nhà sáng lập đầu tiên trước PEOPLE Mainnet Beta",
-  "heroSub": "Người tham gia đã xác minh nhận số, thưởng vào sớm và điểm hoạt động trên mạng thử nghiệm PEOPLE Blockchain.",
-  "demoAirdropTitle": "mã thông báo demo trên mạng thử nghiệm",
+  "heroSub": "Người tham gia đã xác minh nhận số, thưởng vào sớm và điểm hoạt động trên PEOPLE Mainnet Beta Blockchain.",
+  "demoAirdropTitle": "mã thông báo demo trên PEOPLE Mainnet Beta",
   "demoAirdropReceived": "Đã nhận: 100 × 6 mã thông báo",
   "demoAirdropPending": "mã thông báo demo được gửi tự động sau xác minh cấp 1.",
   "demoAirdropClaiming": "Đang gửi mã thông báo demo…",

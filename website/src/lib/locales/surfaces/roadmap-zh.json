@@ -8,20 +8,20 @@
     "done": "已上线",
     "in_progress": "进行中",
     "planned_unapproved": "计划中",
-    "live_on_testnet": "测试网上线",
+    "live_on_testnet": "Mainnet Beta 上线",
     "proposed_pending_vote": "提案 / 待治理投票"
   },
   "sectionTitles": {
     "done": "已上线",
     "in_progress": "进行中",
     "planned_unapproved": "计划中",
-    "live_on_testnet": "测试网上线",
+    "live_on_testnet": "Mainnet Beta 上线",
     "proposed_pending_vote": "提案 / 待治理投票"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "PEOPLE Blockchain 测试网（EVM）",
-      "summary": "在 EVM 上扩展 PEOPLE Blockchain 测试网。阶段 1（chain/）进行中；当前公开测试网仍在 legacy people-node 节点上，RPC 只读。"
+      "title": "PEOPLE Blockchain Mainnet Beta（EVM）",
+      "summary": "在 EVM 上扩展 PEOPLE Blockchain Mainnet Beta。阶段 1（chain/）进行中；当前公开Mainnet Beta仍在 legacy people-node 节点上，RPC 只读。"
     },
     "genesis-snapshot-0x": {
       "title": "状态快照写入创世块",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity：工厂、曲线、AMM、NFT",
-      "summary": "协议模块已在测试网节点运行；目标是在 PEOPLE Blockchain 测试网上部署经审计的 Solidity，包括 Uniswap V2 风格 AMM。"
+      "summary": "协议模块已在Mainnet Beta节点运行；目标是在 PEOPLE Blockchain Mainnet Beta 上部署经审计的 Solidity，包括 Uniswap V2 风格 AMM。"
     },
     "fee-split-model-a": {
       "title": "网络手续费分配（Model A）",
@@ -84,7 +84,7 @@
       "summary": "在任意页面通过弹窗连接或创建钱包，无需跳转到单独页面。正在全站推广。"
     },
     "cosmos-evm-smart-accounts": {
-      "title": "测试网智能账户",
+      "title": "Mainnet Beta智能账户",
       "summary": "ERC-4337 或同等方案：Google、邮箱或 passkey 登录；自动创建钱包，默认无助记词（可选导出密钥）。注册时可选「用 Google/邮箱创建钱包」或「连接自有钱包」。免 gas：新用户前 N 笔交易由社区/项目资金的 paymaster 代付。"
     },
     "ai-monthly-community-report": {
@@ -101,7 +101,7 @@
     },
     "founders-stage2-points-antibot": {
       "title": "百万创始人 — 阶段 2：积分与反机器人",
-      "summary": "测试网上真实行为每日积分（兑换、动态、代币、NFT、池、投票）与反 Sybil 评分；推荐积分仅在受邀者验证并行动后发放。"
+      "summary": "Mainnet Beta 上真实行为每日积分（兑换、动态、代币、NFT、池、投票）与反 Sybil 评分；推荐积分仅在受邀者验证并行动后发放。"
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "百万创始人 — 阶段 3：链上注册与 Growth 分成",
@@ -140,8 +140,8 @@
       "summary": "发行表单收集目标、分配、归属、团队和链接；站点生成带代币经济学图表与简要文档的项目页（可扩展为白皮书），支持 PDF 下载与嵌入。仅规划。"
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "通过测试网快照迁移主网",
-      "summary": "使用测试网余额快照将项目迁移至主网；每个项目在迁移前确认其代币经济学。仅规划。"
+      "title": "通过Mainnet Beta快照迁移主网",
+      "summary": "使用Mainnet Beta余额快照将项目迁移至主网；每个项目在迁移前确认其代币经济学。仅规划。"
     },
     "ambassador-promo-kit": {
       "title": "大使推广工具包",

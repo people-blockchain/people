@@ -48,7 +48,7 @@ export async function deliverPplToPeopleAddress(
   }
   const rpc = getNodeRpcUrl();
   const account = await fetchAccount(rpc, (await import("@/lib/people-sign")).keyFromPrivate(key).address);
-  const chainId = process.env.NEXT_PUBLIC_CHAIN_ID ?? "people-public-testnet-v2-2026-09-30";
+  const chainId = process.env.NEXT_PUBLIC_CHAIN_ID ?? "people-public-Mainnet Beta-v2-2026-09-30";
   const tx = signFactoryTx(key, {
     chainId,
     id: "",

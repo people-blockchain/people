@@ -58,7 +58,7 @@
     {
       "id": "everyone",
       "title": "Für alle",
-      "body": "Sie brauchen nur Handy oder Browser. Keine Mining-Rigs, kein großer Delegation. Wallet in 30 Sekunden anlegen und im Testnetz ausprobieren."
+      "body": "Sie brauchen nur Handy oder Browser. Keine Mining-Rigs, kein großer Delegation. Wallet in 30 Sekunden anlegen und in PEOPLE Mainnet Beta ausprobieren."
     },
     {
       "id": "contracts",
@@ -71,7 +71,7 @@
   "footerCta": {
     "title": "PEOPLE Mainnet Beta · Startet am 10. Dezember",
     "body": "Seien Sie früh dabei, brechen Sie Dinge, sagen Sie uns, was nervt.",
-    "cta": "im Testnetz starten"
+    "cta": "in PEOPLE Mainnet Beta starten"
   },
   "notInvestmentDisclaimer": "Das ist Teilnahme an einem Netzwerk, keine Anlage.",
   "visuals": {
@@ -121,7 +121,7 @@
   },
   "foundersTeaser": {
     "eyebrow": "Eine Million Gründer",
-    "lead": "Verifizierte Teilnehmer erhalten ihre Nummer, einen Früheinstiegsbonus und Aktivitätspunkte im PEOPLE-Blockchain-Testnetz.",
+    "lead": "Verifizierte Teilnehmer erhalten ihre Nummer, einen Früheinstiegsbonus und Aktivitätspunkte im PEOPLE Mainnet Beta.",
     "cta": "Gründer werden",
     "href": "/founders",
     "titleWithNumber": "Werde Gründer Nr. {{n}} vor der PEOPLE Mainnet Beta",

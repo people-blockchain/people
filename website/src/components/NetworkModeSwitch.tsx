@@ -7,12 +7,13 @@ import { useLanguage } from "@/context/LanguageContext";
 import { content } from "@/lib/content";
 
 /**
- * Mainnet / Testnet switch in the header.
+ * PPL sale / Create switch in the header.
  *
- * The two modes are two surfaces, not a client-side flag: **Testnet** is the
- * test-and-create flow on the public testnet, **Mainnet** is the PPL sale.
- * Routing rather than toggling state is deliberate — a stored "mode" that the
- * rest of the site did not honour would be a lie about which chain you are on.
+ * Both surfaces are PEOPLE Mainnet Beta; public labels must never say
+ * "testnet". The `mainnet` id is the PPL sale, the `testnet` id is the create
+ * flow (ids and copy keys kept for compatibility). Routing rather than toggling
+ * state is deliberate — a stored "mode" the rest of the site did not honour
+ * would be a lie about where you are.
  */
 const MODES = [
   { id: "mainnet", href: "/buy" },

@@ -6,7 +6,7 @@ const EN_METADATA = {
   terms: {
     title: "Terms of Service | PEOPLE Blockchain",
     description:
-      "Terms for using the PEOPLE Blockchain website and partner tools on the public test network.",
+      "Terms for using the PEOPLE Blockchain website and partner tools on PEOPLE Mainnet Beta.",
     ogTitle: "Terms of Service",
     ogDescription: "Terms of service for www.peopleblockchain.network.",
   },

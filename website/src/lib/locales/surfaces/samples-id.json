@@ -2,7 +2,7 @@
   "title": "Templat kontrak contoh",
   "lead": "Contoh kontrak yang siap dibaca dan di-deploy. Tinjau kode sumbernya, lalu deploy langsung dari dompet Anda yang terhubung.",
   "notDeployed": "Belum di-deploy",
-  "testnetAddress": "Alamat di jaringan uji",
+  "testnetAddress": "Alamat di PEOPLE Mainnet Beta",
   "viewSource": "Lihat kode sumber",
   "hideSource": "Sembunyikan kode sumber",
   "copy": "Salin",

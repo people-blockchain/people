@@ -68,7 +68,7 @@
   "errNotCollection": "Alamat itu bukan koleksi buatan pabrik ini. Periksa kembali atau beralih ke satu item.",
   "errInvalidAddress": "Masukkan alamat 0x yang valid.",
   "errFactoryMissing": "Pabrik NFT belum diterapkan di jaringan ini.",
-  "errWrongNetwork": "Dompet Anda berada di jaringan lain. Beralih ke jaringan uji PEOPLE Blockchain lalu coba lagi.",
+  "errWrongNetwork": "Dompet Anda berada di jaringan lain. Beralih ke PEOPLE Blockchain Mainnet Beta lalu coba lagi.",
   "errTimeout": "Transaksi terlalu lama. Transaksi tidak dikirim ulang; gunakan «Lanjutkan pencetakan» untuk memeriksanya.",
   "errUnknown": "Terjadi kesalahan. Tidak ada pencetakan ganda. Coba lagi.",
   "errStableFeeUnavailable": "Pembayaran stablecoin untuk sementara tidak tersedia. Silakan bayar dengan PPL.",

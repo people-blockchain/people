@@ -14,5 +14,5 @@ test("enrichAssetRow attaches creation metadata for known demo tokens", async ()
   const { enrichAssetRow } = await import("../src/lib/evm/seed-assets.ts");
   const row = enrichAssetRow({ assetId: "trosc3", name: "On-chain", symbol: "TROSC3", decimals: 18 });
   assert.match(row.creationMetadata?.image ?? "", /tROSC\.(png|svg)/);
-  assert.equal(row.name, "ROSCASH (Testnet demo)");
+  assert.equal(row.name, "ROSCASH (Demo)");
 });

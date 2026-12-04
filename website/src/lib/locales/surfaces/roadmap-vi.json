@@ -8,20 +8,20 @@
     "done": "Đang chạy",
     "in_progress": "Đang làm",
     "planned_unapproved": "Dự kiến",
-    "live_on_testnet": "Trên mạng thử nghiệm",
+    "live_on_testnet": "Trên PEOPLE Mainnet Beta",
     "proposed_pending_vote": "Đề xuất / chờ bỏ phiếu"
   },
   "sectionTitles": {
     "done": "Đang chạy",
     "in_progress": "Đang làm",
     "planned_unapproved": "Dự kiến",
-    "live_on_testnet": "Trên mạng thử nghiệm",
+    "live_on_testnet": "Trên PEOPLE Mainnet Beta",
     "proposed_pending_vote": "Đề xuất / chờ bỏ phiếu"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "Mạng thử nghiệm PEOPLE Blockchain (EVM)",
-      "summary": "Mở rộng mạng thử nghiệm PEOPLE Blockchain trên EVM. Giai đoạn 1 (chain/) đang làm; mạng thử nghiệm công khai hiện vẫn trên nút legacy people-node với RPC chỉ đọc."
+      "title": "PEOPLE Blockchain Mainnet Beta (EVM)",
+      "summary": "Mở rộng PEOPLE Blockchain Mainnet Beta trên EVM. Giai đoạn 1 (chain/) đang làm; PEOPLE Mainnet Beta hiện vẫn trên nút legacy people-node với RPC chỉ đọc."
     },
     "genesis-snapshot-0x": {
       "title": "Estado en genesis",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: fábrica, curva, AMM, NFT",
-      "summary": "Các module giao thức đã chạy trên nút mạng thử nghiệm; mục tiêu là Solidity đã kiểm toán trên mạng thử nghiệm PEOPLE Blockchain, gồm AMM kiểu Uniswap V2."
+      "summary": "Các module giao thức đã chạy trên nút PEOPLE Mainnet Beta; mục tiêu là Solidity đã kiểm toán trên PEOPLE Mainnet Beta Blockchain, gồm AMM kiểu Uniswap V2."
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
@@ -84,7 +84,7 @@
       "summary": "Kết nối hoặc tạo ví trong modal trên bất kỳ trang nào — không chuyển sang màn hình riêng. Triển khai toàn site."
     },
     "cosmos-evm-smart-accounts": {
-      "title": "Tài khoản thông minh trên mạng thử nghiệm",
+      "title": "Tài khoản thông minh trên PEOPLE Mainnet Beta",
       "summary": "ERC-4337 hoặc tương đương: đăng nhập Google, thư điện tử hoặc passkey; ví tự tạo, không cụm từ khôi phục (tùy chọn xuất khóa). Khi đăng ký: «Tạo ví với Google/thư điện tử» hoặc «Kết nối ví của bạn». Không gas: N giao dịch đầu của người mới do paymaster từ quỹ cộng đồng/dự án trả."
     },
     "ai-monthly-community-report": {
@@ -101,7 +101,7 @@
     },
     "founders-stage2-points-antibot": {
       "title": "Một triệu nhà sáng lập — giai đoạn 2: điểm & chống bot",
-      "summary": "Điểm hàng ngày cho hành động thật trên mạng thử nghiệm (hoán đổi, feed, mã thông báo, NFT, quỹ, vote) và chấm anti-Sybil; điểm giới thiệu chỉ sau khi người được mời xác minh và hành động."
+      "summary": "Điểm hàng ngày cho hành động thật trên PEOPLE Mainnet Beta (hoán đổi, feed, mã thông báo, NFT, quỹ, vote) và chấm anti-Sybil; điểm giới thiệu chỉ sau khi người được mời xác minh và hành động."
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Một triệu nhà sáng lập — giai đoạn 3: sổ đăng ký & phần Growth",
@@ -140,8 +140,8 @@
       "summary": "Biểu mẫu launch thu thập mục tiêu, phân phối, mở khóa dần, nhóm và liên kết; trang web tạo trang dự án với biểu đồ tokenomics và lightpaper ngắn (có thể mở rộng thành white paper), tải PDF và nhúng. Chỉ lập kế hoạch."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Di chuyển mạng chính qua snapshot mạng thử nghiệm",
-      "summary": "Chuyển dự án lên mạng chính bằng snapshot số dư mạng thử nghiệm; mỗi dự án xác nhận tokenomics trước khi di chuyển. Chỉ lập kế hoạch."
+      "title": "Di chuyển mạng chính qua snapshot PEOPLE Mainnet Beta",
+      "summary": "Chuyển dự án lên mạng chính bằng snapshot số dư PEOPLE Mainnet Beta; mỗi dự án xác nhận tokenomics trước khi di chuyển. Chỉ lập kế hoạch."
     },
     "ambassador-promo-kit": {
       "title": "Bộ promo đại sứ",

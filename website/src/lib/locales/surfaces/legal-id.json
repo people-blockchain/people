@@ -13,8 +13,8 @@
       {
         "title": "Siapa yang tercakup dalam kebijakan ini",
         "body": [
-          "Kebijakan ini menjelaskan situs web di www.peopleblockchain.network (\"situs\"), yang dioperasikan oleh para operator proyek PEOPLE Blockchain (\"kami\"). Kebijakan ini berlaku saat Anda mengunjungi halaman publik, menggunakan dompet di dalam browser, menjelajahi jaringan uji coba, atau masuk ke portal mitra.",
-          "Kebijakan ini tidak mengubah sifat publik dari data blockchain. Aktivitas di rantai di jaringan uji coba PEOPLE Blockchain dapat dilihat oleh siapa saja dan tidak dapat dibuat privat setelah dikonfirmasi."
+          "Kebijakan ini menjelaskan situs web di www.peopleblockchain.network (\"situs\"), yang dioperasikan oleh para operator proyek PEOPLE Blockchain (\"kami\"). Kebijakan ini berlaku saat Anda mengunjungi halaman publik, menggunakan dompet di dalam browser, menjelajahi PEOPLE Mainnet Beta coba, atau masuk ke portal mitra.",
+          "Kebijakan ini tidak mengubah sifat publik dari data blockchain. Aktivitas di rantai di PEOPLE Mainnet Beta coba PEOPLE Blockchain dapat dilihat oleh siapa saja dan tidak dapat dibuat privat setelah dikonfirmasi."
         ]
       },
       {
@@ -45,14 +45,14 @@
       {
         "title": "Cara kami menggunakan informasi",
         "body": [
-          "Kami menggunakan data di atas untuk mengoperasikan situs, mengautentikasi mitra, mengirim surel tautan masuk sekali pakai yang Anda minta, menampilkan kabinet mitra Anda, mengatribusikan undangan saat pendaftaran, memverifikasi kepemilikan dompet saat Anda menautkan alamat, dan membaca data publik jaringan uji coba untuk saldo yang Anda pilih untuk dilihat.",
+          "Kami menggunakan data di atas untuk mengoperasikan situs, mengautentikasi mitra, mengirim surel tautan masuk sekali pakai yang Anda minta, menampilkan kabinet mitra Anda, mengatribusikan undangan saat pendaftaran, memverifikasi kepemilikan dompet saat Anda menautkan alamat, dan membaca data publik PEOPLE Mainnet Beta coba untuk saldo yang Anda pilih untuk dilihat.",
           "Kami tidak menjual informasi pribadi Anda."
         ]
       },
       {
-        "title": "Blockchain dan jaringan uji coba",
+        "title": "Blockchain dan PEOPLE Mainnet Beta coba",
         "body": [
-          "PEOPLE Blockchain ditawarkan sebagai jaringan uji coba publik (beta). Transaksi, alamat, dan saldo di chain bersifat publik dan permanen setelah dimasukkan. PPL uji coba tidak memiliki nilai moneter dan bukan janji nilai atau penghasilan di masa depan. Pembelian dalam penjualan PPL adalah transaksi publik di Base.",
+          "PEOPLE Blockchain ditawarkan sebagai PEOPLE Mainnet Beta coba publik (beta). Transaksi, alamat, dan saldo di chain bersifat publik dan permanen setelah dimasukkan. PPL uji coba tidak memiliki nilai moneter dan bukan janji nilai atau penghasilan di masa depan. Pembelian dalam penjualan PPL adalah transaksi publik di Base.",
           "Menghapus akun situs web Anda tidak menghapus atau mengubah riwayat di rantai."
         ]
       },
@@ -112,10 +112,10 @@
         ]
       },
       {
-        "title": "Jaringan uji coba dan status beta",
+        "title": "PEOPLE Mainnet Beta coba dan status beta",
         "body": [
-          "PEOPLE Blockchain disediakan sebagai jaringan uji coba / beta. Fitur dapat berubah, rusak, atau ditarik tanpa pemberitahuan. Situs dan jaringan disediakan \"apa adanya\" (\"as is\") dan \"sebagaimana tersedia\" (\"as available\").",
-          "Pada 10 Desember 2026 jaringan PEOPLE dibuka sebagai PEOPLE Mainnet Beta: ini adalah jaringan utama yang sesungguhnya pada tahap awal. Anda membayar dengan USDC atau USDT di Base, dan PPL langsung dikreditkan di PEOPLE Mainnet Beta. \"Beta\" menandai tahap awal tersebut beserta batasannya, seperti transfer antar orang yang dibuka setelah sekitar 1.000 peserta terverifikasi. Jaringan uji publik terpisah masih dapat disediakan untuk mencoba produk; aset uji di sana tidak memiliki nilai uang."
+          "PEOPLE Blockchain disediakan sebagai PEOPLE Mainnet Beta coba / beta. Fitur dapat berubah, rusak, atau ditarik tanpa pemberitahuan. Situs dan jaringan disediakan \"apa adanya\" (\"as is\") dan \"sebagaimana tersedia\" (\"as available\").",
+          "Pada 10 Desember 2026 jaringan PEOPLE dibuka sebagai PEOPLE Mainnet Beta: ini adalah jaringan utama yang sesungguhnya pada tahap awal. Anda membayar dengan USDC atau USDT di Base, dan PPL langsung dikreditkan di PEOPLE Mainnet Beta. \"Beta\" menandai tahap awal tersebut beserta batasannya, seperti transfer antar orang yang dibuka setelah sekitar 1.000 peserta terverifikasi. PEOPLE Mainnet Beta terpisah masih dapat disediakan untuk mencoba produk; aset uji di sana tidak memiliki nilai uang."
         ]
       },
       {
@@ -133,7 +133,7 @@
         "title": "Bukan nasihat investasi atau keuangan",
         "body": [
           "Tidak ada apa pun di situs ini yang merupakan nasihat investasi, pajak, atau hukum. Kami tidak menjanjikan keuntungan, imbal hasil, harga aset, pencatatan (listing), atau penghasilan dalam bentuk apa pun.",
-          "PPL uji coba dan aset jaringan uji coba lainnya tidak memiliki nilai moneter. Memegang atau memperoleh aset uji coba tidak memberi Anda hak atas aset jaringan utama, uang, atau alokasi di masa depan, kecuali kami mempublikasikan program tersendiri yang mengikat—dan tidak ada yang dijanjikan di sini."
+          "PPL uji coba dan aset PEOPLE Mainnet Beta coba lainnya tidak memiliki nilai moneter. Memegang atau memperoleh aset uji coba tidak memberi Anda hak atas aset jaringan utama, uang, atau alokasi di masa depan, kecuali kami mempublikasikan program tersendiri yang mengikat—dan tidak ada yang dijanjikan di sini."
         ]
       },
       {
@@ -175,7 +175,7 @@
       {
         "title": "Penafian",
         "body": [
-          "Sejauh diizinkan oleh hukum, kami menyangkal jaminan kelayakan untuk diperdagangkan, kesesuaian untuk tujuan tertentu, dan tidak adanya pelanggaran hak. Kami tidak bertanggung jawab atas kerugian tidak langsung, insidental, atau konsekuensial yang timbul dari penggunaan situs atau jaringan uji coba, termasuk hilangnya aset, kunci, atau data.",
+          "Sejauh diizinkan oleh hukum, kami menyangkal jaminan kelayakan untuk diperdagangkan, kesesuaian untuk tujuan tertentu, dan tidak adanya pelanggaran hak. Kami tidak bertanggung jawab atas kerugian tidak langsung, insidental, atau konsekuensial yang timbul dari penggunaan situs atau PEOPLE Mainnet Beta coba, termasuk hilangnya aset, kunci, atau data.",
           "Beberapa yurisdiksi tidak mengizinkan pembatasan tertentu; dalam hal itu tanggung jawab kami dibatasi sampai batas maksimum yang diizinkan hukum."
         ]
       },

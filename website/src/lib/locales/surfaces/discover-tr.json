@@ -115,7 +115,7 @@
       "title": "PEOPLE takas",
       "summary": "Test topluluk tokenlerini tarayıcıda PPL ile takas edin.",
       "idea": "Demo topluluk tokenlerini tarayıcıda PPL ile değiştirin — ayrı bir borsa hesabı gerekmez.",
-      "audience": "Bir projeye bağlanmadan önce test ağı varlıklarını deneyenler.",
+      "audience": "Bir projeye bağlanmadan önce Mainnet Beta varlıklarını deneyenler.",
       "whyToken": "Likidite çiftleri, ağdaki yeni lansmanlar için gerçek fiyat keşfini gösterir.",
       "tags": [
         "Takas",

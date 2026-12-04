@@ -1,7 +1,7 @@
 {
   "tag": "创始人",
   "title": "百万创始人",
-  "lead": "在 PEOPLE Mainnet Beta 之前，与一百万已验证的人一起建设 PEOPLE Blockchain。您的创始人编号和活动积分今天起在测试网上记录。",
+  "lead": "在 PEOPLE Mainnet Beta 之前，与一百万已验证的人一起建设 PEOPLE Blockchain。您的创始人编号和活动积分今天起在Mainnet Beta 上记录。",
   "preliminaryBanner": "初步数值 — 积分权重、倍数和每日上限可能在 PEOPLE Mainnet Beta 前调整。",
   "counterLabel": "已验证创始人",
   "goalLabel": "PEOPLE Mainnet Beta 前目标",
@@ -56,13 +56,13 @@
     },
     {
       "id": "swap",
-      "label": "在 PEOPLE Blockchain 测试网 (97401) 兑换，最少 {{swapMin}} PPL",
+      "label": "在 PEOPLE Blockchain Mainnet Beta (97401) 兑换，最少 {{swapMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
     {
       "id": "stake",
-      "label": "在 PEOPLE Blockchain 测试网质押 PPL（新增委托），最低 {{stakeMin}} PPL",
+      "label": "在 PEOPLE Blockchain Mainnet Beta质押 PPL（新增委托），最低 {{stakeMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
@@ -134,18 +134,18 @@
   "visibilityError": "保存失败。",
   "loading": "加载中…",
   "discoverCta": "项目动态",
-  "swapCta": "在测试网兑换",
+  "swapCta": "在Mainnet Beta兑换",
   "createTokenCta": "发行代币",
   "refresh": "刷新",
   "live": "实时",
   "mainnetRulesTitle": "主网奖励规则（初步）",
-  "mainnetRulesPoh": "没有人性证明则不累积任何内容：账户验证并绑定钱包之前，测试网无创始人积分，主网无个人 PPL 奖励。",
+  "mainnetRulesPoh": "没有人性证明则不累积任何内容：账户验证并绑定钱包之前，Mainnet Beta无创始人积分，主网无个人 PPL 奖励。",
   "mainnetRulesVestingTitle": "个人奖励解锁",
   "mainnetRulesVestingBullets": [
     "主网第一天解锁已转换个人奖励的 10%（仅限已验证创始人）。",
     "剩余 90% 在整整 12 个月内按相等周份额解锁。",
     "每个自然月至少一次合格的链上或 项目动态 操作。若整月无活动，每周解锁暂停直至回归；错过的周次不会自动跳过。",
-    "测试网积分单独计算；这些规则适用于主网 PPL。"
+    "Mainnet Beta积分单独计算；这些规则适用于主网 PPL。"
   ],
   "mainnetRulesSaleFeeTitle": "早期出售费（主网前 30 天）",
   "mainnetRulesSaleFeeBody": "在网络启动后前 30 天出售已解锁 PPL 时，从成交额中扣缴 PPL 费用：首日 10%，线性降至第 30 天的 0%。费用进入社区池。",
@@ -158,8 +158,8 @@
   "heroEyebrow": "STAND",
   "heroTitleWithNumber": "在 PEOPLE Mainnet Beta 前成为第 {{n}} 号创始人",
   "heroTitleFallback": "在 PEOPLE Mainnet Beta 启动前成为最早的一批创始人",
-  "heroSub": "已验证参与者获得编号、早期入场奖励，以及在 PEOPLE Blockchain 测试网上的活动积分。",
-  "demoAirdropTitle": "测试网演示代币",
+  "heroSub": "已验证参与者获得编号、早期入场奖励，以及在 PEOPLE Blockchain Mainnet Beta 上的活动积分。",
+  "demoAirdropTitle": "Mainnet Beta演示代币",
   "demoAirdropReceived": "已领取：100 × 6 种代币",
   "demoAirdropPending": "完成 1 级验证后，演示代币会自动发送到你的钱包。",
   "demoAirdropClaiming": "正在发送演示代币…",

@@ -18,7 +18,7 @@
   "activeRules": [
     "Terverifikasi lewat bot telepon Telegram atau Human Passport.",
     "Dompet dibuat.",
-    "Minimal satu aksi nyata di jaringan uji: tukar, simpan, kolam, NFT, peluncuran aset, atau suara tata kelola.",
+    "Minimal satu aksi nyata di PEOPLE Mainnet Beta: tukar, simpan, kolam, NFT, peluncuran aset, atau suara tata kelola.",
     "Hanya registrasi mendapat 0 poin."
   ],
   "extraTitle": "Poin ekstra dari aktivitas undangan",
@@ -63,7 +63,7 @@
   "loadError": "Tidak dapat memuat data undangan.",
   "launchTitle": "Program undangan penerbit (opsional)",
   "launchLabel": "Tambahkan +{{pct}}% suplai untuk program undangan saya",
-  "launchHint": "Default mati. Di atas bagian komunitas wajib aset. Dibayar ke pengundang dari pembelian aset ini oleh undangan mereka, dua level sama (L2 = 30% L1), pembukaan bertahap sama. Akuntansi luar rantai di jaringan uji ini; bagian cadangan dari alokasi Anda sendiri.",
+  "launchHint": "Default mati. Di atas bagian komunitas wajib aset. Dibayar ke pengundang dari pembelian aset ini oleh undangan mereka, dua level sama (L2 = 30% L1), pembukaan bertahap sama. Akuntansi luar rantai di PEOPLE Mainnet Beta ini; bagian cadangan dari alokasi Anda sendiri.",
   "launchRegistered": "Program undangan terdaftar untuk aset ini.",
   "launchFailed": "aset dibuat, tetapi program undangan tidak dapat didaftarkan."
 }

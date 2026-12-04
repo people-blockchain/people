@@ -15,6 +15,12 @@ import {
   turnkeyOpenErrorCode,
 } from "@/lib/turnkey-open-flow";
 import { runParticipantRegistrationFromSession } from "@/lib/participant-registration";
+import {
+  turnkeyStartFailureMessage,
+  turnkeyStartWithoutSession,
+  type TurnkeyStartMessage,
+  type TurnkeyStartTrigger,
+} from "@/lib/turnkey-sign-in-gate";
 import { networkJson } from "@/lib/network-client";
 import { warnCloudOpenFailed } from "@/lib/wallet-cloud-crypto";
 import { rememberAuthEmail } from "@/lib/wallet-auth-storage";
@@ -65,14 +71,24 @@ export function WalletTurnkeySignIn({
     [connectTurnkey, onConnected],
   );
 
-  const start = useCallback(async () => {
+  const messageText = useCallback(
+    (message: TurnkeyStartMessage) => {
+      if (message === "sign_in_required") return c.signInSessionMissing;
+      if (message === "create_failed") return c.turnkeyCreateFailed;
+      if (message === "upgrade_failed") return c.upgradeWalletFailed;
+      return "";
+    },
+    [c.signInSessionMissing, c.turnkeyCreateFailed, c.upgradeWalletFailed],
+  );
+
+  const start = useCallback(async (trigger: TurnkeyStartTrigger) => {
     setBusy(true);
     setError("");
     try {
       clearUserDisconnected();
       const user = await fetchAuthSessionUser();
       if (!user?.id) {
-        setError(c.turnkeyCreateFailed);
+        setError(messageText(turnkeyStartWithoutSession(trigger)));
         return;
       }
       const status = await fetchTurnkeyStatus();
@@ -125,26 +141,15 @@ export function WalletTurnkeySignIn({
           });
           return;
         }
-        setError(code === "create_failed" ? c.turnkeyCreateFailed : c.upgradeWalletFailed);
+        setError(messageText(turnkeyStartFailureMessage(code, trigger)));
       }
     } finally {
       setBusy(false);
     }
-  }, [c.turnkeyCreateFailed, c.upgradeWalletFailed, finish]);
+  }, [c.upgradeWalletFailed, finish, messageText]);
 
-  // Match WalletCloudSignIn / WalletWeb3AuthSignIn: autoConnect only resumes for an
-  // existing Auth.js session. Guests on /login must not see turnkeyCreateFailed.
   useEffect(() => {
-    if (!autoConnect) return;
-    let cancelled = false;
-    void (async () => {
-      const user = await fetchAuthSessionUser();
-      if (!user?.id || cancelled) return;
-      await start();
-    })();
-    return () => {
-      cancelled = true;
-    };
+    if (autoConnect) void start("auto");
   }, [autoConnect, start]);
 
   const verifyOtp = useCallback(async () => {
@@ -224,7 +229,7 @@ export function WalletTurnkeySignIn({
       ) : (
         <button
           type="button"
-          onClick={() => void start()}
+          onClick={() => void start("manual")}
           disabled={busy}
           className="flex w-full items-center justify-center gap-2 rounded-lg bg-brand px-4 py-2 text-sm font-semibold text-brand-ink disabled:opacity-60"
         >

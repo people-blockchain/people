@@ -37,11 +37,11 @@
   "factory": "Token oder NFT erstellen",
   "submitted": "Die Transaktion wurde vom Node akzeptiert.",
   "error": "Konnte nicht abgeschlossen werden",
-  "testnet": "Testnetz",
+  "testnet": "Mainnet Beta",
   "minPassword": "Mindestens 8 Zeichen verwenden.",
-  "faucet": "Testnetz-PPL holen",
-  "faucetHint": "Nur Testnetz-Faucet — kein echter Wert. Mit Ratenlimit.",
-  "faucetOk": "Testnetz-PPL an diese Adresse gesendet.",
+  "faucet": "Mainnet Beta-PPL holen",
+  "faucetHint": "Nur Mainnet Beta-Faucet — kein echter Wert. Mit Ratenlimit.",
+  "faucetOk": "Mainnet Beta-PPL an diese Adresse gesendet.",
   "createdConnected": "Wallet erstellt und mit dem Netz verbunden.",
   "registrationPending": "Verbindung zum Netz — automatischer Wiederholversuch.",
   "networkChecking": "Verbindung…",
@@ -65,5 +65,5 @@
   "signInHeadingCloud": "Mit E-Mail anmelden",
   "signInGoogleCloud": "Mit E-Mail fortfahren",
   "signInMagicCtaCloud": "Send login link",
-  "faucetExternalLink": "PEOPLE-Blockchain-Testnetz · PPL · 97401 ↗"
+  "faucetExternalLink": "PEOPLE-Blockchain-Mainnet-Beta · PPL · 97401 ↗"
 }

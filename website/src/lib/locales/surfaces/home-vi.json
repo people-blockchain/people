@@ -58,7 +58,7 @@
     {
       "id": "everyone",
       "title": "Cho mọi người",
-      "body": "Chỉ cần điện thoại hoặc trình duyệt. Không rig đào, không ủy thác lớn. Tạo ví trong 30 giây và thử trên mạng thử nghiệm."
+      "body": "Chỉ cần điện thoại hoặc trình duyệt. Không rig đào, không ủy thác lớn. Tạo ví trong 30 giây và thử trên PEOPLE Mainnet Beta."
     },
     {
       "id": "contracts",
@@ -71,7 +71,7 @@
   "footerCta": {
     "title": "PEOPLE Mainnet Beta · Mở ngày 10 tháng 12",
     "body": "Đến sớm, phá thử, nói chúng tôi chỗ nào tệ.",
-    "cta": "Bắt đầu trên mạng thử nghiệm"
+    "cta": "Bắt đầu trên PEOPLE Mainnet Beta"
   },
   "notInvestmentDisclaimer": "Đây là tham gia mạng, không phải đầu tư.",
   "visuals": {
@@ -121,7 +121,7 @@
   },
   "foundersTeaser": {
     "eyebrow": "Một triệu nhà sáng lập",
-    "lead": "Người tham gia đã xác minh nhận số, thưởng vào sớm và điểm hoạt động trên mạng thử nghiệm PEOPLE Blockchain.",
+    "lead": "Người tham gia đã xác minh nhận số, thưởng vào sớm và điểm hoạt động trên PEOPLE Mainnet Beta Blockchain.",
     "cta": "Tham gia chương trình",
     "href": "/founders",
     "titleWithNumber": "Trở thành nhà sáng lập số {{n}} trước PEOPLE Mainnet Beta",

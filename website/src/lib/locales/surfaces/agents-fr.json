@@ -8,7 +8,7 @@
     "lead": "Un agent est un logiciel capable d'envoyer des transactions depuis un portefeuille partagé — uniquement dans les règles que votre communauté définit et approuve."
   },
   "liveAgent": {
-    "badge": "Live sur réseau de test",
+    "badge": "Live sur PEOPLE Mainnet Beta",
     "title": "Agent communautaire nº 1",
     "lead": "Un vrai CommunityAgentWallet v2 dépense déjà de petites sommes en chaîne, sous des limites strictes que tout le monde peut vérifier.",
     "walletLabel": "Portefeuille",

@@ -37,11 +37,11 @@
   "factory": "Crear un token o NFT",
   "submitted": "La transacción fue aceptada por el nodo.",
   "error": "No se pudo completar",
-  "testnet": "Red de prueba",
+  "testnet": "PEOPLE Mainnet Beta",
   "minPassword": "Usa al menos 8 caracteres.",
-  "faucet": "Obtener PPL de la red de prueba",
-  "faucetHint": "Solo grifo de la red de prueba — sin valor real. Con límite de ritmo.",
-  "faucetOk": "PPL de la red de prueba enviados a esta dirección.",
+  "faucet": "Obtener PPL de la PEOPLE Mainnet Beta",
+  "faucetHint": "Solo grifo de la PEOPLE Mainnet Beta — sin valor real. Con límite de ritmo.",
+  "faucetOk": "PPL de la PEOPLE Mainnet Beta enviados a esta dirección.",
   "createdConnected": "Cartera creada y conectada a la red.",
   "registrationPending": "Conectando a la red — reintentaremos automáticamente.",
   "networkChecking": "Conectando…",
@@ -65,5 +65,5 @@
   "signInHeadingCloud": "Iniciar sesión con correo",
   "signInGoogleCloud": "Continuar con correo",
   "signInMagicCtaCloud": "Send login link",
-  "faucetExternalLink": "Red de prueba PEOPLE Blockchain · PPL · 97401 ↗"
+  "faucetExternalLink": "Red PEOPLE Blockchain Mainnet Beta · PPL · 97401 ↗"
 }

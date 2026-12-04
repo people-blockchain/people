@@ -65,7 +65,7 @@ export type ExplorerCopyContent = {
 const baseExplorerCopy: Record<string, ExplorerCopyContent> = {
   en: {
     title: "Explorer",
-    lead: "Blocks, transactions, addresses, tokens, and NFTs on the public testnet.",
+    lead: "Blocks, transactions, addresses, tokens, and NFTs on PEOPLE Mainnet Beta.",
     search: "Search",
     searchHint: "Address, transaction id, or block height",
     blocks: "Blocks",
@@ -92,7 +92,7 @@ const baseExplorerCopy: Record<string, ExplorerCopyContent> = {
     failed: "Failed",
     empty: "Nothing to show yet.",
     networkUnavailable: "Network temporarily unavailable",
-    testnet: "Testnet",
+    testnet: "Mainnet Beta",
     notFound: "Not found on this node (history may be pruned).",
     owner: "Owner",
     creator: "Creator",

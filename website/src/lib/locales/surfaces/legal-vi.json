@@ -13,8 +13,8 @@
       {
         "title": "Chính sách này áp dụng cho ai",
         "body": [
-          "Chính sách này mô tả trang web tại www.peopleblockchain.network (\"trang web\"), do các đơn vị vận hành dự án PEOPLE Blockchain (\"chúng tôi\") điều hành. Chính sách áp dụng khi bạn truy cập các trang công khai, sử dụng ví trong trình duyệt, khám phá mạng thử nghiệm hoặc đăng nhập vào cổng thông tin đối tác.",
-          "Chính sách này không thay đổi tính công khai vốn có của dữ liệu blockchain. Hoạt động trên chuỗi của mạng thử nghiệm PEOPLE Blockchain được mọi người nhìn thấy và không thể chuyển thành riêng tư sau khi đã được xác nhận."
+          "Chính sách này mô tả trang web tại www.peopleblockchain.network (\"trang web\"), do các đơn vị vận hành dự án PEOPLE Blockchain (\"chúng tôi\") điều hành. Chính sách áp dụng khi bạn truy cập các trang công khai, sử dụng ví trong trình duyệt, khám phá PEOPLE Mainnet Beta hoặc đăng nhập vào cổng thông tin đối tác.",
+          "Chính sách này không thay đổi tính công khai vốn có của dữ liệu blockchain. Hoạt động trên chuỗi của PEOPLE Blockchain Mainnet Beta được mọi người nhìn thấy và không thể chuyển thành riêng tư sau khi đã được xác nhận."
         ]
       },
       {
@@ -45,14 +45,14 @@
       {
         "title": "Cách chúng tôi sử dụng thông tin",
         "body": [
-          "Chúng tôi sử dụng dữ liệu nêu trên để vận hành trang web, xác thực đối tác, gửi thư điện tử liên kết đăng nhập một lần mà bạn yêu cầu, hiển thị trang quản lý đối tác của bạn, ghi nhận giới thiệu khi đăng ký, xác minh quyền sở hữu ví khi bạn liên kết một địa chỉ và đọc dữ liệu công khai của mạng thử nghiệm để hiển thị số dư mà bạn chọn xem.",
+          "Chúng tôi sử dụng dữ liệu nêu trên để vận hành trang web, xác thực đối tác, gửi thư điện tử liên kết đăng nhập một lần mà bạn yêu cầu, hiển thị trang quản lý đối tác của bạn, ghi nhận giới thiệu khi đăng ký, xác minh quyền sở hữu ví khi bạn liên kết một địa chỉ và đọc dữ liệu công khai của PEOPLE Mainnet Beta để hiển thị số dư mà bạn chọn xem.",
           "Chúng tôi không bán thông tin cá nhân của bạn."
         ]
       },
       {
-        "title": "Blockchain và mạng thử nghiệm",
+        "title": "Blockchain và PEOPLE Mainnet Beta",
         "body": [
-          "PEOPLE Blockchain được cung cấp dưới dạng mạng thử nghiệm công khai (beta). Giao dịch, địa chỉ và số dư trên chuỗi là công khai và vĩnh viễn một khi đã được ghi vào chuỗi. PPL thử nghiệm không có giá trị tiền tệ và không phải là cam kết về giá trị hay thu nhập trong tương lai. Các giao dịch mua trong đợt bán PPL là giao dịch công khai trên Base.",
+          "PEOPLE Blockchain được cung cấp dưới dạng PEOPLE Mainnet Beta (beta). Giao dịch, địa chỉ và số dư trên chuỗi là công khai và vĩnh viễn một khi đã được ghi vào chuỗi. PPL thử nghiệm không có giá trị tiền tệ và không phải là cam kết về giá trị hay thu nhập trong tương lai. Các giao dịch mua trong đợt bán PPL là giao dịch công khai trên Base.",
           "Việc xóa tài khoản trang web của bạn không xóa hay thay đổi lịch sử trên chuỗi."
         ]
       },
@@ -112,10 +112,10 @@
         ]
       },
       {
-        "title": "Mạng thử nghiệm và trạng thái beta",
+        "title": "PEOPLE Mainnet Beta và trạng thái beta",
         "body": [
-          "PEOPLE Blockchain được cung cấp dưới dạng mạng thử nghiệm / beta. Các tính năng có thể thay đổi, gặp lỗi hoặc bị gỡ bỏ mà không cần báo trước. Trang web và mạng được cung cấp trên cơ sở \"nguyên trạng\" (\"as is\") và \"theo khả năng sẵn có\" (\"as available\").",
-          "Vào ngày 10 tháng 12 năm 2026, mạng PEOPLE mở dưới tên PEOPLE Mainnet Beta: đây là mạng chính thực sự ở giai đoạn đầu. Bạn thanh toán bằng USDC hoặc USDT trên Base và PPL được ghi có ngay lập tức trên PEOPLE Mainnet Beta. \"Beta\" biểu thị giai đoạn đầu đó cùng các giới hạn đi kèm, chẳng hạn như việc chuyển khoản giữa mọi người mở sau khoảng 1.000 người tham gia đã xác minh. Một mạng thử nghiệm công khai riêng biệt vẫn có thể được cung cấp để dùng thử sản phẩm; mã thông báo thử nghiệm tại đó không có giá trị tiền tệ."
+          "PEOPLE Blockchain được cung cấp dưới dạng PEOPLE Mainnet Beta / beta. Các tính năng có thể thay đổi, gặp lỗi hoặc bị gỡ bỏ mà không cần báo trước. Trang web và mạng được cung cấp trên cơ sở \"nguyên trạng\" (\"as is\") và \"theo khả năng sẵn có\" (\"as available\").",
+          "Vào ngày 10 tháng 12 năm 2026, mạng PEOPLE mở dưới tên PEOPLE Mainnet Beta: đây là mạng chính thực sự ở giai đoạn đầu. Bạn thanh toán bằng USDC hoặc USDT trên Base và PPL được ghi có ngay lập tức trên PEOPLE Mainnet Beta. \"Beta\" biểu thị giai đoạn đầu đó cùng các giới hạn đi kèm, chẳng hạn như việc chuyển khoản giữa mọi người mở sau khoảng 1.000 người tham gia đã xác minh. Một PEOPLE Mainnet Beta riêng biệt vẫn có thể được cung cấp để dùng thử sản phẩm; mã thông báo thử nghiệm tại đó không có giá trị tiền tệ."
         ]
       },
       {
@@ -133,7 +133,7 @@
         "title": "Không phải lời khuyên đầu tư hay tài chính",
         "body": [
           "Không nội dung nào trên trang web này là lời khuyên về đầu tư, thuế hay pháp lý. Chúng tôi không cam kết lợi nhuận, lợi tức, giá mã thông báo, việc niêm yết hay thu nhập dưới bất kỳ hình thức nào.",
-          "PPL thử nghiệm và các tài sản khác của mạng thử nghiệm không có giá trị tiền tệ. Việc nắm giữ hoặc kiếm được mã thông báo thử nghiệm không cho bạn quyền nhận mã thông báo mạng chính, tiền hay các phần phân bổ trong tương lai, trừ khi chúng tôi công bố một chương trình riêng, có tính ràng buộc — và chương trình như vậy không được cam kết ở đây."
+          "PPL thử nghiệm và các tài sản khác của PEOPLE Mainnet Beta không có giá trị tiền tệ. Việc nắm giữ hoặc kiếm được mã thông báo thử nghiệm không cho bạn quyền nhận mã thông báo mạng chính, tiền hay các phần phân bổ trong tương lai, trừ khi chúng tôi công bố một chương trình riêng, có tính ràng buộc — và chương trình như vậy không được cam kết ở đây."
         ]
       },
       {
@@ -175,7 +175,7 @@
       {
         "title": "Tuyên bố miễn trừ trách nhiệm",
         "body": [
-          "Trong phạm vi tối đa mà pháp luật cho phép, chúng tôi từ chối mọi bảo đảm về khả năng thương mại, sự phù hợp cho một mục đích cụ thể và việc không vi phạm quyền của bên thứ ba. Chúng tôi không chịu trách nhiệm đối với các thiệt hại gián tiếp, ngẫu nhiên hoặc hệ quả phát sinh từ việc sử dụng trang web hoặc mạng thử nghiệm, bao gồm mất mã thông báo, khóa hoặc dữ liệu.",
+          "Trong phạm vi tối đa mà pháp luật cho phép, chúng tôi từ chối mọi bảo đảm về khả năng thương mại, sự phù hợp cho một mục đích cụ thể và việc không vi phạm quyền của bên thứ ba. Chúng tôi không chịu trách nhiệm đối với các thiệt hại gián tiếp, ngẫu nhiên hoặc hệ quả phát sinh từ việc sử dụng trang web hoặc PEOPLE Mainnet Beta, bao gồm mất mã thông báo, khóa hoặc dữ liệu.",
           "Một số khu vực pháp lý không cho phép một số giới hạn nhất định; trong những trường hợp đó, trách nhiệm của chúng tôi được giới hạn ở mức tối đa mà pháp luật cho phép."
         ]
       },

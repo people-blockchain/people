@@ -1,1 +1,122 @@
-{"tag":"DOCUMENTO SINTETICO","tocLabel":"In questa pagina","downloadTitle":"Scarica","downloadLead":"Scarica il documento sintetico completo in PDF o il kit promozionale da condividere.","downloadPdfLabel":"Scarica documento sintetico (PDF)","downloadZipLabel":"Scarica il kit promozionale","preliminaryNote":"Preliminare · non è una promessa di reddito","downloadWhitepaperLabel":"Scarica Whitepaper (PDF)","downloadWhitepaperLead":"Whitepaper — documento tecnico completo (EN, PDF, 31 pagine)","versionLabel":"Versione","changelogTitle":"Registro modifiche","changelogInitial":"Rilascio iniziale","changelogAgentLive":"L'agente comunitario n. 1 è attivo sul rete di test (CommunityAgentWallet v2 con limiti giornalieri/settimanali scorrevoli e blocco istantaneo da parte del guardian).","heroStat":{"supplyLabel":"PPL, offerta fissa","communityLabel":"di ogni token lanciato alla sua comunità","burnLabel":"delle commissioni bruciate — tutte condivise","vcValue":"0","vcLabel":"allocazioni VC o investitori"},"charts":{"allocationTitle":"Allocazione Genesis","feeFlowTitle":"Dove va ogni commissione","feeFlowSourceLabel":"Una commissione di rete","feeFlowSourceNote":"pagata in PPL","feeFlowBurnNote":"nulla distrutto","feeFlowBuybackTag":"→ riacquisti","buybackTitle":"Ciclo di riacquisto","buybackLead":"100% delle commissioni di lancio di token e NFT (USDC/USDT) va ai riacquisti pubblici di PPL. Il 30% delle commissioni di rete va ai riacquisti pubblici di PPL (tesoreria 20% + liquidità 10%). Il restante 70% va ai validatori (30%), al fondo comunitario (25%) e al Fondo Growth (15%) — e tutto alla fine torna ai partecipanti.","buybackTreasuryLabel":"Tesoro","buybackLiquidityLabel":"Liquidità","buybackTargetLabel":"Riacquisti pubblici di PPL","vestingTitle":"Sblocco graduale di team e fondatori","vestingCliffLabel":"carenza","vestingMonthSuffix":"m","vestingCaption":"{{pct}}% dell'offerta. 0% al lancio, carenza di {{cliff}} mesi, poi {{vest}} mesi lineari — completamente acquisito al mese {{total}}.","payoutTitle":"Pagamento ai fondatori","payoutAtOnceLabel":"In una volta","payoutWeeklyLabel":"{{pct}}% in rate settimanali uguali →","payoutWeek1":"settimana 1","payoutWeekLast":"settimana {{n}}","roadmapTitle":"Gate, non date","roadmapLead":"Ogni fase inizia quando il suo gate è soddisfatto. Non sono promesse date.","roadmapNowBadge":"Ora","roadmapStages":[{"title":"Stagione 0 · rete di test pubblico","body":"Portafogli, verifica, lanci di token, carte NFT, scambio, punti Un milione di fondatori.","gate":"Ora"},{"title":"PEOPLE Mainnet Beta e vendita PPL","body":"PEOPLE Mainnet Beta apre il 10 dicembre 2026. Paghi in USDC o USDT su Base (PplCurveHub) e i PPL vengono accreditati subito su PEOPLE Mainnet Beta. Parametri pubblicati (curva esponenziale da $0.005 per PPL, fino a 100M PPL sulla curva, graduazione a $4M) su /buy. I trasferimenti tra persone aprono dopo circa 1.000 partecipanti verificati.","gate":"10 dicembre 2026 · contratto di vendita (PplCurveHub su Base) e multifirma ricevente pubblicati"},{"title":"Delega e validatori","body":"Lo delega e la partecipazione dei validatori si aprono oltre il progetto.","gate":"Dopo PEOPLE Mainnet Beta"}],"verificationTitle":"Una verifica che sei una persona","verificationLead":"La verifica è gratuita. Non sono richieste biometriche.","verificationLevels":[{"level":"Livello 0","title":"Accesso effettuato","body":"Google o email + portafoglio."},{"level":"Livello 1 · Telegram","title":"Telefono, una volta","body":"Condividi il tuo numero una volta nel nostro bot Telegram. Un numero per fondatore."},{"level":"Livello 2 · Human Passport","title":"Human Passport","body":"Verifica con Human Passport."}],"differTitle":"Come differiamo","differLead":"Solo fatti pubblici verificabili su altre reti, con fonti. Questo confronta le scelte di design, non la qualità.","differHeaders":["Ethereum","Solana","PEOPLE"],"differRows":[{"label":"Commissioni bruciate","ethereum":"La commissione base è bruciata¹","solana":"Il 50% della commissione base è bruciato²","people":"{{burnPct}}% bruciato"},{"label":"Chi riceve le commissioni","ethereum":"I validatori ricevono la commissione prioritaria (tip)¹","solana":"I validatori ricevono il 50% della commissione base e il 100% della commissione prioritaria²","people":"{{feeSplit}}"},{"label":"Finanziamenti iniziali","ethereum":"Vendita pubblica di ether, 2014 — 42 giorni, acquistato con BTC³","solana":"Serie A da $20M guidata da Multicoin Capital (2019); gli investitori hanno ricevuto token SOL⁴","people":"Autofinanziato. Nessun VC, nessuna allocazione agli investitori"},{"label":"Account","ethereum":"Creare un account non costa nulla; nessun controllo d'identità⁵","solana":"Il controllo umano non è un requisito del protocollo","people":"Ricompense solo per umani verificati"},{"label":"Quota comunitaria dei nuovi token","ethereum":"Non è una regola del protocollo","solana":"Non è una regola del protocollo","people":"{{communityPct}}% di ogni token lanciato"}]}}
+{
+  "tag": "DOCUMENTO SINTETICO",
+  "tocLabel": "In questa pagina",
+  "downloadTitle": "Scarica",
+  "downloadLead": "Scarica il documento sintetico completo in PDF o il kit promozionale da condividere.",
+  "downloadPdfLabel": "Scarica documento sintetico (PDF)",
+  "downloadZipLabel": "Scarica il kit promozionale",
+  "preliminaryNote": "Preliminare · non è una promessa di reddito",
+  "downloadWhitepaperLabel": "Scarica Whitepaper (PDF)",
+  "downloadWhitepaperLead": "Whitepaper — documento tecnico completo (EN, PDF, 31 pagine)",
+  "versionLabel": "Versione",
+  "changelogTitle": "Registro modifiche",
+  "changelogInitial": "Rilascio iniziale",
+  "changelogAgentLive": "L'agente comunitario n. 1 è attivo sul PEOPLE Mainnet Beta (CommunityAgentWallet v2 con limiti giornalieri/settimanali scorrevoli e blocco istantaneo da parte del guardian).",
+  "heroStat": {
+    "supplyLabel": "PPL, offerta fissa",
+    "communityLabel": "di ogni token lanciato alla sua comunità",
+    "burnLabel": "delle commissioni bruciate — tutte condivise",
+    "vcValue": "0",
+    "vcLabel": "allocazioni VC o investitori"
+  },
+  "charts": {
+    "allocationTitle": "Allocazione Genesis",
+    "feeFlowTitle": "Dove va ogni commissione",
+    "feeFlowSourceLabel": "Una commissione di rete",
+    "feeFlowSourceNote": "pagata in PPL",
+    "feeFlowBurnNote": "nulla distrutto",
+    "feeFlowBuybackTag": "→ riacquisti",
+    "buybackTitle": "Ciclo di riacquisto",
+    "buybackLead": "100% delle commissioni di lancio di token e NFT (USDC/USDT) va ai riacquisti pubblici di PPL. Il 30% delle commissioni di rete va ai riacquisti pubblici di PPL (tesoreria 20% + liquidità 10%). Il restante 70% va ai validatori (30%), al fondo comunitario (25%) e al Fondo Growth (15%) — e tutto alla fine torna ai partecipanti.",
+    "buybackTreasuryLabel": "Tesoro",
+    "buybackLiquidityLabel": "Liquidità",
+    "buybackTargetLabel": "Riacquisti pubblici di PPL",
+    "vestingTitle": "Sblocco graduale di team e fondatori",
+    "vestingCliffLabel": "carenza",
+    "vestingMonthSuffix": "m",
+    "vestingCaption": "{{pct}}% dell'offerta. 0% al lancio, carenza di {{cliff}} mesi, poi {{vest}} mesi lineari — completamente acquisito al mese {{total}}.",
+    "payoutTitle": "Pagamento ai fondatori",
+    "payoutAtOnceLabel": "In una volta",
+    "payoutWeeklyLabel": "{{pct}}% in rate settimanali uguali →",
+    "payoutWeek1": "settimana 1",
+    "payoutWeekLast": "settimana {{n}}",
+    "roadmapTitle": "Gate, non date",
+    "roadmapLead": "Ogni fase inizia quando il suo gate è soddisfatto. Non sono promesse date.",
+    "roadmapNowBadge": "Ora",
+    "roadmapStages": [
+      {
+        "title": "Stagione 0 · PEOPLE Mainnet Beta pubblico",
+        "body": "Portafogli, verifica, lanci di token, carte NFT, scambio, punti Un milione di fondatori.",
+        "gate": "Ora"
+      },
+      {
+        "title": "PEOPLE Mainnet Beta e vendita PPL",
+        "body": "PEOPLE Mainnet Beta apre il 10 dicembre 2026. Paghi in USDC o USDT su Base (PplCurveHub) e i PPL vengono accreditati subito su PEOPLE Mainnet Beta. Parametri pubblicati (curva esponenziale da $0.005 per PPL, fino a 100M PPL sulla curva, graduazione a $4M) su /buy. I trasferimenti tra persone aprono dopo circa 1.000 partecipanti verificati.",
+        "gate": "10 dicembre 2026 · contratto di vendita (PplCurveHub su Base) e multifirma ricevente pubblicati"
+      },
+      {
+        "title": "Delega e validatori",
+        "body": "Lo delega e la partecipazione dei validatori si aprono oltre il progetto.",
+        "gate": "Dopo PEOPLE Mainnet Beta"
+      }
+    ],
+    "verificationTitle": "Una verifica che sei una persona",
+    "verificationLead": "La verifica è gratuita. Non sono richieste biometriche.",
+    "verificationLevels": [
+      {
+        "level": "Livello 0",
+        "title": "Accesso effettuato",
+        "body": "Google o email + portafoglio."
+      },
+      {
+        "level": "Livello 1 · Telegram",
+        "title": "Telefono, una volta",
+        "body": "Condividi il tuo numero una volta nel nostro bot Telegram. Un numero per fondatore."
+      },
+      {
+        "level": "Livello 2 · Human Passport",
+        "title": "Human Passport",
+        "body": "Verifica con Human Passport."
+      }
+    ],
+    "differTitle": "Come differiamo",
+    "differLead": "Solo fatti pubblici verificabili su altre reti, con fonti. Questo confronta le scelte di design, non la qualità.",
+    "differHeaders": [
+      "Ethereum",
+      "Solana",
+      "PEOPLE"
+    ],
+    "differRows": [
+      {
+        "label": "Commissioni bruciate",
+        "ethereum": "La commissione base è bruciata¹",
+        "solana": "Il 50% della commissione base è bruciato²",
+        "people": "{{burnPct}}% bruciato"
+      },
+      {
+        "label": "Chi riceve le commissioni",
+        "ethereum": "I validatori ricevono la commissione prioritaria (tip)¹",
+        "solana": "I validatori ricevono il 50% della commissione base e il 100% della commissione prioritaria²",
+        "people": "{{feeSplit}}"
+      },
+      {
+        "label": "Finanziamenti iniziali",
+        "ethereum": "Vendita pubblica di ether, 2014 — 42 giorni, acquistato con BTC³",
+        "solana": "Serie A da $20M guidata da Multicoin Capital (2019); gli investitori hanno ricevuto token SOL⁴",
+        "people": "Autofinanziato. Nessun VC, nessuna allocazione agli investitori"
+      },
+      {
+        "label": "Account",
+        "ethereum": "Creare un account non costa nulla; nessun controllo d'identità⁵",
+        "solana": "Il controllo umano non è un requisito del protocollo",
+        "people": "Ricompense solo per umani verificati"
+      },
+      {
+        "label": "Quota comunitaria dei nuovi token",
+        "ethereum": "Non è una regola del protocollo",
+        "solana": "Non è una regola del protocollo",
+        "people": "{{communityPct}}% di ogni token lanciato"
+      }
+    ]
+  }
+}

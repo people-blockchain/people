@@ -5,7 +5,7 @@
   "banner": "Preliminar — sujeito a voto da governança comunitária.",
   "supplyTitle": "Oferta fixa",
   "supplyBody": "Oferta fixa de 1.000.000.000 PPL (um bilhão). Anos 1–4: 0% de inflação — sem moedas novas além dos desbloqueios. A partir do ano 5, emissão extra de no máximo 2% ao ano só por voto da comunidade.",
-  "testnetNote": "A rede de testes interna usou premine de 1M PPL para testes. Não é transferido — a contabilidade da PEOPLE Mainnet Beta começa do zero.",
+  "testnetNote": "A PEOPLE Mainnet Beta interna usou premine de 1M PPL para testes. Não é transferido — a contabilidade da PEOPLE Mainnet Beta começa do zero.",
   "allocationTitle": "Alocação genesis",
   "allocationLead": "Seis buckets no lançamento. Toque ou passe o mouse para ver participação, volume e desbloqueio.",
   "bucketLabels": {
@@ -45,7 +45,7 @@
   "feeLead": "Cada taxa de protocolo em PEOPLE segue a Model A aprovada:",
   "feeNote": "Cada taxa de protocolo: 30% validadores, 25% pool comunitário, 20% tesouro, 10% liquidez, 15% Growth, 0% queimado.",
   "buybackTitle": "Recompras",
-  "buybackBody": "100% das taxas de lançamento de tokens e NFTs (USDC/USDT) vão para recompras públicas de PPL. O contrato StableFeeGateway está implementado e implantado na rede de testes: cada taxa de lançamento de stablecoin vai para o destinatário público de recompra. 30% das taxas de rede vão para recompras públicas de PPL (tesouraria 20% + liquidez 10%). Os 70% restantes das taxas de rede vão para validadores (30%), o pool da comunidade (25%) e o Growth Pool (15%) — e tudo acaba voltando para os participantes. O PPL recomprado é então dividido 30/25/20/10/15 pela multifirma de tesouraria 2-de-3 — essa divisão é uma política de multifirma publicada, não uma regra aplicada na cadeia.",
+  "buybackBody": "100% das taxas de lançamento de tokens e NFTs (USDC/USDT) vão para recompras públicas de PPL. O contrato StableFeeGateway está implementado e implantado na PEOPLE Mainnet Beta: cada taxa de lançamento de stablecoin vai para o destinatário público de recompra. 30% das taxas de rede vão para recompras públicas de PPL (tesouraria 20% + liquidez 10%). Os 70% restantes das taxas de rede vão para validadores (30%), o pool da comunidade (25%) e o Growth Pool (15%) — e tudo acaba voltando para os participantes. O PPL recomprado é então dividido 30/25/20/10/15 pela multifirma de tesouraria 2-de-3 — essa divisão é uma política de multifirma publicada, não uma regra aplicada na cadeia.",
   "contractsTitle": "Endereços de contratos",
   "contractsLead": "Cada endereço é publicado aqui assim que o contrato existir — sem marcadores provisórios.",
   "contractRows": [

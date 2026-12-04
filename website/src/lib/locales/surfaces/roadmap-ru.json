@@ -8,20 +8,20 @@
     "done": "Уже работает",
     "in_progress": "В работе",
     "planned_unapproved": "Планируется",
-    "live_on_testnet": "В тестовой сети",
+    "live_on_testnet": "В PEOPLE Mainnet Beta",
     "proposed_pending_vote": "Предложено / ожидает голосования"
   },
   "sectionTitles": {
     "done": "Уже работает",
     "in_progress": "В работе",
     "planned_unapproved": "Планируется",
-    "live_on_testnet": "В тестовой сети",
+    "live_on_testnet": "В PEOPLE Mainnet Beta",
     "proposed_pending_vote": "Предложено / ожидает голосования"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "Тестовая сеть PEOPLE Blockchain (EVM)",
-      "summary": "Развитие тестовой сети PEOPLE Blockchain на EVM. Идёт этап 1 (сборка chain/); текущая публичная тестовая сеть пока на ноде legacy people-node с RPC только для чтения."
+      "title": "PEOPLE Blockchain Mainnet Beta (EVM)",
+      "summary": "Развитие PEOPLE Mainnet Beta Blockchain на EVM. Идёт этап 1 (сборка chain/); текущая публичная PEOPLE Mainnet Beta пока на ноде legacy people-node с RPC только для чтения."
     },
     "genesis-snapshot-0x": {
       "title": "Снимок состояния в genesis",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: фабрика, кривая, AMM, NFT",
-      "summary": "Модули уже на ноде тестовой сети; цель — аудированный Solidity в тестовой сети PEOPLE Blockchain, AMM в стиле Uniswap V2."
+      "summary": "Модули уже на ноде PEOPLE Mainnet Beta; цель — аудированный Solidity в PEOPLE Mainnet Beta Blockchain, AMM в стиле Uniswap V2."
     },
     "fee-split-model-a": {
       "title": "Делёж сетевых комиссий (Model A)",
@@ -84,7 +84,7 @@
       "summary": "Подключить или создать кошелёк в модальном окне на любой странице — без перехода на отдельный экран. Внедрение по всему сайту."
     },
     "cosmos-evm-smart-accounts": {
-      "title": "Смарт-аккаунты в тестовой сети",
+      "title": "Смарт-аккаунты в PEOPLE Mainnet Beta",
       "summary": "ERC-4337 или аналог: вход через Google, e-mail или passkey; кошелёк создаётся автоматически, без сид-фразы (опциональный экспорт ключа). При регистрации — «Создать кошелёк через Google/e-mail» или «Подключить свой». Gasless: первые N транзакций новичков оплачивает paymaster из фонда сообщества или проекта."
     },
     "ai-monthly-community-report": {
@@ -101,7 +101,7 @@
     },
     "founders-stage2-points-antibot": {
       "title": "Миллион основателей — этап 2: очки и анти-бот",
-      "summary": "Дневные очки за реальные действия в тестовой сети (обмен, лента, токен, NFT, пул, голос) и анти-Sybil; реферальные очки только после PoH и действия приглашённого."
+      "summary": "Дневные очки за реальные действия в PEOPLE Mainnet Beta (обмен, лента, токен, NFT, пул, голос) и анти-Sybil; реферальные очки только после PoH и действия приглашённого."
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Миллион основателей — этап 3: реестр и доля Growth",
@@ -140,8 +140,8 @@
       "summary": "Форма запуска собирает цель, распределение, график разблокировки, команду и ссылки; сайт строит страницу с диаграммой токеномики и кратким документом (расширяемым до белой книги), PDF и встраивание. Только планирование."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Переезд в основную сеть по снимку тестовой сети",
-      "summary": "Перенос проектов в основную сеть по снимку балансов тестовой сети; каждый проект подтверждает токеномику перед миграцией. Только планирование."
+      "title": "Переезд в основную сеть по снимку PEOPLE Mainnet Beta",
+      "summary": "Перенос проектов в основную сеть по снимку балансов PEOPLE Mainnet Beta; каждый проект подтверждает токеномику перед миграцией. Только планирование."
     },
     "ambassador-promo-kit": {
       "title": "Промо-набор для амбассадоров",

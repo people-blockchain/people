@@ -68,7 +68,7 @@
   "errNotCollection": "该地址不是此工厂创建的合集。请检查，或切换为单个物品。",
   "errInvalidAddress": "请输入有效的 0x 地址。",
   "errFactoryMissing": "NFT 工厂尚未部署到此网络。",
-  "errWrongNetwork": "你的钱包处于其他网络。请切换到 PEOPLE Blockchain 测试网后重试。",
+  "errWrongNetwork": "你的钱包处于其他网络。请切换到 PEOPLE Blockchain Mainnet Beta后重试。",
   "errTimeout": "交易耗时过长。未重复发送；请使用“继续铸造”来检查。",
   "errUnknown": "出了点问题。没有重复铸造。请重试。",
   "errStableFeeUnavailable": "稳定币支付暂时不可用，请使用 PPL 支付。",

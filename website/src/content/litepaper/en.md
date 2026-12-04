@@ -27,7 +27,7 @@ Our mission: put a blockchain in the hands of ordinary people — no code, no cr
 | Network fees burned | **0%** — every fee is shared |
 | Who earns rewards | **Verified humans** (Telegram phone or Human Passport) |
 | Funding | **Self-funded.** No VC. No investor allocation. |
-| Network today | Public **testnet** — Cosmos EVM, chain id `people_97401-1` / EVM `97401` |
+| Network today | Public **Mainnet Beta** — Cosmos EVM, chain id `people_97401-1` / EVM `97401` |
 
 ---
 
@@ -55,11 +55,11 @@ What you can do without code:
 
 | Tool | What it does | Status |
 |---|---|---|
-| **No-code tokens** | Name, ticker, image, supply. The token goes live on its own bonding curve; the first trade sets the price. 10% of supply goes to the token's community pool at launch (up to ~17% more from curve leftovers if the creator chooses); the creator's share vests over 180 days. | Live on testnet |
-| **NFT club cards** | Membership cards for a club, a café or a community — one per member, with an image you upload or generate. | Live on testnet |
-| **Fundraising** | Collect support for a project with reviewed contract templates: escrow, vesting, token-weighted vote. Your community buys in on the curve, so demand sets the price — not a private round. | Live on testnet |
-| **AI contracts** | Describe a smart contract in plain words. It is assembled from OpenZeppelin templates and you see the result before you deploy. | Live on testnet |
-| **Community AI agents** | Agents that work for a group: a Safe-based community wallet with spending limits, whitelists and an emergency freeze. Parameters change only by token vote; every action is visible in the explorer. | Testnet: 1 community agent live |
+| **No-code tokens** | Name, ticker, image, supply. The token goes live on its own bonding curve; the first trade sets the price. 10% of supply goes to the token's community pool at launch (up to ~17% more from curve leftovers if the creator chooses); the creator's share vests over 180 days. | Live on Mainnet Beta |
+| **NFT club cards** | Membership cards for a club, a café or a community — one per member, with an image you upload or generate. | Live on Mainnet Beta |
+| **Fundraising** | Collect support for a project with reviewed contract templates: escrow, vesting, token-weighted vote. Your community buys in on the curve, so demand sets the price — not a private round. | Live on Mainnet Beta |
+| **AI contracts** | Describe a smart contract in plain words. It is assembled from OpenZeppelin templates and you see the result before you deploy. | Live on Mainnet Beta |
+| **Community AI agents** | Agents that work for a group: a Safe-based community wallet with spending limits, whitelists and an emergency freeze. Parameters change only by token vote; every action is visible in the explorer. | Mainnet Beta: 1 community agent live |
 
 ---
 
@@ -73,15 +73,15 @@ What you can do without code:
 | EVM chain id | `97401` |
 | Native coin | PPL (base denom `appl`, 18 decimals) |
 | Address prefix | `people1…` (and the same account as `0x…` in EVM) |
-| Network status | Public testnet live; PEOPLE Mainnet Beta opens 10 December 2026 |
+| Network status | PEOPLE Mainnet Beta live; PEOPLE Mainnet Beta opens 10 December 2026 |
 
-**Validators.** Validators run the network and are paid from the pre-allocated validator pool plus 30% of every network fee. Testnet validators run for testing only; opening validation and staking to the public is a later roadmap stage.
+**Validators.** Validators run the network and are paid from the pre-allocated validator pool plus 30% of every network fee. Mainnet Beta validators run for testing only; opening validation and staking to the public is a later roadmap stage.
 
 **Verification — one check that you are a person.** Free, done once:
 
 - **Level 1 — Telegram:** share your phone number once in our Telegram bot. One number per founder. Earns 50% of base points.
 - **Level 2 — Human Passport:** verify with Human Passport. Earns 100% of base points.
-- **No verification, no points.** No founder points on testnet and no personal PPL rewards on mainnet without it.
+- **No verification, no points.** No founder points on Mainnet Beta and no personal PPL rewards on mainnet without it.
 
 ---
 
@@ -119,7 +119,7 @@ Every protocol fee, including fractional fees, is split the same way:
 
 **Buybacks.** The treasury (20%) and liquidity (10%) shares are used for public PPL buybacks. Nothing is burned to fake scarcity — fees go back to the network and its people.
 
-**Token-launch fee.** Live on testnet: the deployed factories currently charge a fixed fee in PPL — 1.045005 PPL to launch a token and 2.925 PPL to mint an NFT. The approved plan is a flat **5 USD per token launch and 10 USD per NFT mint**, payable in PPL, USDT or USDC, with a 20% discount for paying in PPL at a TWAP price. The stablecoin option and the TWAP discount are not in the deployed code yet. 100% of launch fees goes to the public PPL buyback, and the bought-back PPL is split 30/25/20/10/15 by the treasury multisig, same as every other buyback.
+**Token-launch fee.** Live on Mainnet Beta: the deployed factories currently charge a fixed fee in PPL — 1.045005 PPL to launch a token and 2.925 PPL to mint an NFT. The approved plan is a flat **5 USD per token launch and 10 USD per NFT mint**, payable in PPL, USDT or USDC, with a 20% discount for paying in PPL at a TWAP price. The stablecoin option and the TWAP discount are not in the deployed code yet. 100% of launch fees goes to the public PPL buyback, and the bought-back PPL is split 30/25/20/10/15 by the treasury multisig, same as every other buyback.
 
 ---
 
@@ -127,7 +127,7 @@ Every protocol fee, including fractional fees, is split the same way:
 
 **Be one of the first million verified people.** Get a founder number, invite friends and earn points when *they* do real things on the network.
 
-**Points come from real actions, not sign-ups.** You earn invite points only after your invitee has verified, created a wallet and done at least one real testnet action (swap, liquidity pool, NFT mint, token launch or governance vote). Sign-up alone = 0.
+**Points come from real actions, not sign-ups.** You earn invite points only after your invitee has verified, created a wallet and done at least one real Mainnet Beta action (swap, liquidity pool, NFT mint, token launch or governance vote). Sign-up alone = 0.
 
 **How points become PPL:**
 
@@ -145,7 +145,7 @@ Every protocol fee, including fractional fees, is split the same way:
 
 | Stage | What happens | Gate |
 |---|---|---|
-| **Season 0 — Public testnet** | Wallets, verification, token launches, NFT cards, swaps, Million Founders points. | Now |
+| **Season 0 — PEOPLE Mainnet Beta** | Wallets, verification, token launches, NFT cards, swaps, Million Founders points. | Now |
 | **PEOPLE Mainnet Beta + PPL sale** | PEOPLE Mainnet Beta opens 10 December 2026: you pay in USDC or USDT on Base (PplCurveHub), and PPL are credited immediately on PEOPLE Mainnet Beta. Published sale parameters (exponential curve from **$0.005** per PPL, up to **100M PPL** on the curve, **$4M** graduation) are on `/buy`. Transfers between people open after about 1,000 verified participants. | 10 December 2026 · PplCurveHub on Base and receiving multisig published |
 | **Staking & validators** | Staking and validator participation open beyond the project. | After mainnet |
 
@@ -176,7 +176,7 @@ No dates are promised. Each stage starts when its gate is met.
 
 - **No promise of income.** PPL, points and rewards are not an investment product. Nothing here promises profit, yield or returns.
 - **Prices can go to zero.** Token prices can go up, down, or to zero.
-- **Testnet is not mainnet.** Testnet tokens and balances carry no value. Points are a record of activity, not a payout guarantee.
+- **Mainnet Beta is not mainnet.** Mainnet Beta tokens and balances carry no value. Points are a record of activity, not a payout guarantee.
 - **Everything is preliminary.** Numbers, schedules and rules may change before mainnet and are subject to community governance.
 - **Technology risk.** Software can have bugs. An audit reduces risk; it does not remove it.
 - **Regulation.** Rules differ by country and may change. Published PPL sale parameters are on `/buy` (curve from **$0.005** per PPL); purchases stay disabled until the sale hub contract is deployed. Buying requires a free one-time human check (Telegram or Human Passport); no ID documents (KYC) are collected.
@@ -226,5 +226,5 @@ Only verifiable public facts about other networks. Sources below.
 - The **PPL community sale** uses the published exponential curve on `/buy` (starts at **$0.005** per PPL; prices and limits are public; the buy action stays off until the hub contract is deployed). Buying requires a free one-time human check (Telegram or Human Passport); no ID documents (KYC) are collected.
 - Security: Reviewed by AI models: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (run by the project team). This is not a security audit. No external audit has been done yet. Bug bounty on every page.
 - Multisigs. Network-fee treasury: a 2-of-3 multisig on the PEOPLE network. Sale proceeds: the project multisig on Base; its address and signer threshold are published before the sale opens.
-- If a token's bonding curve does not sell out within **180 days** of launch, anyone can finalize it and the unsold tokens go to that token's community pool. A curve that sells out moves to liquidity as before. (Live on testnet.)
+- If a token's bonding curve does not sell out within **180 days** of launch, anyone can finalize it and the unsold tokens go to that token's community pool. A curve that sells out moves to liquidity as before. (Live on Mainnet Beta.)
 - The sale runs until it sells out (the curve closes at $4M raised) or for 24 months from opening, whichever comes first. No extensions. Unsold PPL goes to the Community Pool. No refunds: every purchase is final.

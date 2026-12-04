@@ -1,6 +1,6 @@
 {
   "title": "Explorateur",
-  "lead": "Blocs, transactions, adresses, jetons et NFT sur la réseau de test publique.",
+  "lead": "Blocs, transactions, adresses, jetons et NFT sur la PEOPLE Mainnet Beta publique.",
   "search": "Rechercher",
   "searchHint": "Adresse, identifiant de transaction ou hauteur de bloc",
   "blocks": "Blocs",
@@ -19,7 +19,7 @@
   "amount": "Montant",
   "fee": "Frais",
   "empty": "Rien à afficher pour le moment.",
-  "testnet": "Réseau de test",
+  "testnet": "PEOPLE Mainnet Beta",
   "notFound": "Introuvable sur ce nœud (l’historique peut avoir été élagué).",
   "owner": "Propriétaire",
   "creator": "Créateur",

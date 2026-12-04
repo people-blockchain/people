@@ -2,7 +2,7 @@
   "title": "示例合约模板",
   "lead": "可直接阅读和部署的示例合约。先查看源代码,再直接用已连接的钱包部署。",
   "notDeployed": "尚未部署",
-  "testnetAddress": "测试网地址",
+  "testnetAddress": "Mainnet Beta地址",
   "viewSource": "查看源代码",
   "hideSource": "隐藏源代码",
   "copy": "复制",

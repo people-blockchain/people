@@ -1,7 +1,7 @@
 {
   "tag": "FOUNDERS",
   "title": "Million founders",
-  "lead": "Join one million verified people building PEOPLE Blockchain before PEOPLE Mainnet Beta. Your founder number and activity points are recorded on testnet today.",
+  "lead": "Join one million verified people building PEOPLE Blockchain before PEOPLE Mainnet Beta. Your founder number and activity points are recorded on Mainnet Beta today.",
   "preliminaryBanner": "Preliminary — point weights, multipliers, and daily limits may change before PEOPLE Mainnet Beta.",
   "counterLabel": "Verified founders",
   "goalLabel": "Goal before PEOPLE Mainnet Beta",
@@ -56,13 +56,13 @@
     },
     {
       "id": "swap",
-      "label": "Swap on PEOPLE Blockchain testnet (97401), min {{swapMin}} PPL",
+      "label": "Swap on PEOPLE Blockchain Mainnet Beta (97401), min {{swapMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
     {
       "id": "stake",
-      "label": "Stake PPL on PEOPLE Blockchain testnet (new delegation), min {{stakeMin}} PPL",
+      "label": "Stake PPL on PEOPLE Blockchain Mainnet Beta (new delegation), min {{stakeMin}} PPL",
       "base": "50",
       "limit": "3/day"
     },
@@ -134,18 +134,18 @@
   "visibilityError": "Could not save.",
   "loading": "Loading…",
   "discoverCta": "Project feed",
-  "swapCta": "Swap on testnet",
+  "swapCta": "Swap on Mainnet Beta",
   "createTokenCta": "Launch a token",
   "refresh": "Refresh",
   "live": "Live",
   "mainnetRulesTitle": "Mainnet reward rules (preliminary)",
-  "mainnetRulesPoh": "Nothing accrues without proof of humanity: no founder points on testnet and no personal PPL rewards on mainnet until your account is verified and your wallet is linked.",
+  "mainnetRulesPoh": "Nothing accrues without proof of humanity: no founder points on Mainnet Beta and no personal PPL rewards on mainnet until your account is verified and your wallet is linked.",
   "mainnetRulesVestingTitle": "Personal reward unlock",
   "mainnetRulesVestingBullets": [
     "On mainnet day one, 10% of your converted personal reward unlocks immediately (verified founders only).",
     "The remaining 90% unlocks in equal weekly slices over exactly 12 months.",
     "Each calendar month you need at least one qualifying on-chain or Project feed action. If a month passes with no activity, weekly unlocking pauses until you return — missed weeks are not skipped forward.",
-    "Testnet activity points are separate; they inform conversion but these unlock rules apply to PPL on mainnet."
+    "Mainnet Beta activity points are separate; they inform conversion but these unlock rules apply to PPL on mainnet."
   ],
   "mainnetRulesSaleFeeTitle": "Early sale fee (first 30 mainnet days)",
   "mainnetRulesSaleFeeBody": "When you sell unlocked PPL during the first 30 days after the network launches, a fee is withheld in PPL from the sale: 10% on day one, falling linearly to 0% on day 30. The fee goes to the community pool.",
@@ -158,8 +158,8 @@
   "heroEyebrow": "STAND",
   "heroTitleWithNumber": "Become founder № {{n}} before PEOPLE Mainnet Beta",
   "heroTitleFallback": "Be among the first founders before PEOPLE Mainnet Beta",
-  "heroSub": "Verified participants get their number, an early-entry bonus, and activity points on the PEOPLE Blockchain testnet.",
-  "demoAirdropTitle": "Testnet demo tokens",
+  "heroSub": "Verified participants get their number, an early-entry bonus, and activity points on the PEOPLE Blockchain Mainnet Beta.",
+  "demoAirdropTitle": "Mainnet Beta demo tokens",
   "demoAirdropReceived": "Received: 100 × 6 tokens",
   "demoAirdropPending": "Demo tokens are sent to your founder wallet automatically after level 1 verification.",
   "demoAirdropClaiming": "Sending demo tokens…",

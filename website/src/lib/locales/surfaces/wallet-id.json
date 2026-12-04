@@ -37,11 +37,11 @@
   "factory": "Buat aset atau NFT",
   "submitted": "Transaksi diterima oleh node.",
   "error": "Tidak dapat menyelesaikan",
-  "testnet": "Jaringan uji",
+  "testnet": "PEOPLE Mainnet Beta",
   "minPassword": "Gunakan setidaknya 8 karakter.",
-  "faucet": "Ambil PPL jaringan uji",
-  "faucetHint": "Hanya kran jaringan uji — tanpa nilai nyata. Dibatasi laju.",
-  "faucetOk": "PPL jaringan uji dikirim ke alamat ini.",
+  "faucet": "Ambil PPL PEOPLE Mainnet Beta",
+  "faucetHint": "Hanya kran PEOPLE Mainnet Beta — tanpa nilai nyata. Dibatasi laju.",
+  "faucetOk": "PPL PEOPLE Mainnet Beta dikirim ke alamat ini.",
   "createdConnected": "Dompet dibuat dan terhubung ke jaringan.",
   "registrationPending": "Menghubungkan ke jaringan — akan coba lagi otomatis.",
   "networkChecking": "Menghubungkan…",
@@ -65,5 +65,5 @@
   "signInHeadingCloud": "Masuk dengan surel",
   "signInGoogleCloud": "Lanjutkan dengan surel",
   "signInMagicCtaCloud": "Send masuk tautan",
-  "faucetExternalLink": "Jaringan uji PEOPLE Blockchain · PPL · 97401 ↗"
+  "faucetExternalLink": "Jaringan PEOPLE Blockchain Mainnet Beta · PPL · 97401 ↗"
 }

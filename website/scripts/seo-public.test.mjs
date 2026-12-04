@@ -28,7 +28,7 @@ test("llms.txt names Mainnet Beta and links the sale", () => {
   const text = buildLlmsTxt();
   assert.match(text, /PEOPLE Mainnet Beta/);
   assert.match(text, new RegExp(`${SITE_URL.replace(/\./g, "\\.")}/buy`));
-  assert.doesNotMatch(text, /testnet launch/i);
+  assert.doesNotMatch(text, /testnet/i);
 });
 
 test("sitemap includes /buy once and no duplicate /help", () => {

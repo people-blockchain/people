@@ -5,7 +5,7 @@
   "banner": "Preliminare — soggetto a voto di governanza comunitaria.",
   "supplyTitle": "Offerta fissa",
   "supplyBody": "Offerta fissa di 1.000.000.000 PPL (un miliardo). Anni 1–4: 0% di inflazione — nessuna nuova moneta oltre gli sblocchi previsti. Dal quinto anno emissione aggiuntiva max 2% annuo solo per voto della community.",
-  "testnetNote": "La rete di test interna usava un premine da 1M PPL per esperimenti. Non si trasferisce — la contabilità di PEOPLE Mainnet Beta parte da zero.",
+  "testnetNote": "La PEOPLE Mainnet Beta interna usava un premine da 1M PPL per esperimenti. Non si trasferisce — la contabilità di PEOPLE Mainnet Beta parte da zero.",
   "allocationTitle": "Allocazione genesis",
   "allocationLead": "Sei bucket al lancio. Tocca o passa il mouse per quota, quantità e sblocco.",
   "bucketLabels": {
@@ -45,7 +45,7 @@
   "feeLead": "Ogni commissione di protocollo su PEOPLE segue la Model A approvata:",
   "feeNote": "Ogni commissione di protocollo: 30% validatori, 25% pool community, 20% tesoro, 10% liquidità, 15% Growth, 0% bruciato.",
   "buybackTitle": "Riacquisti",
-  "buybackBody": "100% delle commissioni di lancio di token e NFT (USDC/USDT) va ai riacquisti pubblici di PPL. Il contratto StableFeeGateway è implementato e distribuito sulla rete di test: ogni commissione di lancio in stablecoin va al destinatario pubblico dei riacquisti. Il 30% delle commissioni di rete va ai riacquisti pubblici di PPL (tesoreria 20% + liquidità 10%). Il restante 70% delle commissioni di rete va ai validatori (30%), al pool della community (25%) e al Growth Pool (15%) — e tutto alla fine torna ai partecipanti. I PPL riacquistati vengono poi suddivisi 30/25/20/10/15 dal multifirma di tesoreria 2-su-3 — quella suddivisione è una policy multifirma pubblicata, non una regola applicata in catena.",
+  "buybackBody": "100% delle commissioni di lancio di token e NFT (USDC/USDT) va ai riacquisti pubblici di PPL. Il contratto StableFeeGateway è implementato e distribuito sulla PEOPLE Mainnet Beta: ogni commissione di lancio in stablecoin va al destinatario pubblico dei riacquisti. Il 30% delle commissioni di rete va ai riacquisti pubblici di PPL (tesoreria 20% + liquidità 10%). Il restante 70% delle commissioni di rete va ai validatori (30%), al pool della community (25%) e al Growth Pool (15%) — e tutto alla fine torna ai partecipanti. I PPL riacquistati vengono poi suddivisi 30/25/20/10/15 dal multifirma di tesoreria 2-su-3 — quella suddivisione è una policy multifirma pubblicata, non una regola applicata in catena.",
   "contractsTitle": "Indirizzi contratti",
   "contractsLead": "Ogni indirizzo viene pubblicato qui appena il contratto esiste, senza segnaposto.",
   "contractRows": [

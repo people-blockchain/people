@@ -37,11 +37,11 @@
   "factory": "إنشاء رمز أو NFT",
   "submitted": "قبل العقدة المعاملة.",
   "error": "تعذّر الإكمال",
-  "testnet": "الشبكة التجريبية",
+  "testnet": "PEOPLE Mainnet Beta",
   "minPassword": "استخدم 8 أحرف على الأقل.",
-  "faucet": "احصل على PPL للشبكة الاختبارية",
-  "faucetHint": "صنبور الشبكة التجريبية فقط — بلا قيمة حقيقية. محدود المعدل.",
-  "faucetOk": "أُرسلت PPL للشبكة الاختبارية إلى هذا العنوان.",
+  "faucet": "احصل على PPL للشبكة PEOPLE Mainnet Beta",
+  "faucetHint": "صنبور PEOPLE Mainnet Beta فقط — بلا قيمة حقيقية. محدود المعدل.",
+  "faucetOk": "أُرسلت PPL للشبكة PEOPLE Mainnet Beta إلى هذا العنوان.",
   "createdConnected": "تم إنشاء المحفظة وربطها بالشبكة.",
   "registrationPending": "جارٍ الاتصال بالشبكة — سنعيد المحاولة تلقائيًا.",
   "networkChecking": "جارٍ الاتصال…",
@@ -65,5 +65,5 @@
   "signInHeadingCloud": "تسجيل الدخول باستخدام البريد الإلكتروني",
   "signInGoogleCloud": "المتابعة بالبريد الإلكتروني",
   "signInMagicCtaCloud": "متابعة عبر البريد",
-  "faucetExternalLink": "شبكة PEOPLE التجريبية · PPL · 97401 ↗"
+  "faucetExternalLink": "شبكة PEOPLE Blockchain Mainnet Beta · PPL · 97401 ↗"
 }

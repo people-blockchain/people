@@ -1,6 +1,6 @@
 {
   "title": "Blockexplorer",
-  "lead": "Blöcke, Transaktionen, Adressen, Token und NFTs im öffentlichen Testnetz.",
+  "lead": "Blöcke, Transaktionen, Adressen, Token und NFTs im öffentlichen Mainnet Beta.",
   "search": "Suchen",
   "searchHint": "Adresse, Transaktions-ID oder Blockhöhe",
   "blocks": "Blöcke",
@@ -19,7 +19,7 @@
   "amount": "Betrag",
   "fee": "Gebühr",
   "empty": "Noch nichts anzuzeigen.",
-  "testnet": "Testnetz",
+  "testnet": "Mainnet Beta",
   "notFound": "Auf diesem Node nicht gefunden (Historie kann gekürzt sein).",
   "owner": "Inhaber",
   "creator": "Ersteller",

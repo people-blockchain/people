@@ -65,9 +65,9 @@ export async function listDiscoverTokensFromNode(): Promise<
       }));
   } catch {
     return [
-      { assetId: "trosc2", name: "ROSCASH (Testnet demo)", symbol: "TROSC" },
-      { assetId: "tpitp2", name: "PEOPLE Tips (Testnet demo)", symbol: "TPITP" },
-      { assetId: "tmark2", name: "TMARK (Testnet demo)", symbol: "TMARK" },
+      { assetId: "trosc2", name: "ROSCASH (Demo)", symbol: "TROSC" },
+      { assetId: "tpitp2", name: "PEOPLE Tips (Demo)", symbol: "TPITP" },
+      { assetId: "tmark2", name: "TMARK (Demo)", symbol: "TMARK" },
     ];
   }
 }

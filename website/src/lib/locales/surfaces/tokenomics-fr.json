@@ -5,7 +5,7 @@
   "banner": "Préliminaire — soumis au vote de gouvernance communautaire.",
   "supplyTitle": "Offre fixe",
   "supplyBody": "Offre fixe de 1 000 000 000 PPL (un milliard). Années 1–4 : 0 % d’inflation — pas de nouvelles pièces hors déblocages prévus. À partir de l’année 5, émission supplémentaire plafonnée à 2 % par an et uniquement par vote.",
-  "testnetNote": "Le réseau de test interne a utilisé un premine de 1M PPL pour les tests. Il n’est pas reporté — la comptabilité de PEOPLE Mainnet Beta démarre à zéro.",
+  "testnetNote": "Le PEOPLE Mainnet Beta interne a utilisé un premine de 1M PPL pour les tests. Il n’est pas reporté — la comptabilité de PEOPLE Mainnet Beta démarre à zéro.",
   "allocationTitle": "Allocation genesis",
   "allocationLead": "Six réserves au lancement. Touchez ou survolez une part pour voir la quote, le volume et le déblocage.",
   "bucketLabels": {
@@ -45,7 +45,7 @@
   "feeLead": "Chaque frais de protocole sur PEOPLE suit la Model A approuvée :",
   "feeNote": "Chaque frais de protocole est réparti : 30 % validateurs, 25 % pool communautaire, 20 % trésorerie, 10 % liquidité, 15 % Growth, 0 % brûlé.",
   "buybackTitle": "Rachats",
-  "buybackBody": "100% des frais de lancement de tokens et NFT (USDC/USDT) vont aux rachats publics de PPL. Le contrat StableFeeGateway est implémenté et déployé sur le réseau de test : chaque frais de lancement en stablecoin va au destinataire public des rachats. 30% des frais de réseau vont aux rachats publics de PPL (trésorerie 20% + liquidité 10%). Les 70% restants des frais de réseau vont aux validateurs (30%), au pool communautaire (25%) et au Growth Pool (15%) — et tout cela revient finalement aux participants. Les PPL rachetés sont ensuite répartis 30/25/20/10/15 par le multisignature de trésorerie 2-sur-3 — cette répartition est une politique de multisignature publiée, pas une règle appliquée en chaîne.",
+  "buybackBody": "100% des frais de lancement de tokens et NFT (USDC/USDT) vont aux rachats publics de PPL. Le contrat StableFeeGateway est implémenté et déployé sur le PEOPLE Mainnet Beta : chaque frais de lancement en stablecoin va au destinataire public des rachats. 30% des frais de réseau vont aux rachats publics de PPL (trésorerie 20% + liquidité 10%). Les 70% restants des frais de réseau vont aux validateurs (30%), au pool communautaire (25%) et au Growth Pool (15%) — et tout cela revient finalement aux participants. Les PPL rachetés sont ensuite répartis 30/25/20/10/15 par le multisignature de trésorerie 2-sur-3 — cette répartition est une politique de multisignature publiée, pas une règle appliquée en chaîne.",
   "contractsTitle": "Adresses de contrats",
   "contractsLead": "Chaque adresse est publiée ici dès que le contrat existe — sans adresse fictive.",
   "contractRows": [

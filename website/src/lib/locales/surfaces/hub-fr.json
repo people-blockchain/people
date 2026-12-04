@@ -304,7 +304,7 @@
       },
       {
         "label": "Réseau public",
-        "value": "Le réseau de test public v2 tourne. PEOPLE Mainnet Beta ouvre le 10 décembre 2026."
+        "value": "Le PEOPLE Mainnet Beta v2 tourne. PEOPLE Mainnet Beta ouvre le 10 décembre 2026."
       }
     ],
     "caveat": ""
@@ -436,9 +436,9 @@
       },
       {
         "id": "testnet",
-        "title": "RÉSEAU DE TEST",
+        "title": "MAINNET BETA",
         "items": [
-          "Un réseau de test public tourne.",
+          "Un PEOPLE Mainnet Beta tourne.",
           "PEOPLE Mainnet Beta ouvre le 10 décembre 2026 ; les jetons de test n’ont aucune valeur."
         ]
       },

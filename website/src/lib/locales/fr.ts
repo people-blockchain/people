@@ -128,7 +128,7 @@ export const fr: LocaleContent = {
     "principles": [
       {
         "label": "Fondation du registre",
-        "value": "Réseau de test multi-actifs"
+        "value": "PEOPLE Mainnet Beta multi-actifs"
       },
       {
         "label": "Moteur de consensus",
@@ -193,7 +193,7 @@ export const fr: LocaleContent = {
       },
       {
         "title": "Économie communautaire",
-        "desc": "Chaque jeton créé selon le modèle standard du réseau de test achemine de manière déterministe 10 % de son offre initiale et une part des frais de négociation vers le Pool communautaire (paramètre provisoire).",
+        "desc": "Chaque jeton créé selon le modèle standard du PEOPLE Mainnet Beta achemine de manière déterministe 10 % de son offre initiale et une part des frais de négociation vers le Pool communautaire (paramètre provisoire).",
         "tag": "Recyclage de valeur"
       },
       {
@@ -822,7 +822,7 @@ export const fr: LocaleContent = {
       "simulationNotice": {
         "badge": "STATUT DE SIMULATION — PAS UNE RÈGLE DÉFINITIVE",
         "headline": "Les ratios d'allocation sont en cours d'évaluation par simulation",
-        "body": "Dans la simulation du protocole (v0.1), les allocations du Pool communautaire vers le Pool dynamique des participants sont testées selon des ratios de 50 %, 60 % et 70 % (60 % étant le candidat central). Le chiffre de 60 % N'EST PAS une règle définitive du protocole. Les valeurs finales restent soumises aux tests de résistance sur le réseau de test actif et à la gouvernance du protocole."
+        "body": "Dans la simulation du protocole (v0.1), les allocations du Pool communautaire vers le Pool dynamique des participants sont testées selon des ratios de 50 %, 60 % et 70 % (60 % étant le candidat central). Le chiffre de 60 % N'EST PAS une règle définitive du protocole. Les valeurs finales restent soumises aux tests de résistance sur le PEOPLE Mainnet Beta actif et à la gouvernance du protocole."
       }
     },
     "section7": {
@@ -1043,7 +1043,7 @@ export const fr: LocaleContent = {
         "headline": "Bâtir une participation économique partagée",
         "desc": "Pour les communautés décentralisées, collectifs sociaux et organisations à la recherche d'une structure financière alignée où la croissance du projet enrichit directement le pool communautaire partagé.",
         "features": [
-          "Allocation de 10 % au Pool communautaire — Référence réseau de test (provisoire)",
+          "Allocation de 10 % au Pool communautaire — Référence PEOPLE Mainnet Beta (provisoire)",
           "Flux continus issus des frais de négociation de protocole de 1,00 %",
           "Suivi de trésorerie multi-actifs sur l'ensemble des jetons",
           "Comptabilité en chaîne transparente des allocations"
@@ -1256,12 +1256,12 @@ export const fr: LocaleContent = {
   "invariants": {
     "tag": "INTÉGRITÉ ET DÉTERMINISME DU PROTOCOLE",
     "title": "Invariants mathématiques",
-    "subtitle": "Ce sont les invariants visés pour un réseau de test expérimental. La comptabilité entièrement entière et la conservation de l’offre nécessitent des vérifications supplémentaires.",
+    "subtitle": "Ce sont les invariants visés pour un PEOPLE Mainnet Beta expérimental. La comptabilité entièrement entière et la conservation de l’offre nécessitent des vérifications supplémentaires.",
     "inv1Title": "Précision comptable",
     "inv1Desc": "La comptabilité Growth et la répartition des frais utilisent des micro-PPL entiers. Les soldes utilisent encore des nombres JavaScript ; une comptabilité entièrement entière est prévue.",
     "inv1Formula": "div(n, d) = ⌊n / d⌋; rem = n % d",
     "inv2Title": "Invariant de conservation de l'offre",
-    "inv2Desc": "Ce sont les invariants visés pour un réseau de test expérimental. La comptabilité entièrement entière et la conservation de l’offre nécessitent des vérifications supplémentaires.",
+    "inv2Desc": "Ce sont les invariants visés pour un PEOPLE Mainnet Beta expérimental. La comptabilité entièrement entière et la conservation de l’offre nécessitent des vérifications supplémentaires.",
     "inv2Formula": "∑(balances) + reserves ≡ TotalSupply",
     "inv3Title": "Invariant de découplage du consensus",
     "inv3Desc": "La Puissance de Participation est structurellement séparée du pouvoir de vote des validateurs. La télémétrie des participants et les pointages grand public ne peuvent jamais compromettre la sécurité du consensus BFT ou les quorums de finalité des blocs.",
@@ -1286,10 +1286,10 @@ export const fr: LocaleContent = {
   },
   "networkMode": {
     "label": "Mode réseau",
-    "mainnet": "Réseau principal",
+    "mainnet": "Vente de PPL",
     "mainnetTitle": "PEOPLE Mainnet Beta : payez en USDC ou USDT sur Base ; les PPL sont crédités sur le réseau PEOPLE.",
-    "testnet": "Réseau de test",
-    "testnetTitle": "Réseau de test : le réseau de test PEOPLE pour créer des jetons et des NFT"
+    "testnet": "Créer",
+    "testnetTitle": "PEOPLE Mainnet Beta : créez des jetons et des NFT"
   },
   "a11y": {
     "skipToContent": "Aller au contenu",

@@ -18,7 +18,7 @@
   "activeRules": [
     "Verifiziert über den Telegram-Telefonbot oder Human Passport.",
     "Wallet erstellt.",
-    "Mindestens eine echte Testnetz-Aktion: Tausch, Delegation, Pool, NFT, Token-Launch oder Protokollsteuerung-Abstimmung.",
+    "Mindestens eine echte Mainnet Beta-Aktion: Tausch, Delegation, Pool, NFT, Token-Launch oder Protokollsteuerung-Abstimmung.",
     "Allein die Registrierung bringt 0 Punkte."
   ],
   "extraTitle": "Zusatzpunkte durch Aktivität des Eingeladenen",
@@ -63,7 +63,7 @@
   "loadError": "Empfehlungsdaten konnten nicht geladen werden.",
   "launchTitle": "Emittenten-Empfehlungsprogramm (optional)",
   "launchLabel": "+{{pct}} % des Angebots für mein eigenes Empfehlungsprogramm hinzufügen",
-  "launchHint": "Standardmäßig aus. Zusätzlich zum verpflichtenden Community-Anteil des Tokens. Zahlt Einladenden bei Käufen ihrer Eingeladenen dieses Tokens, dieselben zwei Ebenen (L2 = 30 % von L1), dasselbe Freischaltung. Buchführung außerhalb der Kette in diesem Testnetz; der reservierte Anteil kommt aus Ihrer eigenen Zuteilung.",
+  "launchHint": "Standardmäßig aus. Zusätzlich zum verpflichtenden Community-Anteil des Tokens. Zahlt Einladenden bei Käufen ihrer Eingeladenen dieses Tokens, dieselben zwei Ebenen (L2 = 30 % von L1), dasselbe Freischaltung. Buchführung außerhalb der Kette in diesem Mainnet Beta; der reservierte Anteil kommt aus Ihrer eigenen Zuteilung.",
   "launchRegistered": "Empfehlungsprogramm für diesen Token registriert.",
   "launchFailed": "Token wurde erstellt, aber das Empfehlungsprogramm konnte nicht registriert werden."
 }

@@ -25,7 +25,7 @@ status: public-draft
 | Biaya jaringan terbakar | **0%** — setiap biaya dibagikan |
 | Siapa yang mendapat hadiah | **Manusia terverifikasi** (Telegram dengan nomor ponsel atau Human Passport) |
 | Pendanaan | **Pendanaan mandiri.** Tanpa VC. Tanpa alokasi investor. |
-| Jaringan hari ini | Jaringan uji publik — Cosmos EVM, ID rantai `people_97401-1` / EVM `97401` |
+| Jaringan hari ini | PEOPLE Mainnet Beta — Cosmos EVM, ID rantai `people_97401-1` / EVM `97401` |
 
 ---
 
@@ -53,11 +53,11 @@ Apa yang dapat Anda lakukan tanpa kode:
 
 | Alat | Apa yang dilakukannya | Status |
 |---|---|---|
-| **aset tanpa kode** | Nama, kode, gambar, pasokan. aset aktif di kurva harga-nya sendiri; perdagangan pertama menetapkan harga. 10% pasokan masuk ke dana komunitas aset saat peluncuran (hingga ~17% lagi dari sisa kurva yang belum terjual jika kreator memilih); bagian kreator pembukaan selama 180 hari. | Aktif di jaringan uji |
-| **Kartu klub NFT** | Kartu keanggotaan untuk klub, kafe, atau komunitas — satu per anggota, dengan gambar yang Anda unggah atau hasilkan. | Aktif di jaringan uji |
-| **Penggalangan dana** | Kumpulkan dukungan untuk proyek dengan template kontrak yang ditinjau: escrow, pembukaan bertahap, aset-weighted vote. Komunitas Anda membeli di kurva, jadi permintaan menetapkan harga — bukan putaran pribadi. | Aktif di jaringan uji |
-| **Kontrak AI** | Jelaskan kontrak pintar dalam kata-kata polos. Ini dirakit dari template OpenZeppelin dan Anda melihat hasilnya sebelum Anda deploy. | Aktif di jaringan uji |
-| **Agen AI komunitas** | Agen yang bekerja untuk grup: dompet komunitas berbasis Safe dengan batasan pengeluaran, daftar putih, dan pembekuan darurat. Parameter berubah hanya melalui suara aset; setiap tindakan terlihat di penjelajah. | Jaringan uji: 1 agen komunitas aktif |
+| **aset tanpa kode** | Nama, kode, gambar, pasokan. aset aktif di kurva harga-nya sendiri; perdagangan pertama menetapkan harga. 10% pasokan masuk ke dana komunitas aset saat peluncuran (hingga ~17% lagi dari sisa kurva yang belum terjual jika kreator memilih); bagian kreator pembukaan selama 180 hari. | Aktif di PEOPLE Mainnet Beta |
+| **Kartu klub NFT** | Kartu keanggotaan untuk klub, kafe, atau komunitas — satu per anggota, dengan gambar yang Anda unggah atau hasilkan. | Aktif di PEOPLE Mainnet Beta |
+| **Penggalangan dana** | Kumpulkan dukungan untuk proyek dengan template kontrak yang ditinjau: escrow, pembukaan bertahap, aset-weighted vote. Komunitas Anda membeli di kurva, jadi permintaan menetapkan harga — bukan putaran pribadi. | Aktif di PEOPLE Mainnet Beta |
+| **Kontrak AI** | Jelaskan kontrak pintar dalam kata-kata polos. Ini dirakit dari template OpenZeppelin dan Anda melihat hasilnya sebelum Anda deploy. | Aktif di PEOPLE Mainnet Beta |
+| **Agen AI komunitas** | Agen yang bekerja untuk grup: dompet komunitas berbasis Safe dengan batasan pengeluaran, daftar putih, dan pembekuan darurat. Parameter berubah hanya melalui suara aset; setiap tindakan terlihat di penjelajah. | PEOPLE Mainnet Beta: 1 agen komunitas aktif |
 
 ---
 
@@ -71,15 +71,15 @@ Apa yang dapat Anda lakukan tanpa kode:
 | EVM ID rantai | `97401` |
 | Koin asli | PPL (base denom `appl`, 18 decimals) |
 | Prefiks alamat | `people1…` (dan akun yang sama seperti `0x…` di EVM) |
-| Status jaringan | Jaringan uji publik aktif; PEOPLE Mainnet Beta dibuka 10 Desember 2026 |
+| Status jaringan | PEOPLE Mainnet Beta aktif; PEOPLE Mainnet Beta dibuka 10 Desember 2026 |
 
-**Validator.** Validator menjalankan jaringan dan dibayar dari dana validator pra-alokasi ditambah 30% dari setiap biaya jaringan. Validator jaringan uji berjalan untuk pengujian saja; pembukaan validasi dan penyimpanan ke publik adalah tahap roadmap yang lebih lambat.
+**Validator.** Validator menjalankan jaringan dan dibayar dari dana validator pra-alokasi ditambah 30% dari setiap biaya jaringan. Validator PEOPLE Mainnet Beta berjalan untuk pengujian saja; pembukaan validasi dan penyimpanan ke publik adalah tahap roadmap yang lebih lambat.
 
 **Verifikasi — satu pemeriksaan bahwa Anda adalah orang.** Gratis, dilakukan sekali:
 
 - **Level 1 — Telegram:** bagikan nomor ponsel Anda sekali di bot Telegram kami. Satu nomor per founder. Mendapat 50% dari poin dasar.
 - **Level 2 — Human Passport:** verifikasi dengan Human Passport. Mendapat 100% dari poin dasar.
-- **Tanpa verifikasi, tanpa poin.** Tidak ada poin founder di jaringan uji dan tidak ada hadiah PPL pribadi di jaringan utama tanpa itu.
+- **Tanpa verifikasi, tanpa poin.** Tidak ada poin founder di PEOPLE Mainnet Beta dan tidak ada hadiah PPL pribadi di jaringan utama tanpa itu.
 
 ---
 
@@ -117,7 +117,7 @@ Setiap biaya protokol, termasuk biaya fraksional, dibagi dengan cara yang sama:
 
 **Pembelian kembali.** Bagian treasury (20%) dan likuiditas (10%) digunakan untuk pembelian kembali PPL publik. Tidak ada yang terbakar untuk membuat kelangkaan palsu — biaya kembali ke jaringan dan orangnya.
 
-**Biaya peluncuran aset.** Aktif di jaringan uji: pabrik yang telah diterapkan masih mengenakan biaya tetap dalam PPL — 1,045005 PPL untuk meluncurkan aset dan 2,925 PPL untuk mencetak NFT. Rencana yang disetujui adalah biaya tetap **5 USD per peluncuran aset dan 10 USD per cetak NFT**, dapat dibayar dalam PPL, USDT, atau USDC, dengan diskon 20% saat membayar dalam PPL pada harga TWAP. Opsi stablecoin dan diskon TWAP belum ada dalam kode yang diterapkan. 100% biaya peluncuran masuk ke buyback PPL publik, dan PPL yang dibeli kembali dibagi 30/25/20/10/15 oleh multi-tanda tangan treasury, sama seperti buyback lainnya.
+**Biaya peluncuran aset.** Aktif di PEOPLE Mainnet Beta: pabrik yang telah diterapkan masih mengenakan biaya tetap dalam PPL — 1,045005 PPL untuk meluncurkan aset dan 2,925 PPL untuk mencetak NFT. Rencana yang disetujui adalah biaya tetap **5 USD per peluncuran aset dan 10 USD per cetak NFT**, dapat dibayar dalam PPL, USDT, atau USDC, dengan diskon 20% saat membayar dalam PPL pada harga TWAP. Opsi stablecoin dan diskon TWAP belum ada dalam kode yang diterapkan. 100% biaya peluncuran masuk ke buyback PPL publik, dan PPL yang dibeli kembali dibagi 30/25/20/10/15 oleh multi-tanda tangan treasury, sama seperti buyback lainnya.
 
 ---
 
@@ -125,7 +125,7 @@ Setiap biaya protokol, termasuk biaya fraksional, dibagi dengan cara yang sama:
 
 **Jadilah salah satu dari satu juta orang pertama yang terverifikasi.** Dapatkan nomor founder, ajak teman dan dapatkan poin ketika *mereka* melakukan hal nyata di jaringan.
 
-**Poin berasal dari tindakan nyata, bukan pendaftaran.** Anda mendapatkan poin undangan hanya setelah pihak yang diundang Anda telah terverifikasi, membuat dompet, dan melakukan setidaknya satu tindakan jaringan uji nyata (tukar, dana likuiditas, cetak NFT, peluncuran aset, atau suara tata kelola). Pendaftaran saja = 0.
+**Poin berasal dari tindakan nyata, bukan pendaftaran.** Anda mendapatkan poin undangan hanya setelah pihak yang diundang Anda telah terverifikasi, membuat dompet, dan melakukan setidaknya satu tindakan PEOPLE Mainnet Beta nyata (tukar, dana likuiditas, cetak NFT, peluncuran aset, atau suara tata kelola). Pendaftaran saja = 0.
 
 **Bagaimana poin menjadi PPL:**
 
@@ -143,7 +143,7 @@ Setiap biaya protokol, termasuk biaya fraksional, dibagi dengan cara yang sama:
 
 | Tahap | Apa yang terjadi | Gerbang |
 |---|---|---|
-| **Musim 0 — Jaringan uji publik** | Dompet, verifikasi, peluncuran aset, kartu NFT, tukar, poin Satu Juta Founder. | Sekarang |
+| **Musim 0 — PEOPLE Mainnet Beta** | Dompet, verifikasi, peluncuran aset, kartu NFT, tukar, poin Satu Juta Founder. | Sekarang |
 | **PEOPLE Mainnet Beta + penjualan PPL** | PEOPLE Mainnet Beta dibuka pada 10 Desember 2026: Anda membayar dengan USDC atau USDT di Base (PplCurveHub), dan PPL langsung dikreditkan di PEOPLE Mainnet Beta. Parameter dipublikasikan (kurva eksponensial dari **$0.005**/PPL, hingga **100M PPL** di kurva, batas kelulusan **$4M**) di `/buy`. Transfer antar orang dibuka setelah sekitar 1.000 peserta terverifikasi. | 10 Desember 2026 · PplCurveHub di Base dan multi-tanda tangan penerima dipublikasikan |
 | **penyimpanan & validator** | penyimpanan dan partisipasi validator terbuka di luar proyek. | Setelah jaringan utama |
 
@@ -174,7 +174,7 @@ Tidak ada tanggal yang dijanjikan. Setiap tahap dimulai ketika gerbangnya terpen
 
 - **Bukan janji penghasilan.** PPL, poin, dan hadiah bukan produk investasi. Tidak ada di sini yang menjanjikan keuntungan, hasil, atau return.
 - **Harga dapat turun ke nol.** Harga aset bisa naik, turun, atau ke nol.
-- **Jaringan uji bukan jaringan utama.** aset jaringan uji dan saldo tidak memiliki nilai. Poin adalah catatan aktivitas, bukan jaminan pembayaran.
+- **PEOPLE Mainnet Beta bukan jaringan utama.** aset PEOPLE Mainnet Beta dan saldo tidak memiliki nilai. Poin adalah catatan aktivitas, bukan jaminan pembayaran.
 - **Semuanya awal.** Angka, jadwal, dan aturan dapat berubah sebelum jaringan utama dan tunduk pada tata kelola komunitas.
 - **Risiko teknologi.** Perangkat lunak dapat memiliki bug. Audit mengurangi risiko; itu tidak menghilangkannya.
 - **Regulasi.** Aturan berbeda per negara dan dapat berubah. Parameter penjualan PPL ada di `/buy` (kurva dari **$0.005**/PPL); pembelian tetap nonaktif hingga hub di-deploy. Untuk membeli diperlukan satu kali verifikasi manusia gratis (Telegram atau Human Passport); tidak ada dokumen identitas (KYC) yang dikumpulkan.
@@ -224,5 +224,5 @@ Hanya fakta publik yang dapat diverifikasi tentang jaringan lain. Sumber di bawa
 - **Penjualan komunitas PPL** memakai kurva eksponensial yang dipublikasikan di `/buy` (mulai **$0.005**/PPL; harga dan batas publik; beli nonaktif hingga hub). Untuk membeli diperlukan satu kali verifikasi manusia gratis (Telegram atau Human Passport); tidak ada dokumen identitas (KYC) yang dikumpulkan.
 - Keamanan: Ditinjau oleh model AI: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (dijalankan oleh tim proyek). Ini bukan audit keamanan. Belum ada audit eksternal.; bug hadiah on every page.
 - multi-tanda tangan. Kas biaya jaringan: multi-tanda tangan 2-dari-3 di jaringan PEOPLE. Dana penjualan: multi-tanda tangan proyek di Base; alamat dan ambang tanda tangannya dipublikasikan sebelum penjualan dibuka.
-- Jika kurva aset tidak habis terjual dalam **180 hari** sejak peluncuran, siapa pun dapat memfinalisasinya dan aset yang tidak terjual masuk ke kolam komunitas aset tersebut. Kurva yang habis terjual tetap pindah ke likuiditas seperti sebelumnya. (Aktif di jaringan uji.)
+- Jika kurva aset tidak habis terjual dalam **180 hari** sejak peluncuran, siapa pun dapat memfinalisasinya dan aset yang tidak terjual masuk ke kolam komunitas aset tersebut. Kurva yang habis terjual tetap pindah ke likuiditas seperti sebelumnya. (Aktif di PEOPLE Mainnet Beta.)
 - Penjualan berlangsung hingga habis terjual (kurva tutup saat $4M terkumpul) atau 24 bulan sejak dibuka, mana yang lebih dulu. Tidak ada perpanjangan. PPL yang tidak terjual masuk ke Community Pool. Tidak ada pengembalian dana: setiap pembelian bersifat final.

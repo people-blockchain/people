@@ -1,7 +1,7 @@
 {
   "eyebrow": "百万创始人 · 第 1 季",
   "heroTitle": "成为首批一百万名共建「人人区块链」的人之一。",
-  "heroSub": "无需代码，无需加密经验。领取你的创始人编号，邀请朋友，当他们在 PEOPLE 测试网上发布代币、NFT 和俱乐部卡时赚取积分。",
+  "heroSub": "无需代码，无需加密经验。领取你的创始人编号，邀请朋友，当他们在 PEOPLE Mainnet Beta 上发布代币、NFT 和俱乐部卡时赚取积分。",
   "ctaClaim": "领取我的创始人编号",
   "ctaHow": "如何运作",
   "disclaimer": "初步说明。积分、费率和赛季预算可能在 PEOPLE Mainnet Beta 之前调整。不构成收入承诺。",
@@ -9,7 +9,7 @@
   "stripGoal": "目标",
   "cardFounder": "创始人",
   "cardNumberPlaceholder": "满 1,000 个钱包后揭晓",
-  "cardNetwork": "PEOPLE 测试网",
+  "cardNetwork": "PEOPLE Mainnet Beta 网络",
   "cardFlipHint": "点击翻转",
   "cardBackTitle": "你的创始人卡",
   "cardBackLines": [
@@ -51,8 +51,8 @@
       "bodyCloud": "使用邮箱登录，几步即可关联你的 PEOPLE 钱包。"
     },
     {
-      "title": "完成一次测试网操作",
-      "body": "在 PEOPLE 测试网上进行一次兑换、NFT 铸造或代币发布。"
+      "title": "完成一次Mainnet Beta操作",
+      "body": "在 PEOPLE Mainnet Beta 上进行一次兑换、NFT 铸造或代币发布。"
     }
   ],
   "inviteLine": "邀请朋友：当他们完成第 3 步时你获得积分。",
@@ -84,13 +84,13 @@
       "body": "在已验证创始人足够之前，2/3 多签决定批次与时间安排。之后由 gPPL 持有者进行 DAO 投票。"
     }
   ],
-  "gpplNote": "测试网：gPPL 无价格，不构成收入。每位创始人金额按批公布。",
+  "gpplNote": "Mainnet Beta：gPPL 无价格，不构成收入。每位创始人金额按批公布。",
   "activeEyebrow": "谁算活跃",
   "activeTitle": "三项齐全，否则不计",
   "activeChecklist": [
     "已验证（Telegram 手机或 Human Passport）",
     "已创建钱包",
-    "至少 1 次真实测试网操作"
+    "至少 1 次真实Mainnet Beta操作"
   ],
   "activeActionsHint": "真实操作：兑换、质押、流动性池、NFT 铸造、代币发布、治理投票。点赞与关注不计。",
   "signupZero": "仅注册 = 0",
@@ -101,7 +101,7 @@
   "build": [
     {
       "title": "发布代币",
-      "body": "名称、代号、总量——简短表单，无需代码。在测试网上线。",
+      "body": "名称、代号、总量——简短表单，无需代码。在Mainnet Beta 上线。",
       "href": "/create/token",
       "cta": "发布代币"
     },
@@ -118,7 +118,7 @@
       "cta": "打开模板"
     }
   ],
-  "buildTestnet": "打开 PEOPLE 测试网",
+  "buildTestnet": "打开 PEOPLE Mainnet Beta",
   "ranksEyebrow": "早鸟",
   "ranksTitle": "越早加入的创始人倍数越高",
   "ranksHint": "适用于编号持有人的活动积分。初步说明。",
@@ -154,7 +154,7 @@
   "faq": [
     {
       "q": "这是收入承诺吗？",
-      "a": "不是。此处均为初步说明：积分、每点 PPL 费率和赛季预算可能在 PEOPLE Mainnet Beta 之前调整。积分是测试网真实活动的记录，不是支付保证。"
+      "a": "不是。此处均为初步说明：积分、每点 PPL 费率和赛季预算可能在 PEOPLE Mainnet Beta 之前调整。积分是Mainnet Beta真实活动的记录，不是支付保证。"
     },
     {
       "q": "为什么只有 2 层？",
@@ -162,11 +162,11 @@
     },
     {
       "q": "谁算活跃？",
-      "a": "已验证（Telegram 手机或 Human Passport）、有钱包且至少完成一次真实测试网操作：兑换、质押、流动性池、NFT、代币发布或治理投票。仅注册无任何收益。"
+      "a": "已验证（Telegram 手机或 Human Passport）、有钱包且至少完成一次真实Mainnet Beta操作：兑换、质押、流动性池、NFT、代币发布或治理投票。仅注册无任何收益。"
     },
     {
       "q": "何时可以卖出？",
-      "a": "测试网上不可。主网分配上线后，入账 PPL 的 10% 立即流动，90% 在 52 周内每周解锁。主网前 30 天适用提前卖出费，从 10% 降至 0%。"
+      "a": "Mainnet Beta 上不可。主网分配上线后，入账 PPL 的 10% 立即流动，90% 在 52 周内每周解锁。主网前 30 天适用提前卖出费，从 10% 降至 0%。"
     },
     {
       "q": "池子用完了怎么办？",

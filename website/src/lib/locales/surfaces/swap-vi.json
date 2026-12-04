@@ -37,7 +37,7 @@
   "helpLock": "Một lượng LP tối thiểu nhỏ bị khóa để nhóm không thể bị rút hết. Thanh khoản từ đường cong phát hành cũng bị khóa.",
   "tokensEmpty": "Chưa có mã thông báo trên mạng. Phát hành trong mã thông báo nhà máy — quỹ hoán đổi xuất hiện khi có thanh khoản.",
   "searchTokens": "Tìm theo tên hoặc ký hiệu",
-  "networkBadge": "Mạng thử nghiệm PEOPLE Blockchain · chuỗi 97401",
+  "networkBadge": "PEOPLE Blockchain Mainnet Beta · chuỗi 97401",
   "selectToken": "Chọn mã thông báo",
   "closePicker": "Đóng",
   "gasFeeNote": "Trả gas bằng PPL khi ký"

@@ -8,20 +8,20 @@
     "done": "En ligne",
     "in_progress": "En cours",
     "planned_unapproved": "Prévu",
-    "live_on_testnet": "En réseau de test",
+    "live_on_testnet": "En PEOPLE Mainnet Beta",
     "proposed_pending_vote": "Proposé / vote en attente"
   },
   "sectionTitles": {
     "done": "En ligne",
     "in_progress": "En cours",
     "planned_unapproved": "Prévu",
-    "live_on_testnet": "En réseau de test",
+    "live_on_testnet": "En PEOPLE Mainnet Beta",
     "proposed_pending_vote": "Proposé / vote en attente"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "Réseau de test PEOPLE Blockchain (EVM)",
-      "summary": "Faire évoluer le réseau de test PEOPLE Blockchain sur EVM. Étape 1 (chain/) en cours ; le réseau de test public actuel reste sur le nœud legacy people-node en RPC lecture seule."
+      "title": "PEOPLE Blockchain Mainnet Beta (EVM)",
+      "summary": "Faire évoluer le PEOPLE Blockchain Mainnet Beta sur EVM. Étape 1 (chain/) en cours ; le PEOPLE Mainnet Beta actuel reste sur le nœud legacy people-node en RPC lecture seule."
     },
     "genesis-snapshot-0x": {
       "title": "Estado en genesis",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: fábrica, curva, AMM, NFT",
-      "summary": "Les modules protocole fonctionnent déjà sur le nœud réseau de test ; la cible est du Solidity audité sur le réseau de test PEOPLE Blockchain, avec un AMM type Uniéchange V2."
+      "summary": "Les modules protocole fonctionnent déjà sur le nœud PEOPLE Mainnet Beta ; la cible est du Solidity audité sur le PEOPLE Blockchain Mainnet Beta, avec un AMM type Uniéchange V2."
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
@@ -84,7 +84,7 @@
       "summary": "Connectez ou créez un portefeuille dans une fenêtre modale sur toute page, sans quitter l’écran. Déploiement sur tout le site."
     },
     "cosmos-evm-smart-accounts": {
-      "title": "Comptes intelligents sur le réseau de test",
+      "title": "Comptes intelligents sur le PEOPLE Mainnet Beta",
       "summary": "ERC-4337 ou équivalent : connexion Google, e-mail ou passkey ; portefeuille créé automatiquement, sans phrase secrète (export de clé optionnel). À l’inscription : « Créer un portefeuille avec Google/e-mail » ou « Connecter le vôtre ». Sans gas : les N premières transactions des nouveaux couvertes par un paymaster alimenté par le fonds communautaire ou projet."
     },
     "ai-monthly-community-report": {
@@ -101,7 +101,7 @@
     },
     "founders-stage2-points-antibot": {
       "title": "Un million de fondateurs — étape 2 : points et anti-bot",
-      "summary": "Points quotidiens pour actions réelles sur réseau de test (échange, fil, token, NFT, pool, vote) et score anti-Sybil ; points parrainage seulement si l’invité est vérifié et agit."
+      "summary": "Points quotidiens pour actions réelles sur PEOPLE Mainnet Beta (échange, fil, token, NFT, pool, vote) et score anti-Sybil ; points parrainage seulement si l’invité est vérifié et agit."
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Un million de fondateurs — étape 3 : registre et part Growth",
@@ -140,8 +140,8 @@
       "summary": "Le formulaire de lancement capture objectif, distribution, déblocage progressif, équipe et liens ; le site construit une page projet avec graphique tokenomics et document synthétique court (extensible en livre blanc), téléchargement PDF et intégration. Planification uniquement."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Migration réseau principal via snapshot réseau de test",
-      "summary": "Déplacer les projets vers la réseau principal à partir d’un snapshot de soldes réseau de test ; chaque projet confirme sa tokenomics avant migration. Planification uniquement."
+      "title": "Migration réseau principal via snapshot PEOPLE Mainnet Beta",
+      "summary": "Déplacer les projets vers la réseau principal à partir d’un snapshot de soldes PEOPLE Mainnet Beta ; chaque projet confirme sa tokenomics avant migration. Planification uniquement."
     },
     "ambassador-promo-kit": {
       "title": "Kit promo ambassadeurs",

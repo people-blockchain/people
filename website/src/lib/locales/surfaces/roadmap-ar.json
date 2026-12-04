@@ -8,20 +8,20 @@
     "done": "يعمل الآن",
     "in_progress": "قيد التنفيذ",
     "planned_unapproved": "مخطط",
-    "live_on_testnet": "على الشبكة التجريبية",
+    "live_on_testnet": "على PEOPLE Mainnet Beta",
     "proposed_pending_vote": "مقترح / بانتظار التصويت"
   },
   "sectionTitles": {
     "done": "يعمل الآن",
     "in_progress": "قيد التنفيذ",
     "planned_unapproved": "مخطط",
-    "live_on_testnet": "على الشبكة التجريبية",
+    "live_on_testnet": "على PEOPLE Mainnet Beta",
     "proposed_pending_vote": "مقترح / بانتظار التصويت"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "الشبكة التجريبية PEOPLE Blockchain (EVM)",
-      "summary": "تطوير الشبكة التجريبية PEOPLE Blockchain على EVM. المرحلة 1 (chain/) جارية؛ الشبكة التجريبية العامة ما زالت على عقدة legacy people-node مع RPC للقراءة فقط."
+      "title": "PEOPLE Blockchain Mainnet Beta (EVM)",
+      "summary": "تطوير PEOPLE Blockchain Mainnet Beta على EVM. المرحلة 1 (chain/) جارية؛ PEOPLE Mainnet Beta العامة ما زالت على عقدة legacy people-node مع RPC للقراءة فقط."
     },
     "genesis-snapshot-0x": {
       "title": "لقطة الحالة في التكوين",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: مصنع، منحنى، AMM، NFT",
-      "summary": "وحدات البروتوكول على عقدة الشبكة التجريبية؛ الهدف Solidity مُدقَّق على الشبكة التجريبية PEOPLE Blockchain، بما فيها AMM بأسلوب Uniswap V2."
+      "summary": "وحدات البروتوكول على عقدة PEOPLE Mainnet Beta؛ الهدف Solidity مُدقَّق على PEOPLE Blockchain Mainnet Beta، بما فيها AMM بأسلوب Uniswap V2."
     },
     "fee-split-model-a": {
       "title": "تقسيم رسوم الشبكة (Model A)",
@@ -84,7 +84,7 @@
       "summary": "اربط أو أنشئ محفظة في نافذة منبثقة على أي صفحة دون الانتقال لشاشة منفصلة. طرح على كامل الموقع."
     },
     "cosmos-evm-smart-accounts": {
-      "title": "حسابات ذكية على الشبكة التجريبية",
+      "title": "حسابات ذكية على PEOPLE Mainnet Beta",
       "summary": "ERC-4337 أو ما يعادله: تسجيل عبر Google أو البريد أو passkey؛ محفظة تُنشأ تلقائيًا بلا عبارة استرداد (تصدير المفتاح اختياري). عند التسجيل: «إنشاء محفظة بـ Google/البريد» أو «ربط محفظتك». بدون غاز: أول N معاملة للوافدين يدفعها paymaster من صندوق المجتمع أو المشروع."
     },
     "ai-monthly-community-report": {
@@ -101,7 +101,7 @@
     },
     "founders-stage2-points-antibot": {
       "title": "مليون مؤسِّس — المرحلة 2: نقاط ومكافحة البوت",
-      "summary": "نقاط يومية لأفعال حقيقية على الشبكة التجريبية (مبادلة، خلاصة، رمز، NFT، مجمع سيولة، تصويت) ومكافحة Sybil؛ نقاط إحالة فقط بعد تحقق المدعو وفعله."
+      "summary": "نقاط يومية لأفعال حقيقية على PEOPLE Mainnet Beta (مبادلة، خلاصة، رمز، NFT، مجمع سيولة، تصويت) ومكافحة Sybil؛ نقاط إحالة فقط بعد تحقق المدعو وفعله."
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "مليون مؤسِّس — المرحلة 3: سجل وحصة Growth",
@@ -140,8 +140,8 @@
       "summary": "يستوعب نموذج الإطلاق الهدف والتوزيع وجدول الفتح والفريق والروابط؛ يبني الموقع صفحة مشروع برسم توزيع الرمز ووثيقة مختصرة (قابلة للتوسيع) وتنزيل PDF وتضمين. تخطيط فقط."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "انتقال الشبكة الرئيسية بلقطة الشبكة التجريبية",
-      "summary": "نقل المشاريع إلى الشبكة الرئيسية بلقطة أرصدة الشبكة التجريبية؛ كل مشروع يؤكد توزيع الرمز قبل الترحيل. تخطيط فقط."
+      "title": "انتقال الشبكة الرئيسية بلقطة PEOPLE Mainnet Beta",
+      "summary": "نقل المشاريع إلى الشبكة الرئيسية بلقطة أرصدة PEOPLE Mainnet Beta؛ كل مشروع يؤكد توزيع الرمز قبل الترحيل. تخطيط فقط."
     },
     "ambassador-promo-kit": {
       "title": "حزمة ترويج السفراء",

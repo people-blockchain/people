@@ -19,6 +19,9 @@ const LATIN = /\b[A-Za-z]{3,}\b/g;
 const ALLOWED_PHRASES = [
   "PEOPLE Blockchain",
   "PEOPLE Mainnet Beta",
+  "PEOPLE-Mainnet-Beta",
+  "PEOPLE-Blockchain-Mainnet-Beta",
+  "Mainnet Beta",
   "people_partner_ref",
   "CommunityAgentWallet",
   "StableFeeGateway",
@@ -179,6 +182,9 @@ export function stripForScan(s) {
     .replace(/0x[a-fA-F0-9]+/g, " ")
     .replace(/[a-z0-9]+\.(network|io|com|org)/gi, " ")
     .replace(/\bPEOPLE\s+Mainnet\s+Beta\b/gi, " ")
+    .replace(/\bPEOPLE-Mainnet-Beta\b/gi, " ")
+    .replace(/\bPEOPLE-Blockchain-Mainnet-Beta\b/gi, " ")
+    .replace(/\bMainnet\s+Beta\b/gi, " ")
     .replace(/\bchainId\b/g, " ")
     .replace(/\bgenesisHash\b/g, " ");
 }

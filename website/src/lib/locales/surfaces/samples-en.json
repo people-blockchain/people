@@ -2,7 +2,7 @@
   "title": "Sample contract templates",
   "lead": "Ready-to-read, ready-to-deploy example contracts. Review the source, then deploy straight from your connected wallet.",
   "notDeployed": "Not deployed yet",
-  "testnetAddress": "Testnet address",
+  "testnetAddress": "Mainnet Beta address",
   "viewSource": "View source",
   "hideSource": "Hide source",
   "copy": "Copy",

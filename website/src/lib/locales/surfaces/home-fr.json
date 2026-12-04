@@ -58,7 +58,7 @@
     {
       "id": "everyone",
       "title": "Pour tous",
-      "body": "Il suffit d'un téléphone ou d'un navigateur. Pas de rigs ni de gros délégation. Créez un portefeuille en 30 secondes et essayez sur le réseau de test."
+      "body": "Il suffit d'un téléphone ou d'un navigateur. Pas de rigs ni de gros délégation. Créez un portefeuille en 30 secondes et essayez sur le PEOPLE Mainnet Beta."
     },
     {
       "id": "contracts",
@@ -71,7 +71,7 @@
   "footerCta": {
     "title": "PEOPLE Mainnet Beta · Ouvre le 10 décembre",
     "body": "Soyez en avance, cassez des choses, dites-nous ce qui cloche.",
-    "cta": "Commencer sur le réseau de test"
+    "cta": "Commencer sur le PEOPLE Mainnet Beta"
   },
   "notInvestmentDisclaimer": "C'est une participation à un réseau, pas un investissement.",
   "visuals": {
@@ -121,7 +121,7 @@
   },
   "foundersTeaser": {
     "eyebrow": "Un million de fondateurs",
-    "lead": "Les participants vérifiés reçoivent leur numéro, un bonus d'entrée anticipée et des points d'activité sur le réseau de test PEOPLE Blockchain.",
+    "lead": "Les participants vérifiés reçoivent leur numéro, un bonus d'entrée anticipée et des points d'activité sur le PEOPLE Blockchain Mainnet Beta.",
     "cta": "Rejoindre les fondateurs",
     "href": "/founders",
     "titleWithNumber": "Devenez fondateur n° {{n}} avant PEOPLE Mainnet Beta",

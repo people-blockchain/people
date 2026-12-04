@@ -304,7 +304,7 @@
       },
       {
         "label": "Red pública",
-        "value": "La red de prueba pública v2 está en marcha. PEOPLE Mainnet Beta abre el 10 de diciembre de 2026."
+        "value": "La PEOPLE Mainnet Beta v2 está en marcha. PEOPLE Mainnet Beta abre el 10 de diciembre de 2026."
       }
     ],
     "caveat": ""
@@ -436,9 +436,9 @@
       },
       {
         "id": "testnet",
-        "title": "RED DE PRUEBA",
+        "title": "MAINNET BETA",
         "items": [
-          "Una red de prueba pública está en marcha.",
+          "Una PEOPLE Mainnet Beta está en marcha.",
           "PEOPLE Mainnet Beta abre el 10 de diciembre de 2026; los tokens de prueba no tienen valor."
         ]
       },

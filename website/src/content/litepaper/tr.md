@@ -25,7 +25,7 @@ status: public-draft
 | Yakılan ağ ücretleri | **%0** — her ücret paylaşılır |
 | Ödül kazanan | **Doğrulanmış insanlar** (Telegram telefon veya Human Passport) |
 | Finansman | **Kendi finansmanı.** VC yok. Yatırımcı tahsisi yok. |
-| Bugün ağ | Halka açık **test ağı** — Cosmos EVM, zincir kimliği `people_97401-1` / EVM `97401` |
+| Bugün ağ | Halka açık **Mainnet Beta** — Cosmos EVM, zincir kimliği `people_97401-1` / EVM `97401` |
 
 ---
 
@@ -53,11 +53,11 @@ Kod olmadan yapabileceğiniz şeyler:
 
 | Araç | Ne yaptığı | Durum |
 |---|---|---|
-| **Kod gerektirmeyen tokenler** | Ad, işaret, görüntü, arz. jeton kendi fiyat eğrisinde canlı yayına gider; ilk ticaret fiyatı belirler. Arzın %10'u lansmanda jeton'ın topluluk havuzuna gider (yaratıcı seçerse eğriden satılmayan artıklardan ~%17'ye kadar daha); yaratıcının payı 180 gün içinde hak edilir. | Test ağı'te canlı |
-| **NFT kulüp kartları** | Bir kulüp, kafe veya topluluk için üyelik kartları — üye başına bir tane, yüklediğiniz veya oluşturduğunuz bir görüntüyle. | Test ağı'te canlı |
-| **Fon toplama** | İncelenen sözleşme şablonlarıyla bir proje için destek toplayın: emanet, hak ediş, jeton ağırlıklı oylama. Topluluğunuz eğride satın alır, bu nedenle talep fiyatı belirler — özel bir tur değil. | Test ağı'te canlı |
-| **Yapay zeka sözleşmeleri** | Bir akıllı sözleşmeyi düz sözcüklerle açıklayın. OpenZeppelin şablonlarından birleştirilir ve dağıtmadan önce sonucu görürsünüz. | Test ağı'te canlı |
-| **Topluluk yapay zeka ajanları** | Bir grup için çalışan ajanlar: harcama sınırları, beyaz listeler ve acil durum dondurması olan Safe tabanlı bir topluluk cüzdanı. Parametreler yalnızca jeton oyu tarafından değişir; her işlem gezgin'da görünür. | Test ağı: 1 topluluk ajanı aktif |
+| **Kod gerektirmeyen tokenler** | Ad, işaret, görüntü, arz. jeton kendi fiyat eğrisinde canlı yayına gider; ilk ticaret fiyatı belirler. Arzın %10'u lansmanda jeton'ın topluluk havuzuna gider (yaratıcı seçerse eğriden satılmayan artıklardan ~%17'ye kadar daha); yaratıcının payı 180 gün içinde hak edilir. | Mainnet Beta'da canlı |
+| **NFT kulüp kartları** | Bir kulüp, kafe veya topluluk için üyelik kartları — üye başına bir tane, yüklediğiniz veya oluşturduğunuz bir görüntüyle. | Mainnet Beta'da canlı |
+| **Fon toplama** | İncelenen sözleşme şablonlarıyla bir proje için destek toplayın: emanet, hak ediş, jeton ağırlıklı oylama. Topluluğunuz eğride satın alır, bu nedenle talep fiyatı belirler — özel bir tur değil. | Mainnet Beta'da canlı |
+| **Yapay zeka sözleşmeleri** | Bir akıllı sözleşmeyi düz sözcüklerle açıklayın. OpenZeppelin şablonlarından birleştirilir ve dağıtmadan önce sonucu görürsünüz. | Mainnet Beta'da canlı |
+| **Topluluk yapay zeka ajanları** | Bir grup için çalışan ajanlar: harcama sınırları, beyaz listeler ve acil durum dondurması olan Safe tabanlı bir topluluk cüzdanı. Parametreler yalnızca jeton oyu tarafından değişir; her işlem gezgin'da görünür. | Mainnet Beta: 1 topluluk ajanı aktif |
 
 ---
 
@@ -71,15 +71,15 @@ Kod olmadan yapabileceğiniz şeyler:
 | EVM zincir kimliği | `97401` |
 | Yerel madeni para | PPL (temel denom `appl`, 18 ondalık) |
 | Adres öneki | `people1…` (ve EVM'de aynı hesap olarak `0x…`) |
-| Ağ durumu | Halka açık test ağı yayında; PEOPLE Mainnet Beta 10 Aralık 2026'da açılıyor |
+| Ağ durumu | Halka açık Mainnet Beta yayında; PEOPLE Mainnet Beta 10 Aralık 2026'da açılıyor |
 
-**Doğrulayıcılar.** Doğrulayıcılar ağı çalıştırır ve önceden tahsis edilen doğrulayıcı havuzundan artı her ağ ücretinin %30'undan ödeme alırlar. Test ağı doğrulayıcıları yalnızca test için çalışır; doğrulama ve hisse senedi halka açmak daha sonraki bir yol haritası aşamasıdır.
+**Doğrulayıcılar.** Doğrulayıcılar ağı çalıştırır ve önceden tahsis edilen doğrulayıcı havuzundan artı her ağ ücretinin %30'undan ödeme alırlar. Mainnet Beta doğrulayıcıları yalnızca test için çalışır; doğrulama ve hisse senedi halka açmak daha sonraki bir yol haritası aşamasıdır.
 
 **Doğrulama — bir kişi olduğunuzu gösteren tek bir kontrol.** Ücretsiz, bir kez yapılır:
 
 - **Seviye 1 — Telegram:** Telegram botumuzda telefon numaranızı bir kez paylaşın. Kurucuya bir numara. Temel puanların %50'sini kazanır.
 - **Seviye 2 — Human Passport:** Human Passport ile doğrulayın. Temel puanların %100'ünü kazanır.
-- **Doğrulama yok, puan yok.** Test ağı'te kurucu puanı yok ve ana ağ'te doğrulama olmadan kişisel PPL ödülleri yok.
+- **Doğrulama yok, puan yok.** Mainnet Beta'da kurucu puanı yok ve ana ağ'te doğrulama olmadan kişisel PPL ödülleri yok.
 
 ---
 
@@ -117,7 +117,7 @@ Her protokol ücreti, kesirli ücretler dahil, aynı şekilde bölünür:
 
 **Geri alımlar.** Hazine (%20) ve likidite (%10) payları halka açık PPL geri alımları için kullanılır. Hiçbir şey kıtlık çakmak için yakılmaz — ücretler ağa ve insanlarına geri döner.
 
-**jeton başlatma ücreti.** Test ağında canlı: kurulu fabrikalar hâlâ sabit bir PPL ücreti almaktadır — bir jeton başlatmak için 1,045005 PPL ve NFT basmak için 2,925 PPL. Onaylanan plan, **jeton lansmanı için 5 USD ve NFT basım için 10 USD** sabit ücret olup PPL, USDT veya USDC ile ödenebilir ve PPL ile TWAP fiyatından ödemede %20 indirim uygulanır. Stabil coin seçeneği ve TWAP indirimi henüz kurulu kodda yoktur. Başlatma ücretlerinin %100'ü halka açık PPL geri alımına gider ve geri alınan PPL, diğer tüm geri alımlarda olduğu gibi hazine çoklu imza'i tarafından 30/25/20/10/15 olarak paylaştırılır.
+**jeton başlatma ücreti.** Mainnet Beta'da canlı: kurulu fabrikalar hâlâ sabit bir PPL ücreti almaktadır — bir jeton başlatmak için 1,045005 PPL ve NFT basmak için 2,925 PPL. Onaylanan plan, **jeton lansmanı için 5 USD ve NFT basım için 10 USD** sabit ücret olup PPL, USDT veya USDC ile ödenebilir ve PPL ile TWAP fiyatından ödemede %20 indirim uygulanır. Stabil coin seçeneği ve TWAP indirimi henüz kurulu kodda yoktur. Başlatma ücretlerinin %100'ü halka açık PPL geri alımına gider ve geri alınan PPL, diğer tüm geri alımlarda olduğu gibi hazine çoklu imza'i tarafından 30/25/20/10/15 olarak paylaştırılır.
 
 ---
 
@@ -125,7 +125,7 @@ Her protokol ücreti, kesirli ücretler dahil, aynı şekilde bölünür:
 
 **İlk milyon doğrulanmış kişisinden biri olun.** Kurucu numarası alın, arkadaşlarını davet edin ve ağda gerçek şeyler yaptıklarında puan kazanın.
 
-**Puanlar kayıtlardan değil, gerçek eylemlerden gelir.** Davetlininiz doğrulandıktan, cüzdan oluşturduktan ve en az bir gerçek test ağı eylemi (takas, likidite havuzu, NFT basımı, jeton başlatması veya yönetim oylaması) yaptıktan sonra sadece davet puanları kazanırsınız. Kayıt tek başına = 0.
+**Puanlar kayıtlardan değil, gerçek eylemlerden gelir.** Davetlininiz doğrulandıktan, cüzdan oluşturduktan ve en az bir gerçek Mainnet Beta eylemi (takas, likidite havuzu, NFT basımı, jeton başlatması veya yönetim oylaması) yaptıktan sonra sadece davet puanları kazanırsınız. Kayıt tek başına = 0.
 
 **Puanlar PPL'ye nasıl dönüşür:**
 
@@ -143,7 +143,7 @@ Her protokol ücreti, kesirli ücretler dahil, aynı şekilde bölünür:
 
 | Aşama | Ne olur | Kapı |
 |---|---|---|
-| **Sezon 0 — Halka açık test ağı** | Cüzdanlar, doğrulama, jeton başlatmaları, NFT kartları, takaslalar, Milyon Kurucusu puanları. | Şimdi |
+| **Sezon 0 — Halka açık Mainnet Beta** | Cüzdanlar, doğrulama, jeton başlatmaları, NFT kartları, takaslalar, Milyon Kurucusu puanları. | Şimdi |
 | **PEOPLE Mainnet Beta + PPL satışı** | PEOPLE Mainnet Beta 10 Aralık 2026'da açılır: Base üzerinde USDC veya USDT ile ödeme yaparsınız (PplCurveHub) ve PPL anında PEOPLE Mainnet Beta üzerinde tanımlanır. Yayınlanan parametreler (üstel eğri **$0.005**/PPL'den, eğride **100M PPL**, **$4M** mezuniyet eşiği) `/buy` sayfasında. Kişiler arasındaki transferler yaklaşık 1.000 doğrulanmış katılımcıdan sonra açılır. | 10 Aralık 2026 · Base üzerinde PplCurveHub ve alıcı çoklu imza yayınlandı |
 | **Hisse senedi ve doğrulayıcılar** | Hisse senedi ve doğrulayıcı katılımı proje ötesinde açılır. | ana ağ'ten sonra |
 
@@ -174,7 +174,7 @@ Hiçbir tarih vaat edilmez. Her aşama, kapısı karşılandığında başlar.
 
 - **Gelir vaadi yok.** PPL, puanlar ve ödüller bir yatırım ürünü değildir. Burada hiçbir şey kar, getiri veya getiri vaat etmez.
 - **Fiyatlar sıfıra gidebilir.** jeton fiyatları yukarı, aşağı veya sıfıra gidebilir.
-- **Test ağı ana ağ değil.** Test ağı jetonları ve bakiyeleri hiçbir değere sahip değildir. Puanlar, ödeme garantisi değil, aktivitenin bir kaydıdır.
+- **Mainnet Beta ana ağ değil.** Mainnet Beta jetonları ve bakiyeleri hiçbir değere sahip değildir. Puanlar, ödeme garantisi değil, aktivitenin bir kaydıdır.
 - **Her şey ön niteliklidir.** Rakamlar, zaman çizelgeleri ve kurallar ana ağ'ten önce değişebilir ve topluluk yönetişimine tabidir.
 - **Teknoloji riski.** Yazılımda hata olabilir. Bir denetim riski azaltır; bunu kaldırmaz.
 - **Düzenleme.** Kurallar ülkeye göre değişir. PPL satış parametreleri `/buy` sayfasında (eğri **$0.005**/PPL'den); hub kontratı deploy edilene kadar alımlar kapalı. Satın almak için ücretsiz, tek seferlik bir insan doğrulaması gerekir (Telegram veya Human Passport); kimlik belgesi (KYC) istenmez.
@@ -224,5 +224,5 @@ Yalnızca diğer ağlar hakkında doğrulanabilir halka açık gerçekler. Kayna
 - **PPL topluluk satışı** `/buy` üzerindeki yayınlanmış üstel eğriyi kullanır (**$0.005**/PPL başlangıç; fiyatlar ve limitler açık; hub'a kadar alım kapalı). Satın almak için ücretsiz, tek seferlik bir insan doğrulaması gerekir (Telegram veya Human Passport); kimlik belgesi (KYC) istenmez.
 - Güvenlik: Yapay zekâ modelleri tarafından incelendi: Claude Opus 5.5, GPT Astra, Fable 5.1, Gemini Argon (proje ekibi çalıştırdı). Bu bir güvenlik denetimi değildir. Henüz harici bir denetim yapılmadı.; bug ödül on every page.
 - Çoklu imza cüzdanları. Ağ ücreti hazinesi: PEOPLE ağında 2/3 çoklu imza cüzdanı. Satış gelirleri: Base üzerindeki proje çoklu imza cüzdanı; adresi ve imza eşiği satış açılmadan önce yayımlanır.
-- Bir jetonın eğrisi lansmandan sonraki **180 gün** içinde tükenmezse herkes onu sonlandırabilir ve satılmayan tokenlar o jetonın topluluk havuzuna gider. Tükenen eğri eskisi gibi likiditeye geçer. (Test ağında canlı.)
+- Bir jetonın eğrisi lansmandan sonraki **180 gün** içinde tükenmezse herkes onu sonlandırabilir ve satılmayan tokenlar o jetonın topluluk havuzuna gider. Tükenen eğri eskisi gibi likiditeye geçer. (Mainnet Beta'da canlı.)
 - Satış, tükenene kadar (eğri $4M toplanınca kapanır) veya açılıştan itibaren 24 ay boyunca sürer; hangisi önce gerçekleşirse. Uzatma yoktur. Satılmayan PPL Community Pool'a gider. İade yoktur: her alım kesindir.

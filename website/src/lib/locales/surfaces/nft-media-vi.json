@@ -68,7 +68,7 @@
   "errNotCollection": "Địa chỉ đó không phải bộ sưu tập do nhà máy này tạo. Hãy kiểm tra lại hoặc chuyển sang một mục đơn lẻ.",
   "errInvalidAddress": "Nhập địa chỉ 0x hợp lệ.",
   "errFactoryMissing": "Nhà máy NFT chưa được triển khai trên mạng này.",
-  "errWrongNetwork": "Ví của bạn đang ở mạng khác. Hãy chuyển sang mạng thử nghiệm của PEOPLE Blockchain rồi thử lại.",
+  "errWrongNetwork": "Ví của bạn đang ở mạng khác. Hãy chuyển sang PEOPLE Mainnet Beta của PEOPLE Blockchain rồi thử lại.",
   "errTimeout": "Giao dịch mất quá nhiều thời gian. Giao dịch không được gửi lại; hãy dùng «Tiếp tục phát hành» để kiểm tra.",
   "errUnknown": "Đã xảy ra lỗi. Không có phát hành trùng. Hãy thử lại.",
   "errStableFeeUnavailable": "Thanh toán bằng stablecoin tạm thời không khả dụng. Vui lòng thanh toán bằng PPL.",

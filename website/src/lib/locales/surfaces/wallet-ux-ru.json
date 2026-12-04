@@ -134,7 +134,7 @@
   "signInFinishing": "Завершаем вход…",
   "signInSlow": "Вход занимает больше времени, чем обычно. Можно подождать или попробовать снова.",
   "faucetAction": "Получить тестовые PPL",
-  "faucetActionHint": "Только тестовая сеть · до 100 PPL в день",
+  "faucetActionHint": "Только PEOPLE Mainnet Beta · до 100 PPL в день",
   "faucetRequesting": "Запрашиваем тестовые PPL…",
   "faucetSent": "100 тестовых PPL отправлены на ваш адрес.",
   "faucetErrRateLimited": "Этот адрес уже получал тестовые PPL за последние 24 часа (лимит 100 PPL в день). Попробуйте завтра.",

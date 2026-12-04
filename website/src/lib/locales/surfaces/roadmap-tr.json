@@ -8,20 +8,20 @@
     "done": "Yayında",
     "in_progress": "Devam ediyor",
     "planned_unapproved": "Planlandı",
-    "live_on_testnet": "Testnette",
+    "live_on_testnet": "Mainnet Beta'da",
     "proposed_pending_vote": "Önerildi / oylama bekliyor"
   },
   "sectionTitles": {
     "done": "Yayında",
     "in_progress": "Devam ediyor",
     "planned_unapproved": "Planlandı",
-    "live_on_testnet": "Testnette",
+    "live_on_testnet": "Mainnet Beta'da",
     "proposed_pending_vote": "Önerildi / oylama bekliyor"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "PEOPLE Blockchain test ağı (EVM)",
-      "summary": "PEOPLE Blockchain test ağı EVM üzerinde büyütülüyor. Aşama 1 (chain/) sürüyor; mevcut genel test ağı hâlâ salt okunur RPC ile legacy people-node legacy düğümünde."
+      "title": "PEOPLE Blockchain Mainnet Beta (EVM)",
+      "summary": "PEOPLE Blockchain Mainnet Beta EVM üzerinde büyütülüyor. Aşama 1 (chain/) sürüyor; mevcut genel Mainnet Beta hâlâ salt okunur RPC ile legacy people-node legacy düğümünde."
     },
     "genesis-snapshot-0x": {
       "title": "Estado en genesis",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: fábrica, curva, AMM, NFT",
-      "summary": "Protokol modülleri test ağı legacy düğümünde çalışıyor; hedef, Uniswap V2 tarzı AMM dahil PEOPLE Blockchain test ağı üzerinde denetlenmiş Solidity."
+      "summary": "Protokol modülleri Mainnet Beta legacy düğümünde çalışıyor; hedef, Uniswap V2 tarzı AMM dahil PEOPLE Blockchain Mainnet Beta üzerinde denetlenmiş Solidity."
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
@@ -84,7 +84,7 @@
       "summary": "Her sayfada modal ile cüzdan bağlayın veya oluşturun — ayrı ekrana gitmeden. Site genelinde yayılım."
     },
     "cosmos-evm-smart-accounts": {
-      "title": "Testnette akıllı hesaplar",
+      "title": "Mainnet Beta'da akıllı hesaplar",
       "summary": "ERC-4337 veya eşdeğeri: Google, e-posta veya passkey ile giriş; otomatik cüzdan, kurtarma cümlesi yok (isteğe bağlı anahtar dışa aktarma). Kayıtta: «Google/e-posta ile cüzdan oluştur» veya «Kendininkini bağla». Gasless: yeni kullanıcıların ilk N işlemini topluluk/proje fonundan paymaster öder."
     },
     "ai-monthly-community-report": {
@@ -101,7 +101,7 @@
     },
     "founders-stage2-points-antibot": {
       "title": "Bir milyon kurucu — aşama 2: puan ve anti-bot",
-      "summary": "Testnette gerçek eylemler için günlük puan (takas, feed, jeton, NFT, havuz, oy) ve anti-Sybil skoru; yönlendirme puanı yalnızca davetli doğrulandıktan ve hareket ettikten sonra."
+      "summary": "Mainnet Beta'da gerçek eylemler için günlük puan (takas, feed, jeton, NFT, havuz, oy) ve anti-Sybil skoru; yönlendirme puanı yalnızca davetli doğrulandıktan ve hareket ettikten sonra."
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Bir milyon kurucu — aşama 3: kayıt ve Growth payı",
@@ -140,8 +140,8 @@
       "summary": "Lansman formu hedef, dağıtım, kademeli açılım, ekip ve bağlantıları toplar; site tokenomics grafiği ve kısa özet belge ile proje sayfası oluşturur (teknik belgeye genişletilebilir), PDF indirme ve gömme. Yalnızca planlama."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Test ağı snapshot ile ana ağ geçişi",
-      "summary": "Test ağı bakiye snapshot’ı ile projeleri ana ağ’e taşıyın; her proje geçişten önce tokenomics’ini onaylar. Yalnızca planlama."
+      "title": "Mainnet Beta snapshot ile ana ağ geçişi",
+      "summary": "Mainnet Beta bakiye snapshot’ı ile projeleri ana ağ’e taşıyın; her proje geçişten önce tokenomics’ini onaylar. Yalnızca planlama."
     },
     "ambassador-promo-kit": {
       "title": "Elçi promo kiti",

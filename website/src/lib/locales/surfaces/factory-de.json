@@ -8,7 +8,7 @@
   "hub": {
     "tag": "NO-CODE BUILDER",
     "title": "No-Code-Builder",
-    "subtitle": "Token, NFT, Escrow, Crowdfunding, Klartext-Verträge und Lavka — Assistenten, die bereits im öffentlichen Testnetz existieren.",
+    "subtitle": "Token, NFT, Escrow, Crowdfunding, Klartext-Verträge und Lavka — Assistenten, die bereits im öffentlichen Mainnet Beta existieren.",
     "tokenCta": "Token starten",
     "nftCta": "NFT prägen",
     "contractCta": "Vertrag erstellen",
@@ -19,7 +19,7 @@
     "crowdfundLead": "Beispiel-Crowdfunding-Vorlage: Ziel festlegen und in PPL oder einem Test-Stablecoin sammeln.",
     "lavkaLead": "Treuepässe und Händler-Escrow für lokale Geschäfte.",
     "statusUnavailable": "Netzwerk vorübergehend nicht verfügbar",
-    "statusTestnet": "Testnetz"
+    "statusTestnet": "Mainnet Beta"
   },
   "token": {
     "title": "Token erstellen",

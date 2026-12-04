@@ -7,7 +7,7 @@ import { readEvmRpcUrl } from "@/lib/evm/config";
 import { readEnvWithLegacy } from "@/lib/legacy-env";
 
 export const DEFAULT_PUBLIC_NODE_URL = "https://node.peopleblockchain.network";
-export const DEFAULT_PUBLIC_CHAIN_ID = "people-public-testnet-v2-2026-09-30";
+export const DEFAULT_PUBLIC_CHAIN_ID = "people-public-Mainnet Beta-v2-2026-09-30";
 export const COSMOS_EVM_CHAIN_ID_LABEL = "97401";
 
 export function readOptionalUrl(raw: string | undefined): string | null {

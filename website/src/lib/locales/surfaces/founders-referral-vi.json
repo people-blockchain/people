@@ -18,7 +18,7 @@
   "activeRules": [
     "Xác minh qua bot điện thoại Telegram hoặc Human Passport.",
     "Đã tạo ví.",
-    "Ít nhất một hành động thật trên mạng thử nghiệm: hoán đổi, ủy thác, quỹ, NFT, ra mắt mã thông báo hoặc bỏ phiếu quản trị.",
+    "Ít nhất một hành động thật trên PEOPLE Mainnet Beta: hoán đổi, ủy thác, quỹ, NFT, ra mắt mã thông báo hoặc bỏ phiếu quản trị.",
     "Chỉ đăng ký được 0 điểm."
   ],
   "extraTitle": "Điểm thêm từ hoạt động người được mời",
@@ -63,7 +63,7 @@
   "loadError": "Không tải được dữ liệu giới thiệu.",
   "launchTitle": "Chương trình giới thiệu nhà phát hành (tùy chọn)",
   "launchLabel": "Thêm +{{pct}}% nguồn cung cho chương trình giới thiệu của tôi",
-  "launchHint": "Mặc định tắt. Thêm vào phần cộng đồng bắt buộc của mã thông báo. Trả cho người mời khi người được mời mua mã thông báo này, cùng hai cấp (L2 = 30% L1), cùng mở khóa dần. Kế toán ngoài chuỗi trên mạng thử nghiệm này; phần dự trữ lấy từ phân bổ của bạn.",
+  "launchHint": "Mặc định tắt. Thêm vào phần cộng đồng bắt buộc của mã thông báo. Trả cho người mời khi người được mời mua mã thông báo này, cùng hai cấp (L2 = 30% L1), cùng mở khóa dần. Kế toán ngoài chuỗi trên PEOPLE Mainnet Beta này; phần dự trữ lấy từ phân bổ của bạn.",
   "launchRegistered": "Đã đăng ký chương trình giới thiệu cho mã thông báo này.",
   "launchFailed": "mã thông báo đã tạo nhưng không đăng ký được chương trình giới thiệu."
 }

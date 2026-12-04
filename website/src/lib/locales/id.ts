@@ -128,7 +128,7 @@ export const id: LocaleContent = {
     "principles": [
       {
         "label": "Fondasi Buku Besar",
-        "value": "Jaringan uji multi-aset"
+        "value": "PEOPLE Mainnet Beta multi-aset"
       },
       {
         "label": "Mesin Konsensus",
@@ -193,7 +193,7 @@ export const id: LocaleContent = {
       },
       {
         "title": "Ekonomi Komunitas",
-        "desc": "Setiap aset yang dibuat di bawah templat jaringan uji standar secara deterministik menyalurkan 10% dari pasokan awalnya dan sebagian biaya perdagangan ke Kolam Komunitas (parameter sementara).",
+        "desc": "Setiap aset yang dibuat di bawah templat PEOPLE Mainnet Beta standar secara deterministik menyalurkan 10% dari pasokan awalnya dan sebagian biaya perdagangan ke Kolam Komunitas (parameter sementara).",
         "tag": "Daur Ulang Nilai"
       },
       {
@@ -279,7 +279,7 @@ export const id: LocaleContent = {
         "headline": "Bangun Partisipasi Ekonomi Bersama",
         "desc": "Bagi komunitas terdesentralisasi, kelompok sosial, dan organisasi yang mencari struktur keuangan selaras di mana pertumbuhan proyek secara langsung memperkaya kolam komunitas bersama.",
         "features": [
-          "Alokasi 10% Kolam Komunitas — Standar jaringan uji (sementara)",
+          "Alokasi 10% Kolam Komunitas — Standar PEOPLE Mainnet Beta (sementara)",
           "Arus masuk berkelanjutan dari biaya perdagangan protokol 1,00%",
           "Pelacakan perbendaharaan multi-aset di seluruh aset",
           "Akuntansi alokasi transparan di di rantai"
@@ -448,12 +448,12 @@ export const id: LocaleContent = {
   "invariants": {
     "tag": "INTEGRITAS PROTOKOL & DETERMINISME",
     "title": "Invarian Matematis",
-    "subtitle": "Ini adalah invarian sasaran jaringan uji eksperimental. Akuntansi bilangan bulat penuh dan konservasi pasokan memerlukan verifikasi lebih lanjut.",
+    "subtitle": "Ini adalah invarian sasaran PEOPLE Mainnet Beta eksperimental. Akuntansi bilangan bulat penuh dan konservasi pasokan memerlukan verifikasi lebih lanjut.",
     "inv1Title": "Ketelitian akuntansi",
     "inv1Desc": "Akuntansi Growth dan pembagian biaya menggunakan mikro-PPL bilangan bulat. Saldo masih memakai angka JavaScript; akuntansi sepenuhnya berbasis bilangan bulat direncanakan.",
     "inv1Formula": "div(n, d) = ⌊n / d⌋; rem = n % d",
     "inv2Title": "Invarian Konservasi Pasokan",
-    "inv2Desc": "Ini adalah invarian sasaran jaringan uji eksperimental. Akuntansi bilangan bulat penuh dan konservasi pasokan memerlukan verifikasi lebih lanjut.",
+    "inv2Desc": "Ini adalah invarian sasaran PEOPLE Mainnet Beta eksperimental. Akuntansi bilangan bulat penuh dan konservasi pasokan memerlukan verifikasi lebih lanjut.",
     "inv2Formula": "∑(balances) + reserves ≡ TotalSupply",
     "inv3Title": "Invarian Konsensus Terpisah",
     "inv3Desc": "Daya Partisipasi dipisahkan secara struktural dari daya pemungutan suara validator. Telemetri peserta dan check-in konsumen tidak akan pernah dapat membahayakan keamanan konsensus BFT atau kuorum finalitas blok.",
@@ -1087,7 +1087,7 @@ export const id: LocaleContent = {
       "simulationNotice": {
         "badge": "STATUS SIMULASI — BUKAN ATURAN FINAL",
         "headline": "Rasio Alokasi Sedang Dievaluasi dalam Simulasi",
-        "body": "Dalam simulasi protokol (v0.1), alokasi dari Kolam Komunitas ke dalam Kolam Peserta Dinamis sedang diuji di seluruh rasio 50%, 60%, dan 70% (dengan 60% sebagai kandidat utama). Angka 60% BUKAN aturan protokol yang sudah final. Nilai akhir tetap bergantung pada uji beban jaringan uji langsung dan tata kelola protokol."
+        "body": "Dalam simulasi protokol (v0.1), alokasi dari Kolam Komunitas ke dalam Kolam Peserta Dinamis sedang diuji di seluruh rasio 50%, 60%, dan 70% (dengan 60% sebagai kandidat utama). Angka 60% BUKAN aturan protokol yang sudah final. Nilai akhir tetap bergantung pada uji beban PEOPLE Mainnet Beta langsung dan tata kelola protokol."
       }
     },
     "section7": {
@@ -1286,10 +1286,10 @@ export const id: LocaleContent = {
   },
   "networkMode": {
     "label": "Mode jaringan",
-    "mainnet": "Jaringan utama",
+    "mainnet": "Penjualan PPL",
     "mainnetTitle": "PEOPLE Mainnet Beta: bayar dengan USDC atau USDT di Base; PPL dikreditkan di jaringan PEOPLE.",
-    "testnet": "Jaringan uji",
-    "testnetTitle": "Jaringan uji: jaringan uji PEOPLE untuk membuat aset dan NFT"
+    "testnet": "Buat",
+    "testnetTitle": "PEOPLE Mainnet Beta: buat token dan NFT"
   },
   "a11y": {
     "skipToContent": "Lewati ke konten",

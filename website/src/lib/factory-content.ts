@@ -169,7 +169,7 @@ const baseFactoryCopy: Record<string, FactoryCopyContent> = {
       tag: "NO-CODE BUILDER",
       title: "No-code builder",
       subtitle:
-        "Token, NFT, escrow, crowdfunding, plain-language contracts and Lavka — wizards that already exist on the public testnet.",
+        "Token, NFT, escrow, crowdfunding, plain-language contracts and Lavka — wizards that already exist on PEOPLE Mainnet Beta.",
       tokenCta: "Launch a token",
       nftCta: "Mint an NFT",
       contractCta: "Build a contract",
@@ -180,7 +180,7 @@ const baseFactoryCopy: Record<string, FactoryCopyContent> = {
       crowdfundLead: "Sample crowdfund template: set a goal and raise in PPL or a test stablecoin.",
       lavkaLead: "Loyalty passes and merchant escrow for local shops.",
       statusUnavailable: "Network temporarily unavailable",
-      statusTestnet: "Testnet",
+      statusTestnet: "Mainnet Beta",
     },
     token: {
       title: "Create a token",

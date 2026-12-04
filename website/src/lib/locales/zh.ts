@@ -128,7 +128,7 @@ export const zh: LocaleContent = {
     "principles": [
       {
         "label": "账本基石",
-        "value": "多资产测试网"
+        "value": "多资产Mainnet Beta"
       },
       {
         "label": "共识引擎",
@@ -193,7 +193,7 @@ export const zh: LocaleContent = {
       },
       {
         "title": "社区共有经济",
-        "desc": "在标准测试网模板下创建的每个代币，均会确定性地将其初始供应量的 10% 以及一部分交易手续费注入社区资金池（暂定参数）。",
+        "desc": "在标准Mainnet Beta模板下创建的每个代币，均会确定性地将其初始供应量的 10% 以及一部分交易手续费注入社区资金池（暂定参数）。",
         "tag": "价值内循环"
       },
       {
@@ -822,7 +822,7 @@ export const zh: LocaleContent = {
       "simulationNotice": {
         "badge": "模拟测试状态 — 非最终确定规则",
         "headline": "资金分配比例当前正于经济模拟中评估",
-        "body": "在协议模拟 (v0.1) 中，社区资金池向动态参与者池的注资比例正在 50%、60% 和 70% 等梯度进行压力测试（以 60% 为核心基准候选）。60% 这一数值绝非已敲定的硬性协议规则。最终参数将取决于测试网实测及未来去中心化治理。"
+        "body": "在协议模拟 (v0.1) 中，社区资金池向动态参与者池的注资比例正在 50%、60% 和 70% 等梯度进行压力测试（以 60% 为核心基准候选）。60% 这一数值绝非已敲定的硬性协议规则。最终参数将取决于Mainnet Beta实测及未来去中心化治理。"
       }
     },
     "section7": {
@@ -1043,7 +1043,7 @@ export const zh: LocaleContent = {
         "headline": "构建利益一致的共有经济体",
         "desc": "专为寻求利益高度一致的去中心化社区、社交群体与组织设计，项目自身的每一次成长都将直接充实共享的社区资产储备。",
         "features": [
-          "10% 社区资金池预留（测试网暂定基准）",
+          "10% 社区资金池预留（Mainnet Beta暂定基准）",
           "源源不断汇入的 1.00% 协议交易费",
           "跨多币种的资产全景追踪金库",
           "链上透明可查的资金分配记账"
@@ -1256,12 +1256,12 @@ export const zh: LocaleContent = {
   "invariants": {
     "tag": "协议完整性与确定性",
     "title": "数学不变量",
-    "subtitle": "这些是实验性测试网的目标不变量。全面整数记账和供应量守恒仍需进一步验证。",
+    "subtitle": "这些是实验性Mainnet Beta的目标不变量。全面整数记账和供应量守恒仍需进一步验证。",
     "inv1Title": "记账精度",
     "inv1Desc": "Growth 记账和手续费分配采用整数微 PPL。账户余额目前仍使用 JavaScript 数值；全面整数记账仍在规划中。",
     "inv1Formula": "div(n, d) = ⌊n / d⌋; rem = n % d",
     "inv2Title": "供应量绝对守恒不变量",
-    "inv2Desc": "这些是实验性测试网的目标不变量。全面整数记账和供应量守恒仍需进一步验证。",
+    "inv2Desc": "这些是实验性Mainnet Beta的目标不变量。全面整数记账和供应量守恒仍需进一步验证。",
     "inv2Formula": "∑(balances) + reserves ≡ TotalSupply",
     "inv3Title": "共识解耦不变量",
     "inv3Desc": "参与权重在协议架构上与验证节点的共识投票权完全物理隔离。大众参与者的移动端遥测或打卡签到绝不能威胁 BFT 共识安全或区块最终性法定人数。",
@@ -1286,10 +1286,10 @@ export const zh: LocaleContent = {
   },
   "networkMode": {
     "label": "网络模式",
-    "mainnet": "主网",
+    "mainnet": "PPL 销售",
     "mainnetTitle": "PEOPLE Mainnet Beta：在 Base 上用 USDC 或 USDT 支付；PPL 记入 PEOPLE 网络。",
-    "testnet": "测试网",
-    "testnetTitle": "测试网：用于创建代币和 NFT 的 PEOPLE 测试网"
+    "testnet": "创建",
+    "testnetTitle": "PEOPLE Mainnet Beta：创建代币和 NFT"
   },
   "a11y": {
     "skipToContent": "跳到内容",

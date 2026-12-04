@@ -272,7 +272,7 @@ function TemplateCard({ template }: { template: SampleTemplate }) {
         {template.testnetAddress ? (
           <Link
             className="break-all font-mono text-brand hover:underline"
-            href={`/explorer/contract/${template.testnetAddress}`}
+            href={"/explorer/contract/" + template.testnetAddress}
           >
             {t.testnetAddress}: {template.testnetAddress}
           </Link>

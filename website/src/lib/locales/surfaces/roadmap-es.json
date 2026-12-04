@@ -8,20 +8,20 @@
     "done": "En vivo",
     "in_progress": "En curso",
     "planned_unapproved": "Planificado",
-    "live_on_testnet": "En red de prueba",
+    "live_on_testnet": "En PEOPLE Mainnet Beta",
     "proposed_pending_vote": "Propuesto / pendiente de voto"
   },
   "sectionTitles": {
     "done": "En vivo",
     "in_progress": "En curso",
     "planned_unapproved": "Planificado",
-    "live_on_testnet": "En red de prueba",
+    "live_on_testnet": "En PEOPLE Mainnet Beta",
     "proposed_pending_vote": "Propuesto / pendiente de voto"
   },
   "items": {
     "cosmos-evm-migration": {
-      "title": "Red de prueba PEOPLE Blockchain (EVM)",
-      "summary": "Ampliación de la red de prueba PEOPLE Blockchain en EVM. La etapa 1 (chain/) está en curso; la red de prueba pública actual sigue en el nodo legacy people-node con RPC solo lectura."
+      "title": "PEOPLE Blockchain Mainnet Beta (EVM)",
+      "summary": "Ampliación de PEOPLE Mainnet Beta Blockchain en EVM. La etapa 1 (chain/) está en curso; la PEOPLE Mainnet Beta actual sigue en el nodo legacy people-node con RPC solo lectura."
     },
     "genesis-snapshot-0x": {
       "title": "Estado en genesis",
@@ -29,7 +29,7 @@
     },
     "solidity-protocol-modules": {
       "title": "Solidity: fábrica, curva, AMM, NFT",
-      "summary": "Los módulos de protocolo ya funcionan en el nodo de la red de prueba; el objetivo es Solidity auditado en la red de prueba PEOPLE Blockchain, con un AMM tipo Uniswap V2."
+      "summary": "Los módulos de protocolo ya funcionan en el nodo de la PEOPLE Mainnet Beta; el objetivo es Solidity auditado en PEOPLE Mainnet Beta Blockchain, con un AMM tipo Uniswap V2."
     },
     "fee-split-model-a": {
       "title": "Reparto de comisiones (Model A)",
@@ -84,7 +84,7 @@
       "summary": "Conecta o crea una cartera en un modal en cualquier página, sin ir a otra pantalla. Despliegue en todo el sitio."
     },
     "cosmos-evm-smart-accounts": {
-      "title": "Cuentas inteligentes en la red de prueba",
+      "title": "Cuentas inteligentes en la PEOPLE Mainnet Beta",
       "summary": "ERC-4337 o equivalente: inicio con Google, correo o passkey; cartera automática sin frase semilla (exportación opcional). Al registrarte: «Crear cartera con Google/correo» o «Conectar la tuya». Sin gas: las primeras N transacciones de nuevos usuarios las paga un paymaster del fondo comunitario o del proyecto."
     },
     "ai-monthly-community-report": {
@@ -101,7 +101,7 @@
     },
     "founders-stage2-points-antibot": {
       "title": "Un millón de fundadores — etapa 2: puntos y anti-bot",
-      "summary": "Puntos diarios por acciones reales en la red de prueba (intercambio, feed, token, NFT, pool, voto) y puntuación anti-Sybil; puntos de referido solo si el invitado está verificado y actúa."
+      "summary": "Puntos diarios por acciones reales en la PEOPLE Mainnet Beta (intercambio, feed, token, NFT, pool, voto) y puntuación anti-Sybil; puntos de referido solo si el invitado está verificado y actúa."
     },
     "founders-stage3-referral-growth-contracts": {
       "title": "Un millón de fundadores — etapa 3: registro y parte Growth",
@@ -140,8 +140,8 @@
       "summary": "El formulario de lanzamiento captura objetivo, distribución, liberación gradual, equipo y enlaces; el sitio construye una página de proyecto con gráfico de tokenomics y documento resumido breve (ampliable a libro blanco), descarga PDF e incrustación. Solo planificación."
     },
     "mainnet-migration-snapshot-tokenomics": {
-      "title": "Migración a la red principal vía snapshot de la red de prueba",
-      "summary": "Mover proyectos a la red principal usando un snapshot de saldos en la red de prueba; cada proyecto confirma su tokenomics antes de migrar. Solo planificación."
+      "title": "Migración a la red principal vía snapshot de la PEOPLE Mainnet Beta",
+      "summary": "Mover proyectos a la red principal usando un snapshot de saldos en la PEOPLE Mainnet Beta; cada proyecto confirma su tokenomics antes de migrar. Solo planificación."
     },
     "ambassador-promo-kit": {
       "title": "Kit promocional para embajadores",
