@@ -4,18 +4,32 @@
   "display": "PPL",
   "decimals": 18,
   "total_supply_appl": "1000000000000000000000000000",
-  "comment": "PEOPLE MAINNET allocation. Same 1B PPL supply and buckets as testnet (website/src/lib/tokenomics.ts). Fields marked owner_placeholder / placeholder must be replaced with real, independently held keys before the genesis ceremony; apply-emission-genesis.py and validate-emission-genesis.py refuse a mainnet genesis while any remain. Only public keys and addresses belong here, never private keys or mnemonics.",
+  "comment": "PEOPLE MAINNET allocation. Same 1B PPL supply and buckets as testnet (website/src/lib/tokenomics.ts). Every bucket is controlled by a 2-of-3 LegacyAminoPubKey multisig of the same three signers (`signers` below, the owners of the Base sale Safe 0x60E8F06E8E7db0C6f8c5B388c00485DF08790AB6); key ORDER is part of the address, so treasury, team and community are three distinct accounts. apply-emission-genesis.py and validate-emission-genesis.py refuse a mainnet genesis while any owner_placeholder / placeholder is true or any multisig address does not recompute from its keys. Only public keys and addresses belong here, never private keys or mnemonics.",
   "buckets": {
     "community": {
       "id": "community",
       "pct": 35,
       "amount_appl": "350000000000000000000000000",
       "label": "Community & rewards",
-      "account": "people1vmdpt6nljzrcx924ddle96q8kgjaf2mlvdfpel",
+      "account": "people185pjlmex5n4aksxvsxl33njcydytly7vjvm6pe",
       "account_kind": "continuous_vesting",
       "vesting_years": 6,
-      "owner_placeholder": true,
-      "note": "350M PPL, continuous vesting over 6 years from genesis. Funds the Million Founders program (incl. Genesis Quest up to 25M, decided 2026-11-01) and community rewards. BLOCKER: on testnet this address has no signer and no code path, so vested PPL can never move. Mainnet needs a spend path before genesis (recommended: peoplefees streams the vested amount into the x/distribution community pool each block, spent by governance proposals; alternative: the treasury multisig). Owner decides."
+      "owner_placeholder": false,
+      "controller_multisig": {
+        "threshold": 2,
+        "signer_order": [
+          "kirill",
+          "alex",
+          "safepal"
+        ],
+        "public_keys_secp256k1_hex": [
+          "02360831c9c8c8bc4b61a7b04f0b22535701902e1351a9232a3c60bd380e1cbc50",
+          "03e0aa819a400c417d99cb9f742a19cc6f5daaeaa8cf921af4dba3ff56862ce695",
+          "0242af099c8cb1e86bbd999f003977bd38cebc5375547bde7f30d4b9cfbbb08651"
+        ],
+        "address": "people185pjlmex5n4aksxvsxl33njcydytly7vjvm6pe"
+      },
+      "note": "350M PPL, continuous vesting over 6 years from genesis. Funds the Million Founders program (incl. Genesis Quest up to 25M, decided 2026-11-01) and community rewards. Mainnet spend path (owner decision 2026-12-02): the community 2-of-3 multisig (key order kirill, alex, safepal), a third account distinct from treasury and team. Its pub_key is set at genesis, so vested PPL is spendable by any 2 of the 3 signers. Each genesis validator's validator_reserve_appl is carved out of this bucket. (Testnet's sha256('people_community_genesis') address had no signer.)"
     },
     "validators": {
       "id": "validators",
@@ -32,26 +46,40 @@
       "pct": 15,
       "amount_appl": "150000000000000000000000000",
       "label": "Team & founders",
-      "account": "",
+      "account": "people1tshwvqz8d7ntr4jszle6ez4h0z99a6ejf63svg",
       "account_kind": "continuous_vesting",
       "vesting_upfront_pct": 0,
       "vesting_cliff_months": 6,
       "vesting_linear_months": 18,
-      "owner_placeholder": true,
-      "note": "A11: 0% at genesis, 6-month cliff, then 18 months linear. Owner supplies the team-controller address (a key or multisig held by the team, not on any server) before the ceremony."
+      "owner_placeholder": false,
+      "controller_multisig": {
+        "threshold": 2,
+        "signer_order": [
+          "safepal",
+          "kirill",
+          "alex"
+        ],
+        "public_keys_secp256k1_hex": [
+          "0242af099c8cb1e86bbd999f003977bd38cebc5375547bde7f30d4b9cfbbb08651",
+          "02360831c9c8c8bc4b61a7b04f0b22535701902e1351a9232a3c60bd380e1cbc50",
+          "03e0aa819a400c417d99cb9f742a19cc6f5daaeaa8cf921af4dba3ff56862ce695"
+        ],
+        "address": "people1tshwvqz8d7ntr4jszle6ez4h0z99a6ejf63svg"
+      },
+      "note": "A11: 0% at genesis, 6-month cliff, then 18 months linear. Team controller (owner decision 2026-12-02): the team 2-of-3 multisig (key order safepal, kirill, alex), distinct from the treasury multisig; pub_key set at genesis."
     },
     "treasury": {
       "id": "treasury",
       "pct": 15,
       "amount_appl": "150000000000000000000000000",
       "label": "Ecosystem treasury (DAO)",
-      "account": "",
+      "account": "people103ce98mpm02y4mn5gmrxdgxlsnmemtxtfnk4yr",
       "account_kind": "multisig_2of3_continuous_vesting",
       "vesting_upfront_pct": 0,
       "vesting_cliff_months": 6,
       "vesting_linear_months": 18,
       "legacy_module_name": "people_treasury",
-      "owner_placeholder": true,
+      "owner_placeholder": false,
       "note": "A11: 0% at genesis, 6-month cliff, then 18 months linear, on the mainnet 2-of-3 treasury multisig below."
     },
     "sale": {
@@ -59,9 +87,9 @@
       "pct": 10,
       "amount_appl": "100000000000000000000000000",
       "label": "Community sale",
-      "account": "",
+      "account": "people103ce98mpm02y4mn5gmrxdgxlsnmemtxtfnk4yr",
       "account_kind": "multisig_2of3",
-      "owner_placeholder": true,
+      "owner_placeholder": false,
       "note": "Mainnet: spendable on the 2-of-3 treasury multisig from genesis, so the multisig can fund PplSaleDistributor (PR #88) in tranches after it is deployed on 97400. On testnet this was the keyless people_sale module account, which nothing can spend."
     },
     "liquidity": {
@@ -69,10 +97,10 @@
       "pct": 5,
       "amount_appl": "50000000000000000000000000",
       "label": "Liquidity",
-      "account": "",
+      "account": "people103ce98mpm02y4mn5gmrxdgxlsnmemtxtfnk4yr",
       "account_kind": "multisig_2of3",
       "legacy_module_name": "people_liquidity",
-      "owner_placeholder": true,
+      "owner_placeholder": false,
       "note": "Same 2-of-3 mainnet treasury multisig, spendable from genesis (one PPL/pUSDC pool on PEOPLE at sale graduation, user decision 2026-11-01)."
     }
   },
@@ -83,11 +111,41 @@
       "co_founder",
       "owner_cold"
     ],
-    "address": "",
-    "public_keys_secp256k1_hex": [],
-    "placeholder": true,
-    "note": "MAINNET 2-of-3 (owner, co-founder, owner's cold key). Must NOT reuse the testnet signer keys. Proposed: the three owners of the Base sale Safe (their eth_secp256k1 public keys, recoverable from any Base transaction they signed). The address goes into peoplefees.MainnetTreasuryMultisigAddress too; validate-emission-genesis.py cross-checks both.",
+    "address": "people103ce98mpm02y4mn5gmrxdgxlsnmemtxtfnk4yr",
+    "signer_order": [
+      "alex",
+      "kirill",
+      "safepal"
+    ],
+    "public_keys_secp256k1_hex": [
+      "03e0aa819a400c417d99cb9f742a19cc6f5daaeaa8cf921af4dba3ff56862ce695",
+      "02360831c9c8c8bc4b61a7b04f0b22535701902e1351a9232a3c60bd380e1cbc50",
+      "0242af099c8cb1e86bbd999f003977bd38cebc5375547bde7f30d4b9cfbbb08651"
+    ],
+    "placeholder": false,
+    "note": "MAINNET 2-of-3 treasury multisig (key order alex, kirill, safepal): holds treasury (vesting), sale and liquidity, and receives the 20%/10%/15% fee shares. Same address as peoplefees.MainnetTreasuryMultisigAddress (validate-emission-genesis.py cross-checks both, and treasury_multisig_test.go recomputes it from these keys). None of these keys is a testnet signer key.",
     "public_key_type": "/cosmos.evm.crypto.v1.ethsecp256k1.PubKey"
+  },
+  "signers": {
+    "comment": "The three mainnet signers: the owners of the Base sale Safe 0x60E8F06E8E7db0C6f8c5B388c00485DF08790AB6 (and of PeopleMultisig on 97400). Compressed eth_secp256k1 public keys; each derives to the listed address (keccak256 of the uncompressed key), checked in treasury_multisig_test.go.",
+    "alex": {
+      "role": "owner",
+      "public_key_secp256k1_hex": "03e0aa819a400c417d99cb9f742a19cc6f5daaeaa8cf921af4dba3ff56862ce695",
+      "address": "people12y9ju28fxmfkau0dmf7fafvjudv6kh2gj8akjs",
+      "evm_address": "0x510B2e28e936d36eF1EDDA7C9ea592e359aB5D48"
+    },
+    "kirill": {
+      "role": "co_founder",
+      "public_key_secp256k1_hex": "02360831c9c8c8bc4b61a7b04f0b22535701902e1351a9232a3c60bd380e1cbc50",
+      "address": "people1dp000n5e5lyth3aauzcjt9phv93am49jfk8764",
+      "evm_address": "0x685Ef7cE99a7C8bBC7BdE0B12594376163DDd4B2"
+    },
+    "safepal": {
+      "role": "owner_cold",
+      "public_key_secp256k1_hex": "0242af099c8cb1e86bbd999f003977bd38cebc5375547bde7f30d4b9cfbbb08651",
+      "address": "people1ellj2a7srvjffcrfntz7p5005ey9l7xsmvh9fc",
+      "evm_address": "0xCFFF2577D01b2494E0699Ac5E0D1EFA6485fF8D0"
+    }
   },
   "mainnet_prep": {
     "drop_well_known_mnemonic_accounts": true,

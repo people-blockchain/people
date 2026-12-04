@@ -17,7 +17,7 @@ cp "$PREGENESIS" "$WORK/config/genesis.json"
 mkdir -p "$WORK/config/gentx"
 shopt -s nullglob
 files=("$GENTX_DIR"/gentx-*.json)
-(( ${#files[@]} >= 3 )) || { echo "need at least 3 gentx files in $GENTX_DIR" >&2; exit 1; }
+(( ${#files[@]} >= 2 )) || { echo "need at least 2 gentx files in $GENTX_DIR" >&2; exit 1; }
 cp "${files[@]}" "$WORK/config/gentx/"
 
 "$PEOPLED" genesis collect-gentxs --home "$WORK" >/dev/null 2>&1

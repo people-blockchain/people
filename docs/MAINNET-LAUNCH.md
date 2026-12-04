@@ -1,9 +1,8 @@
 # PEOPLE mainnet launch runbook
 
 **Status (2026-12-02):** tooling ready and rehearsed; mainnet is **not live**. The PPL sale opens on
-**2026-12-10 00:00 UTC**. Genesis time: **TBD by the owner** (the earlier 2026-11-30 plan was set for the
-1 December sale and no longer applies); it must land before the sale opens, in sale mode (buyers receive PPL on
-mainnet). Testnet `people_97401-1` keeps running.
+**2026-12-10 00:00 UTC**. Genesis is planned for **2026-12-05 12:00 UTC** (owner, 2026-12-02), before the
+sale opens, in sale mode (buyers receive PPL on mainnet). Testnet `people_97401-1` keeps running.
 Launching, and every action with real keys or funds, needs the owner's explicit go-ahead.
 
 ## Network identity
@@ -29,9 +28,9 @@ testnet replays its history unchanged:
   A mainnet node whose `app.toml` `[evm] evm-chain-id` is not 97400 refuses to start, because the
   JSON-RPC server reports that value to wallets.
 - `peoplefees.TreasuryMultisigAddressFor(chainID)` routes the 20% / 10% / 15% fee shares to the
-  **mainnet** multisig on mainnet. While `MainnetTreasuryMultisigAddress` is empty, a mainnet node
-  halts at block 1 (`ErrMainnetTreasuryUnset`): a binary without the real multisig can never run
-  mainnet, and fees can never reach the testnet signer keys.
+  **mainnet** treasury multisig on mainnet (`MainnetTreasuryMultisigAddress` =
+  `people103ce98mpm02y4mn5gmrxdgxlsnmemtxtfnk4yr`). A binary built with that constant empty halts a
+  mainnet node at block 1 (`ErrMainnetTreasuryUnset`), so fees can never reach the testnet signer keys.
 
 ## Genesis allocation
 
@@ -40,12 +39,44 @@ testnet replays its history unchanged:
 
 | Bucket | PPL | Mainnet custody |
 | --- | --- | --- |
-| Community & rewards | 350M | Continuous vesting 6 years. **Spend path to decide** (see blockers). Holds the Million Founders program incl. Genesis Quest (up to 25M) |
+| Community & rewards | 350M | Continuous vesting 6 years, on the **community** 2-of-3 multisig. Holds the Million Founders program incl. Genesis Quest (up to 25M) |
 | Validators | 200M | Periodic vesting 60/50/50/40M, streamed per block to signing validators (unchanged) |
-| Team | 150M | 6-month cliff, then 18 months linear, on the owner's team-controller address |
+| Team | 150M | 6-month cliff, then 18 months linear, on the **team** 2-of-3 multisig |
 | Treasury | 150M | Same schedule, on the 2-of-3 mainnet treasury multisig |
 | Sale | 100M | **Spendable** on the treasury multisig, to fund `PplSaleDistributor` (PR #88) in tranches. On testnet it was a keyless module account nothing could spend |
 | Liquidity | 50M | Spendable on the treasury multisig (one PPL/pUSDC pool on PEOPLE) |
+
+### Signers and multisigs
+
+All three multisigs are cosmos-sdk `LegacyAminoPubKey`, threshold 2, over the same three
+`eth_secp256k1` keys: the owners of the Base sale Safe `0x60E8F06E8E7db0C6f8c5B388c00485DF08790AB6`.
+
+| Signer | Role | Compressed public key | Address |
+| --- | --- | --- | --- |
+| alex | owner | `03e0aa819a400c417d99cb9f742a19cc6f5daaeaa8cf921af4dba3ff56862ce695` | `people12y9ju28fxmfkau0dmf7fafvjudv6kh2gj8akjs` / `0x510B2e28e936d36eF1EDDA7C9ea592e359aB5D48` |
+| kirill | co-founder | `02360831c9c8c8bc4b61a7b04f0b22535701902e1351a9232a3c60bd380e1cbc50` | `people1dp000n5e5lyth3aauzcjt9phv93am49jfk8764` / `0x685Ef7cE99a7C8bBC7BdE0B12594376163DDd4B2` |
+| safepal | owner's cold key | `0242af099c8cb1e86bbd999f003977bd38cebc5375547bde7f30d4b9cfbbb08651` | `people1ellj2a7srvjffcrfntz7p5005ey9l7xsmvh9fc` / `0xCFFF2577D01b2494E0699Ac5E0D1EFA6485fF8D0` |
+
+Key **order** is part of a multisig address, so one key set gives three distinct accounts:
+
+| Multisig | Key order | Address | Holds |
+| --- | --- | --- | --- |
+| Treasury | alex, kirill, safepal | `people103ce98mpm02y4mn5gmrxdgxlsnmemtxtfnk4yr` | treasury (vesting), sale, liquidity, fee shares |
+| Team | safepal, kirill, alex | `people1tshwvqz8d7ntr4jszle6ez4h0z99a6ejf63svg` | team (vesting) |
+| Community | kirill, alex, safepal | `people185pjlmex5n4aksxvsxl33njcydytly7vjvm6pe` | community (vesting) |
+
+Every multisig account carries its pub_key in genesis, so `peopled genesis validate` checks each
+address against its keys. `treasury_multisig_test.go` (Go, SDK code) and
+`apply-emission-genesis.py` (independent Python) both recompute all three addresses.
+
+To sign, each signer imports the other two public keys and creates the multisig in their keyring
+**with the same order and `--nosort`** (without it the keyring sorts keys by address, which only
+matches the treasury order):
+
+```bash
+peopled keys add people-team --multisig safepal,kirill,alex --multisig-threshold 2 --nosort
+peopled keys show people-team -a   # must print people1tshwvqz8d7ntr4jszle6ez4h0z99a6ejf63svg
+```
 
 No faucet, no deployer, no well-known dev accounts. Each genesis validator operator gets
 `validator_reserve_appl` (100 PPL, carved out of community) and bonds
@@ -65,21 +96,17 @@ block max gas 40M, 2 s commit timeout.
 
 ## Owner inputs still required (blockers)
 
-1. **Treasury multisig, 3 public keys** (owner, co-founder, owner's cold key; threshold 2).
-   Proposal: reuse the three owners of the Base sale Safe. Their eth_secp256k1 public keys can be
-   recovered from any Base transaction they signed, so no new keys are needed. Then set
-   `treasury_multisig` in `allocation-mainnet.json`, `MainnetTreasuryMultisigAddress` in
-   `feesplit.go` and `mainnetTreasuryMultisigPubkeysHex` in `treasury_multisig_test.go` together.
-2. **Team-controller address** for the 150M team bucket (not the treasury multisig).
-3. **Community bucket spend path.** On testnet the community vesting address has no signer and no
-   code path, so vested PPL can never move. Options: (a) recommended: `peoplefees` streams the vested
-   amount into the x/distribution community pool each block (like the validator pool), spent by
-   governance proposals; (b) the treasury multisig.
+1. ~~Treasury multisig~~ **Done (2026-12-02):** the three Base sale Safe owners, see
+   "Signers and multisigs" above.
+2. ~~Team-controller address~~ **Done:** the team multisig (safepal, kirill, alex).
+3. ~~Community bucket spend path~~ **Done:** the community multisig (kirill, alex, safepal); vested PPL
+   is spendable by any 2 of the 3 signers. A later move to x/gov (community pool) needs a coordinated
+   upgrade.
 4. **Are PPL transfers open from day 1?** Recommended yes: locks (team, treasury, quest rewards) are
    enforced by vesting accounts, and sell-back only accepts sale-purchased PPL.
-5. **Servers**: 3 to 4 validators on separate hosts (ideally 2+ providers), plus 1 to 2 RPC nodes.
-6. **Genesis time**: **TBD by the owner.** The 2026-11-30T12:00:00Z decision (2026-11-09) was set for the
-   1 December sale and no longer applies; genesis must come before the sale opens on 2026-12-10 00:00 UTC.
+5. **Servers**: genesis launches with 2 validators on separate hosts (owner-approved). Two more validators can join the live network later with a create-validator transaction. Plus 1 to 2 RPC nodes.
+6. **Genesis time**: planned `2026-12-05T12:00:00Z` (owner, 2026-12-02); `GENESIS_TIME` for
+   `build-pregenesis.sh`. Must come before the sale opens on 2026-12-10 00:00 UTC.
 
 ## Ceremony (scripts in `chain/scripts/mainnet/`)
 
@@ -97,10 +124,11 @@ Validator keys use the encrypted `file` keyring. The operator mnemonic is writte
 `priv_validator_key.json` is backed up offline. **Never run the same validator key on two machines
 (double-sign = 5% slash and permanent jail).**
 
-`bash rehearse.sh` runs the whole ceremony on one machine with throwaway keys and asserts the node
-refuses to start without the real multisig. `REHEARSAL_BUILD=1 bash rehearse.sh` also builds a
-throwaway binary that knows the rehearsal multisig and asserts the chain runs with
-`eth_chainId == 0x17c78`. Both run in CI (`chain-ci.yml`).
+`bash rehearse.sh` runs the whole ceremony on one machine with throwaway validator keys and the
+committed `allocation-mainnet.json`, and asserts the chain runs with `eth_chainId == 0x17c78`.
+`REHEARSAL_UNSET=1 bash rehearse.sh` builds a throwaway binary with an empty
+`MainnetTreasuryMultisigAddress` and asserts the node refuses to produce block 1. Both run in CI
+(`chain-ci.yml`).
 
 ## Infrastructure
 
@@ -120,7 +148,7 @@ throwaway binary that knows the rehearsal multisig and asserts the chain runs wi
 
 ## After genesis (sale)
 
-Everything below happens between genesis (**time TBD by the owner**) and the sale opening
+Everything below happens between genesis (**planned 2026-12-05 12:00 UTC**) and the sale opening
 (**2026-12-10 00:00 UTC**), so buyers get PPL on 97400 from the first purchase. `PplCurveHubV2` must
 already be deployed on Base (closed) so its address can be passed as `BASE_HUB`.
 

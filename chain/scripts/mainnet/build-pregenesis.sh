@@ -17,7 +17,7 @@ OUT="${OUT:-$CHAIN_ROOT/mainnet/pre-genesis.json}"
   || { echo "GENESIS_TIME must look like 2026-12-01T12:00:00Z" >&2; exit 1; }
 
 IFS=',' read -r -a OPS <<<"$OPERATORS"
-(( ${#OPS[@]} >= 3 )) || { echo "need at least 3 validator operators" >&2; exit 1; }
+(( ${#OPS[@]} >= 2 )) || { echo "need at least 2 validator operators" >&2; exit 1; }
 if [[ "$(printf '%s\n' "${OPS[@]}" | sort -u | wc -l)" != "${#OPS[@]}" ]]; then
   echo "duplicate operator address" >&2; exit 1
 fi

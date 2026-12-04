@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import base64
+import hashlib
 import json
 import os
 import sys
@@ -39,6 +40,75 @@ def load_allocation() -> dict:
     return json.loads(ALLOCATION_PATH.read_text())
 
 
+BECH32_CHARSET = "qpzry9x8gf2tvdw0s3jn54khce6mua7l"
+
+
+def bech32_polymod(values: list[int]) -> int:
+    gen = [0x3B6A57B2, 0x26508E6D, 0x1EA119FA, 0x3D4233DD, 0x2A1462B3]
+    chk = 1
+    for v in values:
+        top = chk >> 25
+        chk = (chk & 0x1FFFFFF) << 5 ^ v
+        for i in range(5):
+            chk ^= gen[i] if ((top >> i) & 1) else 0
+    return chk
+
+
+def bech32_encode(hrp: str, raw: bytes) -> str:
+    acc, bits, data = 0, 0, []
+    for b in raw:
+        acc = (acc << 8) | b
+        bits += 8
+        while bits >= 5:
+            bits -= 5
+            data.append((acc >> bits) & 31)
+    if bits:
+        data.append((acc << (5 - bits)) & 31)
+    expand = [ord(x) >> 5 for x in hrp] + [0] + [ord(x) & 31 for x in hrp]
+    poly = bech32_polymod(expand + data + [0] * 6) ^ 1
+    checksum = [(poly >> 5 * (5 - i)) & 31 for i in range(6)]
+    return hrp + "1" + "".join(BECH32_CHARSET[d] for d in data + checksum)
+
+
+def legacy_amino_multisig_address(pubkeys_hex: list[str], threshold: int, hrp: str = "people") -> str:
+    """Address of a cosmos-sdk LegacyAminoPubKey over eth_secp256k1 keys, computed without Go:
+    sha256(amino bytes)[:20]. The amino bytes are the tendermint/PubKeyMultisigThreshold prefix,
+    the threshold, then each 33-byte key as a bare length-prefixed byte string (eth_secp256k1 is
+    not registered in the SDK multisig amino codec, so its keys carry no type prefix). Key order
+    is part of the encoding. Must agree with treasury_multisig_test.go, which uses the SDK."""
+    if not 0 < threshold < 128:
+        raise ValueError("threshold out of range")
+    bz = bytes.fromhex("22c1f7e2") + bytes([0x08, threshold])
+    for h in pubkeys_hex:
+        key = bytes.fromhex(h)
+        if len(key) != 33:
+            raise ValueError(f"{h[:12]}... is not a 33-byte compressed key")
+        bz += bytes([0x12, 0x22, 0x21]) + key
+    return bech32_encode(hrp, hashlib.sha256(bz).digest()[:20])
+
+
+def multisig_errors(label: str, ms: dict) -> list[str]:
+    """Shape checks shared by the treasury multisig and every bucket controller_multisig."""
+    errors: list[str] = []
+    keys = [k.lower() for k in ms.get("public_keys_secp256k1_hex", [])]
+    if len(keys) != 3 or len(set(keys)) != 3:
+        errors.append(f"{label} needs exactly 3 distinct public keys")
+    if ms.get("threshold") != 2:
+        errors.append(f"{label}.threshold must be 2")
+    bad_key = False
+    for k in keys:
+        if len(k) != 66 or k[:2] not in ("02", "03") or any(c not in "0123456789abcdef" for c in k):
+            errors.append(f"{label} key {k[:12]}... is not a 33-byte compressed secp256k1 key")
+            bad_key = True
+    if TESTNET_MULTISIG_PUBKEYS & set(keys):
+        errors.append(f"{label} reuses a testnet signer key")
+    if keys and not bad_key and ms.get("threshold") == 2 and ms.get("address", "").startswith("people1"):
+        derived = legacy_amino_multisig_address(keys, 2)
+        if derived != ms["address"]:
+            errors.append(f"{label}.address {ms['address']} does not recompute from its keys (got {derived})")
+    return errors
+
+
 def mainnet_blockers(cfg: dict) -> list[str]:
     """Everything that must be real before a mainnet genesis exists. Empty list = ready.
     Applies only to an allocation whose chain_id is mainnet; testnet allocations return []."""
@@ -46,22 +116,14 @@ def mainnet_blockers(cfg: dict) -> list[str]:
         return []
     errors: list[str] = []
     ms = cfg["treasury_multisig"]
-    keys = [k.lower() for k in ms.get("public_keys_secp256k1_hex", [])]
     if ms.get("placeholder"):
         errors.append("treasury_multisig.placeholder is true")
     if not ms.get("address", "").startswith("people1"):
         errors.append("treasury_multisig.address is not set")
-    if len(keys) != 3 or len(set(keys)) != 3:
-        errors.append("treasury_multisig needs exactly 3 distinct public keys")
-    if ms.get("threshold") != 2:
-        errors.append("treasury_multisig.threshold must be 2")
-    for k in keys:
-        if len(k) != 66 or k[:2] not in ("02", "03") or any(c not in "0123456789abcdef" for c in k):
-            errors.append(f"treasury_multisig key {k[:12]}... is not a 33-byte compressed secp256k1 key")
-    if TESTNET_MULTISIG_PUBKEYS & set(keys):
-        errors.append("treasury_multisig reuses a testnet signer key")
+    errors += multisig_errors("treasury_multisig", ms)
     if ms.get("public_key_type") != "/cosmos.evm.crypto.v1.ethsecp256k1.PubKey":
         errors.append("treasury_multisig.public_key_type must be ethsecp256k1")
+    signer_keys = {s["public_key_secp256k1_hex"].lower() for k, s in (cfg.get("signers") or {}).items() if k != "comment"}
     for name, bucket in cfg["buckets"].items():
         if bucket.get("owner_placeholder"):
             errors.append(f"bucket {name}: owner_placeholder is still true")
@@ -69,8 +131,23 @@ def mainnet_blockers(cfg: dict) -> list[str]:
             errors.append(f"bucket {name}: account is not set")
         if bucket.get("account_kind", "").startswith("multisig") and bucket.get("account") != ms.get("address"):
             errors.append(f"bucket {name}: multisig bucket must use treasury_multisig.address")
-    if ms.get("address") and cfg["buckets"]["team"].get("account") == ms.get("address"):
+        ctrl = bucket.get("controller_multisig")
+        if ctrl:
+            errors += multisig_errors(f"bucket {name}: controller_multisig", ctrl)
+            if ctrl.get("address") != bucket.get("account"):
+                errors.append(f"bucket {name}: controller_multisig.address must equal the bucket account")
+    for label, m in [("treasury_multisig", ms)] + [
+        (f"bucket {n}: controller_multisig", b["controller_multisig"])
+        for n, b in cfg["buckets"].items() if b.get("controller_multisig")
+    ]:
+        if signer_keys and not {k.lower() for k in m.get("public_keys_secp256k1_hex", [])} <= signer_keys:
+            errors.append(f"{label} uses a key that is not in signers")
+    team_acc = cfg["buckets"]["team"].get("account")
+    comm_acc = cfg["buckets"]["community"].get("account")
+    if ms.get("address") and team_acc == ms.get("address"):
         errors.append("team bucket must not share the treasury multisig")
+    if comm_acc and comm_acc in (ms.get("address"), team_acc):
+        errors.append("community bucket must not share the treasury or team account")
     if (cfg.get("genesis_extra_accounts") or {}).get("accounts"):
         errors.append("mainnet must not carry genesis_extra_accounts (faucet/deployers)")
     return errors
@@ -223,6 +300,27 @@ def multisig_vesting_account(
     acc = continuous_vesting_account(address, account_number, locked_appl, start_time, end_time)
     acc["base_vesting_account"]["base_account"]["pub_key"] = multisig_pubkey(pubkeys_hex, threshold, key_type)
     return acc
+
+
+def vesting_account_for(
+    bucket: dict, treasury_ms: dict, account_number: int, locked_appl: str, start_time: int, end_time: int
+) -> dict:
+    """ContinuousVestingAccount for `bucket`. A bucket with a controller_multisig (mainnet team,
+    community) gets that 2-of-3 pub_key at genesis, so `genesis validate` checks the address
+    against the keys and the multisig can sign without a first-use pub_key."""
+    ctrl = bucket.get("controller_multisig")
+    if not ctrl:
+        return continuous_vesting_account(bucket["account"], account_number, locked_appl, start_time, end_time)
+    return multisig_vesting_account(
+        bucket["account"],
+        account_number,
+        ctrl["public_keys_secp256k1_hex"],
+        ctrl["threshold"],
+        treasury_ms.get("public_key_type", "/cosmos.crypto.secp256k1.PubKey"),
+        locked_appl,
+        start_time,
+        end_time,
+    )
 
 
 def cliff_linear_schedule(bucket: dict, genesis_time: int) -> tuple[int, int, int]:
@@ -422,7 +520,7 @@ def apply_emission(path: Path, cfg: dict) -> None:
     team_locked, team_start, team_end = cliff_linear_schedule(team, start_time)
     if team["account"] not in existing_addrs:
         new_accounts.append(
-            continuous_vesting_account(team["account"], next_num, str(team_locked), team_start, team_end)
+            vesting_account_for(team, multisig_cfg, next_num, str(team_locked), team_start, team_end)
         )
         next_num += 1
         existing_addrs.add(team["account"])
@@ -445,11 +543,7 @@ def apply_emission(path: Path, cfg: dict) -> None:
     comm_amount = str(int(comm["amount_appl"]) - operator_liquid_total - extra_total)
     comm_end = start_time + int(comm["vesting_years"]) * SECONDS_PER_YEAR
     if comm["account"] not in existing_addrs:
-        new_accounts.append(
-            continuous_vesting_account(
-                comm["account"], next_num, comm_amount, start_time, comm_end
-            )
-        )
+        new_accounts.append(vesting_account_for(comm, multisig_cfg, next_num, comm_amount, start_time, comm_end))
         next_num += 1
         existing_addrs.add(comm["account"])
     add_balance(comm["account"], comm_amount)

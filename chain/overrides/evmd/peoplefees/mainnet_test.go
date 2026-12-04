@@ -26,16 +26,10 @@ func TestTreasuryMultisigAddressForTestnet(t *testing.T) {
 
 // Mainnet must never fall back to the testnet multisig (its keys sit on the testnet VPS).
 func TestTreasuryMultisigAddressForMainnet(t *testing.T) {
-	got, err := TreasuryMultisigAddressFor(MainnetChainID)
 	if MainnetTreasuryMultisigAddress == "" {
-		if !errors.Is(err, ErrMainnetTreasuryUnset) {
-			t.Fatalf("unset mainnet multisig must fail closed, got addr=%q err=%v", got, err)
-		}
-		if CheckMainnetConfig(MainnetChainID) == nil {
-			t.Fatal("CheckMainnetConfig must fail on mainnet while the multisig is unset")
-		}
-		return
+		t.Fatal("this binary must carry the mainnet treasury multisig")
 	}
+	got, err := TreasuryMultisigAddressFor(MainnetChainID)
 	if err != nil {
 		t.Fatalf("unexpected error %v", err)
 	}
@@ -45,21 +39,29 @@ func TestTreasuryMultisigAddressForMainnet(t *testing.T) {
 	if got != MainnetTreasuryMultisigAddress {
 		t.Fatalf("want %s, got %s", MainnetTreasuryMultisigAddress, got)
 	}
+	if err := CheckMainnetConfig(MainnetChainID); err != nil {
+		t.Fatalf("CheckMainnetConfig must pass on mainnet with the multisig set, got %v", err)
+	}
 }
 
-// A mainnet binary without the mainnet multisig must halt at block 1, before any fee moves.
-func TestRouteModelAFeesHaltsMainnetWithoutMultisig(t *testing.T) {
-	if MainnetTreasuryMultisigAddress != "" {
-		t.Skip("mainnet multisig is set")
+// A binary built without the mainnet multisig must fail closed on mainnet only.
+func TestTreasuryMultisigAddressForMainnetFailsClosedWhenUnset(t *testing.T) {
+	got, err := treasuryMultisigAddressFor(MainnetChainID, "")
+	if !errors.Is(err, ErrMainnetTreasuryUnset) {
+		t.Fatalf("unset mainnet multisig must fail closed, got addr=%q err=%v", got, err)
 	}
-	for _, h := range []int64{1, 2} {
-		ctx := sdk.Context{}.WithChainID(MainnetChainID).WithBlockHeight(h)
-		if err := RouteModelAFees(ctx, nil, nil, nil); !errors.Is(err, ErrMainnetTreasuryUnset) {
-			t.Fatalf("height %d: want ErrMainnetTreasuryUnset, got %v", h, err)
+	got, err = treasuryMultisigAddressFor("people_97401-1", "")
+	if err != nil || got != TreasuryMultisigAddress {
+		t.Fatalf("testnet must ignore the mainnet setting, got addr=%q err=%v", got, err)
+	}
+}
+
+// At height 1 nothing is routed, on mainnet as on testnet, and the configured mainnet binary
+// does not halt.
+func TestRouteModelAFeesHeightOneIsNoop(t *testing.T) {
+	for _, id := range []string{MainnetChainID, "people_97401-1"} {
+		if err := RouteModelAFees(sdk.Context{}.WithChainID(id).WithBlockHeight(1), nil, nil, nil); err != nil {
+			t.Fatalf("%s height 1: %v", id, err)
 		}
-	}
-	// Testnet at height 1 still returns early with no error and touches nothing.
-	if err := RouteModelAFees(sdk.Context{}.WithChainID("people_97401-1").WithBlockHeight(1), nil, nil, nil); err != nil {
-		t.Fatalf("testnet height 1: %v", err)
 	}
 }
