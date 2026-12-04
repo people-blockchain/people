@@ -56,10 +56,10 @@
     "poolLabel": "Pool de validadores",
     "unit": "PPL",
     "shareLabel": "mais 30% de cada taxa de rede",
-    "yearsLabel": "PPL libertados por ano",
+    "yearsLabel": "PPL liberados por ano",
     "yearLabel": "Ano {{n}}",
     "pctLabel": "{{pct}}% da oferta total",
-    "scheduleNote": "Os anos 1–4 libertam 60M, 50M, 50M e 40M PPL do pool de 200M. Nada é mintado para pagar.",
+    "scheduleNote": "Os anos 1–4 liberam 60M, 50M, 50M e 40M PPL do pool de 200M. Nada é mintado para pagar.",
     "feeNote": "Para além do calendário, os validadores recebem 30% de cada taxa de rede, repartido a cada bloco."
   },
   "fees": {
