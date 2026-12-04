@@ -15,7 +15,7 @@
   "cardBackLines": [
     "Uma pessoa verificada, um número.",
     "O seu nível segue quando você verifica; o seu número é sorteado dentro do nível.",
-    "Partilhável — os seus amigos obtêm o deles."
+    "Compartilhável — os seus amigos obtêm o deles."
   ],
   "cardCountry": "País",
   "cardRank": "Classificação de entrada antecipada",
@@ -42,7 +42,7 @@
   "steps": [
     {
       "title": "Verificar",
-      "body": "Partilhe o seu telefone uma vez no nosso bot do Telegram, ou verifique com Human Passport. Grátis."
+      "body": "Compartilhe o seu telefone uma vez no nosso bot do Telegram, ou verifique com Human Passport. Grátis."
     },
     {
       "title": "Criar uma carteira",
@@ -135,8 +135,8 @@
       "body": "Por pessoa por temporada. Mais só com aprovação de embaixador."
     },
     {
-      "title": "0% queima, taxas partilhadas",
-      "body": "As taxas de rede são partilhadas conforme a divisão de taxas publicada. A queima é 0%."
+      "title": "0% queima, taxas compartilhadas",
+      "body": "As taxas de rede são compartilhadas conforme a divisão de taxas publicada. A queima é 0%."
     },
     {
       "title": "Sem moedas novas",
@@ -179,8 +179,8 @@
   ],
   "rulesDetails": "Regras completas do programa (preliminar)",
   "finalTitle": "O seu número está à espera.",
-  "finalSub": "Reivindique-o e partilhe com as pessoas com quem gostaria de construir.",
-  "shareTitle": "Partilhar o programa",
+  "finalSub": "Reivindique-o e compartilhe com as pessoas com quem gostaria de construir.",
+  "shareTitle": "Compartilhar o programa",
   "shareText": "Estou a juntar-me ao Um milhão de fundadores na PEOPLE Blockchain — uma blockchain para todos, sem código.",
   "shareMine": "Sou Fundador #{{n}} na PEOPLE Blockchain. Obtenha o seu número de fundador:",
   "shareCopy": "Copiar",
@@ -193,8 +193,8 @@
   "claimSignInLead": "Crie ou ligue uma carteira, associe-a, escolha o seu país — e o próximo número é seu.",
   "personalEyebrow": "O seu espaço de fundador",
   "personalTitle": "Bem-vindo, Fundador #{{n}}",
-  "downloadCard": "Descarregar cartão (PNG)",
-  "shareCard": "Partilhar cartão",
+  "downloadCard": "Baixar cartão (PNG)",
+  "shareCard": "Compartilhar cartão",
   "activeOfMax": "{{active}}/{{max}} ativos",
   "activeOfMaxHint": "Convidados ativos esta temporada",
   "pointsL1": "L1",

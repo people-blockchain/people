@@ -140,10 +140,10 @@ export const contractCopy = {
       "title": "Descreva o contrato em palavras simples",
       "lead": "Escreva o que o contrato deve fazer, no idioma que preferir. Associamos a um modelo verificado: vesting, staking, airdrop, garantia (escrow), carteira multiassinatura, votação DAO ou bloqueio temporal. Tokens e NFT têm formulários próprios, mais simples.",
       "label": "O que o contrato deve fazer?",
-      "placeholder": "Exemplo: libertar os tokens da minha equipa em partes iguais durante 12 meses",
+      "placeholder": "Exemplo: liberar os tokens da minha equipe em partes iguais durante 12 meses",
       "examplesLabel": "Ou comece por um exemplo:",
       "examples": [
-          "Libertar os tokens da minha equipa em partes iguais durante 12 meses",
+          "Liberar os tokens da minha equipe em partes iguais durante 12 meses",
           "Reter um pagamento até as duas partes confirmarem",
           "Deixar os detentores do token votar uma proposta"
       ],
@@ -175,7 +175,7 @@ export const contractCopy = {
       "allFees": "Todas as taxas",
       "templates": "Só usamos modelos verificados.",
       "settingsTitle": "Definições do contrato",
-      "settingsHint": "Preenche antes de publicar. Onde faz sentido, já aparece o endereço da tua carteira.",
+      "settingsHint": "Preencha antes de publicar. Onde faz sentido, já aparece o endereço da sua carteira.",
       "invalidAddress": "Introduz um endereço de carteira ou contrato que comece por 0x.",
       "invalidNumber": "Introduz um número maior que zero.",
       "fields": {"token": "Endereço do contrato do token", "stakingToken": "Endereço do token depositado", "rewardToken": "Endereço do token de recompensa", "beneficiary": "Quem recebe os tokens (endereço da carteira)", "seller": "Endereço da carteira do vendedor", "owners": "Endereços dos proprietários (um por linha)", "threshold": "Quantos proprietários têm de aprovar", "duration": "Período de libertação, em dias", "total": "Quantidade total, em tokens", "quorum": "Votos necessários para aprovar, em tokens", "votingPeriod": "Período de votação, em dias", "timeout": "Reembolsar o comprador após, em dias", "delay": "Espera antes de executar uma ação, em horas"}

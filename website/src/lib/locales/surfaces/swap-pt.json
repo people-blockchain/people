@@ -2,7 +2,7 @@
   "navLabel": "Troca",
   "tag": "TROCA",
   "title": "Trocar tokens",
-  "lead": "Troque um token de usuário por PPL, ou PPL por um token, num pool de liquidez partilhado. As quantidades são unidades inteiras. Uma taxa de 0,30% permanece no pool para quem fornece liquidez. A taxa de rede usual em PPL é paga à parte.",
+  "lead": "Troque um token de usuário por PPL, ou PPL por um token, num pool de liquidez compartilhado. As quantidades são unidades inteiras. Uma taxa de 0,30% permanece no pool para quem fornece liquidez. A taxa de rede usual em PPL é paga à parte.",
   "walletHint": "Desbloqueie a carteira para assinar. A rede precisa estar acessível.",
   "openWallet": "Abrir carteira",
   "poolsTitle": "Pools",

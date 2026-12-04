@@ -3,14 +3,15 @@
  */
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, readdirSync, existsSync } from "node:fs";
-import { join, dirname } from "node:path";
+import { readFileSync, readdirSync, existsSync, statSync } from "node:fs";
+import { join, dirname, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const surfaces = join(root, "src/lib/locales/surfaces");
 const litepaperDe = join(root, "src/content/litepaper/de.md");
 const ogMeta = join(root, "src/lib/og-meta.ts");
+const srcDir = join(root, "src");
 
 const INFORMAL = /\b(du|dich|dir|dein\w*)\b/i;
 
@@ -28,14 +29,59 @@ function collectJsonStrings(value, out) {
   }
 }
 
-function findInformal(text, label) {
+function findInformalInText(text, label) {
   const hits = [];
   const re = new RegExp(INFORMAL.source, INFORMAL.flags + "g");
   let m;
   while ((m = re.exec(text)) !== null) {
-    hits.push({ label, word: m[0], index: m.index });
+    hits.push({
+      label,
+      word: m[0],
+      snippet: text.slice(Math.max(0, m.index - 24), m.index + 48),
+    });
   }
   return hits;
+}
+
+/** Slice `de: { ... }` object literals from TS/TSX (nested braces). */
+export function extractDeLocaleBlocks(source) {
+  const blocks = [];
+  let from = 0;
+  while (from < source.length) {
+    const start = source.indexOf("de: {", from);
+    if (start === -1) break;
+    let i = start + "de: ".length;
+    let depth = 0;
+    let began = false;
+    for (; i < source.length; i++) {
+      const c = source[i];
+      if (c === "{") {
+        depth++;
+        began = true;
+      } else if (c === "}") {
+        depth--;
+        if (began && depth === 0) {
+          blocks.push(source.slice(start, i + 1));
+          from = i + 1;
+          break;
+        }
+      }
+    }
+    if (i >= source.length) break;
+  }
+  return blocks;
+}
+
+function walkTsFiles(dir, out = []) {
+  for (const name of readdirSync(dir)) {
+    const path = join(dir, name);
+    const st = statSync(path);
+    if (st.isDirectory()) {
+      if (name === "node_modules") continue;
+      walkTsFiles(path, out);
+    } else if (/\.(ts|tsx)$/.test(name)) out.push(path);
+  }
+  return out;
 }
 
 function extractDeStringsFromOgMeta(text) {
@@ -53,34 +99,42 @@ test("German surfaces and litepaper: no informal du/dich/dir/dein*", () => {
   const deJsonFiles = readdirSync(surfaces)
     .filter((f) => f.endsWith("-de.json"))
     .sort();
-
   assert.ok(deJsonFiles.length > 0, "expected *-de.json files in surfaces");
 
   for (const file of deJsonFiles) {
-    const path = join(surfaces, file);
     const strings = [];
-    collectJsonStrings(JSON.parse(readFileSync(path, "utf8")), strings);
+    collectJsonStrings(
+      JSON.parse(readFileSync(join(surfaces, file), "utf8")),
+      strings,
+    );
     for (const s of strings) {
-      for (const hit of findInformal(s, `${file}`)) {
-        problems.push(`${hit.label}: “${hit.word}” in …${s.slice(Math.max(0, hit.index - 20), hit.index + 40)}…`);
+      for (const hit of findInformalInText(s, file)) {
+        problems.push(`${hit.label}: “${hit.word}” …${hit.snippet}…`);
       }
     }
   }
 
   assert.ok(existsSync(litepaperDe), "litepaper de.md missing");
-  const md = readFileSync(litepaperDe, "utf8");
-  for (const hit of findInformal(md, "de.md")) {
-    problems.push(`${hit.label}: “${hit.word}” at index ${hit.index}`);
+  for (const hit of findInformalInText(readFileSync(litepaperDe, "utf8"), "de.md")) {
+    problems.push(`${hit.label}: “${hit.word}” at …${hit.snippet}…`);
   }
 
   assert.ok(existsSync(ogMeta), "og-meta.ts missing");
-  const deOgStrings = extractDeStringsFromOgMeta(readFileSync(ogMeta, "utf8"));
-  assert.ok(deOgStrings.length > 0, "expected de: string literals in og-meta.ts");
-  for (const s of deOgStrings) {
-    for (const hit of findInformal(s, "og-meta.ts de:")) {
+  for (const s of extractDeStringsFromOgMeta(readFileSync(ogMeta, "utf8"))) {
+    for (const hit of findInformalInText(s, "og-meta.ts de:")) {
       problems.push(`${hit.label}: “${hit.word}” in ${s}`);
     }
   }
 
-  assert.deepEqual(problems, [], problems.slice(0, 30).join("\n"));
+  for (const abs of walkTsFiles(srcDir)) {
+    const text = readFileSync(abs, "utf8");
+    const rel = relative(root, abs);
+    for (const block of extractDeLocaleBlocks(text)) {
+      for (const hit of findInformalInText(block, rel)) {
+        problems.push(`${hit.label}: “${hit.word}” …${hit.snippet}…`);
+      }
+    }
+  }
+
+  assert.deepEqual(problems, [], problems.slice(0, 40).join("\n"));
 });

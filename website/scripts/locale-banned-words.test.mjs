@@ -3,7 +3,7 @@
  */
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, readdirSync, existsSync } from "node:fs";
+import { readFileSync, readdirSync, existsSync, statSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { STRICT_GATE_LANGS } from "./surface-i18n-audit.mjs";
@@ -49,6 +49,7 @@ const REGRESSION = [
   "December 1,",
   "Rede principal Beta",
   "ana ağ Beta",
+  "PEOPLE ana ağ",
   "jaringan utama Beta",
   "mạng chính Beta",
   "Growth havuz",
@@ -83,7 +84,59 @@ const PT_EU_BAN = [
   "registar",
   "registos",
   "factores",
+  "descarregar",
+  "génese",
+  "genese",
+  "libertar",
+  "equipement",
 ];
+
+const PT_PT_TU = /\b(tua|teu|teus|teua)\b/i;
+const PT_PT_PARTILH = /(?<!com)partilh\w*/i;
+
+function walkCode(dir, out) {
+  for (const name of readdirSync(dir)) {
+    const path = join(dir, name);
+    try {
+      const st = statSync(path);
+      if (st.isDirectory()) {
+        if (name !== "node_modules") walkCode(path, out);
+      } else if (/\.(ts|tsx)$/.test(name) && !out.includes(path)) {
+        out.push(path);
+      }
+    } catch {
+      /* skip */
+    }
+  }
+}
+
+function extractPtLocaleBlocks(source) {
+  const blocks = [];
+  let from = 0;
+  while (from < source.length) {
+    const start = source.indexOf("pt: {", from);
+    if (start === -1) break;
+    let i = start + "pt: ".length;
+    let depth = 0;
+    let began = false;
+    for (; i < source.length; i++) {
+      const c = source[i];
+      if (c === "{") {
+        depth++;
+        began = true;
+      } else if (c === "}") {
+        depth--;
+        if (began && depth === 0) {
+          blocks.push(source.slice(start, i + 1));
+          from = i + 1;
+          break;
+        }
+      }
+    }
+    if (i >= source.length) break;
+  }
+  return blocks;
+}
 
 function stripIgnored(raw) {
   return raw
@@ -135,11 +188,18 @@ test("pt surfaces: Brazilian Portuguese wording", () => {
   const extras = [
     join(root, "src/lib/og-meta.ts"),
     join(root, "src/lib/market-panel-copy.ts"),
+    join(root, "src/lib/contract-copy.ts"),
     join(root, "src/components/wallet/PeopleMobileConnect.tsx"),
     join(root, "src/lib/founding/copy.ts"),
   ];
   for (const p of extras) {
     if (existsSync(p)) files.push(p);
+  }
+  const srcDir = join(root, "src");
+  for (const sub of ["components", "lib"]) {
+    const base = join(srcDir, sub);
+    if (!existsSync(base)) continue;
+    walkCode(base, files);
   }
   const ptBanRes = PT_EU_BAN.map((word) => {
     const w = word.trim().toLowerCase();
@@ -147,10 +207,17 @@ test("pt surfaces: Brazilian Portuguese wording", () => {
   });
   for (const file of files) {
     const rel = file.slice(root.length + 1);
-    const text = readFileSync(file, "utf8");
+    const raw = readFileSync(file, "utf8");
+    const text =
+      rel.startsWith("src/") && /\.(ts|tsx)$/.test(rel)
+        ? extractPtLocaleBlocks(raw).join("\n") || (rel.endsWith("/pt.ts") ? raw : "")
+        : raw;
+    if (!text) continue;
     for (const { word, re } of ptBanRes) {
       if (re.test(text)) problems.push(`${rel}: ${word}`);
     }
+    if (PT_PT_TU.test(text)) problems.push(`${rel}: tua/teu`);
+    if (PT_PT_PARTILH.test(text)) problems.push(`${rel}: partilh*`);
   }
   assert.deepEqual(problems, [], problems.join("\n"));
 });
