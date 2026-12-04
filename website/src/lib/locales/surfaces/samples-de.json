@@ -59,7 +59,7 @@
   "faucetDone": "Geprägt",
   "faucetBalance": "Guthaben: {amount} {symbol}",
   "faucetLimitHint": "Limit: bis zu 1000 Token pro 24 Stunden.",
-  "faucetCooldown": "Du hast das 24-Stunden-Limit des Faucets erreicht. Versuch es später erneut.",
+  "faucetCooldown": "Sie haben das 24-Stunden-Limit des Faucets erreicht. Versuchen Sie es später erneut.",
   "approveDepositLead": "Zwei Wallet-Transaktionen: zuerst den Token freigeben (approve), dann einzahlen.",
   "approveAndDeposit": "Freigeben & einzahlen",
   "approving": "Wird freigegeben…",

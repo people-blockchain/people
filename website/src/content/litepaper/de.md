@@ -31,7 +31,7 @@ status: public-draft
 
 ## 1. Das Problem
 
-**Kryptographie wurde für Insider entwickelt.** Die meisten Chains setzen voraus, dass du Code lesen, Seed Phrases verwalten und Betrügereien selbst erkennen kannst.
+**Kryptographie wurde für Insider entwickelt.** Die meisten Chains setzen voraus, dass Sie Code lesen, Seed Phrases verwalten und Betrügereien selbst erkennen können.
 
 **Bots erhalten die Belohnungen.** Verteilungen und Belohnungs­programme werden von Scripts und Fake-Konten ausgebeutet. Echte Menschen bekommen nur einen Bruchteil.
 
@@ -49,14 +49,14 @@ status: public-draft
 
 ## 3. Produkt
 
-Was du ohne Code tun kannst:
+Was Sie ohne Code tun können:
 
 | Tool | Was es tut | Status |
 |---|---|---|
 | **No-Code-Token** | Name, Kürzel, Bild, Angebot. Der Token läuft auf seiner eigenen Preiskurve live; der erste Trade setzt den Preis. 10 % des Angebots gehen beim Start an den Community-Fonds des Tokens (bis zu ~17 % mehr aus dem unverkauften Kurvenrest, wenn der Ersteller dies wählt); der Anteil des Erstellers wird über 180 Tage freigegeben. | Live auf Testnetzzz |
-| **NFT-Club-Karten** | Mitglieds­karten für einen Club, ein Café oder eine Community — eine pro Mitglied, mit einem Bild, das du hochlädst oder generierst. | Live auf Testnetzzz |
-| **Fundraising** | Sammeln von Unterstützung für ein Projekt mit überprüften Vertrags­vorlagen: Escrow, Freigabe, Token-gestütztes Abstimmen. Deine Community kauft auf der Curve ein, also setzt Nachfrage den Preis — nicht eine private Runde. | Live auf Testnetzzz |
-| **KI-Verträge** | Beschreibe einen Smart Contract in einfachen Worten. Er wird aus OpenZeppelin-Vorlagen zusammengesetzt und du siehst das Ergebnis, bevor du es einsetzt. | Live auf Testnetzzz |
+| **NFT-Club-Karten** | Mitglieds­karten für einen Club, ein Café oder eine Community — eine pro Mitglied, mit einem Bild, das Sie hochladen oder generieren. | Live auf Testnetzzz |
+| **Fundraising** | Sammeln von Unterstützung für ein Projekt mit überprüften Vertrags­vorlagen: Escrow, Freigabe, Token-gestütztes Abstimmen. Ihre Community kauft auf der Curve ein, also setzt Nachfrage den Preis — nicht eine private Runde. | Live auf Testnetzzz |
+| **KI-Verträge** | Beschreiben Sie einen Smart Contract in einfachen Worten. Er wird aus OpenZeppelin-Vorlagen zusammengesetzt und Sie sehen das Ergebnis, bevor Sie es einsetzen. | Live auf Testnetzzz |
 | **Community-KI-Agenten** | Agenten, die für eine Gruppe arbeiten: eine auf Safe basierende Community-Wallet mit Ausgabelimits, Zulassungslistes und einem Notfall-Freeze. Parameter ändern sich nur durch Token-Abstimmung; jede Aktion ist im Blockansicht sichtbar. | Testnetzzz: 1 Community-Agent aktiv |
 
 ---
@@ -75,10 +75,10 @@ Was du ohne Code tun kannst:
 
 **Validatoren.** Validatoren betreiben das Netzwerk und werden vom vorab zugeordneten Validator-Fonds plus 30% jeder Netzwerk­gebühr bezahlt. Testnetzzz-Validatoren laufen nur zum Testen; die Öffnung von Validierung und Delegation für die Öffentlichkeit ist eine spätere Roadmap-Etappe.
 
-**Verifizierung — eine Überprüfung, dass du eine Person bist.** Kostenlos, einmalig:
+**Verifizierung — eine Überprüfung, dass Sie eine Person sind.** Kostenlos, einmalig:
 
-- **Stufe 1 — Telegram:** Teile deine Telefonnummer einmal in unserem Telegram-Bot. Eine Nummer pro Gründer. Verdient 50% der Basispunkte.
-- **Stufe 2 — Human Passport:** Verifiziere dich mit Human Passport. Verdient 100% der Basispunkte.
+- **Stufe 1 — Telegram:** Teilen Sie Ihre Telefonnummer einmal in unserem Telegram-Bot. Eine Nummer pro Gründer. Verdient 50% der Basispunkte.
+- **Stufe 2 — Human Passport:** Verifizieren Sie sich mit Human Passport. Verdient 100% der Basispunkte.
 - **Keine Verifizierung, keine Punkte.** Keine Gründerpunkte auf dem Testnetzzz und keine persönlichen PPL-Belohnungen auf dem Mainnetzz ohne Verifizierung.
 
 ---
@@ -125,7 +125,7 @@ Jede Protokollgebühr, einschließlich Bruchgebühren, wird auf die gleiche Weis
 
 **Sei einer der ersten Million verifizierter Menschen.** Erhalte eine Gründernummer, lade Freunde ein und verdiene Punkte, wenn *sie* echte Dinge im Netzwerk tun.
 
-**Punkte kommen von echten Handlungen, nicht von Anmeldungen.** Du erhältst Einladungspunkte erst, nachdem dein Einladener verifiziert wurde, eine Wallet erstellt hat und mindestens eine echte Testnetzzz-Aktion durchgeführt hat (Tausch, Liquiditätsfonds, NFT-Prägung, Token-Start oder Steuerung-Abstimmung). Eine Anmeldung allein = 0.
+**Punkte kommen von echten Handlungen, nicht von Anmeldungen.** Sie erhalten Einladungspunkte erst, nachdem Ihr Einladener verifiziert wurde, eine Wallet erstellt hat und mindestens eine echte Testnetzzz-Aktion durchgeführt hat (Tausch, Liquiditätsfonds, NFT-Prägung, Token-Start oder Steuerung-Abstimmung). Eine Anmeldung allein = 0.
 
 **Wie Punkte zu PPL werden:**
 
@@ -178,7 +178,7 @@ Es werden keine Daten versprochen. Jede Etappe beginnt, wenn ihr Gate erfüllt i
 - **Alles ist vorläufig.** Zahlen, Zeitpläne und Regeln können sich vor dem Mainnetzz ändern und unterliegen Community-Abstimmungen.
 - **Technologie­risiko.** Software kann Fehler haben. Eine Prüfung reduziert das Risiko; es beseitigt es nicht.
 - **Regulierung.** Die Regeln variieren je nach Land und können sich ändern. Die PPL-Verkaufsparameter stehen auf `/buy` (Kurve ab **0,005 $** pro PPL); Käufe bleiben deaktiviert, bis der Sale-Hub deployed ist. Zum Kauf ist eine kostenlose einmalige Prüfung nötig, dass Sie ein Mensch sind (Telegram oder Human Passport); Ausweisdokumente (KYC) werden nicht erhoben.
-- **Führe deine eigene Recherche durch.** Dieses Kurzpapier ist Information, keine Finanz-, Rechts- oder Steuerberatung.
+- **Führen Sie Ihre eigene Recherche durch.** Dieses Kurzpapier ist Information, keine Finanz-, Rechts- oder Steuerberatung.
 
 ---
 

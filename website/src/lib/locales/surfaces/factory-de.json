@@ -87,12 +87,12 @@
     "payingStableFee": "Gebühr wird bezahlt…",
     "creatingAfterStableFee": "Wird erstellt…",
     "leftoverTitle": "Kurvenrest & 180-Tage-unverkauft",
-    "leftoverHint": "Wähle, was mit Tokens passiert, die noch auf der Bindung-Kurve sind, wenn sie zum AMM migriert, oder wenn die Kurve innerhalb von 180 Tagen nicht ausverkauft ist. Niemals an dich (den Ersteller) und niemals an die Protokoll-Schatzkammer.",
+    "leftoverHint": "Wählen Sie, was mit Tokens passiert, die noch auf der Bindung-Kurve sind, wenn sie zum AMM migriert, oder wenn die Kurve innerhalb von 180 Tagen nicht ausverkauft ist. Niemals an Sie (den Ersteller) und niemals an die Protokoll-Schatzkammer.",
     "leftoverBurnLabel": "Verbrennen (empfohlen)",
     "leftoverBurnHint": "Standard. Übrig gebliebene und unverkaufte Tokens werden dauerhaft verbrannt.",
     "leftoverPoolLabel": "Zum Community-Pool",
     "leftoverPoolHint": "Übrig gebliebene und unverkaufte Tokens an den Community-Pool dieses Tokens senden.",
-    "launchSummary": "Beim Start: 10% des Angebots gehen an den Community-Pool deines Tokens. Du wählst, ob Kurvenreste nach der AMM-Migration und unverkaufte Tokens bei der 180-Tage-Finalisierung verbrannt (Standard, empfohlen) oder an diesen Community-Pool gesendet werden — niemals an dich oder die Schatzkammer. Optionale Empfehlungsbeteiligung: Standard 5% des Angebots (max. 10%), Einladungsprämie 5%."
+    "launchSummary": "Beim Start: 10% des Angebots gehen an den Community-Pool Ihres Tokens. Sie wählen, ob Kurvenreste nach der AMM-Migration und unverkaufte Tokens bei der 180-Tage-Finalisierung verbrannt (Standard, empfohlen) oder an diesen Community-Pool gesendet werden — niemals an Sie oder die Schatzkammer. Optionale Empfehlungsbeteiligung: Standard 5% des Angebots (max. 10%), Einladungsprämie 5%."
   },
   "tokenDescribe": {
     "title": "In eigenen Worten beschreiben",

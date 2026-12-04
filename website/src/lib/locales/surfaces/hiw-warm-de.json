@@ -2,7 +2,7 @@
   "hero": {
     "eyebrow": "PEOPLE Blockchain",
     "title": "So funktioniert People, in 1 Minute.",
-    "lead": "Eine Wallet, eine Prüfung dass du eine Person bist, dann kannst du starten, minten, tauschen oder abstimmen. Ohne Code und ohne Krypto-Hintergrund.",
+    "lead": "Eine Wallet, eine Prüfung dass Sie eine Person sind, dann können Sie starten, minten, tauschen oder abstimmen. Ohne Code und ohne Krypto-Hintergrund.",
     "betaBadge": "PEOPLE Mainnet Beta startet am 10. Dezember 2026.",
     "saleNote": "PEOPLE Mainnet Beta startet am 10. Dezember 2026 — ein echtes Hauptnetz in einer frühen Phase, mit Limits bis mehr Menschen verifiziert sind. Zahle in USDC oder USDT auf Base; PPL wird auf PEOPLE Mainnet Beta gutgeschrieben."
   },
@@ -13,19 +13,19 @@
     "items": [
       {
         "title": "Wallet in 30 Sekunden",
-        "body": "Öffne die Seite auf dem Handy oder im Browser und erstelle eine Wallet — nicht-verwahrtes 12-Wort-Phrase (Schlüssel bleiben auf deinem Gerät).",
+        "body": "Öffnen Sie die Seite auf dem Handy oder im Browser und erstellen Sie eine Wallet — nicht-verwahrtes 12-Wort-Phrase (Schlüssel bleiben auf Ihrem Gerät).",
         "note": "Kein App Store, keine Seed-Phrase-Hausaufgaben.",
-        "bodySocial": "Öffne die Seite auf dem Handy oder im Browser und erstelle eine Wallet — nicht-verwahrtes 12-Wort-Phrase (Schlüssel bleiben auf deinem Gerät), oder schnellerer Google-Login mit verschlüsseltem, cloud-synchronisiertem Schlüssel.",
-        "bodyCloud": "Öffne die Seite auf dem Handy oder im Browser und erstelle eine Wallet — nicht-verwahrtes 12-Wort-Phrase (Schlüssel bleiben auf deinem Gerät), oder schnellerer E-Mail-Login mit verschlüsseltem, cloud-synchronisiertem Schlüssel."
+        "bodySocial": "Öffnen Sie die Seite auf dem Handy oder im Browser und erstellen Sie eine Wallet — nicht-verwahrtes 12-Wort-Phrase (Schlüssel bleiben auf Ihrem Gerät), oder schnellerer Google-Login mit verschlüsseltem, cloud-synchronisiertem Schlüssel.",
+        "bodyCloud": "Öffnen Sie die Seite auf dem Handy oder im Browser und erstellen Sie eine Wallet — nicht-verwahrtes 12-Wort-Phrase (Schlüssel bleiben auf Ihrem Gerät), oder schnellerer E-Mail-Login mit verschlüsseltem, cloud-synchronisiertem Schlüssel."
       },
       {
-        "title": "Zeige, dass du ein Mensch bist",
+        "title": "Zeigen Sie, dass Sie ein Mensch sind",
         "body": "Verifiziere einmal mit einer Telegram-Telefonnummer oder Human Passport. Eine Person, ein Konto — so halten Bots den Community-Pool vom Farmen fern.",
         "note": "Keine Biometrie nötig."
       },
       {
         "title": "Starten, minten, tauschen oder abstimmen",
-        "body": "Starte einen Token für deine Community, mint Clubkarten, handle im Token/PPL-Pool oder stimme ab, wohin der Community-Pool geht.",
+        "body": "Starten Sie einen Token für Ihre Community, minten Sie Clubkarten, handeln Sie im Token/PPL-Pool oder stimmen Sie ab, wohin der Community-Pool geht.",
         "note": "Jede Aktion ist ein normaler Button, keine Kommandozeile."
       }
     ]
@@ -103,10 +103,10 @@
   },
   "founders": {
     "eyebrow": "Million Gründer",
-    "title": "Sei früh dabei und bring deine Leute",
+    "title": "Seien Sie früh dabei und bringen Sie Ihre Leute",
     "lead": "Gründernummern sind noch offen. Zwei Empfehlung-Ebenen, und nur aktive Menschen zählen.",
     "bullets": [
-      "Zwei Ebenen: du verdienst von deinen Eingeladenen und einen kleineren Anteil von deren Eingeladenen.",
+      "Zwei Ebenen: Sie verdienen von Ihren Eingeladenen und einen kleineren Anteil von deren Eingeladenen.",
       "Inaktive Konten verdienen nichts — hundert Fake-Konten sind hundert mal null.",
       "Belohnungen mit Freischaltung: 10 % sofort liquid, der Rest in wöchentlichen Anteilen über 52 Wochen."
     ],
@@ -119,7 +119,7 @@
     "items": [
       {
         "q": "Ist das Hauptnetz?",
-        "a": "PEOPLE Mainnet Beta startet am 10. Dezember 2026. Es ist das echte PEOPLE-Hauptnetz in einer frühen Phase, mit Limits bis mehr Menschen verifiziert sind. Du zahlst in USDC oder USDT auf Base, und PPL wird auf PEOPLE Mainnet Beta gutgeschrieben."
+        "a": "PEOPLE Mainnet Beta startet am 10. Dezember 2026. Es ist das echte PEOPLE-Hauptnetz in einer frühen Phase, mit Limits bis mehr Menschen verifiziert sind. Sie zahlen in USDC oder USDT auf Base, und PPL wird auf PEOPLE Mainnet Beta gutgeschrieben."
       },
       {
         "q": "Muss ich programmieren können?",

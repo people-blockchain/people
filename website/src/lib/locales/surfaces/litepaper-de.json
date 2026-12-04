@@ -60,7 +60,7 @@
         "gate": "Nach der PEOPLE Mainnet Beta"
       }
     ],
-    "verificationTitle": "Eine Überprüfung, dass du eine Person bist",
+    "verificationTitle": "Eine Überprüfung, dass Sie eine Person sind",
     "verificationLead": "Verifizierung ist kostenlos. Keine Biometrik erforderlich.",
     "verificationLevels": [
       {
@@ -71,12 +71,12 @@
       {
         "level": "Stufe 1 · Telegram",
         "title": "Telefon, einmal",
-        "body": "Teile deine Telefonnummer einmal in unserem Telegram-Bot. Eine Nummer pro Founder."
+        "body": "Teilen Sie Ihre Telefonnummer einmal in unserem Telegram-Bot. Eine Nummer pro Founder."
       },
       {
         "level": "Stufe 2 · Human Passport",
         "title": "Human Passport",
-        "body": "Verifiziere dich mit Human Passport."
+        "body": "Verifizieren Sie sich mit Human Passport."
       }
     ],
     "differTitle": "Wie wir uns unterscheiden",

@@ -5,7 +5,7 @@
   },
   "hero": {
     "title": "Community-KI-Agenten",
-    "lead": "Ein Agent ist Software, die Transaktionen aus einer gemeinsamen Wallet senden kann — nur innerhalb der Regeln, die deine Community festlegt und genehmigt."
+    "lead": "Ein Agent ist Software, die Transaktionen aus einer gemeinsamen Wallet senden kann — nur innerhalb der Regeln, die Ihre Community festlegt und genehmigt."
   },
   "liveAgent": {
     "badge": "Live im Testnetz",
@@ -29,7 +29,7 @@
   "sections": {
     "how": {
       "title": "Wie es funktioniert",
-      "body": "Die Community finanziert eine gemeinsame Smart-Wallet. Ein KI-Agent schlägt Auszahlungen vor — für Grants, Tools oder Dienstleistungen. Jede Ausgabe muss in tägliche und wöchentliche Limits sowie eine Zulassungsliste der Empfänger passen. Token-Halter können die Regeln per Abstimmung ändern. Nichts passiert heimlich: Jede Aktion hat einen Hash, den du im Blockexplorer öffnen kannst."
+      "body": "Die Community finanziert eine gemeinsame Smart-Wallet. Ein KI-Agent schlägt Auszahlungen vor — für Grants, Tools oder Dienstleistungen. Jede Ausgabe muss in tägliche und wöchentliche Limits sowie eine Zulassungsliste der Empfänger passen. Token-Halter können die Regeln per Abstimmung ändern. Nichts passiert heimlich: Jede Aktion hat einen Hash, den Sie im Blockexplorer öffnen können."
     },
     "limits": {
       "title": "Limits und Abstimmung",
@@ -99,7 +99,7 @@
         "body": "Grants, Abonnements und Dienstleistungen — innerhalb der von der Community festgelegten Limits."
       },
       {
-        "title": "Regeln, über die du abstimmen kannst",
+        "title": "Regeln, über die Sie abstimmen können",
         "body": "Limits, Allow-Lists und Einfrierungen ändern sich nur per Token-Abstimmung."
       },
       {
