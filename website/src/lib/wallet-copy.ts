@@ -124,7 +124,7 @@ const baseWalletCopy: Record<string, WalletCopyContent> = {
     error: "Could not complete",
     networkUnavailable: "Network temporarily unavailable",
     networkChecking: "Connecting…",
-    testnet: "Mainnet Beta",
+    testnet: "PEOPLE Mainnet Beta",
     minPassword: "Use at least 8 characters.",
     faucet: "Get Mainnet Beta PPL",
     faucetHint: "Mainnet Beta faucet only — no real value. Rate-limited.",
