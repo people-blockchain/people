@@ -21,6 +21,25 @@ function shape(obj) {
 /** `hello` is a greeting carousel: each locale leads with its own language, so lengths may differ. */
 const FREE_LENGTH_LISTS = ["hello"];
 
+test("founders promo hello greetings stay in the page locale", () => {
+  const files = readdirSync(surfaces).filter((f) => /^founders-promo-[a-z]{2}\.json$/.test(f));
+  const mix = ["Hola", "Olá", "Merhaba", "Xin chào", "你好", "مرحبا", "Bonjour"];
+  for (const f of files) {
+    const lang = f.slice("founders-promo-".length, -".json".length);
+    const copy = load(f);
+    assert.ok(Array.isArray(copy.hello) && copy.hello.length > 0, f);
+    assert.ok(copy.hello.every((item) => typeof item === "string" && item.trim()), f);
+    if (lang === "en") {
+      for (const g of copy.hello) assert.equal(mix.includes(g), false, `${f} ${g}`);
+    } else {
+      assert.equal(copy.hello.includes("Hello"), false, `${f} still has Hello`);
+    }
+    if (lang === "ru") assert.ok(copy.hello.every((g) => /[Ѐ-ӿ]/.test(g)), f);
+    if (lang === "zh") assert.ok(copy.hello.every((g) => /[\u4e00-\u9fff]/.test(g)), f);
+    if (lang === "ar") assert.ok(copy.hello.every((g) => /[\u0600-\u06FF]/.test(g)), f);
+  }
+});
+
 test("founders promo RU matches EN structure", () => {
   const ru = load("founders-promo-ru.json");
   const en = load("founders-promo-en.json");

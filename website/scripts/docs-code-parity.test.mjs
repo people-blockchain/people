@@ -72,7 +72,7 @@ test("docs-*.json code fields match docs-en.json", () => {
     }
     for (const [path, value] of flattenStrings(data)) {
       if (typeof value !== "string") continue;
-      if (!path.endsWith(".code") && !path.includes(".code")) continue;
+      if (!isTechnicalDocsPath(path)) continue;
       const enValue = enMap.get(path);
       if (enValue === undefined) continue;
       if (value !== enValue) problems.push(`docs-${lang}.json ${path}`);
@@ -83,32 +83,40 @@ test("docs-*.json code fields match docs-en.json", () => {
 
 test("docs-*.json hint technical tokens match docs-en.json", () => {
   const en = loadSurface("docs", "en");
-  const enHint = en?.nodeQuickStart?.hint ?? "";
-  const enTokens = extractDocsTechnicalTokens(enHint);
+  const enMap = flattenStrings(en);
   const problems = [];
   for (const lang of LANGS) {
     if (lang === "en") continue;
     const data = loadSurface("docs", lang);
     if (!data) continue;
-    const hint = data.nodeQuickStart?.hint ?? "";
-    const locTokens = extractDocsTechnicalTokens(hint);
-    if (locTokens.join("\0") !== enTokens.join("\0")) {
-      problems.push(`docs-${lang}.json nodeQuickStart.hint tokens mismatch`);
+    for (const [path, value] of flattenStrings(data)) {
+      if (typeof value !== "string" || !isHintPath(path)) continue;
+      const enValue = enMap.get(path);
+      if (enValue === undefined) continue;
+      const enTokens = extractDocsTechnicalTokens(enValue);
+      const locTokens = extractDocsTechnicalTokens(value);
+      if (locTokens.join("\0") !== enTokens.join("\0")) {
+        problems.push(`docs-${lang}.json ${path} tokens mismatch`);
+      }
     }
   }
   assert.deepEqual(problems, [], problems.join("\n"));
 });
 
-test("docs-*.json nodeQuickStart.hint is localized (not identical to EN)", () => {
+test("docs-*.json hint copy is localized (not identical to EN)", () => {
   const en = loadSurface("docs", "en");
-  const enHint = en?.nodeQuickStart?.hint ?? "";
+  const enMap = flattenStrings(en);
   const problems = [];
   for (const lang of LANGS) {
     if (lang === "en") continue;
     const data = loadSurface("docs", lang);
     if (!data) continue;
-    const hint = data.nodeQuickStart?.hint ?? "";
-    if (hint === enHint) problems.push(`docs-${lang}.json nodeQuickStart.hint identical to EN`);
+    for (const [path, value] of flattenStrings(data)) {
+      if (typeof value !== "string" || !isHintPath(path)) continue;
+      const enValue = enMap.get(path);
+      if (enValue === undefined) continue;
+      if (value === enValue) problems.push(`docs-${lang}.json ${path} identical to EN`);
+    }
   }
   assert.deepEqual(problems, [], problems.join("\n"));
 });

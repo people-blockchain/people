@@ -84,7 +84,7 @@ const earnPatch = {
         text: "Teilnahmesitzungen per Tap vom Handy. Belohnungen hängen von verifizierter Aktivität ab, nicht vom offenen Tab oder „Mining“ von PPL.",
       },
       {
-        title: "Proof of Humanity",
+        title: "Nachweis der Menschlichkeit",
         text: "Multisignal-Prüfungen ohne Biometrie und ohne Roh-Personendaten on-chain.",
       },
       {
@@ -105,7 +105,7 @@ const earnPatch = {
         text: "Sessioni di partecipazione con un tap dal telefono. Le ricompense dipendono da attività verificata, non da una pagina aperta o dal «mining» di PPL.",
       },
       {
-        title: "Proof of humanity",
+        title: "Prova di umanità",
         text: "Controlli multisignal senza biometria né dati personali grezzi on-chain.",
       },
       {

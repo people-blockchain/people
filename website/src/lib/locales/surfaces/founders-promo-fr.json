@@ -21,15 +21,11 @@
   "cardRank": "Rang d'entrée anticipée",
   "cardPoints": "Points",
   "hello": [
-    "Hello",
-    "Hola",
-    "Olá",
-    "Merhaba",
-    "Xin chào",
-    "你好",
-    "مرحبا",
     "Bonjour",
-    "Halo"
+    "Salut",
+    "Coucou",
+    "Bonsoir",
+    "Allô"
   ],
   "poolEyebrow": "Pool de parrainage saison 1",
   "poolNoNewCoins": "Payé depuis le pool Un million de fondateurs. Pas de nouvelles pièces.",

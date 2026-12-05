@@ -7,7 +7,7 @@
   "disclaimer": "Sementara. Poin, tarif, dan anggaran musim dapat berubah sebelum PEOPLE Mainnet Beta. Bukan janji pendapatan.",
   "stripVerified": "founder terverifikasi",
   "stripGoal": "target",
-  "cardFounder": "Founder",
+  "cardFounder": "Pendiri",
   "cardNumberPlaceholder": "Terungkap pada 1.000 dompet",
   "cardNetwork": "Jaringan PEOPLE Mainnet Beta",
   "cardFlipHint": "Ketuk untuk membalik",
@@ -21,15 +21,11 @@
   "cardRank": "Peringkat masuk awal",
   "cardPoints": "Poin",
   "hello": [
-    "Hello",
-    "Hola",
-    "Olá",
-    "Merhaba",
-    "Xin chào",
-    "你好",
-    "مرحبا",
-    "Bonjour",
-    "Halo"
+    "Halo",
+    "Selamat pagi",
+    "Apa kabar",
+    "Salam",
+    "Selamat datang"
   ],
   "poolEyebrow": "kolam undangan musim 1",
   "poolNoNewCoins": "Dibayar dari kolam Sejuta Pendiri. Tanpa koin baru.",
@@ -123,7 +119,7 @@
   "ranksTitle": "Founder lebih awal mendapat pengali lebih besar",
   "ranksHint": "Berlaku untuk poin aktivitas pemegang nomor founder. Sementara.",
   "ranksRange": "Founder {{from}}–{{to}}",
-  "fairEyebrow": "Adil by design",
+  "fairEyebrow": "Adil sejak rancangan",
   "fairTitle": "Dibangun agar tidak bisa di-farm",
   "fair": [
     {

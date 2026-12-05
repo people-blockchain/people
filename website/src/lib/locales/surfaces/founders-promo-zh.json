@@ -21,15 +21,11 @@
   "cardRank": "早鸟排名",
   "cardPoints": "积分",
   "hello": [
-    "Hello",
-    "Hola",
-    "Olá",
-    "Merhaba",
-    "Xin chào",
     "你好",
-    "مرحبا",
-    "Bonjour",
-    "Halo"
+    "您好",
+    "大家好",
+    "早上好",
+    "欢迎"
   ],
   "poolEyebrow": "第 1 季推荐池",
   "poolNoNewCoins": "从百万创始人奖池支付。不增发新币。",
@@ -199,7 +195,7 @@
   "activeOfMaxHint": "本季活跃受邀人",
   "pointsL1": "L1",
   "pointsL2": "L2",
-  "pointsBonus": "Bonus",
+  "pointsBonus": "奖励",
   "pointsTotal": "合计",
   "tickVerified": "已验证",
   "tickWallet": "钱包",

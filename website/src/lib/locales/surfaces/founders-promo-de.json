@@ -21,15 +21,11 @@
   "cardRank": "Früheinstiegs-Rang",
   "cardPoints": "Punkte",
   "hello": [
-    "Hello",
-    "Hola",
-    "Olá",
-    "Merhaba",
-    "Xin chào",
-    "你好",
-    "مرحبا",
-    "Bonjour",
-    "Halo"
+    "Hallo",
+    "Guten Tag",
+    "Guten Morgen",
+    "Guten Abend",
+    "Willkommen"
   ],
   "poolEyebrow": "Empfehlungspool Saison 1",
   "poolNoNewCoins": "Aus dem Million-Founders-Pool bezahlt. Keine neuen Coins.",
@@ -123,7 +119,7 @@
   "ranksTitle": "Frühere Gründer erhalten einen höheren Multiplikator",
   "ranksHint": "Gilt für Aktivitätspunkte des Inhabers der Gründernummer. Vorläufig.",
   "ranksRange": "Gründer {{from}}–{{to}}",
-  "fairEyebrow": "Fair by design",
+  "fairEyebrow": "Von Grund auf fair",
   "fairTitle": "Gebaut, damit niemand farmen kann",
   "fair": [
     {

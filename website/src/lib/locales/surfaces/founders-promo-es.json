@@ -21,15 +21,11 @@
   "cardRank": "Rango de entrada temprana",
   "cardPoints": "Puntos",
   "hello": [
-    "Hello",
     "Hola",
-    "Olá",
-    "Merhaba",
-    "Xin chào",
-    "你好",
-    "مرحبا",
-    "Bonjour",
-    "Halo"
+    "Buenos días",
+    "Qué tal",
+    "Saludos",
+    "Buenas"
   ],
   "poolEyebrow": "Pool de referidos temporada 1",
   "poolNoNewCoins": "Pagado desde el fondo de un millón de fundadores. Sin monedas nuevas.",
@@ -202,7 +198,7 @@
   "pointsBonus": "Bonus",
   "pointsTotal": "Total",
   "tickVerified": "Verificado",
-  "tickWallet": "Wallet",
+  "tickWallet": "Cartera",
   "tickAction": "Acción",
   "vestingTimeline": "Cronograma de desbloqueo",
   "vestingWeek": "semana {{w}}",

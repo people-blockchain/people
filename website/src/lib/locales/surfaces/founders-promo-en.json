@@ -22,14 +22,10 @@
   "cardPoints": "Points",
   "hello": [
     "Hello",
-    "Hola",
-    "Olá",
-    "Merhaba",
-    "Xin chào",
-    "你好",
-    "مرحبا",
-    "Bonjour",
-    "Halo"
+    "Hi",
+    "Hey",
+    "Welcome",
+    "Good day"
   ],
   "poolEyebrow": "Season 1 referral pool",
   "poolNoNewCoins": "Paid from the Million Founders pool. No new coins.",

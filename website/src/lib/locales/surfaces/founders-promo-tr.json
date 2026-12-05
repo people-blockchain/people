@@ -21,15 +21,11 @@
   "cardRank": "Erken giriş sırası",
   "cardPoints": "Puan",
   "hello": [
-    "Hello",
-    "Hola",
-    "Olá",
     "Merhaba",
-    "Xin chào",
-    "你好",
-    "مرحبا",
-    "Bonjour",
-    "Halo"
+    "Selam",
+    "İyi günler",
+    "Selamlar",
+    "Hoş geldin"
   ],
   "poolEyebrow": "Sezon 1 yönlendirme havuzu",
   "poolNoNewCoins": "Milyon Kurucu havuzundan ödenir. Yeni coin yok.",

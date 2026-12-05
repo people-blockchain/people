@@ -143,7 +143,7 @@ export function FoundersLandingHero({
                 style={{ ["--d" as string]: `${i * 0.7}s` }}
               >
                 <PersonAvatar index={i} className="h-7 w-7" />
-                {promo.hello[i * 2 % promo.hello.length]}
+                {promo.hello.length ? promo.hello[(i * 2) % promo.hello.length] : ""}
               </span>
             ))}
           </div>

@@ -318,11 +318,11 @@
     },
     {
       "id": "participation-depth",
-      "title": "Participation Power e recompensas",
+      "title": "Poder de participação e recompensas",
       "lead": "Como sua fatia do Community Pool é contada. Números marcados como provisórios ainda podem mudar.",
       "items": [
         {
-          "title": "Participation Power",
+          "title": "Poder de participação",
           "text": "Um peso pessoal que define sua fatia dos pagamentos do Community Pool vindos das taxas de rede em PPL. Você não pode vendê-lo nem transferi-lo."
         },
         {

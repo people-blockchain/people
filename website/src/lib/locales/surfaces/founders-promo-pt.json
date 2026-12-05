@@ -21,15 +21,11 @@
   "cardRank": "Classificação de entrada antecipada",
   "cardPoints": "Pontos",
   "hello": [
-    "Hello",
-    "Hola",
     "Olá",
-    "Merhaba",
-    "Xin chào",
-    "你好",
-    "مرحبا",
-    "Bonjour",
-    "Halo"
+    "Oi",
+    "Bom dia",
+    "Tudo bem",
+    "Saudações"
   ],
   "poolEyebrow": "Pool de referências temporada 1",
   "poolNoNewCoins": "Pago a partir do pool Um milhão de fundadores. Sem moedas novas.",
