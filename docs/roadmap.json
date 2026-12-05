@@ -3,7 +3,7 @@
   "updated": "2026-10-16",
   "statusVocabulary": {
     "done": "готово",
-    "live_on_testnet": "в тестовой сети",
+    "live_on_testnet": "в PEOPLE Mainnet Beta",
     "in_progress": "в работе",
     "proposed_pending_vote": "предложено / ожидает голосования",
     "planned_unapproved": "запланировано (не утверждено)"
@@ -57,7 +57,7 @@
     {
       "id": "community-ai-agent-wallet",
       "status": "live_on_testnet",
-      "evidence": "Testnet: 1 community agent live. CommunityAgentWallet v3 at `0xBEEe27d8d0c7dea625CD58C29FDe9E735b3abE32` (executor `0xF363639474cF4FE1c8a735CeFB444A42621C0Fb8`, guardian = PeopleMultisig `0x8e6AbDC7225621770CAD88345A72F20Ed77e9D03` for instant freeze; admin/limits = protocol timelock, 48h delay). Sliding-window caps: 1 PPL per op, 5 PPL per rolling 24h, 20 PPL per rolling 7 days; recipient whitelist on. Community agent #1 runner (`ops/community-agent/`) proposes small spends every 4h, each emitting `AgentSpend` — visible on `/agents` and in the explorer."
+      "evidence": "Mainnet Beta: 1 community agent live. CommunityAgentWallet v3 at `0xBEEe27d8d0c7dea625CD58C29FDe9E735b3abE32` (executor `0xF363639474cF4FE1c8a735CeFB444A42621C0Fb8`, guardian = PeopleMultisig `0x8e6AbDC7225621770CAD88345A72F20Ed77e9D03` for instant freeze; admin/limits = protocol timelock, 48h delay). Sliding-window caps: 1 PPL per op, 5 PPL per rolling 24h, 20 PPL per rolling 7 days; recipient whitelist on. Community agent #1 runner (`ops/community-agent/`) proposes small spends every 4h, each emitting `AgentSpend` — visible on `/agents` and in the explorer."
     },
     {
       "id": "oz-contract-builder",
@@ -107,7 +107,7 @@
     {
       "id": "lavka-stage1-loyalty-qr",
       "status": "in_progress",
-      "evidence": "B1–B3 + checkout PPL pay + escrow MVP: `/lavka`, LavkaPass/MerchantEscrow/LavkaPayments Solidity, site flows; testnet contract addresses pending deploy workflow."
+      "evidence": "B1–B3 + checkout PPL pay + escrow MVP: `/lavka`, LavkaPass/MerchantEscrow/LavkaPayments Solidity, site flows; Mainnet Beta contract addresses pending deploy workflow."
     },
     {
       "id": "lavka-stage2-cross-tips-ambassador",
@@ -162,7 +162,7 @@
     {
       "id": "mainnet-migration-snapshot-tokenomics",
       "status": "planned_unapproved",
-      "evidence": "Move projects to mainnet via a testnet balance snapshot; each project confirms its tokenomics before migration. Planning only — not implemented."
+      "evidence": "Move projects to mainnet via a Mainnet Beta balance snapshot; each project confirms its tokenomics before migration. Planning only — not implemented."
     },
     {
       "id": "app-builder-audited-templates",
