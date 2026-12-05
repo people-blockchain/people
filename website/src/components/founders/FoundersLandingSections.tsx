@@ -11,10 +11,10 @@ import { showCommunityStats } from "@/lib/show-community-stats";
 const SECTION = "mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-16 lg:px-8";
 
 const BUBBLES = [
-  "left-[4%] top-[6%]",
-  "right-[2%] top-[18%]",
-  "left-[12%] bottom-[22%]",
-  "right-[8%] bottom-[8%]",
+  "left-[4%] top-0",
+  "right-[4%] top-1",
+  "left-[10%] bottom-0",
+  "right-[8%] bottom-1",
 ];
 
 export type MillionCounter = {

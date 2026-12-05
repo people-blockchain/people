@@ -1091,11 +1091,21 @@ html:has([data-testid="buy-page"]) {
 .founders-card-face {
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
+  /* Safari ignores backface-visibility through the <button> wrapper, so the
+     hidden side is also switched off at the flip midpoint. */
+  transition: visibility 0s linear 0.35s;
+}
+.founders-card-inner.is-flipped .founders-card-front {
+  visibility: hidden;
 }
 .founders-card-back {
   position: absolute;
   inset: 0;
   transform: rotateY(180deg);
+  visibility: hidden;
+}
+.founders-card-inner.is-flipped .founders-card-back {
+  visibility: visible;
 }
 .founders-card-sheen {
   background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.28) 45%, transparent 60%);
@@ -1283,7 +1293,8 @@ html:has([data-testid="buy-page"]) {
   .founders-flow-dot {
     display: none;
   }
-  .founders-card-inner {
+  .founders-card-inner,
+  .founders-card-face {
     transition: none;
   }
   .warm-phone-stage,

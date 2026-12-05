@@ -42,11 +42,11 @@ export function FounderCard({
         data-testid="founders-card"
       >
         <div className={`founders-card-inner ${flipped ? "is-flipped" : ""}`}>
-          <div className="founders-card-face relative aspect-[1.586] overflow-hidden rounded-[28px] bg-[linear-gradient(135deg,#0369a1_0%,#4f46e5_55%,#f59e0b_130%)] p-5 text-white shadow-[var(--elev-2)] sm:p-6">
+          <div className="founders-card-face founders-card-front relative flex aspect-[1.586] flex-col overflow-hidden rounded-[28px] bg-[linear-gradient(135deg,#0369a1_0%,#4f46e5_55%,#f59e0b_130%)] p-5 text-white shadow-[var(--elev-2)] sm:p-6">
             <div className="founders-card-sheen pointer-events-none absolute inset-0" aria-hidden="true" />
             <div className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-white/10" aria-hidden="true" />
             <div className="pointer-events-none absolute -bottom-16 -left-6 h-44 w-44 rounded-full bg-amber-300/20" aria-hidden="true" />
-            <div className="relative flex h-full flex-col justify-between">
+            <div className="relative flex min-h-0 flex-1 flex-col justify-between gap-2">
               <div className="flex items-center justify-between gap-3">
                 <PeopleWordmark tone="white" className="h-7" />
                 <span className="rounded-full bg-white/15 px-2.5 py-1 text-[11px] font-medium">{t.cardNetwork}</span>
@@ -58,16 +58,16 @@ export function FounderCard({
                     #{number}
                   </p>
                 ) : (
-                  <p className="mt-1 max-w-[16ch] text-2xl font-bold leading-tight text-white sm:text-3xl" data-testid="founders-card-number">
-                    {t.cardNumberPlaceholder}
+                  <p className="mt-1 max-w-[18ch] text-balance text-xl font-bold leading-tight text-white sm:text-[1.65rem]" data-testid="founders-card-number">
+                    {t.cardNumberPlaceholder.replace(/(\d) (?=\d{3}\b)/g, "$1\u00a0")}
                   </p>
                 )}
               </div>
-              <div className="flex items-end justify-between gap-3 text-xs text-white/85">
-                <span>
+              <div className="flex items-end justify-between gap-3 text-xs leading-snug text-white/85">
+                <span className="min-w-0">
                   {founder ? `${countryFlagEmoji(founder.countryCode)} ${founder.countryName}` : t.eyebrow}
                 </span>
-                <span className="opacity-80">{t.cardFlipHint}</span>
+                <span className="min-w-0 text-end opacity-80">{t.cardFlipHint}</span>
               </div>
             </div>
           </div>
