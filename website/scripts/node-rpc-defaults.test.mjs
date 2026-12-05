@@ -30,7 +30,7 @@ test("built-in public testnet defaults apply when env is unset", async () => {
 
   process.env.NEXT_PUBLIC_CHAIN = "people-node";
   assert.equal(resolvePublicChainId(), DEFAULT_PUBLIC_CHAIN_ID);
-  assert.equal(DEFAULT_PUBLIC_CHAIN_ID, "people-public-testnet-v2-2026-09-30");
+  assert.equal(DEFAULT_PUBLIC_CHAIN_ID, "people-public-Mainnet Beta-v2-2026-09-30");
 
   for (const [key, value] of Object.entries(prev)) {
     if (value === undefined) delete process.env[key];
