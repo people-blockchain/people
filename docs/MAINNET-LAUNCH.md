@@ -191,10 +191,16 @@ already be deployed on Base (closed) so its address can be passed as `BASE_HUB`.
    to bech32 and have two people check it; send a small test tranche first and confirm
    `dist.available()` grew. **Never send PPL to `PplReturnBurn`**: a bank send does not run EVM code
    and that contract has no way to send PPL out, so it would be stuck for good.
-5. **Relayer.** Start `contracts/scripts/sale-delivery-relayer.mjs` with `RELAYER`'s key, Telegram
+5. **Return verifier and cosigner (≥48 h before `open()`).** Queue and execute `queueSetReturnVerifier`
+   and `queueSetReturnCosigner` on the Base hub so both keys are live at least **48 hours** before
+   `open()` (each waits `ADMIN_TIMELOCK`). On Base mainnet, `sellBack` reverts until the cosigner is
+   set.
+6. **Relayer.** Start `contracts/scripts/sale-delivery-relayer.mjs` with `RELAYER`'s key, Telegram
    alerts on, and confirm `preflight ok`.
-6. Site: wallet network config for 97400 and `PEOPLE_MAINNET_RPC_URL`, so sell-back (from Dec 31)
-   can switch wallets to mainnet.
-7. Deploy the second return cosigner (`docs/v2/RETURN-COSIGNER.md`) pointed at the mainnet RPC.
-8. **Last:** the hub owner calls `open()` on Base only after the relayer shows `preflight ok`,
+7. Site: wallet network config for 97400 and `PEOPLE_MAINNET_RPC_URL`. Sell-back on the hub is enabled
+   only after **`HOLD` (30 days)** from each purchase lot; with `open()` on **2026-12-10 00:00 UTC**,
+   the first sell-back for buyers who purchase on day one is about **2027-01-09** (30 days later),
+   not 2026-12-31.
+8. Deploy the second return cosigner (`docs/v2/RETURN-COSIGNER.md`) pointed at the mainnet RPC.
+9. **Last:** the hub owner calls `open()` on Base only after the relayer shows `preflight ok`,
    `dist.available() > 0` and every on-chain check in step 3 has passed.

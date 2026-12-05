@@ -24,6 +24,10 @@
 //   LOW_BALANCE_PPL=100000 alert when the distributor has less PPL available than this
 //   TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID, or ALERT_WEBHOOK_URL (JSON {text}) for alerts
 //   ONCE=1                 run one pass and exit (for tests)
+//   SKIP_FAILED_DELIVERIES=1  optional; default stops at the first `deliver` failure so later buyers
+//                          are not paid out of order. When set, log/alert and continue other purchases
+//                          in the same scan chunk (the failed id stays undelivered until fixed manually
+//                          or the cursor is rewound — it will not retry automatically after the chunk).
 //   ALLOW_TEST_CHAIN=1     allow chain 97401 (rehearsal only). With PEOPLE RPC = 97401 and a Base
 //                          chain other than 8453 it also skips the hub PEOPLE_CHAIN_ID check (the hub
 //                          constant is 97400), with a loud warning, so a Base Sepolia hub can be paired
@@ -31,7 +35,11 @@
 
 import { createPublicClient, createWalletClient, defineChain, http, parseAbi, parseAbiItem, encodeAbiParameters, keccak256, formatEther, parseEther, getAddress } from "viem";
 import { privateKeyToAccount } from "viem/accounts";
-import { PEOPLE_TESTNET_CHAIN_ID, checkHubPeopleChain } from "./sale-delivery-relayer-checks.mjs";
+import {
+  PEOPLE_TESTNET_CHAIN_ID,
+  checkHubPeopleChain,
+  shouldStopOnDeliverFailure,
+} from "./sale-delivery-relayer-checks.mjs";
 
 function env(name, fallback) {
   const v = process.env[name];
@@ -56,6 +64,7 @@ const cfg = {
   lowBalance: parseEther(env("LOW_BALANCE_PPL", "100000")),
   once: env("ONCE", "") === "1",
   allowTestChain: env("ALLOW_TEST_CHAIN", "") === "1",
+  skipFailedDeliveries: env("SKIP_FAILED_DELIVERIES", "") === "1",
 };
 
 const hubAbi = parseAbi([
@@ -165,7 +174,16 @@ async function pass(baseChain, peopleChain) {
         paid++;
         log("delivered", { baseTx: l.transactionHash, logIndex: l.logIndex, recipient, ppl: formatEther(pplOut), peopleTx: hash });
       } catch (e) {
-        await alert(`cannot pay ${l.transactionHash}#${l.logIndex} (${formatEther(pplOut)} PPL to ${recipient}): ${String(e?.shortMessage || e?.message || e).slice(0, 200)}`);
+        const msg = `cannot pay ${l.transactionHash}#${l.logIndex} (${formatEther(pplOut)} PPL to ${recipient}): ${String(e?.shortMessage || e?.message || e).slice(0, 200)}`;
+        await alert(msg);
+        if (!shouldStopOnDeliverFailure(cfg.skipFailedDeliveries)) {
+          log("skipped failed delivery (SKIP_FAILED_DELIVERIES)", {
+            baseTx: l.transactionHash,
+            logIndex: l.logIndex,
+            recipient,
+          });
+          continue;
+        }
         return { paid, skipped, stopped: "error" };
       }
     }

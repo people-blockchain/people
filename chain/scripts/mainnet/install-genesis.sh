@@ -3,18 +3,22 @@
 # coordinator's sha256, sets the peers and installs a systemd unit. CometBFT itself waits until
 # genesis_time before producing block 1, so nodes can be started early.
 #
-#   GENESIS=/path/genesis.json GENESIS_SHA256=<published> PEERS="id@ip:26656,..." \
+#   GENESIS=/path/genesis.json GENESIS_SHA256=<published> PEOPLED_SHA256=<published> \
+#     PEERS="id@ip:26656,..." \
 #     [NODE_HOME=/var/lib/peopled] [ROLE=validator|rpc] sudo -E bash install-genesis.sh
 source "$(dirname "${BASH_SOURCE[0]}")/common.sh"
 
 GENESIS="${GENESIS:?path to final genesis.json}"
 WANT_SHA="${GENESIS_SHA256:?sha256 published by the coordinator}"
+WANT_PEOPLED_SHA="${PEOPLED_SHA256:?sha256 of the peopled binary published by the coordinator}"
 PEERS="${PEERS:?comma-separated node_id@ip:26656 of the other genesis validators}"
 NODE_HOME="${NODE_HOME:-/var/lib/peopled}"
 ROLE="${ROLE:-validator}"
 RUN_USER="${RUN_USER:-peopled}"
 
 [[ "$(sha256_of "$GENESIS")" == "$WANT_SHA" ]] || { echo "genesis sha256 mismatch: refuse to install" >&2; exit 1; }
+[[ -x "$PEOPLED" ]] || { echo "peopled not executable at $PEOPLED" >&2; exit 1; }
+[[ "$(sha256_of "$PEOPLED")" == "$WANT_PEOPLED_SHA" ]] || { echo "peopled sha256 mismatch: refuse to install" >&2; exit 1; }
 [[ "$(jq -r .chain_id "$GENESIS")" == "$CHAIN_ID" ]] || { echo "genesis is not $CHAIN_ID" >&2; exit 1; }
 
 if [[ "$ROLE" == "rpc" && ! -f "$NODE_HOME/config/config.toml" ]]; then

@@ -3,8 +3,9 @@ import { test } from "node:test";
 import { encodeAbiParameters, encodeEventTopics } from "viem";
 import {
   BASE_CHAIN_ID,
-  BASE_PPL_CURVE_HUB_ADDRESS,
-  PPL_CURVE_HUB_EVENTS_ABI,
+  BASE_CIRCLE_USDC_ADDRESS,
+  PPL_CURVE_HUB_V1_EVENTS_ABI,
+  PPL_CURVE_HUB_V2_EVENTS_ABI,
   decodePplCurveHubLog,
   fetchCurveHubEventsFromRpc,
   matchBuyerAttribution,
@@ -12,6 +13,9 @@ import {
   type AttributionDirectory,
   type RawEvmLog,
 } from "./bought-matcher.ts";
+
+const V1_TEST_HUB = "0x84388772788b7a383dc2a0bdcd655d15a8279dc8";
+const V2_TEST_HUB = "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa";
 import { MICRO_PER_UNIT } from "./commission.ts";
 
 const ZERO = BigInt(0);
@@ -34,7 +38,7 @@ function makeBoughtLog(params: {
   const buyer = params.buyer ?? BUYER_WALLET;
   const token = params.token ?? USDC_TOKEN;
   const topics = encodeEventTopics({
-    abi: [PPL_CURVE_HUB_EVENTS_ABI[0]],
+    abi: [PPL_CURVE_HUB_V1_EVENTS_ABI[0]],
     eventName: "Bought",
     args: { buyer, token },
   }) as `0x${string}`[];
@@ -47,7 +51,7 @@ function makeBoughtLog(params: {
     [params.usdIn, params.pplOut, params.soldAfter ?? params.pplOut],
   );
   return {
-    address: BASE_PPL_CURVE_HUB_ADDRESS,
+    address: V1_TEST_HUB,
     topics,
     data,
     blockNumber: params.blockNumber ?? 100,
@@ -74,7 +78,7 @@ function makeSoldLog(params: {
   const seller = params.seller ?? BUYER_WALLET;
   const token = params.token ?? USDC_TOKEN;
   const topics = encodeEventTopics({
-    abi: [PPL_CURVE_HUB_EVENTS_ABI[2]],
+    abi: [PPL_CURVE_HUB_V1_EVENTS_ABI[2]],
     eventName: "Sold",
     args: { seller, token },
   }) as `0x${string}`[];
@@ -88,7 +92,7 @@ function makeSoldLog(params: {
     [params.pplIn, params.grossUsd, params.feeUsd ?? ZERO, params.soldAfter ?? ZERO],
   );
   return {
-    address: BASE_PPL_CURVE_HUB_ADDRESS,
+    address: V1_TEST_HUB,
     topics,
     data,
     blockNumber: params.blockNumber ?? 110,
@@ -159,15 +163,15 @@ function makeTestDirectory(): AttributionDirectory {
   };
 }
 
-test("decodePplCurveHubLog decodes Bought and Sold logs from Base PplCurveHub", () => {
+test("decodePplCurveHubLog decodes v1 Bought and Sold logs", () => {
   const boughtLog = makeBoughtLog({
     usdIn: BigInt(500) * MICRO_PER_UNIT,
     pplOut: BigInt(100_000) * MICRO_PER_UNIT,
   });
-  const decodedBuy = decodePplCurveHubLog(boughtLog);
+  const decodedBuy = decodePplCurveHubLog(boughtLog, { hubVersion: "v1" });
   assert.ok(decodedBuy);
   assert.equal(decodedBuy.chainId, BASE_CHAIN_ID);
-  assert.equal(decodedBuy.contractAddress, BASE_PPL_CURVE_HUB_ADDRESS);
+  assert.equal(decodedBuy.contractAddress, V1_TEST_HUB);
   assert.equal(decodedBuy.eventKind, "buy");
   assert.equal(decodedBuy.buyerAddress, BUYER_WALLET);
   assert.equal(decodedBuy.usdMicro, BigInt(500) * MICRO_PER_UNIT);
@@ -177,7 +181,7 @@ test("decodePplCurveHubLog decodes Bought and Sold logs from Base PplCurveHub", 
     pplIn: BigInt(40_000) * MICRO_PER_UNIT,
     grossUsd: BigInt(200) * MICRO_PER_UNIT,
   });
-  const decodedSell = decodePplCurveHubLog(soldLog);
+  const decodedSell = decodePplCurveHubLog(soldLog, { hubVersion: "v1" });
   assert.ok(decodedSell);
   assert.equal(decodedSell.eventKind, "sell");
   assert.equal(decodedSell.buyerAddress, BUYER_WALLET);
@@ -225,6 +229,7 @@ test("processCurveHubEventsBatch enforces confirmations, idempotency, reorg void
       blockHash: "0xblock100_v1",
       txHash: "0xtx_buy_100",
     }),
+    { hubVersion: "v1" },
   )!;
 
   // 1. Head block 103 (< 5 confirmations): skipped as unconfirmed
@@ -273,6 +278,7 @@ test("processCurveHubEventsBatch enforces confirmations, idempotency, reorg void
       blockHash: "0xblock105",
       txHash: "0xtx_sell_105",
     }),
+    { hubVersion: "v1" },
   )!;
   const afterSell = processCurveHubEventsBatch({
     headBlockNumber: 112,
@@ -318,6 +324,7 @@ test("anti-abuse voids self-referral and wallet cluster abuse", () => {
       blockNumber: 100,
       txHash: "0xtx_self",
     }),
+    { hubVersion: "v1" },
   )!;
 
   const resSelf = processCurveHubEventsBatch({
@@ -340,6 +347,8 @@ test("fetchCurveHubEventsFromRpc uses injectable mock RPC without network access
     blockNumber: 200,
   });
   const { headBlockNumber, events } = await fetchCurveHubEventsFromRpc({
+    contractAddress: V1_TEST_HUB,
+    hubVersion: "v1",
     fromBlock: 190,
     toBlock: 205,
     rpc: async (method) => {
@@ -351,4 +360,39 @@ test("fetchCurveHubEventsFromRpc uses injectable mock RPC without network access
   assert.equal(headBlockNumber, 210);
   assert.equal(events.length, 1);
   assert.equal(events[0].usdMicro, BigInt(250) * MICRO_PER_UNIT);
+});
+
+test("decodePplCurveHubLog decodes v2 Bought and SoldBack logs", () => {
+  const topics = encodeEventTopics({
+    abi: [PPL_CURVE_HUB_V2_EVENTS_ABI[0]],
+    eventName: "Bought",
+    args: {
+      buyer: BUYER_WALLET,
+      recipient: BUYER_WALLET,
+      referrer: "0x0000000000000000000000000000000000000000",
+    },
+  }) as `0x${string}`[];
+  const data = encodeAbiParameters(
+    [
+      { name: "usdcIn", type: "uint256" },
+      { name: "toReserve", type: "uint256" },
+      { name: "pplOut", type: "uint256" },
+      { name: "lotId", type: "uint256" },
+    ],
+    [BigInt(1_000_000), BigInt(500_000), BigInt(10) ** BigInt(18), BigInt(7)],
+  );
+  const boughtLog: RawEvmLog = {
+    address: V2_TEST_HUB,
+    topics,
+    data,
+    blockNumber: 100,
+    blockHash: "0xblock100",
+    transactionHash: "0xtx_v2_buy",
+    logIndex: 0,
+  };
+  const decoded = decodePplCurveHubLog(boughtLog, { hubVersion: "v2" });
+  assert.ok(decoded);
+  assert.equal(decoded.tokenAddress, BASE_CIRCLE_USDC_ADDRESS);
+  assert.equal(decoded.usdMicro, BigInt(1_000_000));
+  assert.equal(decoded.pplMicro, BigInt(1_000_000));
 });

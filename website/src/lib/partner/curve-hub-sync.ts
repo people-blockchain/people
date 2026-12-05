@@ -15,7 +15,6 @@ import {
 } from "@/db/schema";
 import {
   BASE_CHAIN_ID,
-  BASE_PPL_CURVE_HUB_ADDRESS,
   MIN_BASE_CONFIRMATIONS,
   REORG_LOOKBACK_BLOCKS,
   fetchCurveHubEventsFromRpc,
@@ -24,6 +23,7 @@ import {
   type JsonRpcTransport,
   type StoredPurchaseRecord,
 } from "./bought-matcher";
+import { resolvePartnerHubConfig } from "./hub-config.ts";
 import {
   evaluateHoldMaturity,
   loadKolTierConfig,
@@ -31,7 +31,6 @@ import {
   type MutableCommissionRow,
 } from "./commission";
 
-const CONTRACT = BASE_PPL_CURVE_HUB_ADDRESS.toLowerCase();
 const SCAN_CHUNK = 2_000;
 
 function microFromDb(value: string | null | undefined): bigint {
@@ -189,6 +188,7 @@ async function loadPriorVolumeByUser(): Promise<Map<string, bigint>> {
 }
 
 async function persistSyncResults(input: {
+  contractAddress: string;
   headBlockNumber: number;
   headBlockHash: string | null;
   existingCommissionIds: Set<string>;
@@ -289,7 +289,7 @@ async function persistSyncResults(input: {
     .insert(saleChainCursors)
     .values({
       chainId: BASE_CHAIN_ID,
-      contractAddress: CONTRACT,
+      contractAddress: input.contractAddress.toLowerCase(),
       lastScannedBlock: input.headBlockNumber,
       lastBlockHash: input.headBlockHash,
       updatedAt: input.now,
@@ -375,6 +375,9 @@ export async function runCurveHubReferralSync(input?: {
     });
 
   const now = input?.now ?? new Date();
+  const hub = resolvePartnerHubConfig();
+  if (!hub) return { ok: false, reason: "hub_not_configured" };
+  const contractAddress = hub.address.toLowerCase();
   const db = await getDbReady();
 
   const [cursorRow] = await db
@@ -383,7 +386,7 @@ export async function runCurveHubReferralSync(input?: {
     .where(
       and(
         eq(saleChainCursors.chainId, BASE_CHAIN_ID),
-        eq(saleChainCursors.contractAddress, CONTRACT),
+        eq(saleChainCursors.contractAddress, contractAddress),
       ),
     )
     .limit(1);
@@ -403,7 +406,8 @@ export async function runCurveHubReferralSync(input?: {
     const end = Math.min(headBlockNumber, start + SCAN_CHUNK);
     const chunk = await fetchCurveHubEventsFromRpc({
       rpc,
-      contractAddress: CONTRACT,
+      contractAddress,
+      hubVersion: hub.version,
       fromBlock: start,
       toBlock: end,
     });
@@ -417,7 +421,7 @@ export async function runCurveHubReferralSync(input?: {
     .where(
       and(
         eq(salePurchases.chainId, BASE_CHAIN_ID),
-        eq(salePurchases.contractAddress, CONTRACT),
+        eq(salePurchases.contractAddress, contractAddress),
         gte(salePurchases.blockNumber, minBlock),
       ),
     );
@@ -456,6 +460,7 @@ export async function runCurveHubReferralSync(input?: {
   });
 
   await persistSyncResults({
+    contractAddress,
     headBlockNumber,
     headBlockHash: headBlockHashHex?.hash?.toLowerCase() ?? null,
     existingCommissionIds,

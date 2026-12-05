@@ -1,13 +1,11 @@
 /**
- * Off-chain PplCurveHub (`0x84388772788B7a383Dc2a0bDCd655D15A8279DC8` on Base) `Bought` and `Sold`
- * event decoder, buyer-wallet attribution waterfall, confirmation & reorg guard, anti-abuse
- * detector (self-referral + wallet clustering), and idempotent ledger processor.
- *
- * PplCurveHub on Base has no on-chain `referrer` parameter; attribution is performed off-chain
- * by matching the `Bought` event's buyer wallet against attributed users.
+ * Off-chain PplCurveHub / PplCurveHubV2 `Bought` and sell-back event decoder, buyer-wallet
+ * attribution waterfall, confirmation & reorg guard, anti-abuse detector, and idempotent ledger
+ * processor. Hub address and ABI version come from `resolvePartnerHubConfig` (v2 preferred).
  */
 
 import { decodeEventLog, encodeEventTopics, parseAbi } from "viem";
+import type { PartnerHubVersion } from "./hub-config.ts";
 import {
   applySellBackClawback,
   calculatePurchaseCommission,
@@ -22,7 +20,8 @@ const WEI_TO_MICRO_DIVISOR = BigInt("1000000000000");
 const WEI_AUTO_THRESHOLD = BigInt("1000000000000000");
 
 export const BASE_CHAIN_ID = 8453;
-export const BASE_PPL_CURVE_HUB_ADDRESS = "0x84388772788b7a383dc2a0bdcd655d15a8279dc8";
+/** Circle USDC on Base (informational `tokenAddress` for v2 `Bought` logs). */
+export const BASE_CIRCLE_USDC_ADDRESS = "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913";
 
 /** Minimum block confirmations on Base before booking commissions. */
 export const MIN_BASE_CONFIRMATIONS = 5;
@@ -33,11 +32,19 @@ export const REORG_LOOKBACK_BLOCKS = 64;
 /** Maximum distinct buyer wallets allowed from a single device+IP slot under one referrer before cluster flag. */
 export const WALLET_CLUSTER_MAX_WALLETS_PER_DEVICE = 3;
 
-export const PPL_CURVE_HUB_EVENTS_ABI = parseAbi([
+export const PPL_CURVE_HUB_V1_EVENTS_ABI = parseAbi([
   "event Bought(address indexed buyer, address indexed token, uint256 usdIn, uint256 pplOut, uint256 soldAfter)",
   "event Bought(address indexed buyer, address indexed beneficiary, address token, uint256 usdIn, uint256 pplOut, uint256 soldAfter)",
   "event Sold(address indexed seller, address indexed token, uint256 pplIn, uint256 grossUsd, uint256 feeUsd, uint256 soldAfter)",
 ]);
+
+export const PPL_CURVE_HUB_V2_EVENTS_ABI = parseAbi([
+  "event Bought(address indexed buyer, address indexed recipient, address indexed referrer, uint256 usdcIn, uint256 toReserve, uint256 pplOut, uint256 lotId)",
+  "event SoldBack(address indexed holder, uint256 pplIn, uint256 grossUsd6, uint256 feeUsd6, uint256 payoutUsd6)",
+]);
+
+/** @deprecated Use version-specific ABIs. */
+export const PPL_CURVE_HUB_EVENTS_ABI = PPL_CURVE_HUB_V1_EVENTS_ABI;
 
 export type RawEvmLog = {
   address: string;
@@ -97,31 +104,99 @@ export function normalizeToMicroUnits(rawAmount: bigint, decimals: 6 | 18 | "aut
  * Decodes a raw EVM log from `PplCurveHub` into a normalized `DecodedCurveHubEvent`, or returns `null`
  * if the log is not a recognized `Bought` or `Sold` event.
  */
+function decodeWithAbi(
+  log: RawEvmLog,
+  abi: typeof PPL_CURVE_HUB_V1_EVENTS_ABI | typeof PPL_CURVE_HUB_V2_EVENTS_ABI,
+) {
+  return decodeEventLog({
+    abi,
+    data: log.data,
+    topics: log.topics as [`0x${string}`, ...`0x${string}`[]],
+  });
+}
+
 export function decodePplCurveHubLog(
   log: RawEvmLog,
-  options: { chainId?: number; defaultTimestamp?: Date; amountDecimals?: 6 | 18 | "auto" } = {},
+  options: {
+    chainId?: number;
+    defaultTimestamp?: Date;
+    amountDecimals?: 6 | 18 | "auto";
+    hubVersion?: PartnerHubVersion;
+  } = {},
 ): DecodedCurveHubEvent | null {
   if (!log.topics || log.topics.length === 0) return null;
-  try {
-    const decoded = decodeEventLog({
-      abi: PPL_CURVE_HUB_EVENTS_ABI,
-      data: log.data,
-      topics: log.topics as [`0x${string}`, ...`0x${string}`[]],
-    });
+  const hubVersion = options.hubVersion ?? "v2";
+  const decimals = options.amountDecimals ?? "auto";
+  const chainId = options.chainId ?? BASE_CHAIN_ID;
+  const contractAddress = log.address.trim().toLowerCase();
+  const txHash = log.transactionHash.trim().toLowerCase();
+  const logIndex = toLogIndex(log.logIndex);
+  const blockNumber = toBlockNumber(log.blockNumber);
+  const blockHash = log.blockHash.trim().toLowerCase();
+  const blockTimestamp =
+    log.blockTimestamp instanceof Date
+      ? log.blockTimestamp
+      : typeof log.blockTimestamp === "number"
+        ? new Date(log.blockTimestamp)
+        : (options.defaultTimestamp ?? new Date(0));
 
-    const chainId = options.chainId ?? BASE_CHAIN_ID;
-    const contractAddress = log.address.trim().toLowerCase();
-    const txHash = log.transactionHash.trim().toLowerCase();
-    const logIndex = toLogIndex(log.logIndex);
-    const blockNumber = toBlockNumber(log.blockNumber);
-    const blockHash = log.blockHash.trim().toLowerCase();
-    const blockTimestamp =
-      log.blockTimestamp instanceof Date
-        ? log.blockTimestamp
-        : typeof log.blockTimestamp === "number"
-          ? new Date(log.blockTimestamp)
-          : (options.defaultTimestamp ?? new Date(0));
-    const decimals = options.amountDecimals ?? "auto";
+  if (hubVersion === "v2") {
+    try {
+      const decoded = decodeWithAbi(log, PPL_CURVE_HUB_V2_EVENTS_ABI);
+      if (decoded.eventName === "Bought") {
+        const args = decoded.args as Record<string, unknown>;
+        const buyer = String(args.buyer ?? "").toLowerCase();
+        const beneficiary = String(args.recipient ?? args.buyer ?? "").toLowerCase();
+        const usdMicro = normalizeToMicroUnits(BigInt((args.usdcIn as bigint) ?? ZERO), 6);
+        const pplMicro = normalizeToMicroUnits(BigInt((args.pplOut as bigint) ?? ZERO), decimals);
+        const lotId = BigInt((args.lotId as bigint) ?? ZERO);
+        return {
+          chainId,
+          contractAddress,
+          txHash,
+          logIndex,
+          blockNumber,
+          blockHash,
+          blockTimestamp,
+          eventKind: "buy",
+          buyerAddress: buyer,
+          beneficiaryAddress: beneficiary,
+          tokenAddress: BASE_CIRCLE_USDC_ADDRESS,
+          usdMicro,
+          pplMicro,
+          soldAfterMicro: lotId,
+        };
+      }
+      if (decoded.eventName === "SoldBack") {
+        const args = decoded.args as Record<string, unknown>;
+        const seller = String(args.holder ?? "").toLowerCase();
+        const pplMicro = normalizeToMicroUnits(BigInt((args.pplIn as bigint) ?? ZERO), decimals);
+        const usdMicro = normalizeToMicroUnits(BigInt((args.grossUsd6 as bigint) ?? ZERO), 6);
+        return {
+          chainId,
+          contractAddress,
+          txHash,
+          logIndex,
+          blockNumber,
+          blockHash,
+          blockTimestamp,
+          eventKind: "sell",
+          buyerAddress: seller,
+          beneficiaryAddress: seller,
+          tokenAddress: BASE_CIRCLE_USDC_ADDRESS,
+          usdMicro,
+          pplMicro,
+          soldAfterMicro: ZERO,
+        };
+      }
+    } catch {
+      return null;
+    }
+    return null;
+  }
+
+  try {
+    const decoded = decodeWithAbi(log, PPL_CURVE_HUB_V1_EVENTS_ABI);
 
     if (decoded.eventName === "Bought") {
       const args = decoded.args as Record<string, unknown>;
@@ -183,18 +258,29 @@ export function decodePplCurveHubLog(
   }
 }
 
-/** Helper for building encoded `Bought`/`Sold` topics in tests and RPC filters. */
-export function getPplCurveHubEventTopics(): `0x${string}`[] {
+/** Helper for building encoded hub event topics in tests and RPC filters. */
+export function getPplCurveHubEventTopics(hubVersion: PartnerHubVersion = "v2"): `0x${string}`[] {
+  if (hubVersion === "v2") {
+    const bought = encodeEventTopics({
+      abi: [PPL_CURVE_HUB_V2_EVENTS_ABI[0]],
+      eventName: "Bought",
+    })[0];
+    const soldBack = encodeEventTopics({
+      abi: [PPL_CURVE_HUB_V2_EVENTS_ABI[1]],
+      eventName: "SoldBack",
+    })[0];
+    return [bought, soldBack].filter((t): t is `0x${string}` => Boolean(t));
+  }
   const bought1 = encodeEventTopics({
-    abi: [PPL_CURVE_HUB_EVENTS_ABI[0]],
+    abi: [PPL_CURVE_HUB_V1_EVENTS_ABI[0]],
     eventName: "Bought",
   })[0];
   const bought2 = encodeEventTopics({
-    abi: [PPL_CURVE_HUB_EVENTS_ABI[1]],
+    abi: [PPL_CURVE_HUB_V1_EVENTS_ABI[1]],
     eventName: "Bought",
   })[0];
   const sold = encodeEventTopics({
-    abi: [PPL_CURVE_HUB_EVENTS_ABI[2]],
+    abi: [PPL_CURVE_HUB_V1_EVENTS_ABI[2]],
     eventName: "Sold",
   })[0];
   return [bought1, bought2, sold].filter((t): t is `0x${string}` => Boolean(t));
@@ -676,13 +762,15 @@ export type JsonRpcTransport = (method: string, params: unknown[]) => Promise<un
  */
 export async function fetchCurveHubEventsFromRpc(input: {
   rpc: JsonRpcTransport;
-  contractAddress?: string;
+  contractAddress: string;
+  hubVersion?: PartnerHubVersion;
   fromBlock: number;
   toBlock: number;
   chainId?: number;
   defaultTimestamp?: Date;
 }): Promise<{ headBlockNumber: number; events: DecodedCurveHubEvent[] }> {
-  const contractAddress = (input.contractAddress ?? BASE_PPL_CURVE_HUB_ADDRESS).toLowerCase();
+  const contractAddress = input.contractAddress.trim().toLowerCase();
+  const hubVersion = input.hubVersion ?? "v2";
   const hexBlock = (await input.rpc("eth_blockNumber", [])) as `0x${string}`;
   const headBlockNumber = Number(BigInt(hexBlock));
 
@@ -690,7 +778,7 @@ export async function fetchCurveHubEventsFromRpc(input: {
     return { headBlockNumber, events: [] };
   }
 
-  const topics = getPplCurveHubEventTopics();
+  const topics = getPplCurveHubEventTopics(hubVersion);
   const rawLogs = (await input.rpc("eth_getLogs", [
     {
       address: contractAddress,
@@ -705,6 +793,7 @@ export async function fetchCurveHubEventsFromRpc(input: {
     const decoded = decodePplCurveHubLog(log, {
       chainId: input.chainId ?? BASE_CHAIN_ID,
       defaultTimestamp: input.defaultTimestamp,
+      hubVersion,
     });
     if (decoded) events.push(decoded);
   }

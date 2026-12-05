@@ -4,6 +4,11 @@
 export const PEOPLE_TESTNET_CHAIN_ID = 97401;
 export const BASE_MAINNET_CHAIN_ID = 8453;
 
+/** Default: halt the pass on the first failed `deliver`. `SKIP_FAILED_DELIVERIES=1` continues. */
+export function shouldStopOnDeliverFailure(skipFailedDeliveries) {
+  return !skipFailedDeliveries;
+}
+
 /**
  * Checks that the Base hub was built for the PEOPLE chain the relayer delivers on.
  *

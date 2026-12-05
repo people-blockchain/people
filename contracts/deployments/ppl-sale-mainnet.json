@@ -40,6 +40,10 @@
     },
     "8453": {
       "name": "Base",
+      "v2": {
+        "saleContract": "",
+        "note": "PplCurveHubV2 on Base; fill after owner-approved deploy. Preferred for partner sync and delivery."
+      },
       "saleContract": "0x84388772788B7a383Dc2a0bDCd655D15A8279DC8",
       "usdt": {
         "address": "",

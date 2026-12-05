@@ -2,11 +2,9 @@ import assert from "node:assert/strict";
 import { before, test } from "node:test";
 import { register } from "node:module";
 import { eq } from "drizzle-orm";
-import {
-  BASE_CHAIN_ID,
-  BASE_PPL_CURVE_HUB_ADDRESS,
-  type JsonRpcTransport,
-} from "./bought-matcher.ts";
+import { BASE_CHAIN_ID, type JsonRpcTransport } from "./bought-matcher.ts";
+
+const V2_TEST_HUB = "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb";
 
 register("../../../scripts/fixtures/referral-db-loader.mjs", import.meta.url);
 
@@ -15,6 +13,7 @@ let schema: typeof import("@/db/schema");
 let runCurveHubReferralSync: typeof import("./curve-hub-sync.ts")["runCurveHubReferralSync"];
 
 before(async () => {
+  process.env.NEXT_PUBLIC_PPL_V2_HUB_ADDRESS = V2_TEST_HUB;
   const pglite = await import("../../../scripts/fixtures/referral-pglite-db.mjs");
   globalThis.__getDb = pglite.getDbReady;
   db = await pglite.getDbReady();
@@ -69,7 +68,7 @@ test("runCurveHubReferralSync is idempotent with mock RPC (no live network)", as
     .from(schema.saleChainCursors)
     .where(eq(schema.saleChainCursors.chainId, BASE_CHAIN_ID));
   assert.ok(cursor);
-  assert.equal(cursor.contractAddress, BASE_PPL_CURVE_HUB_ADDRESS.toLowerCase());
+  assert.equal(cursor.contractAddress, V2_TEST_HUB.toLowerCase());
   assert.equal(cursor.lastScannedBlock, blockNumber);
 
   const second = await runCurveHubReferralSync({ rpc, now: new Date() });

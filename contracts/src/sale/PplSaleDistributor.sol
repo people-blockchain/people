@@ -39,6 +39,8 @@ interface IPplReturnBurnCredit {
 contract PplSaleDistributor is Ownable, ReentrancyGuard {
     uint256 public constant ADMIN_TIMELOCK = 48 hours;
     uint256 public constant GRACE_PERIOD = 14 days;
+    /// @dev Gas forwarded on native PPL push; returndata is not copied (return-bomb safe).
+    uint256 public constant PAYOUT_GAS = 100_000;
 
     /// @notice PplReturnBurn on this chain; this contract must be its `purchaseReporter`.
     IPplReturnBurnCredit public immutable returnBurn;
@@ -127,7 +129,7 @@ contract PplSaleDistributor is Ownable, ReentrancyGuard {
         delivered[purchaseId] = true;
         totalDelivered += amount;
         returnBurn.creditHubPurchase(recipient, amount);
-        (bool sent,) = recipient.call{value: amount}("");
+        bool sent = _sendNative(recipient, amount);
         if (!sent) {
             owed[recipient] += amount;
             totalOwed += amount;
@@ -142,8 +144,7 @@ contract PplSaleDistributor is Ownable, ReentrancyGuard {
         if (amount == 0) revert ZeroAmount();
         owed[msg.sender] = 0;
         totalOwed -= amount;
-        (bool ok,) = to.call{value: amount}("");
-        if (!ok) revert TransferFailed();
+        if (!_sendNative(to, amount)) revert TransferFailed();
         emit Claimed(msg.sender, to, amount);
     }
 
@@ -189,5 +190,13 @@ contract PplSaleDistributor is Ownable, ReentrancyGuard {
 
     function renounceOwnership() public pure override {
         revert RenounceDisabled();
+    }
+
+    /// @dev Native transfer without copying returndata (see `MerchantEscrow._pay`).
+    function _sendNative(address to, uint256 amount) private returns (bool ok) {
+        if (amount == 0) return true;
+        assembly ("memory-safe") {
+            ok := call(PAYOUT_GAS, to, amount, 0, 0, 0, 0)
+        }
     }
 }

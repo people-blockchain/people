@@ -15,6 +15,18 @@ contract RejectsPpl {
     }
 }
 
+/// @dev Returns a large returndata buffer; must not OOG `deliver` when returndata is not copied.
+contract ReturnBomb {
+    receive() external payable {
+        assembly ("memory-safe") {
+            let ptr := mload(0x40)
+            let end := add(ptr, 0x8000)
+            mstore(0x40, end)
+            return(ptr, 0x8000)
+        }
+    }
+}
+
 contract Reenterer {
     PplSaleDistributor public d;
 
@@ -110,6 +122,15 @@ contract PplSaleDistributorTest is Test {
         vm.prank(relayer);
         vm.expectRevert(PplSaleDistributor.InsufficientPpl.selector);
         dist.deliver(_id(1), buyer, 5_000_001 ether);
+    }
+
+    function test_returnBombRecipientReceivesPplWithoutRevertingDeliver() public {
+        ReturnBomb bomb = new ReturnBomb();
+        vm.prank(relayer);
+        dist.deliver(_id(9), address(bomb), 5 ether);
+        assertTrue(dist.delivered(_id(9)));
+        assertEq(dist.owed(address(bomb)), 0);
+        assertEq(address(bomb).balance, 5 ether);
     }
 
     function test_rejectingRecipientGetsOwedAndClaims() public {
