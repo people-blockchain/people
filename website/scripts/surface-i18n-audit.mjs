@@ -33,6 +33,7 @@ const CYRILLIC = /[Ѐ-ӿ]/;
 /** Path suffixes (dot paths) that may stay identical to EN — brands, placeholders, loanwords. */
 export const IDENTICAL_PATH_SUFFIXES = new Set([
   "networkBadge",
+  "testnet",
   "colId",
   "faqEyebrow",
   "nftEyebrow",
