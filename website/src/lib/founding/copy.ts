@@ -101,8 +101,8 @@ const EN_COPY: FoundingCopy = {
   stickyBar: {
     badge: "Founding 1,000 Vault",
     messageFull:
-      "PEOPLE Mainnet Beta · Opens Dec 10 · Founding 1,000 Vault sealed until 1,000 wallets lock in",
-    messageCompact: "PEOPLE Mainnet Beta · Dec 10 · Founding 1,000 Vault sealed until 1,000 wallets lock in",
+      "PEOPLE Mainnet Beta · Dec 10 · first-1,000 list hidden until 1,000 wallets lock in; winners are then picked from it",
+    messageCompact: "PEOPLE Mainnet Beta · Dec 10 · first-1,000 list hidden until 1,000 wallets lock in; winners are then picked from it",
     messageMobile: "Founding 1,000 Vault · Dec 10",
     cta: "Claim Seat (60s)",
     ctaShort: "Claim Seat",
@@ -155,7 +155,7 @@ const EN_COPY: FoundingCopy = {
     lead: "Enter the Founding 1,000 Bounty Draw for bonus PPL from the Season 1 pool and unlock your 7% USDC referral link from the first purchase.",
     rewardNote: "Bounty pool reward, not financial yield.",
     sealedFraming:
-      "Roster & order stay sealed until 1,000 verified wallets lock in — unlocking transfers and the Founding 1,000 PPL Bounty Draw.",
+      "The list and order are hidden until 1,000 verified wallets lock in. After that the Bounty Draw winners are picked from the whole list.",
     primaryTgCta: "Verify in Telegram (20s)",
     primaryTgSub: "Instant cold-start via @PeopleVerifyBot — no wallet needed for Step 1 (1 phone = 1 human).",
     orDivider: "or join the email waitlist",
@@ -173,7 +173,7 @@ const EN_COPY: FoundingCopy = {
   progress: {
     badgePrefix: "Founder",
     title: "Founding 1,000 Verification Progress",
-    sealedNote: "Roster & order stay sealed until 1,000 verified wallets lock in.",
+    sealedNote: "The list and order are hidden until 1,000 verified wallets lock in; winners are then picked from the whole list.",
     step1Title: "Step 1 · Telegram Verify (20s, no wallet)",
     step1Status: "Pending in Founding 1,000",
     step1Detail: "Instant 7% USDC referral link (no minimum volume) + Season 1 points.",
@@ -227,8 +227,8 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Хранилище первой тысячи",
       messageFull:
-        "PEOPLE Mainnet Beta · 10 дек · список первой тысячи скрыт, пока не зафиксируются 1 000 кошельков",
-      messageCompact: "PEOPLE Mainnet Beta · 10 дек · список первой тысячи скрыт до 1 000 кошельков",
+        "PEOPLE Mainnet Beta · 10 дек · список первой тысячи скрыт, пока не зафиксируются 1 000 кошельков; победителей выберут из него",
+      messageCompact: "PEOPLE Mainnet Beta · 10 дек · список первой тысячи скрыт, пока не зафиксируются 1 000 кошельков; победителей выберут из него",
       messageMobile: "Хранилище первой тысячи · 10 дек",
       cta: "Занять место (60 с)",
       ctaShort: "Занять место",
@@ -281,7 +281,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       lead: "Участвуй в розыгрыше первой тысячи: бонусные PPL из пула Сезона 1 и реферальная ссылка 7% USDC с первой покупки.",
       rewardNote: "Награда из пула, не финансовая доходность.",
       sealedFraming:
-        "Список и порядок закрыты, пока не зафиксируются 1 000 проверенных кошельков — тогда откроются переводы и розыгрыш PPL первой тысячи.",
+        "Список и порядок скрыты, пока не зафиксируются 1 000 проверенных кошельков. Затем победителей розыгрыша выберут из всего списка.",
       primaryTgCta: "Проверить в Telegram (20 с)",
       primaryTgSub: "Мгновенный старт через @PeopleVerifyBot — для шага 1 кошелёк не нужен (1 телефон = 1 человек).",
       orDivider: "или в лист ожидания по почте",
@@ -299,7 +299,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     progress: {
       badgePrefix: "Основатель",
       title: "Прогресс проверки первой тысячи",
-      sealedNote: "Список и порядок закрыты, пока не зафиксируются 1 000 проверенных кошельков.",
+      sealedNote: "Список и порядок скрыты, пока не зафиксируются 1 000 проверенных кошельков; затем победителей выберут из всего списка.",
       step1Title: "Шаг 1 · проверка в Telegram (20 с, без кошелька)",
       step1Status: "Ожидание в первой тысяче",
       step1Detail: "Сразу реферальная ссылка 7% USDC (без минимального объёма) + очки Сезона 1.",
@@ -350,8 +350,8 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Bóveda de los primeros 1.000",
       messageFull:
-        "PEOPLE Mainnet Beta · Abre el 10 dic · Bóveda de los primeros 1.000 sellada hasta 1.000 billeteras",
-      messageCompact: "PEOPLE Mainnet Beta · 10 dic · Bóveda sellada hasta 1.000 billeteras",
+        "PEOPLE Mainnet Beta · 10 dic · lista de los primeros 1.000 oculta hasta bloquear 1.000 billeteras; ganadores elegidos de ella",
+      messageCompact: "PEOPLE Mainnet Beta · 10 dic · lista de los primeros 1.000 oculta hasta bloquear 1.000 billeteras; ganadores elegidos de ella",
       cta: "Reclamar asiento (60s)",
       daysShort: "d",
       hoursShort: "h",
@@ -404,7 +404,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       lead: "Participa en el sorteo Founding 1,000 Bounty Draw por PPL adicionales del fondo de la Temporada 1 y activa tu enlace de referido del 7% en USDC.",
       rewardNote: "Recompensa del fondo de incentivos, no rendimiento financiero.",
       sealedFraming:
-        "La lista y el orden permanecen sellados hasta que 1,000 billeteras verificadas se bloqueen — desbloqueando transferencias y el sorteo Founding 1,000 PPL.",
+        "La lista y el orden permanecen ocultos hasta que 1,000 billeteras verificadas se bloqueen. Después, los ganadores del Bounty Draw se eligen de toda la lista.",
       primaryTgCta: "Verificar en Telegram (20s)",
       primaryTgSub: "Inicio directo en @PeopleVerifyBot — sin billetera para el Paso 1 (1 teléfono = 1 humano).",
       orDivider: "o únete a la lista de espera por correo",
@@ -422,7 +422,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     progress: {
       badgePrefix: "Fundador",
       title: "Progreso de verificación Founding 1,000",
-      sealedNote: "La lista y el orden permanecen sellados hasta que 1,000 billeteras verificadas se bloqueen.",
+      sealedNote: "La lista y el orden permanecen ocultos hasta que 1,000 billeteras verificadas se bloqueen; luego los ganadores se eligen de toda la lista.",
       step1Title: "Paso 1 · Verificar en Telegram (20s, sin billetera)",
       step1Status: "Pendiente en Founding 1,000",
       step1Detail: "Enlace de referido instantáneo del 7% en USDC (sin mínimo) + puntos de Temporada 1.",
@@ -473,8 +473,8 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Cofre dos primeiros 1.000",
       messageFull:
-        "PEOPLE Mainnet Beta · Abre em 10 dez · Cofre dos primeiros 1.000 selado até 1.000 carteiras",
-      messageCompact: "PEOPLE Mainnet Beta · 10 dez · Cofre dos primeiros 1.000 selado até 1.000 carteiras",
+        "PEOPLE Mainnet Beta · 10 dez · lista dos primeiros 1.000 oculta até travar 1.000 carteiras; vencedores escolhidos dela",
+      messageCompact: "PEOPLE Mainnet Beta · 10 dez · lista dos primeiros 1.000 oculta até travar 1.000 carteiras; vencedores escolhidos dela",
       cta: "Garantir lugar (60s)",
       daysShort: "d",
       hoursShort: "h",
@@ -527,7 +527,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       lead: "Participe do sorteio Founding 1,000 Bounty Draw por PPL extras do pool da Temporada 1 e ative seu link de indicação de 7% em USDC.",
       rewardNote: "Recompensa do fundo de incentivos, não rendimento financeiro.",
       sealedFraming:
-        "A lista e a ordem permanecem seladas até que 1.000 carteiras verificadas confirmem — desbloqueando transferências e o sorteio Founding 1,000 PPL.",
+        "A lista e a ordem ficam ocultas até que 1.000 carteiras verificadas confirmem. Depois, os vencedores do Bounty Draw são escolhidos de toda a lista.",
       primaryTgCta: "Verificar no Telegram (20s)",
       primaryTgSub: "Início direto no @PeopleVerifyBot — sem carteira no Passo 1 (1 telefone = 1 humano).",
       orDivider: "ou entre na lista de espera por e-mail",
@@ -545,7 +545,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     progress: {
       badgePrefix: "Fundador",
       title: "Progresso de verificação Founding 1,000",
-      sealedNote: "A lista e a ordem permanecem seladas até que 1.000 carteiras verificadas confirmem.",
+      sealedNote: "A lista e a ordem ficam ocultas até que 1.000 carteiras verificadas confirmem; depois, os vencedores são escolhidos de toda a lista.",
       step1Title: "Passo 1 · Verificar no Telegram (20s, sem carteira)",
       step1Status: "Pendente no Founding 1,000",
       step1Detail: "Link instantâneo de indicação de 7% em USDC (sem mínimo) + pontos da Temporada 1.",
@@ -596,8 +596,8 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Coffre des 1 000 fondateurs",
       messageFull:
-        "PEOPLE Mainnet Beta · Ouvre le 10 déc · Coffre des 1 000 fondateurs scellé jusqu'à 1 000 portefeuilles",
-      messageCompact: "PEOPLE Mainnet Beta · 10 déc · Coffre des 1 000 fondateurs scellé jusqu'à 1 000 portefeuilles",
+        "PEOPLE Mainnet Beta · 10 déc · liste des 1 000 premiers masquée jusqu'à 1 000 portefeuilles ; gagnants choisis dedans",
+      messageCompact: "PEOPLE Mainnet Beta · 10 déc · liste des 1 000 premiers masquée jusqu'à 1 000 portefeuilles ; gagnants choisis dedans",
       cta: "Réserver ma place (60s)",
       daysShort: "j",
       hoursShort: "h",
@@ -650,7 +650,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       lead: "Participez au tirage Founding 1,000 Bounty Draw pour des PPL bonus de la Saison 1 et activez votre lien de parrainage à 7 % USDC.",
       rewardNote: "Récompense du fonds d'incitation, pas un rendement financier.",
       sealedFraming:
-        "La liste et l'ordre restent scellés jusqu'à ce que 1 000 portefeuilles vérifiés soient verrouillés — débloquant les transferts et le tirage Founding 1,000 PPL.",
+        "La liste et l'ordre restent masqués jusqu'à ce que 1 000 portefeuilles vérifiés soient verrouillés. Ensuite, les gagnants du Bounty Draw sont choisis dans toute la liste.",
       primaryTgCta: "Vérifier sur Telegram (20s)",
       primaryTgSub: "Démarrage direct via @PeopleVerifyBot — aucun portefeuille requis à l'étape 1 (1 téléphone = 1 humain).",
       orDivider: "ou rejoignez la liste d'attente par e-mail",
@@ -668,7 +668,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     progress: {
       badgePrefix: "Fondateur",
       title: "Progression de vérification Founding 1,000",
-      sealedNote: "La liste et l'ordre restent scellés jusqu'à 1 000 portefeuilles vérifiés.",
+      sealedNote: "La liste et l'ordre restent masqués jusqu'à ce que 1 000 portefeuilles vérifiés soient verrouillés ; les gagnants sont ensuite choisis dans toute la liste.",
       step1Title: "Étape 1 · Vérification Telegram (20s, sans portefeuille)",
       step1Status: "En attente dans Founding 1,000",
       step1Detail: "Lien de parrainage instantané à 7 % USDC (sans minimum) + points Saison 1.",
@@ -719,8 +719,8 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Tresor der ersten 1.000",
       messageFull:
-        "PEOPLE Mainnet Beta · Start am 10. Dez. · Tresor der ersten 1.000 versiegelt bis 1.000 Wallets",
-      messageCompact: "PEOPLE Mainnet Beta · 10. Dez. · Tresor der ersten 1.000 versiegelt bis 1.000 Wallets",
+        "PEOPLE Mainnet Beta · 10. Dez. · Liste der ersten 1.000 verborgen, bis 1.000 Wallets gesichert sind; Gewinner daraus gewählt",
+      messageCompact: "PEOPLE Mainnet Beta · 10. Dez. · Liste der ersten 1.000 verborgen, bis 1.000 Wallets gesichert sind; Gewinner daraus gewählt",
       cta: "Platz sichern (60s)",
       daysShort: "T",
       hoursShort: "Std",
@@ -773,7 +773,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       lead: "Nehmen Sie am Founding 1,000 Bounty Draw für Bonus-PPL aus dem Season-1-Pool teil und aktivieren Sie Ihren 7 % USDC Empfehlungslink.",
       rewardNote: "Belohnung aus dem Incentive-Pool, keine finanzielle Rendite.",
       sealedFraming:
-        "Liste & Reihenfolge bleiben versiegelt, bis 1.000 verifizierte Wallets gesichert sind — das schaltet Transfers und den Founding 1,000 PPL Bounty Draw frei.",
+        "Liste & Reihenfolge bleiben verborgen, bis 1.000 verifizierte Wallets gesichert sind. Danach werden die Gewinner des Bounty Draw aus der gesamten Liste gewählt.",
       primaryTgCta: "In Telegram verifizieren (20s)",
       primaryTgSub: "Direktstart über @PeopleVerifyBot — keine Wallet für Schritt 1 nötig (1 Telefon = 1 Mensch).",
       orDivider: "oder auf die E-Mail-Warteliste setzen",
@@ -791,7 +791,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     progress: {
       badgePrefix: "Gründer",
       title: "Founding 1,000 Verifizierungsfortschritt",
-      sealedNote: "Liste & Reihenfolge bleiben versiegelt, bis 1.000 verifizierte Wallets gesichert sind.",
+      sealedNote: "Liste & Reihenfolge bleiben verborgen, bis 1.000 verifizierte Wallets gesichert sind; danach werden die Gewinner aus der gesamten Liste gewählt.",
       step1Title: "Schritt 1 · Telegram-Verifizierung (20s, ohne Wallet)",
       step1Status: "Ausstehend in Founding 1,000",
       step1Detail: "Sofortiger 7 % USDC Empfehlungslink (kein Mindestvolumen) + Season-1-Punkte.",
@@ -842,8 +842,8 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Cassaforte dei primi 1.000",
       messageFull:
-        "PEOPLE Mainnet Beta · Apre il 10 dic · Cassaforte dei primi 1.000 sigillato fino a 1.000 portafogli",
-      messageCompact: "PEOPLE Mainnet Beta · 10 dic · Cassaforte dei primi 1.000 sigillato fino a 1.000 portafogli",
+        "PEOPLE Mainnet Beta · 10 dic · elenco dei primi 1.000 nascosto fino a 1.000 portafogli bloccati; vincitori scelti dall'elenco",
+      messageCompact: "PEOPLE Mainnet Beta · 10 dic · elenco dei primi 1.000 nascosto fino a 1.000 portafogli bloccati; vincitori scelti dall'elenco",
       cta: "Prenota posto (60s)",
       daysShort: "g",
       hoursShort: "h",
@@ -896,7 +896,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       lead: "Partecipa all'estrazione Founding 1,000 per PPL bonus dal pool della Stagione 1 e attiva il tuo link di invito al 7% in USDC.",
       rewardNote: "Ricompensa del fondo incentivi, non rendimento finanziario.",
       sealedFraming:
-        "Elenco e ordine restano sigillati finché 1.000 portafogli verificati non sono bloccati — sbloccando i trasferimenti e il Founding 1,000 PPL Bounty Draw.",
+        "Elenco e ordine restano nascosti finché 1.000 portafogli verificati non sono bloccati. Poi i vincitori del Bounty Draw vengono scelti dall'intero elenco.",
       primaryTgCta: "Verifica su Telegram (20s)",
       primaryTgSub: "Avvio rapido su @PeopleVerifyBot — nessun portafoglio richiesto per il Passo 1 (1 telefono = 1 umano).",
       orDivider: "oppure iscriviti alla lista d'attesa email",
@@ -914,7 +914,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     progress: {
       badgePrefix: "Fondatore",
       title: "Progresso di verifica Founding 1,000",
-      sealedNote: "Elenco e ordine restano sigillati finché 1.000 portafogli verificati non sono bloccati.",
+      sealedNote: "Elenco e ordine restano nascosti finché 1.000 portafogli verificati non sono bloccati; poi i vincitori vengono scelti dall'intero elenco.",
       step1Title: "Passo 1 · Verifica Telegram (20s, senza portafoglio)",
       step1Status: "In attesa in Founding 1,000",
       step1Detail: "Link di invito istantaneo al 7% in USDC (nessun minimo) + punti Stagione 1.",
@@ -965,8 +965,8 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "İlk 1.000 Kurucular Kasası",
       messageFull:
-        "PEOPLE Mainnet Beta · 10 Aralık'ta açılır · İlk 1.000 Kurucular Kasası 1.000 cüzdana kadar mühürlü",
-      messageCompact: "PEOPLE Mainnet Beta · 10 Ara · İlk 1.000 Kurucular Kasası 1.000 cüzdana kadar mühürlü",
+        "PEOPLE Mainnet Beta · 10 Ara · ilk 1.000 listesi 1.000 cüzdan kilitlenene kadar gizli; kazananlar sonra bu listeden seçilir",
+      messageCompact: "PEOPLE Mainnet Beta · 10 Ara · ilk 1.000 listesi 1.000 cüzdan kilitlenene kadar gizli; kazananlar sonra bu listeden seçilir",
       cta: "Koltuk Ayır (60sn)",
       daysShort: "g",
       hoursShort: "s",
@@ -1019,7 +1019,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       lead: "Sezon 1 havuzundan bonus PPL için Founding 1,000 Ödül Çekilişine katılın ve ilk satın alımdan itibaren geçerli %7 USDC referans bağlantınızı açın.",
       rewardNote: "Ödül havuzu teşvikidir, finansal getiri vaadi değildir.",
       sealedFraming:
-        "1.000 doğrulanmış cüzdan kilitlenene kadar liste ve sıra mühürlü kalır — transferleri ve Founding 1,000 PPL çekilişini açar.",
+        "Liste ve sıra, 1.000 doğrulanmış cüzdan kilitlenene kadar gizli kalır. Ardından Bounty Draw kazananları listenin tamamından seçilir.",
       primaryTgCta: "Telegram'da Doğrula (20sn)",
       primaryTgSub: "@PeopleVerifyBot ile anında başlangıç — 1. Adım için cüzdan gerekmez (1 telefon = 1 insan).",
       orDivider: "veya e-posta bekleme listesine katılın",
@@ -1037,7 +1037,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     progress: {
       badgePrefix: "Kurucu",
       title: "Founding 1,000 Doğrulama İlerlemesi",
-      sealedNote: "1.000 doğrulanmış cüzdan kilitlenene kadar liste ve sıra mühürlü kalır.",
+      sealedNote: "Liste ve sıra, 1.000 doğrulanmış cüzdan kilitlenene kadar gizli kalır; kazananlar sonra listenin tamamından seçilir.",
       step1Title: "1. Adım · Telegram Doğrulaması (20sn, cüzdan gerekmez)",
       step1Status: "Founding 1,000 içinde Beklemede",
       step1Detail: "Anında %7 USDC referans bağlantısı (minimum hacim yok) + Sezon 1 puanları.",
@@ -1088,8 +1088,8 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Kho báu 1.000 người sáng lập",
       messageFull:
-        "PEOPLE Mainnet Beta · Mở 10/12 · Kho báu 1.000 người sáng lập niêm phong đến khi đủ 1.000 ví",
-      messageCompact: "PEOPLE Mainnet Beta · 10/12 · Kho báu 1.000 người sáng lập niêm phong đến khi đủ 1.000 ví",
+        "PEOPLE Mainnet Beta · 10/12 · danh sách 1.000 người đầu được ẩn đến khi đủ 1.000 ví; sau đó chọn người thắng từ danh sách",
+      messageCompact: "PEOPLE Mainnet Beta · 10/12 · danh sách 1.000 người đầu được ẩn đến khi đủ 1.000 ví; sau đó chọn người thắng từ danh sách",
       cta: "Giữ vị trí (60 giây)",
       daysShort: "ng",
       hoursShort: "g",
@@ -1142,7 +1142,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       lead: "Tham gia quay thưởng Founding 1,000 để nhận PPL thưởng từ quỹ Mùa 1 và kích hoạt liên kết giới thiệu 7% USDC ngay từ giao dịch đầu tiên.",
       rewardNote: "Phần thưởng từ quỹ thưởng, không phải lợi tức tài chính.",
       sealedFraming:
-        "Danh sách & thứ tự được niêm phong cho đến khi đủ 1.000 ví xác minh — mở khóa chuyển khoản và Quay thưởng Founding 1,000 PPL.",
+        "Danh sách & thứ tự được ẩn cho đến khi đủ 1.000 ví xác minh. Sau đó, người thắng Quay thưởng được chọn từ toàn bộ danh sách.",
       primaryTgCta: "Xác minh qua Telegram (20 giây)",
       primaryTgSub: "Bắt đầu trực tiếp với @PeopleVerifyBot — Bước 1 chưa cần ví (1 số điện thoại = 1 người thật).",
       orDivider: "hoặc đăng ký danh sách chờ qua email",
@@ -1160,7 +1160,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     progress: {
       badgePrefix: "Nhà sáng lập",
       title: "Tiến trình xác minh Founding 1,000",
-      sealedNote: "Danh sách & thứ tự được niêm phong cho đến khi đủ 1.000 ví xác minh.",
+      sealedNote: "Danh sách & thứ tự được ẩn cho đến khi đủ 1.000 ví xác minh; sau đó người thắng được chọn từ toàn bộ danh sách.",
       step1Title: "Bước 1 · Xác minh Telegram (20 giây, chưa cần ví)",
       step1Status: "Đang chờ trong Founding 1,000",
       step1Detail: "Liên kết giới thiệu 7% USDC tức thì (không yêu cầu tối thiểu) + điểm Mùa 1.",
@@ -1211,8 +1211,8 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Brankas 1.000 Pendiri",
       messageFull:
-        "PEOPLE Mainnet Beta · Dibuka 10 Des · Brankas 1.000 Pendiri tersegel hingga 1.000 dompet",
-      messageCompact: "PEOPLE Mainnet Beta · 10 Des · Brankas 1.000 Pendiri tersegel hingga 1.000 dompet",
+        "PEOPLE Mainnet Beta · 10 Des · daftar 1.000 pertama disembunyikan hingga 1.000 dompet terkunci; pemenang dipilih dari sana",
+      messageCompact: "PEOPLE Mainnet Beta · 10 Des · daftar 1.000 pertama disembunyikan hingga 1.000 dompet terkunci; pemenang dipilih dari sana",
       cta: "Klaim Kursi (60d)",
       daysShort: "h",
       hoursShort: "j",
@@ -1265,7 +1265,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       lead: "Ikuti undian pendiri 1.000 untuk bonus PPL dari kolam Musim 1 dan aktifkan tautan undangan 7% USDC Anda sejak pembelian pertama.",
       rewardNote: "Hadiah dari kolam hadiah, bukan imbal hasil finansial.",
       sealedFraming:
-        "Daftar & urutan tetap tersegel hingga 1.000 dompet terverifikasi terkunci — membuka transfer dan undian pendiri 1.000 PPL.",
+        "Daftar & urutan disembunyikan hingga 1.000 dompet terverifikasi terkunci. Setelah itu, pemenang undian dipilih dari seluruh daftar.",
       primaryTgCta: "Verifikasi di Telegram (20d)",
       primaryTgSub: "Mulai instan lewat @PeopleVerifyBot — belum perlu dompet untuk Langkah 1 (1 telepon = 1 manusia).",
       orDivider: "atau masuk daftar tunggu email",
@@ -1283,7 +1283,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     progress: {
       badgePrefix: "Pendiri",
       title: "Progres Verifikasi Founding 1,000",
-      sealedNote: "Daftar & urutan tetap tersegel hingga 1.000 dompet terverifikasi terkunci.",
+      sealedNote: "Daftar & urutan disembunyikan hingga 1.000 dompet terverifikasi terkunci; setelah itu pemenang dipilih dari seluruh daftar.",
       step1Title: "Langkah 1 · Verifikasi Telegram (20d, tanpa dompet)",
       step1Status: "Tertunda di Founding 1,000",
       step1Detail: "Tautan undangan 7% USDC instan (tanpa volume minimum) + poin Musim 1.",
@@ -1334,8 +1334,8 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "创始千人金库",
       messageFull:
-        "PEOPLE Mainnet Beta · 12月10日开启 · 创始千人金库在满 1,000 钱包前保持密封",
-      messageCompact: "PEOPLE Mainnet Beta · 12月10日 · 创始千人金库满 1,000 钱包前保持密封",
+        "PEOPLE Mainnet Beta · 12月10日 · 首批千人名单在满 1,000 钱包锁定前隐藏；之后从名单中选出获奖者",
+      messageCompact: "PEOPLE Mainnet Beta · 12月10日 · 首批千人名单在满 1,000 钱包锁定前隐藏；之后从名单中选出获奖者",
       cta: "锁定席位 (60秒)",
       daysShort: "天",
       hoursShort: "时",
@@ -1388,7 +1388,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       lead: "参与创始千人赏金抽奖以获取第 1 季奖池的额外 PPL，并激活首单起即享的 7% USDC 邀请链接。",
       rewardNote: "赏金池奖励，非金融理财收益。",
       sealedFraming:
-        "名单与顺序在 1,000 个验证钱包锁定前保持密封 — 满额后解锁转账与创始千人 PPL 赏金抽奖。",
+        "名单与顺序在 1,000 个验证钱包锁定前隐藏。之后，赏金抽奖的获奖者将从完整名单中选出。",
       primaryTgCta: "在 Telegram 中验证 (20秒)",
       primaryTgSub: "通过 @PeopleVerifyBot 直接启动 — 第 1 步无需钱包（1 个手机号 = 1 位真人）。",
       orDivider: "或加入邮箱候补名单",
@@ -1406,7 +1406,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     progress: {
       badgePrefix: "创始人",
       title: "Founding 1,000 验证进度",
-      sealedNote: "名单与顺序在 1,000 个验证钱包锁定前保持密封。",
+      sealedNote: "名单与顺序在 1,000 个验证钱包锁定前隐藏；之后从完整名单中选出获奖者。",
       step1Title: "第 1 步 · Telegram 验证（20秒，无需钱包）",
       step1Status: "创始千人计划待定席位",
       step1Detail: "即时获得 7% USDC 邀请链接（无最低交易量要求）+ 第 1 季积分。",
@@ -1457,8 +1457,8 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "خزينة أول 1,000 مؤسِّس",
       messageFull:
-        "PEOPLE Mainnet Beta · يفتح 10 ديسمبر · خزينة أول 1,000 مؤسِّس مختوم حتى 1,000 محفظة",
-      messageCompact: "PEOPLE Mainnet Beta · 10 ديسمبر · خزينة أول 1,000 مؤسِّس مختوم حتى 1,000 محفظة",
+        "PEOPLE Mainnet Beta · 10 ديسمبر · قائمة أول 1,000 مخفية حتى قفل 1,000 محفظة؛ ثم يُختار الفائزون منها",
+      messageCompact: "PEOPLE Mainnet Beta · 10 ديسمبر · قائمة أول 1,000 مخفية حتى قفل 1,000 محفظة؛ ثم يُختار الفائزون منها",
       cta: "احجز مقعدك (60 ثانية)",
       daysShort: "ي",
       hoursShort: "س",
@@ -1511,7 +1511,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       lead: "ادخل سحب المؤسسين 1,000 للحصول على PPL إضافية من مجمع الموسم 1 وفعّل رابط الدعوة الخاص بك بنسبة 7% USDC من أول عملية شراء.",
       rewardNote: "مكافأة من مجمع الجوائز وليست عائداً مالياً.",
       sealedFraming:
-        "تظل القائمة والترتيب مختومين حتى يتم قفل 1,000 محفظة موثقة — مما يفتح التحويلات وسحب Founding 1,000 PPL.",
+        "تبقى القائمة والترتيب مخفيين حتى يتم قفل 1,000 محفظة موثقة. بعد ذلك يُختار فائزو السحب من القائمة كاملة.",
       primaryTgCta: "تحقق عبر Telegram (20 ثانية)",
       primaryTgSub: "بدء فوري عبر @PeopleVerifyBot — لا حاجة لمحفظة في الخطوة 1 (هاتف واحد = إنسان واحد).",
       orDivider: "أو انضم إلى قائمة الانتظار عبر البريد الإلكتروني",
@@ -1529,7 +1529,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     progress: {
       badgePrefix: "مؤسس",
       title: "تقدّم التحقق في Founding 1,000",
-      sealedNote: "تظل القائمة والترتيب مختومين حتى يتم قفل 1,000 محفظة موثقة.",
+      sealedNote: "تبقى القائمة والترتيب مخفيين حتى يتم قفل 1,000 محفظة موثقة؛ ثم يُختار الفائزون من القائمة كاملة.",
       step1Title: "الخطوة 1 · التحقق عبر Telegram (20 ثانية، دون محفظة)",
       step1Status: "قيد الانتظار في Founding 1,000",
       step1Detail: "رابط إحالة فوري بنسبة 7% USDC (دون حد أدنى) + نقاط الموسم 1.",
