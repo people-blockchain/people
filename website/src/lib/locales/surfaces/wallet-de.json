@@ -37,7 +37,7 @@
   "factory": "Token oder NFT erstellen",
   "submitted": "Die Transaktion wurde vom Node akzeptiert.",
   "error": "Konnte nicht abgeschlossen werden",
-  "testnet": "Mainnet Beta",
+  "testnet": "PEOPLE",
   "minPassword": "Mindestens 8 Zeichen verwenden.",
   "faucet": "Mainnet Beta-PPL holen",
   "faucetHint": "Nur Mainnet Beta-Faucet — kein echter Wert. Mit Ratenlimit.",

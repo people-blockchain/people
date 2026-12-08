@@ -315,7 +315,7 @@
       "openTitle": "Verkauf geöffnet",
       "openBody": "Die Verifizierung bleibt Pflicht. 10 $ bis 500 $ pro Kauf, bis zu 2.000 $ in beliebigen 24 Stunden.",
       "notOpenTitle": "Verkauf noch nicht geöffnet",
-      "notOpenBody": "Käufe sind möglich, sobald der Verkaufsvertrag geöffnet ist.",
+      "notOpenBody": "Käufe öffnen um 00:00 UTC am {date}. Der Countdown steht auf dieser Seite.",
       "expiredTitle": "Verkauf beendet",
       "graduatedTitle": "Verkauf abgeschlossen",
       "closedBody": "Käufe sind geschlossen."

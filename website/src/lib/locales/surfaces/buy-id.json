@@ -315,7 +315,7 @@
       "openTitle": "Penjualan dibuka",
       "openBody": "Verifikasi tetap wajib. $10–$500 per pembelian, maksimal $2.000 dalam 24 jam mana pun.",
       "notOpenTitle": "Penjualan belum dibuka",
-      "notOpenBody": "Pembelian dibuka saat kontrak penjualan dibuka.",
+      "notOpenBody": "Pembelian dibuka pukul 00:00 UTC pada {date}. Hitungan mundur ada di halaman ini.",
       "expiredTitle": "Penjualan berakhir",
       "graduatedTitle": "Penjualan lulus",
       "closedBody": "Pembelian ditutup."

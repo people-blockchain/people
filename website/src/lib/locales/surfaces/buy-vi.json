@@ -315,7 +315,7 @@
       "openTitle": "Đang mở bán",
       "openBody": "Vẫn cần xác minh. $10–$500 mỗi lần mua, tối đa $2.000 trong 24 giờ bất kỳ.",
       "notOpenTitle": "Chưa mở bán",
-      "notOpenBody": "Có thể mua khi hợp đồng bán được mở.",
+      "notOpenBody": "Mua mở lúc 00:00 UTC ngày {date}. Đồng hồ đếm ngược ở trang này.",
       "expiredTitle": "Đã kết thúc bán",
       "graduatedTitle": "Đã tốt nghiệp",
       "closedBody": "Việc mua đã đóng."

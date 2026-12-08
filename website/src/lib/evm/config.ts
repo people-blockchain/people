@@ -1,6 +1,7 @@
 import deployments from "@/data/evm-deployments-97401.json" with { type: "json" };
 import { PEOPLE_EIP155_CHAIN_ID } from "@/lib/wallet-address-scheme";
 import { DEFAULT_EVM_RPC_URL } from "@/lib/evm/public-endpoints";
+import { peopleChainPublicName, peopleNativeCurrency } from "@/lib/people-chain-names";
 
 export type EvmDeployments = {
   chainId: number;
@@ -61,8 +62,13 @@ export function evmContractsReady(): boolean {
   return Boolean(c.tokenFactory && c.router && c.wppl);
 }
 
+/**
+ * Site-connected PEOPLE EVM chain (currently 97401 until the public cutover to 97400).
+ * Wallet `chainName` for 97400 is always "PEOPLE" via `peopleChainPublicName` /
+ * `peopleMainnetAddEthereumChainParams` — do not put "Mainnet" in that name.
+ */
 export const peopleEvmChain = {
   id: PEOPLE_EIP155_CHAIN_ID,
-  name: "PEOPLE Mainnet Beta",
-  nativeCurrency: { name: "People", symbol: "PPL", decimals: 18 },
+  name: peopleChainPublicName(PEOPLE_EIP155_CHAIN_ID),
+  nativeCurrency: peopleNativeCurrency(),
 } as const;

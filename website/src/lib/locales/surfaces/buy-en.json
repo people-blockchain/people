@@ -315,7 +315,7 @@
       "openTitle": "Sale open",
       "openBody": "Verification is still required. $10 to $500 per purchase, up to $2,000 in any rolling 24 hours.",
       "notOpenTitle": "Sale not open yet",
-      "notOpenBody": "Purchases open when the sale contract opens.",
+      "notOpenBody": "Purchases open at 00:00 UTC on {date}. The countdown is on this page.",
       "expiredTitle": "Sale ended",
       "graduatedTitle": "Sale graduated",
       "closedBody": "Purchases are closed."

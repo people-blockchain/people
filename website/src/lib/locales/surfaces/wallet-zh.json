@@ -37,7 +37,7 @@
   "factory": "创建代币或 NFT",
   "submitted": "节点已接受该交易。",
   "error": "无法完成",
-  "testnet": "Mainnet Beta",
+  "testnet": "PEOPLE",
   "minPassword": "至少使用 8 个字符。",
   "faucet": "领取Mainnet Beta PPL",
   "faucetHint": "仅Mainnet Beta水龙头 — 无真实价值。有速率限制。",

@@ -1,6 +1,19 @@
 {
   "note": "Owner fills saleContract after approved mainnet deploy. Do not commit private keys.",
   "treasurySafe": "0x60E8F06E8E7db0C6f8c5B388c00485DF08790AB6",
+  "peopleMainnet": {
+    "chainId": 97400,
+    "cosmosChainId": "people_97400-1",
+    "rpcUrl": "https://rpc.peopleblockchain.network",
+    "walletChainName": "PEOPLE",
+    "recordedAt": "2026-12-09T02:50:00+04:00",
+    "contracts": {
+      "peopleMultisig": "0x62Fe3154fEF59b5c4f6c0d6caD2b3e88c0B1C1a3",
+      "pplReturnBurn": "0x90c84372B6e0779CF6dC34F7ee375e9430925400",
+      "pplSaleDistributor": "0x515F1C8674542891524f930eC11FDb13531021b9"
+    },
+    "distributorNote": "Funded 1000 PPL; available()=1000e18 on 2026-12-09 (Tbilisi). Relayer running. baseHub=0x5D145A4Ebf689466ACAfd2e536669659E46524f8."
+  },
   "chains": {
     "1": {
       "name": "Ethereum",

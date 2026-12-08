@@ -14,12 +14,29 @@ import { normalizePrivateKeyHex } from "@/lib/people-sign";
 import { readEvmRpcUrl } from "@/lib/evm/config";
 import { buildWeb3AuthChainConfig } from "@/lib/web3auth-chain-config";
 import { SALE_CHAIN } from "@/lib/sale/config";
+import {
+  PEOPLE_MAINNET_BETA_CHAIN_ID,
+  PEOPLE_MAINNET_RPC_URL,
+  peopleChainPublicName,
+  peopleMainnetAddEthereumChainParams,
+  peopleNativeCurrency,
+} from "@/lib/people-chain-names";
 
 export function peopleViemChain(rpcUrl: string): Chain {
   return {
     id: PEOPLE_EIP155_CHAIN_ID,
-    name: "PEOPLE Mainnet Beta",
-    nativeCurrency: { name: "People", symbol: "PPL", decimals: 18 },
+    name: peopleChainPublicName(PEOPLE_EIP155_CHAIN_ID),
+    nativeCurrency: peopleNativeCurrency(),
+    rpcUrls: { default: { http: [rpcUrl] } },
+  };
+}
+
+/** PEOPLE mainnet (97400) — wallet name is "PEOPLE"; public RPC is rpc.peopleblockchain.network. */
+export function peopleMainnetViemChain(rpcUrl: string = PEOPLE_MAINNET_RPC_URL): Chain {
+  return {
+    id: PEOPLE_MAINNET_BETA_CHAIN_ID,
+    name: peopleChainPublicName(PEOPLE_MAINNET_BETA_CHAIN_ID),
+    nativeCurrency: peopleNativeCurrency(),
     rpcUrls: { default: { http: [rpcUrl] } },
   };
 }
@@ -32,6 +49,12 @@ export function browserEvmRpcUrl(): string {
 export function createBrowserPublicClient() {
   const chain = peopleViemChain(browserEvmRpcUrl());
   return createPublicClient({ chain, transport: http(browserEvmRpcUrl()) });
+}
+
+/** Read-only client for PEOPLE mainnet (97400) via the public RPC. */
+export function createPeopleMainnetPublicClient(rpcUrl: string = PEOPLE_MAINNET_RPC_URL) {
+  const chain = peopleMainnetViemChain(rpcUrl);
+  return createPublicClient({ chain, transport: http(rpcUrl) });
 }
 
 /**
@@ -222,7 +245,7 @@ export async function ensurePeopleChain(
     params: [
       {
         chainId: hexId,
-        chainName: chain.displayName,
+        chainName: peopleChainPublicName(PEOPLE_EIP155_CHAIN_ID),
         nativeCurrency: {
           name: chain.tickerName,
           symbol: chain.ticker,
@@ -237,6 +260,38 @@ export async function ensurePeopleChain(
     method: "wallet_switchEthereumChain",
     params: [{ chainId: hexId }],
   });
+}
+
+/**
+ * Switch to PEOPLE mainnet (97400), adding it if unknown. Wallet `chainName` is
+ * "PEOPLE" (no "Mainnet"); RPC defaults to https://rpc.peopleblockchain.network.
+ */
+export async function ensurePeopleMainnetChain(
+  provider: EIP1193Provider,
+  rpcUrl: string = PEOPLE_MAINNET_RPC_URL,
+): Promise<boolean> {
+  const params = peopleMainnetAddEthereumChainParams(rpcUrl);
+  const switchTo = () =>
+    provider.request({
+      method: "wallet_switchEthereumChain",
+      params: [{ chainId: params.chainId }],
+    });
+  try {
+    await switchTo();
+    return true;
+  } catch (err) {
+    if ((err as { code?: number })?.code === 4001) return false;
+  }
+  try {
+    await provider.request({
+      method: "wallet_addEthereumChain",
+      params: [params],
+    });
+    await switchTo();
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 /**

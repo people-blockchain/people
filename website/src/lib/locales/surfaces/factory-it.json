@@ -19,7 +19,7 @@
     "crowdfundLead": "Modello di crowdfunding di esempio: imposta un obiettivo e raccogli in PPL o in una stablecoin di test.",
     "lavkaLead": "Pass fedeltà ed escrow per commercianti per negozi locali.",
     "statusUnavailable": "Rete temporaneamente non disponibile",
-    "statusTestnet": "PEOPLE Mainnet Beta"
+    "statusTestnet": "PEOPLE"
   },
   "token": {
     "title": "Crea un token",

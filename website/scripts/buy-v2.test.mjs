@@ -243,8 +243,14 @@ test("v2 chain defaults to Base and accepts an explicit hub address", () => {
   const chain = resolveV2Chain({ NEXT_PUBLIC_PPL_V2_HUB_ADDRESS: hub });
   assert.equal(chain.id, 8453);
   assert.equal(chain.hubAddress, hub);
-  assert.equal(resolveV2Chain({ NEXT_PUBLIC_PPL_V2_HUB_ADDRESS: "0xabc" }).hubAddress, null);
+  // Invalid/missing env on Base falls back to the recorded mainnet V2 hub.
+  assert.equal(
+    resolveV2Chain({ NEXT_PUBLIC_PPL_V2_HUB_ADDRESS: "0xabc" }).hubAddress,
+    "0x5D145A4Ebf689466ACAfd2e536669659E46524f8",
+  );
+  assert.equal(resolveV2Chain({}).hubAddress, "0x5D145A4Ebf689466ACAfd2e536669659E46524f8");
   assert.equal(resolveV2Chain({ NEXT_PUBLIC_PPL_V2_CHAIN_ID: "84532" }).id, 84532);
+  assert.equal(resolveV2Chain({ NEXT_PUBLIC_PPL_V2_CHAIN_ID: "84532" }).hubAddress, null);
 });
 
 function v2Keys(value, prefix = "") {

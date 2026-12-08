@@ -92,7 +92,7 @@ const baseExplorerCopy: Record<string, ExplorerCopyContent> = {
     failed: "Failed",
     empty: "Nothing to show yet.",
     networkUnavailable: "Network temporarily unavailable",
-    testnet: "Mainnet Beta",
+    testnet: "PEOPLE",
     notFound: "Not found on this node (history may be pruned).",
     owner: "Owner",
     creator: "Creator",

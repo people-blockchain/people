@@ -315,7 +315,7 @@
       "openTitle": "Vendita aperta",
       "openBody": "La verifica resta obbligatoria. Da $10 a $500 per acquisto, fino a $2.000 in qualsiasi arco di 24 ore.",
       "notOpenTitle": "Vendita non ancora aperta",
-      "notOpenBody": "Gli acquisti si aprono quando si apre il contratto di vendita.",
+      "notOpenBody": "Gli acquisti aprono alle 00:00 UTC il {date}. Il conto alla rovescia è in questa pagina.",
       "expiredTitle": "Vendita terminata",
       "graduatedTitle": "Vendita graduata",
       "closedBody": "Gli acquisti sono chiusi."

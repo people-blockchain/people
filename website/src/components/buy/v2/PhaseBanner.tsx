@@ -3,13 +3,17 @@
 import { V2_PHASE_NAMES } from "@/lib/sale/v2/constants";
 import type { V2PhaseView } from "@/lib/sale/v2/logic";
 import type { BuyCopy } from "@/lib/buy-content";
+import { fillCopy } from "@/lib/sale/format";
 
 export function V2PhaseBanner({
   view,
   copy,
+  openDateText,
 }: {
   view: V2PhaseView;
   copy: BuyCopy["v2"]["banner"];
+  /** Localised opening date for the closed/not-open body (`{date}`). */
+  openDateText?: string;
 }) {
   // Launch week and the open sale have the same rules (verified buyers only), so they share copy.
   const key =
@@ -24,12 +28,16 @@ export function V2PhaseBanner({
         : key === "graduated"
           ? copy.graduatedTitle
           : copy.notOpenTitle;
-  const body =
+  const rawBody =
     key === "open"
       ? copy.openBody
       : key === "not-open"
         ? copy.notOpenBody
         : copy.closedBody;
+  const body =
+    key === "not-open" && openDateText
+      ? fillCopy(rawBody, { date: openDateText })
+      : rawBody;
 
   return (
     <div

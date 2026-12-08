@@ -13,7 +13,12 @@ import {
   type Hex,
 } from "viem";
 
-import { createBrowserPublicClient, ensurePeopleChain, peopleViemChain, browserEvmRpcUrl, type EIP1193Provider } from "@/lib/evm/client";
+import {
+  createPeopleMainnetPublicClient,
+  ensurePeopleMainnetChain,
+  peopleMainnetViemChain,
+  type EIP1193Provider,
+} from "@/lib/evm/client";
 import { PPL_CURVE_HUB_V2_ABI } from "./abi";
 import type { V2Chain } from "./logic";
 import {
@@ -302,22 +307,18 @@ export function useV2SellBack() {
           return null;
         }
         setStatus({ step: "burning" });
-        try {
-          await ensurePeopleChain(provider);
-        } catch (error) {
-          if ((error as { code?: number })?.code === 4001) {
-            setStatus({ step: "error", reason: "switchRejected" });
-            return null;
-          }
-          throw error;
+        const switched = await ensurePeopleMainnetChain(provider);
+        if (!switched) {
+          setStatus({ step: "error", reason: "switchRejected" });
+          return null;
         }
-        const peopleChain = peopleViemChain(browserEvmRpcUrl());
+        const peopleChain = peopleMainnetViemChain();
         if (peopleChain.id !== PEOPLE_MAINNET_CHAIN_ID) {
           setStatus({ step: "error", reason: "notConfigured" });
           return null;
         }
         const peopleWallet = createWalletClient({ chain: peopleChain, transport: custom(provider), account });
-        const peoplePublic = createBrowserPublicClient();
+        const peoplePublic = createPeopleMainnetPublicClient();
         burnHash = await peopleWallet.writeContract({
           address: burnAddress,
           abi: PPL_RETURN_BURN_ABI,
@@ -528,7 +529,7 @@ export function usePendingPayouts(input: {
     const burn = getAddress(burnAddress);
     void (async () => {
       try {
-        const people = createBrowserPublicClient();
+        const people = createPeopleMainnetPublicClient();
         const logs = await people.getLogs({
           address: burn,
           event: RETURN_BURNED_EVENT,

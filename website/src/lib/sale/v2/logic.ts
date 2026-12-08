@@ -76,16 +76,25 @@ export type V2Chain = {
 const BASE_USDC = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913";
 const SEPOLIA_USDC = "0x036CbD53842c5426634e7929541eC2318f3dCF7e";
 
+/** Base mainnet PplCurveHubV2 — recorded in contracts/deployments/ppl-sale-mainnet.json. */
+export const PPL_V2_HUB_BASE_MAINNET = "0x5D145A4Ebf689466ACAfd2e536669659E46524f8";
+
+/** PEOPLE 97400 PplReturnBurn — recorded in contracts/deployments/ppl-sale-mainnet.json. */
+export const PPL_RETURN_BURN_MAINNET = "0x90c84372B6e0779CF6dC34F7ee375e9430925400";
+
 /** Resolves the V2 chain. The contract lives on Base by default. */
 export function resolveV2Chain(env: V2Env): V2Chain {
   const parsed = Number.parseInt((env.NEXT_PUBLIC_PPL_V2_CHAIN_ID ?? "").trim(), 10);
   const id = Number.isFinite(parsed) && parsed > 0 ? parsed : base.id;
-  const hubAddress = validV2Address(env.NEXT_PUBLIC_PPL_V2_HUB_ADDRESS);
+  const fromEnv = validV2Address(env.NEXT_PUBLIC_PPL_V2_HUB_ADDRESS);
+  // On Base mainnet, fall back to the recorded V2 hub so a rebuild with only
+  // NEXT_PUBLIC_PPL_V2_BUY_ENABLED=1 still reads phase()/openedAt (closed → countdown).
+  const hubAddress = fromEnv ?? (id === base.id ? PPL_V2_HUB_BASE_MAINNET : null);
   if (id === baseSepolia.id) {
     return {
       id,
       chain: baseSepolia,
-      hubAddress,
+      hubAddress: fromEnv,
       explorer: "https://sepolia.basescan.org",
       usdcAddress: SEPOLIA_USDC,
     };
@@ -107,10 +116,15 @@ export function resolveV2Chain(env: V2Env): V2Chain {
       nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 },
       rpcUrls: { default: { http: ["https://mainnet.base.org"] } },
     }),
-    hubAddress,
+    hubAddress: fromEnv,
     explorer: null,
     usdcAddress: null,
   };
+}
+
+/** Return-burn address for sell-back; env wins, else recorded 97400 deploy. */
+export function resolveReturnBurnAddress(env: V2Env): string | null {
+  return validV2Address(env.NEXT_PUBLIC_PPL_RETURN_BURN_ADDRESS) ?? PPL_RETURN_BURN_MAINNET;
 }
 
 export type V2AmountValidation =

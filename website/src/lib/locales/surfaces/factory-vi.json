@@ -19,7 +19,7 @@
     "crowdfundLead": "Mẫu crowdfund: đặt mục tiêu và gây quỹ bằng PPL hoặc stablecoin thử nghiệm.",
     "lavkaLead": "Thẻ khách hàng thân thiết và escrow thương nhân cho cửa hàng địa phương.",
     "statusUnavailable": "Mạng tạm thời không khả dụng",
-    "statusTestnet": "PEOPLE Mainnet Beta"
+    "statusTestnet": "PEOPLE"
   },
   "token": {
     "title": "Tạo mã thông báo",

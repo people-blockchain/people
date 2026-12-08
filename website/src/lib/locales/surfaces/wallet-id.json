@@ -37,7 +37,7 @@
   "factory": "Buat aset atau NFT",
   "submitted": "Transaksi diterima oleh node.",
   "error": "Tidak dapat menyelesaikan",
-  "testnet": "PEOPLE Mainnet Beta",
+  "testnet": "PEOPLE",
   "minPassword": "Gunakan setidaknya 8 karakter.",
   "faucet": "Ambil PPL PEOPLE Mainnet Beta",
   "faucetHint": "Hanya kran PEOPLE Mainnet Beta — tanpa nilai nyata. Dibatasi laju.",

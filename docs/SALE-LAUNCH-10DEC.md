@@ -46,68 +46,105 @@ Clock times assume target **`open()` at 2026-12-10 00:00 UTC**. Do earlier when 
 | **Verify** | `cast call <hub> "PEOPLE_CHAIN_ID()(uint256)" --rpc-url https://mainnet.base.org` → `97400`; `openedAt()` → `0` |
 | **Rollback** | Revert JSON on a follow-up PR |
 
-### Step B — Site rebuild on the production host (Hetzner)
+### Step B — Site rebuild on the production host (Hetzner / Caddy)
+
+#### How prod is deployed today (verified 2026-12-08 / 09)
+
+| Fact | Evidence |
+| --- | --- |
+| Public edge | Cloudflare (`server: cloudflare`, CF anycast A for `www`) |
+| Origin | **Caddy** → **Next.js** (`via: 1.1 Caddy`, `x-powered-by: Next.js`) |
+| Origin IP | `77.216.178.227` — same host answers `rpc.peopleblockchain.network` (`eth_chainId` → `0x17c78` = **97400**) and, with `Host: www.peopleblockchain.network`, Caddy 308s to https www |
+| Not Vercel | Live responses have **no** `x-vercel-*`. Vercel previews are blocked; team Vercel only shows `people-partners`. `website/vercel.json` is historical / unused for live www |
+| Separate node | `node.peopleblockchain.network` → `147.45.227.204` still serves **97401** — leave it alone for factory/devnet |
+
+This PR does **not** SSH or deploy. Operator rebuilds on the origin host after merge.
+
+#### Exact deploy steps (operator)
+
+1. **SSH to the origin** that owns `77.216.178.227` (ops host / Hetzner box behind Cloudflare for www + Caddy for RPC).
+2. **Find the Next app + process** (paths vary by host; discover once, then reuse):
+   ```bash
+   sudo caddy reverse-proxy --help >/dev/null 2>&1; sudo grep -R "peopleblockchain\|reverse_proxy\|:3000\|next" /etc/caddy /etc/Caddyfile ~/Caddyfile 2>/dev/null | head
+   ps auxww | grep -E '[n]ext-server|[n]ode.*website' | head
+   systemctl list-units --type=service --all | grep -iE 'people|website|next' || true
+   ```
+   Note the working directory of the Next process and any `EnvironmentFile=` on its unit.
+3. **Pull the approved `main` SHA** (after this PR merges — do not deploy unreviewed drafts):
+   ```bash
+   cd /PATH/TO/people   # repo root discovered above
+   git fetch origin main && git checkout main && git pull --ff-only origin main
+   cd website
+   ```
+4. **Set build-time + runtime env** in the same file the unit/`next start` already loads (e.g. `website/.env.production` or `/etc/people-website.env`). Add or update:
+   ```bash
+   NEXT_PUBLIC_PPL_V2_BUY_ENABLED=1
+   NEXT_PUBLIC_PPL_V2_HUB_ADDRESS=0x5D145A4Ebf689466ACAfd2e536669659E46524f8
+   NEXT_PUBLIC_PPL_V2_CHAIN_ID=8453
+   NEXT_PUBLIC_PPL_V2_OPEN_DATE=2026-12-10T00:00:00.000Z
+   NEXT_PUBLIC_PPL_RETURN_BURN_ADDRESS=0x90c84372B6e0779CF6dC34F7ee375e9430925400
+   PEOPLE_MAINNET_RPC_URL=https://rpc.peopleblockchain.network
+   ```
+   Keep existing secrets (`DATABASE_URL`, Auth, KMS, etc.) unchanged. Do **not** point `EVM_RPC_URL` / `NEXT_PUBLIC_EVM_RPC_URL` at 97400 until a deliberate factory cutover — factory still uses 97401 via `node.peopleblockchain.network`.
+5. **Install, build, restart** (Node 22 per `website/package.json`):
+   ```bash
+   npm ci
+   npm run build
+   # then restart the existing process manager, e.g. one of:
+   sudo systemctl restart people-website    # if a unit exists
+   # or: pm2 restart people-website
+   # or: kill + `npm run start` under the same user Caddy proxies to
+   ```
+6. **Verify (before `open()`)** — hub closed must show opening time, not a hard error:
+   ```bash
+   curl -sS https://www.peopleblockchain.network/api/sale/config | jq '.hub'
+   # expect saleContract eventually visible via V2 UI; legacy hub.enabled stays false until on-chain open
+   curl -sS https://www.peopleblockchain.network/ | grep -o 'Public testnet' || echo 'no Public testnet in HTML'
+   curl -sS -X POST https://rpc.peopleblockchain.network -H 'content-type: application/json' \
+     -d '{"jsonrpc":"2.0","id":1,"method":"eth_chainId","params":[]}'
+   # expect "0x17c78"
+   ```
+   Open `/buy` in a browser: countdown to 10 Dec 00:00 UTC; phase banner “not open” with the date; no verify/RPC error card while `openedAt=0`.
 
 | | |
 | --- | --- |
 | **Who** | Server operator |
 | **When** | As soon as env is agreed; **before** marketing “sale is live”; ideally ≥2h before open |
-| **Action** | On the host that serves `www.peopleblockchain.network` (Caddy → Next): pull `main` (or merged launch commit), set **build-time** public env, rebuild, restart. Exact process depends on the host layout; minimum env: |
-| | `NEXT_PUBLIC_PPL_V2_BUY_ENABLED=1` |
-| | `NEXT_PUBLIC_PPL_V2_HUB_ADDRESS=0x5D145A4Ebf689466ACAfd2e536669659E46524f8` |
-| | `NEXT_PUBLIC_PPL_V2_CHAIN_ID=8453` |
-| | `NEXT_PUBLIC_PPL_V2_OPEN_DATE=2026-12-10T00:00:00.000Z` (optional; default matches) |
-| | Also point wallet/EVM RPC at **97400** when the public mainnet RPC exists (`PEOPLE_MAINNET_RPC_URL` / `EVM_RPC_URL` — see Step C). Do **not** flip 97401 users by rewriting `node.peopleblockchain.network` until a separate mainnet hostname is live. |
-| **Verify** | `curl -sS https://www.peopleblockchain.network/api/sale/config` — once hub env is baked and after `open()`, `hub.enabled` becomes true when on-chain `openedAt≠0`. Before `open()`, page may leave “soon” once the address is configured but purchases still fail closed (`sale_not_open`). Confirm JSON-LD / home no longer say “Public testnet”. |
-| **Rollback** | Redeploy previous build artifact / unset V2 flags and rebuild |
-
-### Step C — Public RPC for chain 97400
+| **Rollback** | Restore previous `website/.next` (or prior git SHA), unset V2 buy flags, `npm run build`, restart the same unit |
+### Step C — Public RPC for chain 97400 — **DONE (2026-12-09)**
 
 | | |
 | --- | --- |
-| **Who** | Chain / infra owner |
-| **When** | **Hard dependency** for delivery + sell-back cosigner; needed before Step E/F |
-| **What exists** | `node.peopleblockchain.network` currently reports `eth_chainId` **97401** (testnet). Runbook proposal in `docs/MAINNET-LAUNCH.md`: keep testnet on that host; publish mainnet on a **new** hostname (e.g. `rpc.peopleblockchain.network`) via `configure-node.sh rpc` + TLS reverse proxy. |
-| **Action** | Stand up at least one non-validator RPC node on `people_97400-1`, expose `eth,net,web3` only, TLS + rate limits. Set relayer/site `PEOPLE_RPC_URL` / `PEOPLE_MAINNET_RPC_URL` to that URL. |
-| **Verify** | `eth_chainId` → `0x17c78` (97400); tip advancing |
-| **Rollback** | Leave DNS unpublished; keep site on 97401 until ready |
-| **Fallback** | If 97400 RPC is late: **do not `open()`** (or accept undelivered PPL). Do not point delivery at 97401 for the real sale |
+| **Status** | Live: `https://rpc.peopleblockchain.network` → `eth_chainId` **`0x17c78` (97400)**. Caddy on origin `77.216.178.227`. |
+| **Keep** | `node.peopleblockchain.network` on **97401** for factory/devnet |
+| **Site/relayer env** | `PEOPLE_MAINNET_RPC_URL` / `PEOPLE_RPC_URL=https://rpc.peopleblockchain.network` |
 
-### Step D — PeopleMultisig on 97400 (EVM owner)
+### Step D — PeopleMultisig on 97400 — **DONE (recorded)**
 
 | | |
 | --- | --- |
-| **Who** | Owner / deployer (explicit go-ahead) |
-| **When** | Before delivery deploy |
-| **Action** | Deploy `contracts/src/governance/PeopleMultisig.sol` with owners `[0x510B2e28e936d36eF1EDDA7C9ea592e359aB5D48, 0x685Ef7cE99a7C8bBC7BdE0B12594376163DDd4B2, 0xCFFF2577D01b2494E0699Ac5E0D1EFA6485fF8D0]`, threshold 2. Fund each EOA with gas via Cosmos treasury 2-of-3 (`docs/MAINNET-LAUNCH.md`). |
-| **Verify** | `owners()`, `threshold()==2`, bytecode match |
-| **Rollback** | Abandon address; never reuse a bad owner |
+| **Address** | `0x62Fe3154fEF59b5c4f6c0d6caD2b3e88c0B1C1a3` |
+| **Record** | `contracts/deployments/ppl-sale-mainnet.json` → `peopleMainnet.contracts.peopleMultisig` |
 
-**Repo check:** no live 97400 `PeopleMultisig` / `PplSaleDistributor` address is recorded in deployments JSON today. Do not invent duplicates — record after owner deploy.
-
-### Step E — Deploy + fund `PplSaleDistributor` on 97400
+### Step E — `PplSaleDistributor` + `PplReturnBurn` on 97400 — **DONE (funded)**
 
 | | |
 | --- | --- |
-| **Who** | Owner-approved deployer |
-| **Script** | `contracts/script/DeployPplSaleDelivery.s.sol` |
-| **Env (placeholders only in templates)** | `OWNER`=PeopleMultisig, `RELAYER`=relayer address, `BASE_HUB`=`0x5D145…`, `BASE_CHAIN_ID=8453`, `COMMUNITY_POOL`, `REPORTER_CREDIT_LIMIT` (wei), optional `REPORTER_CREDIT_PERIOD` |
-| **Action** | `forge script … --rpc-url $PEOPLE_MAINNET_RPC --broadcast --slow` from a **fresh** deployer key (nonce+1 prediction). Then fund distributor with sale-bucket PPL from the **Cosmos** treasury multisig (bech32 of distributor `0x`), small test tranche first. |
-| **Verify** | Checklist in `MAINNET-LAUNCH.md` + `dist.available() > 0`; `dist.baseHub()==hub`; `dist.baseChainId()==8453`; `burn.purchaseReporter()==dist` |
-| **Rollback** | Do not open the sale; do not re-point an orphaned `PplReturnBurn` reporter |
-| **How much** | Tranches; size to expected first-day volume (cap sizing notes in `DeployPplSaleDelivery.s.sol` header). Sale bucket is 100M PPL at genesis allocation — do **not** send the whole bucket in one go unless owner decides |
+| **PplReturnBurn** | `0x90c84372B6e0779CF6dC34F7ee375e9430925400` |
+| **PplSaleDistributor** | `0x515F1C8674542891524f930eC11FDb13531021b9` |
+| **Verify (live)** | `available()=1000e18` (1000 PPL); `baseHub()=0x5D145…24f8` |
+| **Record** | `ppl-sale-mainnet.json` → `peopleMainnet.contracts.*` |
+| **Next** | Top up more PPL tranches before open if day-one volume may exceed 1000 PPL |
 
-### Step F — Relayer service
+### Step F — Relayer service — **RUNNING (owner)**
 
 | | |
 | --- | --- |
-| **Who** | Server operator |
-| **When** | After Step E verifies; **before** `open()` |
-| **Templates** | `contracts/scripts/sale-delivery-relayer.env.example`, `.service`, `.compose.yml` |
-| **Action** | Start `contracts/scripts/sale-delivery-relayer.mjs` with placeholders filled on the host only. Set `START_BLOCK=65153417`, `SKIP_FAILED_DELIVERIES=1`, `PEOPLE_MAINNET_CHAIN_ID=97400`, `HUB_ADDRESS`/`DISTRIBUTOR_ADDRESS`/`BASE_RPC_URL`/`PEOPLE_RPC_URL`/`RELAYER_PRIVATE_KEY` (host secret store — never commit). |
+| **Who** | Server operator (already started; keep healthy through open) |
+| **Templates** | `contracts/scripts/sale-delivery-relayer.env.example` (addresses filled), `.service`, `.compose.yml` |
+| **Env** | `PEOPLE_RPC_URL=https://rpc.peopleblockchain.network`, `DISTRIBUTOR_ADDRESS=0x515F1C86…21b9`, `HUB_ADDRESS=0x5D145…`, `START_BLOCK=65153417`, `SKIP_FAILED_DELIVERIES=1`, `PEOPLE_MAINNET_CHAIN_ID=97400`, `RELAYER_PRIVATE_KEY` on host only |
 | **Verify** | Log line `preflight ok`; optional `ONCE=1` dry pass |
 | **Rollback** | `systemctl stop` / `compose down`; pause distributor if needed |
-
 ### Step G — Verifier signer API
 
 | | |
@@ -148,7 +185,7 @@ Import into Safe Transaction Builder (**Base**). Files in `docs/sale-launch/`:
 
 | Deadline (UTC) | Must be done |
 | --- | --- |
-| **As soon as possible (8 Dec)** | Confirm 97400 RPC plan; deploy PeopleMultisig; deploy+fund distributor; start relayer; site rebuild with V2 env; verifier KMS live |
+| **As soon as possible (9 Dec)** | Site rebuild with V2 env on Hetzner/Caddy origin; verifier KMS live; top up distributor if needed |
 | **Optional ASAP** | Queue return verifier/cosigner / trustedRouter (execute only after +48h ≈ 10 Dec evening — **after** open) |
 | **≥1h before open** | Relayer `preflight ok`; `dist.available()>0`; site shows hub; Safe `open` tx prepared (not signed until go) |
 | **2026-12-10 00:00** | Safe executes **`open()` only** |
@@ -175,7 +212,6 @@ Import into Safe Transaction Builder (**Base**). Files in `docs/sale-launch/`:
 | `contracts/script/DeployPplSaleDelivery.s.sol` | Deploys `PplReturnBurn` + `PplSaleDistributor` |
 | `contracts/scripts/sale-delivery-relayer.mjs` | Production relayer |
 | `docs/MAINNET-LAUNCH.md` | Full ceremony + delivery checklist |
-| `contracts/deployments/ppl-sale-mainnet.json` | V1 hub + V2 address record |
-| `contracts/deployments/97401.json` `demoTokenDistributor` | **Testnet only** — not the sale distributor |
-| No checked-in systemd/compose for the sale relayer before this prep | Added as templates under `contracts/scripts/` |
-| No recorded 97400 distributor address in repo history | Owner records after deploy |
+| `contracts/deployments/ppl-sale-mainnet.json` | V1 hub + V2 hub + **97400** Multisig / Burn / Distributor + RPC |
+| `contracts/deployments/97401.json` `demoTokenDistributor` | **Devnet only** — not the sale distributor |
+| Relayer templates under `contracts/scripts/` | env.example addresses filled for 97400; secrets stay on host |

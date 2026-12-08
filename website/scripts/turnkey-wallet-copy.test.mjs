@@ -13,7 +13,7 @@ test("Turnkey public copy never calls 97400 a testnet", () => {
   const blob = Object.values(turnkeyWalletCopy).join("\n");
   assert.match(blob, /People Wallet/);
   assert.doesNotMatch(blob, /testnet/i);
-  assert.equal(peopleChainPublicName(97400), "PEOPLE Mainnet Beta");
+  assert.equal(peopleChainPublicName(97400), "PEOPLE");
   const doc = readFileSync(join(root, "docs/TURNKEY-WALLET.md"), "utf8");
   assert.match(doc, /WALLET_PROVIDER/);
   assert.match(doc, /legacy_address_mismatch/);

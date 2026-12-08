@@ -25,7 +25,12 @@
         "text": "If no one qualifies in an epoch, undistributed Community Pool amounts are not invented as passive income — accounting stays consistent with protocol rules."
       }
     ],
-    "links": [{ "label": "How it works (overview)", "href": "/how-it-works" }]
+    "links": [
+      {
+        "label": "How it works (overview)",
+        "href": "/how-it-works"
+      }
+    ]
   },
   {
     "id": "network-architecture",
@@ -45,7 +50,12 @@
         "text": "Fee splits, supply rules, and accounting paths are enforced in protocol code — not by marketing copy."
       }
     ],
-    "links": [{ "label": "Run a node", "href": "#node" }]
+    "links": [
+      {
+        "label": "Run a node",
+        "href": "#node"
+      }
+    ]
   },
   {
     "id": "product-phases",
@@ -53,8 +63,8 @@
     "lead": "High-level phases for the product — not a mainnet launch date.",
     "items": [
       {
-        "title": "Current · public testnet",
-        "text": "Wallet, token factory, trading on test PPL, and fee routing you can try today."
+        "title": "Current · PEOPLE",
+        "text": "Wallet, token factory, trading on PPL, and fee routing you can try today."
       },
       {
         "title": "Next · human network",
@@ -81,6 +91,11 @@
         "text": "Transfers, token create, NFT mint, and contract gas are quoted in PPL on public surfaces."
       }
     ],
-    "links": [{ "label": "Public tariffs", "href": "/fees" }]
+    "links": [
+      {
+        "label": "Public tariffs",
+        "href": "/fees"
+      }
+    ]
   }
 ]

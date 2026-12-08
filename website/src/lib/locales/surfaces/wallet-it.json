@@ -37,7 +37,7 @@
   "factory": "Crea un token o un NFT",
   "submitted": "La transazione è stata accettata dal nodo.",
   "error": "Impossibile completare",
-  "testnet": "PEOPLE Mainnet Beta",
+  "testnet": "PEOPLE",
   "minPassword": "Usa almeno 8 caratteri.",
   "faucet": "Ottieni PPL di PEOPLE Mainnet Beta",
   "faucetHint": "Solo faucet PEOPLE Mainnet Beta — nessun valore reale. Con limite di frequenza.",

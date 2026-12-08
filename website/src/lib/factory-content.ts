@@ -180,7 +180,7 @@ const baseFactoryCopy: Record<string, FactoryCopyContent> = {
       crowdfundLead: "Sample crowdfund template: set a goal and raise in PPL or a test stablecoin.",
       lavkaLead: "Loyalty passes and merchant escrow for local shops.",
       statusUnavailable: "Network temporarily unavailable",
-      statusTestnet: "Mainnet Beta",
+      statusTestnet: "PEOPLE",
     },
     token: {
       title: "Create a token",

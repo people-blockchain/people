@@ -315,7 +315,7 @@
       "openTitle": "销售进行中",
       "openBody": "仍需验证。单笔 $10–$500，任意 24 小时内最多 $2,000。",
       "notOpenTitle": "销售尚未开放",
-      "notOpenBody": "销售合约开启后即可购买。",
+      "notOpenBody": "购买于 {date} 00:00 UTC 开放。倒计时在本页。",
       "expiredTitle": "销售已结束",
       "graduatedTitle": "销售已毕业",
       "closedBody": "购买已关闭。"

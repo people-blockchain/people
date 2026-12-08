@@ -37,7 +37,7 @@
   "factory": "Создать токен или NFT",
   "submitted": "Нода приняла транзакцию.",
   "error": "Не удалось выполнить",
-  "testnet": "PEOPLE Mainnet Beta",
+  "testnet": "PEOPLE",
   "minPassword": "Не меньше 8 символов.",
   "faucet": "Получить PPL PEOPLE Mainnet Beta",
   "faucetHint": "Только кран PEOPLE Mainnet Beta — без реальной стоимости. Есть лимит.",
