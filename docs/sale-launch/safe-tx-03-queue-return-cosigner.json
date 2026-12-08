@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "chainId": "8453",
+  "createdAt": 1765210000000,
+  "meta": {
+    "name": "OPTIONAL queueSetReturnCosigner (48h) — not required for open/buy",
+    "description": "UNSIGNED. Replace REPLACE_WITH_RETURN_COSIGNER_ADDRESS. Must differ from returnVerifier. Required later for Base mainnet sellBack, not for Dec 10 buys.",
+    "txBuilderVersion": "1.16.5",
+    "createdFromSafeAddress": "0x60E8F06E8E7db0C6f8c5B388c00485DF08790AB6",
+    "createdFromOwnerAddress": "",
+    "checksum": ""
+  },
+  "transactions": [
+    {
+      "to": "0x5D145A4Ebf689466ACAfd2e536669659E46524f8",
+      "value": "0",
+      "data": null,
+      "contractMethod": {
+        "inputs": [
+          { "internalType": "address", "name": "c", "type": "address" }
+        ],
+        "name": "queueSetReturnCosigner",
+        "payable": false
+      },
+      "contractInputsValues": {
+        "c": "REPLACE_WITH_RETURN_COSIGNER_ADDRESS"
+      }
+    }
+  ]
+}

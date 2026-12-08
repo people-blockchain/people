@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "chainId": "8453",
+  "createdAt": 1765210000000,
+  "meta": {
+    "name": "OPTIONAL queueSetTrustedRouter LI.FI Diamond (48h)",
+    "description": "UNSIGNED. Not required for the current bridge-then-buy UI (recipient=msg.sender). Only for atomic one-sig LI.FI calls that buy for another recipient. Default address is the public LI.FI Diamond on Base; owner must re-confirm against LI.FI docs before signing. calldata pre-encoded for that address.",
+    "txBuilderVersion": "1.16.5",
+    "createdFromSafeAddress": "0x60E8F06E8E7db0C6f8c5B388c00485DF08790AB6",
+    "createdFromOwnerAddress": "",
+    "checksum": ""
+  },
+  "transactions": [
+    {
+      "to": "0x5D145A4Ebf689466ACAfd2e536669659E46524f8",
+      "value": "0",
+      "data": "0xa9b0b5f00000000000000000000000001231deb6f5749ef6ce6943a275a1d3e7486f4eae0000000000000000000000000000000000000000000000000000000000000001",
+      "contractMethod": {
+        "inputs": [
+          { "internalType": "address", "name": "router", "type": "address" },
+          { "internalType": "bool", "name": "trusted", "type": "bool" }
+        ],
+        "name": "queueSetTrustedRouter",
+        "payable": false
+      },
+      "contractInputsValues": {
+        "router": "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
+        "trusted": "true"
+      }
+    }
+  ]
+}

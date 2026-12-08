@@ -1,0 +1,31 @@
+[Unit]
+Description=PPL sale delivery relayer (Base Bought -> PEOPLE 97400 distributor)
+Documentation=https://github.com/people-blockchain/people/blob/main/docs/SALE-LAUNCH-10DEC.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=people-sale-relayer
+Group=people-sale-relayer
+WorkingDirectory=/opt/people/contracts
+# Install deps once on the host: cd /opt/people/contracts && npm ci --omit=dev
+ExecStart=/usr/bin/node /opt/people/contracts/scripts/sale-delivery-relayer.mjs
+EnvironmentFile=-/etc/people-sale-relayer.env
+Restart=on-failure
+RestartSec=10
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+LockPersonality=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+CapabilityBoundingSet=
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target
