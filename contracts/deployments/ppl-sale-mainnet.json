@@ -41,8 +41,9 @@
     "8453": {
       "name": "Base",
       "v2": {
-        "saleContract": "",
-        "note": "PplCurveHubV2 on Base; fill after owner-approved deploy. Preferred for partner sync and delivery."
+        "saleContract": "0x5D145A4Ebf689466ACAfd2e536669659E46524f8",
+        "note": "PplCurveHubV2 on Base (owner=treasury=Safe 0x60E8…0AB6). PEOPLE_CHAIN_ID=97400; openedAt=0 until Safe open(). Preferred for partner sync and delivery. Verifier set; returnVerifier still address(0).",
+        "saleContractStatus": "deployed; not open; verified on-chain 2026-12-08 (cast: owner, PEOPLE_CHAIN_ID, openedAt, soldPpl=0)"
       },
       "saleContract": "0x84388772788B7a383Dc2a0bDCd655D15A8279DC8",
       "usdt": {

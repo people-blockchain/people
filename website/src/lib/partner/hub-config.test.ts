@@ -16,7 +16,14 @@ test("resolvePartnerHubConfig uses deployment v2 when env unset", () => {
 });
 
 test("resolvePartnerHubConfig uses explicit v1 only when configured", () => {
-  assert.equal(resolvePartnerHubConfig({}), null);
-  const cfg = resolvePartnerHubConfig({ SALE_PARTNER_CURVE_HUB_V1_ADDRESS: V1 });
+  // Empty deployment snapshot — do not read the live ppl-sale-mainnet.json (v2 is filled there).
+  assert.equal(resolvePartnerHubConfig({}, { chains: {} }), null);
+  const cfg = resolvePartnerHubConfig({ SALE_PARTNER_CURVE_HUB_V1_ADDRESS: V1 }, { chains: {} });
   assert.deepEqual(cfg, { address: V1.toLowerCase(), version: "v1" });
+});
+
+test("resolvePartnerHubConfig reads v2 from ppl-sale-mainnet.json when env unset", () => {
+  const cfg = resolvePartnerHubConfig({});
+  assert.equal(cfg?.version, "v2");
+  assert.equal(cfg?.address, "0x5d145a4ebf689466acafd2e536669659e46524f8");
 });
