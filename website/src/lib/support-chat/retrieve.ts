@@ -20,7 +20,9 @@ const GLOSSARY: { re: RegExp; en: string }[] = [
   { re: /покупк|купить|купит/u, en: "buy purchase" },
   { re: /кошел/u, en: "wallet metamask" },
   { re: /сет/u, en: "network chain" },
-  { re: /возврат/u, en: "refund sell-back" },
+  { re: /возврат|вернуть|передумал/u, en: "refund sell-back no refunds purchases final" },
+  { re: /refund|reembolso|rembours|erstatt|rimbors|reembol/iu, en: "refund sell-back no refunds purchases final" },
+  { re: /change my mind|money back/iu, en: "refund sell-back no refunds" },
   { re: /газ|комисси/u, en: "gas fee eth" },
   { re: /холд|держа/u, en: "hold 30 days" },
   { re: /продаж/u, en: "sale sell" },
@@ -169,7 +171,7 @@ export function retrieveChunks(
 }
 
 const DOMAIN_RE =
-  /ppl|people|usdc|usdt|wallet|metamask|sale|buy|network|chain|base|gas|refund|hold|sell-?back|кошел|покуп|продаж|сет|газ|минималь|сумм|возврат|холд|комисси|97400|8453/i;
+  /ppl|people|usdc|usdt|wallet|metamask|sale|buy|network|chain|base|gas|refund|reembolso|hold|sell-?back|кошел|покуп|продаж|сет|газ|минималь|сумм|возврат|вернуть|холд|комисси|97400|8453/i;
 
 export function queryLooksLikePeopleTopic(question: string): boolean {
   return DOMAIN_RE.test(question) || glossaryEnglishTerms(question).length > 0;
