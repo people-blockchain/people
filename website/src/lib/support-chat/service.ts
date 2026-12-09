@@ -34,7 +34,7 @@ export async function listMessages(threadId: string): Promise<SupportMessageRow[
   return rows.reverse();
 }
 
-export type MessageSource = "user" | "ai" | "fallback" | "agent";
+export type MessageSource = "user" | "ai" | "fallback" | "guard" | "agent";
 
 /** Stores a user message, creating the thread on first use and re-opening a closed one. */
 export async function addUserMessage(

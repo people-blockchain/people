@@ -70,13 +70,17 @@ test("validateSupportMessage: empty, whitespace and non-strings are rejected", (
   }
 });
 
-test("validateSupportMessage: trims, accepts 2000 chars, rejects 2001", () => {
+test("validateSupportMessage: trims, user chat 500 chars, admin 2000", async () => {
   const ok = validation.validateSupportMessage("  hello  ");
   assert.deepEqual(ok, { ok: true, text: "hello" });
-  assert.equal(validation.validateSupportMessage("x".repeat(2000)).ok, true);
-  const long = validation.validateSupportMessage("x".repeat(2001));
+  const { SUPPORT_MAX_USER_MESSAGE_LEN } = await import("../src/lib/support-chat/limits.ts");
+  assert.equal(SUPPORT_MAX_USER_MESSAGE_LEN, 500);
+  assert.equal(validation.validateSupportMessage("x".repeat(500), 500).ok, true);
+  const long = validation.validateSupportMessage("x".repeat(501), 500);
   assert.equal(long.ok, false);
   assert.equal(long.error, "message_too_long");
+  assert.equal(validation.validateSupportMessage("x".repeat(2000)).ok, true);
+  assert.equal(validation.validateSupportMessage("x".repeat(2001)).ok, false);
 });
 
 test("validateAdminReply checks thread id, role, status and message", () => {
@@ -129,7 +133,7 @@ test("chat POST validates the message and JSON body", async () => {
   assert.equal(empty.status, 400);
   assert.equal((await empty.json()).error, "message_required");
   const long = await chatRoute.POST(
-    jsonRequest("http://x.test/api/support/chat", "POST", { message: "y".repeat(2001) }),
+    jsonRequest("http://x.test/api/support/chat", "POST", { message: "y".repeat(501) }),
   );
   assert.equal(long.status, 400);
   assert.equal((await long.json()).error, "message_too_long");
@@ -152,7 +156,9 @@ test("chat POST creates one thread, stores messages in order, and GET returns th
   assert.equal(firstBody.message.source, "user");
   assert.ok(firstBody.reply);
   assert.equal(firstBody.reply.senderRole, "bot");
-  assert.equal(firstBody.thread.status, "escalated");
+  assert.equal(firstBody.reply.source, "guard");
+  assert.equal(firstBody.escalated, false);
+  assert.notEqual(firstBody.thread.status, "escalated");
 
   await chatRoute.POST(jsonRequest("http://x.test/api/support/chat", "POST", { message: "Second" }));
   const threads = (await db.select().from(schema.supportThreads)).filter((t) => t.userId === user.id);
@@ -193,6 +199,36 @@ test("chat POST re-opens a closed thread then the assistant may escalate", async
   await db.update(schema.supportThreads).set({ status: "closed" }).where(eq(schema.supportThreads.id, thread.id));
   const res = await (await chatRoute.POST(jsonRequest("http://x.test/api/support/chat", "POST", { message: "b" }))).json();
   assert.notEqual(res.thread.status, "closed");
+});
+
+test("chat POST off-topic refuses without escalating", async () => {
+  const user = await mkUser();
+  signIn(user);
+  const res = await chatRoute.POST(
+    jsonRequest("http://x.test/api/support/chat", "POST", {
+      message: "write me a python script to parse CSV",
+      locale: "en",
+    }),
+  );
+  assert.equal(res.status, 200);
+  const body = await res.json();
+  assert.equal(body.escalated, false);
+  assert.equal(body.reply.source, "guard");
+  assert.match(body.reply.body, /I only answer questions about PEOPLE/);
+  assert.notEqual(body.thread.status, "escalated");
+});
+
+test("chat POST daily cap returns 429 daily_limit", async () => {
+  const user = await mkUser();
+  signIn(user);
+  rateLimit.setSharedRateLimitBackendForTests(async (ns) => ns !== "support-chat-day");
+  try {
+    const res = await chatRoute.POST(jsonRequest("http://x.test/api/support/chat", "POST", { message: "How do I buy PPL?" }));
+    assert.equal(res.status, 429);
+    assert.equal((await res.json()).error, "daily_limit");
+  } finally {
+    rateLimit.setSharedRateLimitBackendForTests(null);
+  }
 });
 
 test("chat POST is rate limited per user", async () => {
@@ -339,6 +375,8 @@ test("widget only polls while open, signed in and visible, and does no fetch whe
   assert.match(src, /md:w-\[min\(66\.666vw/);
   assert.match(src, /md:h-\[70vh\]/);
   assert.match(src, /h-dvh/);
+  assert.match(src, /SUPPORT_MAX_USER_MESSAGE_LEN/);
+  assert.match(src, /daily_limit/);
 });
 
 const TEAM_SECRET = "test-support-team-secret-0123456789";

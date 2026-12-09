@@ -3,8 +3,15 @@ import { auth } from "@/auth";
 import { checkSharedRateLimit } from "@/lib/api-rate-limit";
 import { clientIpFromRequest } from "@/lib/request-client-ip";
 import { answerInThread } from "@/lib/support-chat/assistant";
+import {
+  SUPPORT_DAILY_NORMAL,
+  SUPPORT_DAILY_VERIFIED,
+  SUPPORT_DAY_MS,
+  SUPPORT_MAX_USER_MESSAGE_LEN,
+} from "@/lib/support-chat/limits";
 import { addUserMessage, getThreadForUser, listMessages } from "@/lib/support-chat/service";
 import { validateSupportMessage } from "@/lib/support-chat/validation";
+import { isSupportUserVerified } from "@/lib/support-chat/verified";
 
 const MINUTE_MS = 60 * 1000;
 const HOUR_MS = 60 * MINUTE_MS;
@@ -70,6 +77,11 @@ export async function POST(request: Request) {
   if (!(await checkSharedRateLimit("support-chat-ip-minute", ip, MAX_IP_PER_MINUTE, MINUTE_MS))) {
     return NextResponse.json({ error: "rate_limited" }, { status: 429 });
   }
+  const verified = await isSupportUserVerified(userId);
+  const dailyMax = verified ? SUPPORT_DAILY_VERIFIED : SUPPORT_DAILY_NORMAL;
+  if (!(await checkSharedRateLimit("support-chat-day", userId, dailyMax, SUPPORT_DAY_MS))) {
+    return NextResponse.json({ error: "daily_limit" }, { status: 429 });
+  }
 
   let body: unknown;
   try {
@@ -78,7 +90,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "invalid_json" }, { status: 400 });
   }
   const rec = body && typeof body === "object" ? (body as Record<string, unknown>) : {};
-  const validated = validateSupportMessage(rec.message);
+  const validated = validateSupportMessage(rec.message, SUPPORT_MAX_USER_MESSAGE_LEN);
   if (!validated.ok) {
     return NextResponse.json({ error: validated.error }, { status: 400 });
   }
