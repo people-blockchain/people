@@ -10,7 +10,7 @@ register("./fixtures/support-chat-loader.mjs", import.meta.url);
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const BOT_TOKEN = "test-support-bot-token-0123456789";
 
-let db, schema, validation, chatRoute, adminRoute, rateLimit;
+let db, schema, validation, chatRoute, adminRoute, teamRoute, rateLimit;
 let seq = 0;
 
 before(async () => {
@@ -23,6 +23,7 @@ before(async () => {
   rateLimit.setSharedRateLimitBackendForTests(null);
   chatRoute = await import("../src/app/api/support/chat/route.ts");
   adminRoute = await import("../src/app/api/support/admin/route.ts");
+  teamRoute = await import("../src/app/api/support/team/route.ts");
 });
 
 beforeEach(() => {
@@ -30,6 +31,7 @@ beforeEach(() => {
   globalThis.__supportSession = null;
   globalThis.__supportIsAdmin = false;
   globalThis.__supportNotifyFails = false;
+  globalThis.__supportNotifyCalls = globalThis.__supportNotifyCalls ?? [];
   globalThis.__supportNotifyCalls.length = 0;
   globalThis.__supportDbCalls = 0;
 });
@@ -147,7 +149,10 @@ test("chat POST creates one thread, stores messages in order, and GET returns th
   assert.equal(firstBody.ok, true);
   assert.equal(firstBody.message.body, "Hello");
   assert.equal(firstBody.message.senderRole, "user");
-  assert.equal(firstBody.thread.status, "open");
+  assert.equal(firstBody.message.source, "user");
+  assert.ok(firstBody.reply);
+  assert.equal(firstBody.reply.senderRole, "bot");
+  assert.equal(firstBody.thread.status, "escalated");
 
   await chatRoute.POST(jsonRequest("http://x.test/api/support/chat", "POST", { message: "Second" }));
   const threads = (await db.select().from(schema.supportThreads)).filter((t) => t.userId === user.id);
@@ -156,29 +161,38 @@ test("chat POST creates one thread, stores messages in order, and GET returns th
 
   const got = await (await chatRoute.GET()).json();
   assert.equal(got.thread.id, threads[0].id);
-  assert.deepEqual(got.messages.map((m) => m.body), ["Hello", "Second"]);
-  // Public payload never leaks the user's e-mail or id.
+  const userBodies = got.messages.filter((m) => m.senderRole === "user").map((m) => m.body);
+  assert.deepEqual(userBodies, ["Hello", "Second"]);
   assert.equal("userEmail" in got.thread, false);
-  assert.equal(globalThis.__supportNotifyCalls.length, 2);
+  assert.equal(globalThis.__supportNotifyCalls.length, 0);
 });
 
-test("chat POST still succeeds when the Telegram notification fails", async () => {
+test("chat POST still succeeds when the model key is missing (localized handoff)", async () => {
   const user = await mkUser();
   signIn(user);
-  globalThis.__supportNotifyFails = true;
-  const res = await chatRoute.POST(jsonRequest("http://x.test/api/support/chat", "POST", { message: "ping" }));
+  const prev = process.env.DEEPSEEK_API_KEY;
+  delete process.env.DEEPSEEK_API_KEY;
+  const res = await chatRoute.POST(
+    jsonRequest("http://x.test/api/support/chat", "POST", { message: "How do I buy PPL?", locale: "en" }),
+  );
   assert.equal(res.status, 200);
-  assert.equal((await res.json()).ok, true);
+  const body = await res.json();
+  assert.equal(body.ok, true);
+  assert.equal(body.reply.senderRole, "bot");
+  assert.equal(body.reply.source, "fallback");
+  assert.match(body.reply.body, /passed your question to the team/i);
+  assert.equal(body.thread.status, "escalated");
+  if (prev !== undefined) process.env.DEEPSEEK_API_KEY = prev;
 });
 
-test("chat POST re-opens a closed thread", async () => {
+test("chat POST re-opens a closed thread then the assistant may escalate", async () => {
   const user = await mkUser();
   signIn(user);
   const { thread } = await (await chatRoute.POST(jsonRequest("http://x.test/api/support/chat", "POST", { message: "a" }))).json();
   const { eq } = await import("drizzle-orm");
   await db.update(schema.supportThreads).set({ status: "closed" }).where(eq(schema.supportThreads.id, thread.id));
   const res = await (await chatRoute.POST(jsonRequest("http://x.test/api/support/chat", "POST", { message: "b" }))).json();
-  assert.equal(res.thread.status, "open");
+  assert.notEqual(res.thread.status, "closed");
 });
 
 test("chat POST is rate limited per user", async () => {
@@ -281,7 +295,10 @@ test("admin POST adds a bot/agent reply and can escalate or close the thread", a
   const detail = await (
     await adminRoute.GET(await nextRequest(`http://x.test/api/support/admin?threadId=${id}`, { headers }))
   ).json();
-  assert.deepEqual(detail.messages.map((m) => m.senderRole), ["user", "bot", "agent"]);
+  const roles = detail.messages.map((m) => m.senderRole);
+  assert.equal(roles[0], "user");
+  assert.ok(roles.includes("bot"));
+  assert.equal(roles.at(-1), "agent");
 });
 
 test("admin POST validates input and returns 404 for an unknown thread", async () => {
@@ -308,6 +325,8 @@ test("chat route calls auth() before any database-touching import is used", () =
   const postBody = src.slice(src.indexOf("export async function POST"));
   assert.ok(postBody.indexOf("await auth()") < postBody.indexOf("checkSharedRateLimit"));
   assert.ok(postBody.indexOf("await auth()") < postBody.indexOf("addUserMessage"));
+  assert.doesNotMatch(src, /notifySupportMessage/);
+  assert.doesNotMatch(src, /telegram/i);
 });
 
 test("widget only polls while open, signed in and visible, and does no fetch when closed", () => {
@@ -317,6 +336,64 @@ test("widget only polls while open, signed in and visible, and does no fetch whe
   assert.match(src, /document\.visibilityState === "visible"/);
   assert.match(src, /href="\/login"/);
   assert.match(src, /bottom: fabBottom/);
+  assert.match(src, /md:w-\[min\(66\.666vw/);
+  assert.match(src, /md:h-\[70vh\]/);
+  assert.match(src, /h-dvh/);
+});
+
+const TEAM_SECRET = "test-support-team-secret-0123456789";
+
+test("team API rejects missing bearer and accepts SUPPORT_TEAM_API_SECRET", async () => {
+  process.env.SUPPORT_TEAM_API_SECRET = TEAM_SECRET;
+  const denied = await teamRoute.GET(await nextRequest("http://x.test/api/support/team"));
+  assert.equal(denied.status, 403);
+  const id = await seedThread("escalated", "need a human");
+  const headers = { authorization: `Bearer ${TEAM_SECRET}` };
+  const list = await teamRoute.GET(await nextRequest("http://x.test/api/support/team?status=escalated", { headers }));
+  assert.equal(list.status, 200);
+  const body = await list.json();
+  assert.ok(body.threads.some((row) => row.thread.id === id));
+  assert.ok(body.threads[0].messages.length >= 1);
+});
+
+test("team API reply, close, and kb actions", async () => {
+  process.env.SUPPORT_TEAM_API_SECRET = TEAM_SECRET;
+  const id = await seedThread("escalated", "help please");
+  const headers = { authorization: `Bearer ${TEAM_SECRET}`, "content-type": "application/json" };
+  const reply = await teamRoute.POST(
+    await nextRequest("http://x.test/api/support/team", {
+      method: "POST",
+      headers,
+      body: JSON.stringify({ action: "reply", threadId: id, message: "Team here", senderName: "Ops" }),
+    }),
+  );
+  assert.equal(reply.status, 200);
+  const replyBody = await reply.json();
+  assert.equal(replyBody.message.senderRole, "agent");
+  assert.equal(replyBody.message.source, "agent");
+  assert.equal(replyBody.message.senderName, "Ops");
+
+  const closed = await teamRoute.POST(
+    await nextRequest("http://x.test/api/support/team", {
+      method: "POST",
+      headers,
+      body: JSON.stringify({ action: "close", threadId: id }),
+    }),
+  );
+  assert.equal((await closed.json()).thread.status, "closed");
+
+  const kb = await teamRoute.POST(
+    await nextRequest("http://x.test/api/support/team", {
+      method: "POST",
+      headers,
+      body: JSON.stringify({ action: "kb", question: "Min buy?", answer: "10 USDC on Base.", locale: "en" }),
+    }),
+  );
+  assert.equal(kb.status, 200);
+  const listed = await (
+    await teamRoute.GET(await nextRequest("http://x.test/api/support/team?kb=1", { headers }))
+  ).json();
+  assert.ok(listed.entries.some((e) => e.question === "Min buy?"));
 });
 
 test("migration, bootstrap and schema declare the same support tables", () => {
@@ -330,4 +407,7 @@ test("migration, bootstrap and schema declare the same support tables", () => {
   ]) {
     assert.ok(sql.includes(needle), needle);
   }
+  const sql30 = readFileSync(join(root, "drizzle/0030_support_assistant.sql"), "utf8");
+  assert.match(sql30, /support_kb_entry/);
+  assert.match(sql30, /ADD COLUMN IF NOT EXISTS "source"/);
 });

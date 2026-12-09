@@ -819,9 +819,27 @@ export const supportMessages = pgTable(
     senderRole: text("sender_role").notNull(),
     senderName: text("sender_name"),
     body: text("body").notNull(),
+    /** Origin of the text: user | ai | fallback | agent. Null on rows written before 0030. */
+    source: text("source"),
     createdAt: timestamp("created_at", { mode: "date" }).notNull().$defaultFn(() => new Date()),
   },
   (row) => [index("support_message_thread_idx").on(row.threadId, row.createdAt)],
+);
+
+/** Manual Q&A the team adds for support retrieval (merged with the generated site index). */
+export const supportKbEntries = pgTable(
+  "support_kb_entry",
+  {
+    id: text("id")
+      .primaryKey()
+      .$defaultFn(() => crypto.randomUUID()),
+    locale: text("locale"),
+    question: text("question").notNull(),
+    answer: text("answer").notNull(),
+    createdAt: timestamp("created_at", { mode: "date" }).notNull().$defaultFn(() => new Date()),
+    updatedAt: timestamp("updated_at", { mode: "date" }).notNull().$defaultFn(() => new Date()),
+  },
+  (row) => [index("support_kb_entry_locale_idx").on(row.locale)],
 );
 
 /** Small key/value store for the Telegram bot (owner chat id, per-chat conversation state). */
