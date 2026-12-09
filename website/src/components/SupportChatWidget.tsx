@@ -207,7 +207,7 @@ export function SupportChatWidget() {
             if (phase === "guest") return;
             void send(q);
           }}
-          className="max-w-full rounded-full border border-line bg-surface px-3 py-1.5 text-left text-xs text-ink transition hover:border-brand hover:text-brand disabled:opacity-50"
+          className="max-w-full rounded-full border border-line bg-surface px-3 py-1.5 text-start text-xs text-ink transition hover:border-brand hover:text-brand disabled:opacity-50"
         >
           {q}
         </button>
@@ -276,7 +276,7 @@ export function SupportChatWidget() {
                     <p className="text-center text-sm text-warm">{t.loadError}</p>
                   ) : (
                     <>
-                      <div className="max-w-[85%] rounded-2xl rounded-bl-sm bg-surface px-3 py-2 text-sm text-ink shadow-sm">
+                      <div className="max-w-[85%] rounded-2xl rounded-es-sm bg-surface px-3 py-2 text-sm text-ink shadow-sm">
                         {t.greeting}
                       </div>
                       {messages.map((m) => {
@@ -286,8 +286,8 @@ export function SupportChatWidget() {
                             <div
                               className={
                                 mine
-                                  ? "max-w-[85%] whitespace-pre-wrap break-words rounded-2xl rounded-br-sm bg-brand px-3 py-2 text-sm text-brand-ink"
-                                  : "max-w-[85%] whitespace-pre-wrap break-words rounded-2xl rounded-bl-sm bg-surface px-3 py-2 text-sm text-ink shadow-sm"
+                                  ? "max-w-[85%] whitespace-pre-wrap break-words rounded-2xl rounded-ee-sm bg-brand px-3 py-2 text-sm text-brand-ink"
+                                  : "max-w-[85%] whitespace-pre-wrap break-words rounded-2xl rounded-es-sm bg-surface px-3 py-2 text-sm text-ink shadow-sm"
                               }
                             >
                               {!mine && m.senderName ? (
@@ -300,7 +300,7 @@ export function SupportChatWidget() {
                       })}
                       {sending ? (
                         <div className="flex justify-start">
-                          <div className="rounded-2xl rounded-bl-sm bg-surface px-3 py-2 text-sm text-ink-3 shadow-sm">
+                          <div className="rounded-2xl rounded-es-sm bg-surface px-3 py-2 text-sm text-ink-3 shadow-sm">
                             {t.typing}
                           </div>
                         </div>
@@ -328,7 +328,7 @@ export function SupportChatWidget() {
                       disabled={phase !== "ready"}
                       className="max-h-24 min-h-10 w-full resize-none rounded-xl border border-line bg-canvas-2 px-3 py-2 text-sm text-ink disabled:opacity-50"
                     />
-                    <p className="mt-1 text-right text-[11px] tabular-nums text-ink-3" aria-live="polite">
+                    <p className="mt-1 text-end text-[11px] tabular-nums text-ink-3" aria-live="polite">
                       {draft.length}/{MAX_LEN}
                     </p>
                   </div>
