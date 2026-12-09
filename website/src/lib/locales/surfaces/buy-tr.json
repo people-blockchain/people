@@ -315,7 +315,7 @@
       "openTitle": "Satış açık",
       "openBody": "Doğrulama hâlâ gerekli. Alım başına $10–$500, herhangi bir 24 saatte en fazla $2.000.",
       "notOpenTitle": "Satış henüz açılmadı",
-      "notOpenBody": "Alımlar, satış sözleşmesi açıldığında başlar.",
+      "notOpenBody": "Alımlar {date} tarihinde 00:00 UTC’de açılır. Geri sayım bu sayfada.",
       "expiredTitle": "Satış sona erdi",
       "graduatedTitle": "Satış mezun oldu",
       "closedBody": "Alımlar kapalı."

@@ -315,7 +315,7 @@
       "openTitle": "Vente ouverte",
       "openBody": "La vérification reste obligatoire. De 10 $ à 500 $ par achat, jusqu’à 2 000 $ sur toute période de 24 heures.",
       "notOpenTitle": "La vente n’est pas encore ouverte",
-      "notOpenBody": "Les achats ouvrent à l’ouverture du contrat de vente.",
+      "notOpenBody": "Les achats ouvrent à 00:00 UTC le {date}. Le compte à rebours est sur cette page.",
       "expiredTitle": "Vente terminée",
       "graduatedTitle": "Vente graduée",
       "closedBody": "Les achats sont fermés."

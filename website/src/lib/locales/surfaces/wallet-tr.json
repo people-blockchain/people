@@ -37,7 +37,7 @@
   "factory": "jeton veya NFT oluştur",
   "submitted": "İşlem düğüm tarafından kabul edildi.",
   "error": "Tamamlanamadı",
-  "testnet": "Mainnet Beta",
+  "testnet": "PEOPLE",
   "minPassword": "En az 8 karakter kullanın.",
   "faucet": "Mainnet Beta PPL al",
   "faucetHint": "Yalnızca Mainnet Beta musluğu — gerçek değer yok. Hız sınırlı.",

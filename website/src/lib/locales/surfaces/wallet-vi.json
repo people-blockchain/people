@@ -37,7 +37,7 @@
   "factory": "Tạo mã thông báo hoặc NFT",
   "submitted": "Giao dịch đã được nút chấp nhận.",
   "error": "Không thể hoàn tất",
-  "testnet": "PEOPLE Mainnet Beta",
+  "testnet": "PEOPLE",
   "minPassword": "Dùng ít nhất 8 ký tự.",
   "faucet": "Nhận PPL PEOPLE Mainnet Beta",
   "faucetHint": "Chỉ vòi PEOPLE Mainnet Beta — không có giá trị thật. Có giới hạn tốc độ.",

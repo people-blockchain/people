@@ -13,9 +13,11 @@ import { useWalletModal } from "@/context/WalletModalContext";
 import { buyCopy } from "@/lib/buy-content";
 import { fillCopy, intlLocale, usd, usdCents, usdText, usdcAmount } from "@/lib/sale/format";
 import { parseUsd6Amount } from "@/lib/sale/amount";
+import { formatOpenDate } from "@/lib/sale/buy-page";
 import { formatPplExact, formatUsd6, formatUsdWad, pplWeiToUsd6 } from "@/lib/asset-amounts";
 import { PplAmount } from "@/components/ui/PplAmount";
 import { V2_PHASES, V2_SALE } from "@/lib/sale/v2/constants";
+import { parseV2OpenDate } from "@/lib/sale/v2/stats-copy";
 import {
   estimatePplOut,
   isV2PreviewEnabled,
@@ -25,9 +27,9 @@ import {
   partialTopUpAmount,
   phaseView,
   readV2Env,
+  resolveReturnBurnAddress,
   resolveV2Chain,
   sellBackUnlockMs,
-  validV2Address,
 } from "@/lib/sale/v2/logic";
 import { useV2Sale, useV2Refresh } from "@/lib/sale/v2/useV2Sale";
 import { useV2Buy, type V2TxStatus } from "@/lib/sale/v2/useV2Buy";
@@ -132,6 +134,9 @@ export function BuyV2Panel({ testId = "buy-v2-panel" }: { testId?: string }) {
   const verifiedOnChain = Boolean(snapshot?.personId);
   const showVerification = view.buyable && !verifiedOnChain;
   const canBuy = view.buyable && verifiedOnChain;
+  // While the hub is closed, never surface a hard verify/RPC error — show the opening time.
+  const showHubHardError = Boolean(error && !preview && view.buyable);
+  const openDateText = formatOpenDate(parseV2OpenDate(env.NEXT_PUBLIC_PPL_V2_OPEN_DATE), lang);
 
   const usd6 = parseUsd6Amount(amount, 2);
   const minUsd6 = BigInt(V2_SALE.minPerBuyUsd) * BigInt(1_000_000);
@@ -259,7 +264,7 @@ export function BuyV2Panel({ testId = "buy-v2-panel" }: { testId?: string }) {
       data-preview={previewState ?? undefined}
     >
       <div className="space-y-4">
-        <V2PhaseBanner view={view} copy={t.banner} />
+        <V2PhaseBanner view={view} copy={t.banner} openDateText={openDateText} />
 
         {visibility.showVerification && showVerification ? (
           <V2VerificationGate
@@ -487,7 +492,7 @@ export function BuyV2Panel({ testId = "buy-v2-panel" }: { testId?: string }) {
                 {t.form.wrongNetwork}
               </p>
             ) : null}
-            {error && !preview ? (
+            {showHubHardError ? (
               <p className="text-sm text-warm" role="status">
                 {t.verify.error}
               </p>
@@ -522,7 +527,7 @@ export function BuyV2Panel({ testId = "buy-v2-panel" }: { testId?: string }) {
           copy={t.sellBack}
           preview={Boolean(preview)}
           refreshKey={refreshKey}
-          burnAddress={validV2Address(env.NEXT_PUBLIC_PPL_RETURN_BURN_ADDRESS)}
+          burnAddress={resolveReturnBurnAddress(env)}
           onDone={refresh}
         />
       </div>

@@ -19,7 +19,7 @@
     "crowdfundLead": "Modelo de crowdfund de exemplo: definir uma meta e arrecadar em PPL ou uma stablecoin de teste.",
     "lavkaLead": "Passes de fidelidade e escrow para comerciantes locais.",
     "statusUnavailable": "Rede temporariamente indisponível",
-    "statusTestnet": "PEOPLE Mainnet Beta"
+    "statusTestnet": "PEOPLE"
   },
   "token": {
     "title": "Criar um token",

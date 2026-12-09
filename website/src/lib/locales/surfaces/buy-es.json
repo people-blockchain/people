@@ -315,7 +315,7 @@
       "openTitle": "Venta abierta",
       "openBody": "La verificación sigue siendo obligatoria. De $10 a $500 por compra, hasta $2.000 en cualquier periodo de 24 horas.",
       "notOpenTitle": "La venta aún no está abierta",
-      "notOpenBody": "Las compras se abren cuando se abra el contrato de venta.",
+      "notOpenBody": "Las compras abren a las 00:00 UTC el {date}. La cuenta regresiva está en esta página.",
       "expiredTitle": "Venta finalizada",
       "graduatedTitle": "Venta graduada",
       "closedBody": "Las compras están cerradas."

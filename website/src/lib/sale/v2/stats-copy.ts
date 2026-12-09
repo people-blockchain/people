@@ -12,14 +12,18 @@ export type StatsStatusCopy = {
 
 export const V2_OPEN_DATE_DEFAULT = "2026-12-10";
 
-/** Strict `YYYY-MM-DD` in UTC; anything else falls back to the default date. */
+/**
+ * Opening instant for the sale countdown.
+ * Accepts `YYYY-MM-DD` (midnight UTC) or a full ISO-8601 UTC timestamp
+ * (e.g. `2026-12-10T00:00:00.000Z`). Anything else falls back to the default.
+ */
 export function parseV2OpenDate(raw: string | null | undefined): Date {
   const value = (raw ?? "").trim();
-  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
-  if (match) {
-    const year = Number(match[1]);
-    const month = Number(match[2]);
-    const day = Number(match[3]);
+  const dayOnly = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
+  if (dayOnly) {
+    const year = Number(dayOnly[1]);
+    const month = Number(dayOnly[2]);
+    const day = Number(dayOnly[3]);
     const date = new Date(Date.UTC(year, month - 1, day));
     if (
       date.getUTCFullYear() === year &&
@@ -28,6 +32,10 @@ export function parseV2OpenDate(raw: string | null | undefined): Date {
     ) {
       return date;
     }
+  }
+  if (/^\d{4}-\d{2}-\d{2}T/.test(value)) {
+    const parsed = Date.parse(value);
+    if (Number.isFinite(parsed)) return new Date(parsed);
   }
   const [year, month, day] = V2_OPEN_DATE_DEFAULT.split("-").map(Number);
   return new Date(Date.UTC(year, month - 1, day));

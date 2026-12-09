@@ -1,0 +1,21 @@
+# Optional docker wrapper for sale-delivery-relayer.mjs (placeholders only).
+# Usage (host): docker compose -f sale-delivery-relayer.compose.yml --env-file /etc/people-sale-relayer.env up -d
+# Do not put real keys in this file.
+
+services:
+  sale-delivery-relayer:
+    image: node:22-bookworm-slim
+    working_dir: /app
+    volumes:
+      - ../:/app:ro
+    command: ["node", "scripts/sale-delivery-relayer.mjs"]
+    env_file:
+      - /etc/people-sale-relayer.env
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL

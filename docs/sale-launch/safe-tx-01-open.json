@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "chainId": "8453",
+  "createdAt": 1765210000000,
+  "meta": {
+    "name": "PplCurveHubV2 open() — 10 Dec 2026",
+    "description": "UNSIGNED. Execute only after distributor available()>0 and delivery relayer preflight ok. Hub 0x5D145A4Ebf689466ACAfd2e536669659E46524f8. No timelock.",
+    "txBuilderVersion": "1.16.5",
+    "createdFromSafeAddress": "0x60E8F06E8E7db0C6f8c5B388c00485DF08790AB6",
+    "createdFromOwnerAddress": "",
+    "checksum": ""
+  },
+  "transactions": [
+    {
+      "to": "0x5D145A4Ebf689466ACAfd2e536669659E46524f8",
+      "value": "0",
+      "data": "0xfcfff16f",
+      "contractMethod": {
+        "inputs": [],
+        "name": "open",
+        "payable": false
+      },
+      "contractInputsValues": null
+    }
+  ]
+}

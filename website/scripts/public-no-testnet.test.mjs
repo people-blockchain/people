@@ -89,11 +89,12 @@ test("page metadata never says testnet", () => {
   assert.deepEqual(hits, []);
 });
 
-test("wallet-facing chain names say PEOPLE Mainnet Beta and keep chain 97401", () => {
-  assert.equal(peopleEvmChain.name, "PEOPLE Mainnet Beta");
+test("wallet-facing chain names never say testnet; 97400 is PEOPLE; site chain stays 97401 until cutover", () => {
   assert.equal(peopleEvmChain.id, 97401);
+  assert.equal(peopleEvmChain.name, "PEOPLE");
+  assert.doesNotMatch(peopleEvmChain.name, /testnet/i);
   const web3auth = buildWeb3AuthChainConfig("http://127.0.0.1:9");
-  assert.equal(web3auth.displayName, "PEOPLE Mainnet Beta");
+  assert.equal(web3auth.displayName, "PEOPLE");
   assert.equal(web3auth.chainId, "0x17c79");
 });
 

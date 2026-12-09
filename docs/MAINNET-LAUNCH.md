@@ -152,6 +152,10 @@ Everything below happens between genesis (**planned 2026-12-05 12:00 UTC**) and 
 (**2026-12-10 00:00 UTC**), so buyers get PPL on 97400 from the first purchase. `PplCurveHubV2` must
 already be deployed on Base (closed) so its address can be passed as `BASE_HUB`.
 
+**Prepare-only runbook for 10 Dec (Safe JSON, relayer templates, timelock answer):**
+[`docs/SALE-LAUNCH-10DEC.md`](SALE-LAUNCH-10DEC.md). Base hub:
+`0x5D145A4Ebf689466ACAfd2e536669659E46524f8` (relayer `START_BLOCK≈65153417`).
+
 1. **EVM owner on 97400.** The native 2-of-3 treasury multisig is a Cosmos multisig and cannot sign
    EVM transactions, and `DeployPplSaleDelivery` requires `OWNER` to be a contract. Deploy
    `contracts/src/governance/PeopleMultisig.sol` on 97400 with the same three owner EOAs:
