@@ -9,6 +9,8 @@
     "dev": "next dev",
     "build": "node --experimental-strip-types scripts/precompile-templates.mjs && node --experimental-strip-types scripts/build-support-kb.ts && next build",
     "build-support-kb": "node --experimental-strip-types scripts/build-support-kb.ts",
+    "compare-support-models": "node --import ./scripts/node-test-paths.mjs --experimental-strip-types scripts/compare-support-models.ts",
+    "screenshot-support-chat": "node --experimental-strip-types scripts/screenshot-support-chat.mjs",
     "precompile-contracts": "node --experimental-strip-types scripts/precompile-templates.mjs",
     "precompile-samples": "node scripts/generate-sample-contract-artifacts.mjs",
     "start": "next start",

@@ -60,6 +60,18 @@ test("DeepSeek client defaults to deepseek-flash and sends effort low", async ()
   delete process.env.DEEPSEEK_API_KEY;
 });
 
+test("compare-support-models script has 10 questions, both models, and no hardcoded key", () => {
+  const src = readFileSync(join(root, "scripts/compare-support-models.ts"), "utf8");
+  assert.match(src, /deepseek-flash/);
+  assert.match(src, /deepseek-v4-pro/);
+  assert.match(src, /deepseekApiKey\(\)/);
+  assert.match(src, /supportSystemPrompt/);
+  assert.match(src, /retrieveChunks/);
+  assert.equal((src.match(/q: "/g) ?? []).length, 10);
+  assert.doesNotMatch(src, /sk-[a-zA-Z0-9]{8,}/);
+  assert.match(src, /DEEPSEEK_API_KEY is not set/);
+});
+
 test(".env.example documents assistant secrets without values", () => {
   const env = readFileSync(join(root, ".env.example"), "utf8");
   assert.match(env, /# DEEPSEEK_API_KEY=$/m);
