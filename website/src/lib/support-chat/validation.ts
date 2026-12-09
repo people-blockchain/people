@@ -55,6 +55,28 @@ export function validateAdminReply(body: unknown): AdminReplyValidation {
   return { ok: true, threadId, text: message.text, senderRole: o.senderRole, senderName, status };
 }
 
+export type KbEntryValidation =
+  | { ok: true; question: string; answer: string; locale: string | null }
+  | { ok: false; error: string };
+
+export function validateKbEntry(body: unknown): KbEntryValidation {
+  const o = (body && typeof body === "object" ? body : {}) as Record<string, unknown>;
+  if (typeof o.question !== "string" || !o.question.trim()) return { ok: false, error: "question_required" };
+  if (typeof o.answer !== "string" || !o.answer.trim()) return { ok: false, error: "answer_required" };
+  const question = o.question.trim();
+  const answer = o.answer.trim();
+  if (question.length > 500) return { ok: false, error: "question_too_long" };
+  if (answer.length > 4000) return { ok: false, error: "answer_too_long" };
+  let locale: string | null = null;
+  if (o.locale !== undefined && o.locale !== null && o.locale !== "") {
+    if (typeof o.locale !== "string") return { ok: false, error: "invalid_locale" };
+    const loc = o.locale.trim().toLowerCase();
+    if (!/^[a-z]{2}$/.test(loc)) return { ok: false, error: "invalid_locale" };
+    locale = loc;
+  }
+  return { ok: true, question, answer, locale };
+}
+
 /** Constant-time comparison of a presented token against the configured one. */
 export function tokensMatch(presented: string, expected: string): boolean {
   const a = Buffer.from(presented);

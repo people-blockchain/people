@@ -1,0 +1,70 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+
+test("all 12 locales have full support-chat copy (no English leftovers in gate langs)", async () => {
+  const { SUPPORT_CHAT_COPY, SUPPORT_LOCALES } = await import("../src/lib/support-chat/copy.ts");
+  assert.deepEqual([...SUPPORT_LOCALES].sort(), ["ar", "de", "en", "es", "fr", "id", "it", "pt", "ru", "tr", "vi", "zh"]);
+  const keys = Object.keys(SUPPORT_CHAT_COPY.en).sort();
+  for (const lang of SUPPORT_LOCALES) {
+    assert.deepEqual(Object.keys(SUPPORT_CHAT_COPY[lang]).sort(), keys, lang);
+    assert.equal(SUPPORT_CHAT_COPY[lang].suggestions.length, 3, lang);
+    assert.ok(SUPPORT_CHAT_COPY[lang].passedToTeam.trim().length > 10, lang);
+  }
+  assert.notEqual(SUPPORT_CHAT_COPY.ru.passedToTeam, SUPPORT_CHAT_COPY.en.passedToTeam);
+  assert.notEqual(SUPPORT_CHAT_COPY.zh.greeting, SUPPORT_CHAT_COPY.en.greeting);
+  assert.notEqual(SUPPORT_CHAT_COPY.es.subtitle, SUPPORT_CHAT_COPY.en.subtitle);
+});
+
+test("BM25 retrieval ranks sale minimum and PEOPLE network chunks", async () => {
+  const { loadSiteKb, retrieveChunks } = await import("../src/lib/support-chat/retrieve.ts");
+  const index = JSON.parse(readFileSync(join(root, "src/lib/support-chat/kb-index.json"), "utf8"));
+  loadSiteKb(index);
+  assert.ok(index.chunks.length > 20, "generated index should not be empty");
+  const blob = index.chunks.map((c) => c.text).join("\n");
+  assert.match(blob, /minBuyUsd6/);
+  assert.match(blob, /10 USDC/);
+  assert.match(blob, /97400/);
+  assert.match(blob, /8453/);
+  assert.match(blob, /"PEOPLE"/);
+  const buy = retrieveChunks("What is the minimum buy in USDC?", "en");
+  assert.ok(buy.length >= 1);
+  assert.match(buy.map((h) => h.chunk.text).join("\n"), /10/);
+  const net = retrieveChunks("How do I add the PEOPLE network in MetaMask?", "en");
+  assert.match(net.map((h) => h.chunk.text).join("\n"), /97400/);
+});
+
+test("DeepSeek client defaults to deepseek-flash and sends effort low", async () => {
+  const { completeDeepSeek, deepseekModel } = await import("../src/lib/support-chat/deepseek.ts");
+  delete process.env.DEEPSEEK_MODEL;
+  process.env.DEEPSEEK_API_KEY = "sk-test";
+  assert.equal(deepseekModel(), "deepseek-flash");
+  let captured;
+  const fetchImpl = async (url, init) => {
+    captured = { url, body: JSON.parse(init.body) };
+    return {
+      ok: true,
+      json: async () => ({ choices: [{ message: { content: "ok from context" } }] }),
+    };
+  };
+  const result = await completeDeepSeek([{ role: "user", content: "hi" }], { fetchImpl });
+  assert.equal(result.ok, true);
+  assert.equal(captured.url, "https://api.deepseek.com/chat/completions");
+  assert.equal(captured.body.model, "deepseek-flash");
+  assert.equal(captured.body.effort, "low");
+  assert.ok(captured.body.max_tokens <= 400);
+  delete process.env.DEEPSEEK_API_KEY;
+});
+
+test(".env.example documents assistant secrets without values", () => {
+  const env = readFileSync(join(root, ".env.example"), "utf8");
+  assert.match(env, /# DEEPSEEK_API_KEY=$/m);
+  assert.match(env, /# DEEPSEEK_MODEL=deepseek-flash/);
+  assert.match(env, /# SUPPORT_TEAM_API_SECRET=$/m);
+  assert.match(env, /# SUPPORT_ESCALATION_WEBHOOK_URL=$/m);
+  assert.doesNotMatch(env, /DEEPSEEK_API_KEY=.+/);
+});
