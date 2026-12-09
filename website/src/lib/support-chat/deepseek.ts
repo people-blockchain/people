@@ -27,7 +27,7 @@ type FetchLike = typeof fetch;
 /** OpenAI-compatible Chat Completions against DeepSeek. `effort: low` for ordinary replies. */
 export async function completeDeepSeek(
   messages: ChatTurn[],
-  opts: { fetchImpl?: FetchLike; maxTokens?: number } = {},
+  opts: { fetchImpl?: FetchLike; maxTokens?: number; model?: string; effort?: string } = {},
 ): Promise<DeepSeekResult> {
   const key = deepseekApiKey();
   if (!key) return { ok: false, reason: "no_key" };
@@ -42,11 +42,11 @@ export async function completeDeepSeek(
         "content-type": "application/json",
       },
       body: JSON.stringify({
-        model: deepseekModel(),
+        model: opts.model?.trim() || deepseekModel(),
         messages,
         max_tokens: opts.maxTokens ?? MAX_REPLY_TOKENS,
         temperature: 0.2,
-        effort: "low",
+        effort: opts.effort ?? "low",
       }),
     });
     if (!res.ok) return { ok: false, reason: "http" };
