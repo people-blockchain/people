@@ -1,6 +1,7 @@
 import { timingSafeEqual } from "node:crypto";
 
 export const SUPPORT_MAX_MESSAGE_LEN = 2000;
+export { SUPPORT_MAX_USER_MESSAGE_LEN } from "./limits";
 export const SUPPORT_THREAD_STATUSES = ["open", "escalated", "closed"] as const;
 export type SupportThreadStatus = (typeof SUPPORT_THREAD_STATUSES)[number];
 export const SUPPORT_SENDER_ROLES = ["user", "bot", "agent"] as const;
@@ -11,12 +12,15 @@ export type MessageValidation =
   | { ok: true; text: string }
   | { ok: false; error: "message_required" | "message_too_long" };
 
-/** Trims and checks a chat message: non-empty, at most 2000 characters. */
-export function validateSupportMessage(input: unknown): MessageValidation {
+/** Trims and checks a chat message. User chat is 500 chars; team/admin replies stay at 2000. */
+export function validateSupportMessage(
+  input: unknown,
+  maxLen: number = SUPPORT_MAX_MESSAGE_LEN,
+): MessageValidation {
   if (typeof input !== "string") return { ok: false, error: "message_required" };
   const text = input.trim();
   if (!text) return { ok: false, error: "message_required" };
-  if (text.length > SUPPORT_MAX_MESSAGE_LEN) return { ok: false, error: "message_too_long" };
+  if (text.length > maxLen) return { ok: false, error: "message_too_long" };
   return { ok: true, text };
 }
 

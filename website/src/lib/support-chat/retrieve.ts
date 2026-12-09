@@ -4,11 +4,28 @@ import { termFreq, tokenize } from "./tokenize";
 const K1 = 1.5;
 const B = 0.75;
 const TOP_K = 8;
-const MIN_SCORE = 0.35;
+/** Passage must beat this after locale/source boost or the query is treated as off-topic. */
+export const SUPPORT_RELEVANCE_MIN = 0.35;
+
 const STOP = new Set([
   "the", "and", "for", "how", "do", "in", "is", "a", "to", "of", "i", "we", "you",
   "what", "with", "on", "it", "this", "that", "or", "be", "an", "at", "as",
+  "как", "что", "это", "для", "при",
 ]);
+
+/** Cross-lingual hints so inflected Russian/Ukrainian queries still hit English sale facts. */
+const GLOSSARY: { re: RegExp; en: string }[] = [
+  { re: /минимальн/u, en: "minimum min buy" },
+  { re: /сумм/u, en: "amount usd" },
+  { re: /покупк|купить|купит/u, en: "buy purchase" },
+  { re: /кошел/u, en: "wallet metamask" },
+  { re: /сет/u, en: "network chain" },
+  { re: /возврат/u, en: "refund sell-back" },
+  { re: /газ|комисси/u, en: "gas fee eth" },
+  { re: /холд|держа/u, en: "hold 30 days" },
+  { re: /продаж/u, en: "sale sell" },
+  { re: /открыв|старт/u, en: "open opening date" },
+];
 
 type Prepared = {
   chunk: KbChunk;
@@ -83,6 +100,50 @@ function kbRowsToChunks(rows: SupportKbEntryRow[]): KbChunk[] {
   }));
 }
 
+export function glossaryEnglishTerms(question: string): string[] {
+  const q = question.toLowerCase();
+  const extra: string[] = [];
+  for (const row of GLOSSARY) {
+    if (row.re.test(q)) extra.push(...row.en.split(" "));
+  }
+  return extra;
+}
+
+function queryTfFrom(question: string): Map<string, number> {
+  const tokens = tokenize(question)
+    .concat(glossaryEnglishTerms(question))
+    .filter((t) => t.length > 2 && !STOP.has(t));
+  return termFreq(tokens);
+}
+
+function scoreDocs(
+  queryTf: Map<string, number>,
+  prepared: ReturnType<typeof prepare>,
+  locale: string,
+  topK: number,
+): RetrievedChunk[] {
+  if (queryTf.size === 0) return [];
+  const scored: RetrievedChunk[] = [];
+  for (const doc of prepared.prepared) {
+    let score = bm25(queryTf, doc, prepared.avgdl, prepared.idf);
+    if (score <= 0) continue;
+    score *= localeBoost(doc.chunk.locale, locale);
+    if (doc.chunk.source === "wallet-setup" || doc.chunk.source === "sale-config") score *= 2.6;
+    if (score >= SUPPORT_RELEVANCE_MIN) scored.push({ chunk: doc.chunk, score });
+  }
+  scored.sort((a, b) => b.score - a.score);
+  return scored.slice(0, topK);
+}
+
+function mergeHits(a: RetrievedChunk[], b: RetrievedChunk[], topK: number): RetrievedChunk[] {
+  const byId = new Map<string, RetrievedChunk>();
+  for (const hit of [...a, ...b]) {
+    const prev = byId.get(hit.chunk.id);
+    if (!prev || hit.score > prev.score) byId.set(hit.chunk.id, hit);
+  }
+  return [...byId.values()].sort((x, y) => y.score - x.score).slice(0, topK);
+}
+
 /** Rank generated site chunks plus optional manual DB entries for one question. */
 export function retrieveChunks(
   question: string,
@@ -92,19 +153,38 @@ export function retrieveChunks(
 ): RetrievedChunk[] {
   const site = ensureSiteIndex();
   const extra = kbRowsToChunks(manual);
-  const preparedExtra = extra.length ? prepare([...siteChunks, ...extra]) : site;
-  const queryTf = termFreq(tokenize(question).filter((t) => t.length > 2 && !STOP.has(t)));
-  if (queryTf.size === 0) return [];
-  const scored: RetrievedChunk[] = [];
-  for (const doc of preparedExtra.prepared) {
-    let score = bm25(queryTf, doc, preparedExtra.avgdl, preparedExtra.idf);
-    if (score <= 0) continue;
-    score *= localeBoost(doc.chunk.locale, locale);
-    if (doc.chunk.source === "wallet-setup" || doc.chunk.source === "sale-config") score *= 1.8;
-    if (score >= MIN_SCORE) scored.push({ chunk: doc.chunk, score });
+  const prepared = extra.length ? prepare([...siteChunks, ...extra]) : site;
+  let hits = scoreDocs(queryTfFrom(question), prepared, locale, topK);
+  const gloss = glossaryEnglishTerms(question);
+  const hasCanonical = hits.some(
+    (h) => h.chunk.source === "sale-config" || h.chunk.source === "wallet-setup" || h.chunk.source === "manual",
+  );
+  if (gloss.length && (locale !== "en" || !hasCanonical)) {
+    const enHits = scoreDocs(termFreq(gloss.filter((t) => t.length > 2)), prepared, "en", topK).map((h) =>
+      h.chunk.source === "sale-config" || h.chunk.source === "wallet-setup" ? { ...h, score: h.score * 1.4 } : h,
+    );
+    hits = mergeHits(hits, enHits, topK);
   }
-  scored.sort((a, b) => b.score - a.score);
-  return scored.slice(0, topK);
+  return hits;
+}
+
+const DOMAIN_RE =
+  /ppl|people|usdc|usdt|wallet|metamask|sale|buy|network|chain|base|gas|refund|hold|sell-?back|кошел|покуп|продаж|сет|газ|минималь|сумм|возврат|холд|комисси|97400|8453/i;
+
+export function queryLooksLikePeopleTopic(question: string): boolean {
+  return DOMAIN_RE.test(question) || glossaryEnglishTerms(question).length > 0;
+}
+
+export function isOnTopicHits(hits: RetrievedChunk[]): boolean {
+  return (hits[0]?.score ?? 0) >= SUPPORT_RELEVANCE_MIN;
+}
+
+/** Grounded PEOPLE question: BM25 above threshold and either domain terms or a sale/wallet hit. */
+export function shouldAnswerFromKb(question: string, hits: RetrievedChunk[]): boolean {
+  if (!isOnTopicHits(hits)) return false;
+  if (queryLooksLikePeopleTopic(question)) return true;
+  const src = hits[0]?.chunk.source;
+  return src === "sale-config" || src === "wallet-setup" || src === "manual";
 }
 
 export function formatContext(hits: RetrievedChunk[]): string {

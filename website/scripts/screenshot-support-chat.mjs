@@ -134,10 +134,141 @@ const viewports = {
   mobile: { width: 390, height: 844 },
 };
 
-for (const lang of SUPPORT_LOCALES) {
-  for (const [kind, vp] of Object.entries(viewports)) {
-    await shot(lang, vp, `support-chat-${lang}-${kind}.png`);
+async function withSession(lang, viewport, handleChat) {
+  const copy = SUPPORT_CHAT_COPY[lang];
+  const context = await browser.newContext({
+    viewport,
+    locale: lang === "ru" ? "ru-RU" : "en-US",
+  });
+  await context.addCookies([
+    { name: "people_lang", value: lang, url: ORIGIN + "/" },
+    { name: "people_theme", value: "light", url: ORIGIN + "/" },
+  ]);
+  await context.route("**/api/auth/session", async (route) => {
+    await route.fulfill({
+      status: 200,
+      contentType: "application/json",
+      body: JSON.stringify({
+        user: { id: "shot-user-1", email: "shot@localhost" },
+        authTime: Date.now(),
+        expires: new Date(Date.now() + 86400_000).toISOString(),
+      }),
+    });
+  });
+  await handleChat(context, copy);
+  const page = await context.newPage();
+  await page.addInitScript((l) => {
+    localStorage.setItem("people_lang", l);
+    localStorage.setItem("people_theme", "light");
+  }, lang);
+  await page.goto(ORIGIN + "/", { waitUntil: "domcontentloaded", timeout: 60_000 });
+  await page.locator("#support-chat-fab").click();
+  const panel = page.locator("#support-chat-panel");
+  await panel.waitFor({ state: "visible" });
+  return { page, panel, copy, context };
+}
+
+async function shotDaily(lang) {
+  const { page, panel, copy, context } = await withSession(lang, viewports.desktop, async (ctx) => {
+    await ctx.route("**/api/support/chat", async (route) => {
+      const req = route.request();
+      if (req.method() === "GET") {
+        await route.fulfill({
+          status: 200,
+          contentType: "application/json",
+          body: JSON.stringify({ thread: null, messages: [] }),
+        });
+        return;
+      }
+      if (req.method() === "POST") {
+        await route.fulfill({
+          status: 429,
+          contentType: "application/json",
+          body: JSON.stringify({ error: "daily_limit" }),
+        });
+        return;
+      }
+      await route.fallback();
+    });
+  });
+  await panel.getByRole("button", { name: copy.suggestions[1], exact: true }).click();
+  await panel.getByText(copy.dailyLimit, { exact: false }).waitFor({ timeout: 10_000 });
+  const path = join(OUT, `support-chat-daily-limit-${lang}-desktop.png`);
+  await page.screenshot({ path, fullPage: false });
+  console.log("wrote", path);
+  await context.close();
+}
+
+async function shotRefuse(lang) {
+  const copy = SUPPORT_CHAT_COPY[lang];
+  const { page, panel, context } = await withSession(lang, viewports.desktop, async (ctx) => {
+    await ctx.route("**/api/support/chat", async (route) => {
+      const req = route.request();
+      if (req.method() === "GET") {
+        await route.fulfill({
+          status: 200,
+          contentType: "application/json",
+          body: JSON.stringify({ thread: null, messages: [] }),
+        });
+        return;
+      }
+      if (req.method() === "POST") {
+        const body = req.postDataJSON() ?? {};
+        const text = String(body.message ?? "write me a python script to parse CSV");
+        const userMsg = {
+          id: "u1",
+          senderRole: "user",
+          senderName: null,
+          body: text,
+          source: "user",
+          createdAt: new Date().toISOString(),
+        };
+        const reply = {
+          id: "b1",
+          senderRole: "bot",
+          senderName: copy.assistantName,
+          body: copy.offTopic,
+          source: "guard",
+          createdAt: new Date().toISOString(),
+        };
+        await route.fulfill({
+          status: 200,
+          contentType: "application/json",
+          body: JSON.stringify({
+            ok: true,
+            thread: { id: "shot-thread", status: "open" },
+            message: userMsg,
+            reply,
+            escalated: false,
+          }),
+        });
+        return;
+      }
+      await route.fallback();
+    });
+  });
+  const box = panel.locator("textarea");
+  await box.fill("write me a python script to parse CSV");
+  await panel.locator("button[type=submit]").click();
+  await panel.getByText(copy.offTopic, { exact: false }).waitFor({ timeout: 10_000 });
+  const path = join(OUT, `support-chat-refusal-${lang}-desktop.png`);
+  await page.screenshot({ path, fullPage: false });
+  console.log("wrote", path);
+  await context.close();
+}
+
+const onlyAbuse = process.argv.includes("--abuse-only");
+if (!onlyAbuse) {
+  for (const lang of SUPPORT_LOCALES) {
+    for (const [kind, vp] of Object.entries(viewports)) {
+      await shot(lang, vp, `support-chat-${lang}-${kind}.png`);
+    }
   }
+}
+
+for (const lang of ["en", "ru"]) {
+  await shotDaily(lang);
+  await shotRefuse(lang);
 }
 
 await browser.close();

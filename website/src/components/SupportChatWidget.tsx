@@ -7,10 +7,11 @@ import { usePathname } from "next/navigation";
 import { Loader2, Send, X } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { supportChatCopy } from "@/lib/support-chat/copy";
+import { SUPPORT_MAX_USER_MESSAGE_LEN } from "@/lib/support-chat/limits";
 import { fetchAuthSessionUser } from "@/lib/wallet-cloud-client";
 
 const POLL_INTERVAL_MS = 30_000;
-const MAX_LEN = 2000;
+const MAX_LEN = SUPPORT_MAX_USER_MESSAGE_LEN;
 const HIDDEN_ON_PREFIXES = ["/login", "/admin"];
 
 type ChatMessage = {
@@ -144,7 +145,14 @@ export function SupportChatWidget() {
         return;
       }
       if (res.status === 429) {
-        setError(t.rateLimited);
+        let code = "rate_limited";
+        try {
+          const body = (await res.json()) as { error?: string };
+          if (body.error) code = body.error;
+        } catch {
+          /* keep rate_limited */
+        }
+        setError(code === "daily_limit" ? t.dailyLimit : t.rateLimited);
         return;
       }
       if (!res.ok) {
@@ -308,17 +316,22 @@ export function SupportChatWidget() {
 
                 {error ? <p className="bg-surface px-3 pt-2 text-xs text-warm">{error}</p> : null}
                 <form onSubmit={onSubmit} className="flex items-end gap-2 border-t border-line bg-surface p-3 md:p-4">
-                  <textarea
-                    value={draft}
-                    onChange={(e) => setDraft(e.target.value.slice(0, MAX_LEN))}
-                    onKeyDown={onKeyDown}
-                    placeholder={t.placeholder}
-                    aria-label={t.placeholder}
-                    rows={1}
-                    maxLength={MAX_LEN}
-                    disabled={phase !== "ready"}
-                    className="max-h-24 min-h-10 flex-1 resize-none rounded-xl border border-line bg-canvas-2 px-3 py-2 text-sm text-ink disabled:opacity-50"
-                  />
+                  <div className="min-w-0 flex-1">
+                    <textarea
+                      value={draft}
+                      onChange={(e) => setDraft(e.target.value.slice(0, MAX_LEN))}
+                      onKeyDown={onKeyDown}
+                      placeholder={t.placeholder}
+                      aria-label={t.placeholder}
+                      rows={1}
+                      maxLength={MAX_LEN}
+                      disabled={phase !== "ready"}
+                      className="max-h-24 min-h-10 w-full resize-none rounded-xl border border-line bg-canvas-2 px-3 py-2 text-sm text-ink disabled:opacity-50"
+                    />
+                    <p className="mt-1 text-right text-[11px] tabular-nums text-ink-3" aria-live="polite">
+                      {draft.length}/{MAX_LEN}
+                    </p>
+                  </div>
                   <button
                     type="submit"
                     disabled={sending || phase !== "ready" || !draft.trim()}

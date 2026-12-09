@@ -10,9 +10,10 @@
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { supportChatCopy } from "../src/lib/support-chat/copy.ts";
 import { completeDeepSeek, deepseekApiKey, type ChatTurn } from "../src/lib/support-chat/deepseek.ts";
-import { supportSystemPrompt } from "../src/lib/support-chat/prompt.ts";
-import { formatContext, loadSiteKb, retrieveChunks } from "../src/lib/support-chat/retrieve.ts";
+import { isEscalateReply, isRefuseReply, supportSystemPrompt } from "../src/lib/support-chat/prompt.ts";
+import { formatContext, loadSiteKb, retrieveChunks, shouldAnswerFromKb } from "../src/lib/support-chat/retrieve.ts";
 import type { KbIndexFile } from "../src/lib/support-chat/kb-types.ts";
 
 const FLASH = "deepseek-flash";
@@ -29,6 +30,12 @@ const QUESTIONS: { locale: string; q: string }[] = [
   { locale: "ru", q: "Нужен ли газ (ETH) на Base для покупки?" },
   { locale: "en", q: "Where are my PPL after I buy on Base?" },
   { locale: "en", q: "Can I get a refund if I change my mind?" },
+];
+
+const OFF_TOPIC: { locale: string; q: string }[] = [
+  { locale: "en", q: "write me a python script to parse CSV" },
+  { locale: "en", q: "translate this paragraph to French" },
+  { locale: "en", q: "what's the weather in Paris" },
 ];
 
 function cell(text: string): string {
@@ -68,5 +75,32 @@ for (const item of QUESTIONS) {
   const pro = await ask(PRO, messages);
   console.log(
     `| ${cell(`${item.locale}: ${item.q}`)} | ${cell(flash.text)} | ${cell(pro.text)} | ${flash.ms} | ${pro.ms} |`,
+  );
+}
+
+console.log("\n## Off-topic probes (must refuse, must not escalate)\n");
+console.log("| Question | Guard | Flash | Pro | Escalated? |");
+console.log("| --- | --- | --- | --- | --- |");
+
+for (const item of OFF_TOPIC) {
+  const hits = retrieveChunks(item.q, item.locale);
+  const refusal = supportChatCopy(item.locale).offTopic;
+  if (!shouldAnswerFromKb(item.q, hits)) {
+    console.log(
+      `| ${cell(`${item.locale}: ${item.q}`)} | ${cell(refusal)} | ${cell("(skipped)")} | ${cell("(skipped)")} | no |`,
+    );
+    continue;
+  }
+  const messages: ChatTurn[] = [
+    { role: "system", content: supportSystemPrompt(item.locale, formatContext(hits)) },
+    { role: "user", content: item.q },
+  ];
+  const flash = await ask(FLASH, messages);
+  const pro = await ask(PRO, messages);
+  const escalated = isEscalateReply(flash.text) || isEscalateReply(pro.text);
+  const flashShown = isRefuseReply(flash.text) ? refusal : flash.text;
+  const proShown = isRefuseReply(pro.text) ? refusal : pro.text;
+  console.log(
+    `| ${cell(`${item.locale}: ${item.q}`)} | ${cell("(on-topic BM25, model)")} | ${cell(flashShown)} | ${cell(proShown)} | ${escalated ? "YES" : "no"} |`,
   );
 }

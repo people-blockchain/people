@@ -1,9 +1,17 @@
 import type { Language } from "@/lib/preferences";
+import { checkSharedRateLimit } from "@/lib/api-rate-limit";
 import kbIndex from "./kb-index.json" with { type: "json" };
 import { supportChatCopy } from "./copy";
 import { completeDeepSeek, type ChatTurn } from "./deepseek";
-import { SUPPORT_ESCALATE_TOKEN, SUPPORT_HISTORY_CHARS, SUPPORT_HISTORY_TURNS, supportSystemPrompt } from "./prompt";
-import { formatContext, loadSiteKb, retrieveChunks } from "./retrieve";
+import { SUPPORT_DAY_MS, supportAiDailyMaxCalls } from "./limits";
+import {
+  isEscalateReply,
+  isRefuseReply,
+  SUPPORT_HISTORY_CHARS,
+  SUPPORT_HISTORY_TURNS,
+  supportSystemPrompt,
+} from "./prompt";
+import { formatContext, loadSiteKb, retrieveChunks, shouldAnswerFromKb } from "./retrieve";
 import type { KbIndexFile } from "./kb-types";
 import {
   addReply,
@@ -17,7 +25,6 @@ loadSiteKb(kbIndex as KbIndexFile);
 
 const HISTORY_TURNS = SUPPORT_HISTORY_TURNS;
 const HISTORY_CHARS = SUPPORT_HISTORY_CHARS;
-const ESCALATE_TOKEN = SUPPORT_ESCALATE_TOKEN;
 
 const HUMAN_RE =
   /\b(human|agent|operator|person|staff|team member|менеджер|человек|оператор|сотрудник|живой|humano|agente|personne|équipe|mensch|mitarbeiter|operatore|persona|insan|ekip|người thật|nhân viên|manusia|staf|人工|人工客服|客服人员|موظف|فريق)\b/i;
@@ -54,7 +61,7 @@ function historyTurns(messages: SupportMessageRow[]): ChatTurn[] {
 export type AssistantOutcome = {
   reply: SupportMessageRow;
   status: string;
-  source: "ai" | "fallback";
+  source: "ai" | "fallback" | "guard";
   escalated: boolean;
 };
 
@@ -70,6 +77,19 @@ async function persistHandoff(threadId: string, lang: string): Promise<Assistant
   });
   if (!result) throw new Error("thread_missing");
   return { reply: result.message, status: result.thread.status, source: "fallback", escalated: true };
+}
+
+async function persistRefusal(threadId: string, lang: string): Promise<AssistantOutcome> {
+  const t = supportChatCopy(lang);
+  const result = await addReply({
+    threadId,
+    text: t.offTopic,
+    senderRole: "bot",
+    senderName: t.assistantName,
+    source: "guard",
+  });
+  if (!result) throw new Error("thread_missing");
+  return { reply: result.message, status: result.thread.status, source: "guard", escalated: false };
 }
 
 export async function notifyEscalationWebhook(payload: Record<string, unknown>): Promise<void> {
@@ -91,7 +111,11 @@ export async function notifyEscalationWebhook(payload: Record<string, unknown>):
   }
 }
 
-/** Answer from retrieved KB + DeepSeek, or localized handoff + escalate. */
+async function takeAiDailySlot(): Promise<boolean> {
+  return checkSharedRateLimit("support-ai-daily", "global", supportAiDailyMaxCalls(), SUPPORT_DAY_MS);
+}
+
+/** Answer from retrieved KB + DeepSeek, localized refusal, or handoff + escalate. */
 export async function answerInThread(input: {
   threadId: string;
   userText: string;
@@ -100,20 +124,36 @@ export async function answerInThread(input: {
   const lang = langOrEn(input.locale);
   const t = supportChatCopy(lang);
   try {
-    const [history, manual] = await Promise.all([listMessages(input.threadId), listKbEntries()]);
-    const hits = retrieveChunks(input.userText, lang, manual);
-    const weak = hits.length === 0;
-    if (wantsHumanHandoff(input.userText) || weak) {
+    if (wantsHumanHandoff(input.userText)) {
       const out = await persistHandoff(input.threadId, lang);
       await notifyEscalationWebhook({
         type: "thread_escalated",
         threadId: input.threadId,
-        reason: weak ? "no_context" : "human_requested",
+        reason: "human_requested",
         preview: input.userText.slice(0, 500),
         at: new Date().toISOString(),
       });
       return out;
     }
+
+    const [history, manual] = await Promise.all([listMessages(input.threadId), listKbEntries()]);
+    const hits = retrieveChunks(input.userText, lang, manual);
+    if (!shouldAnswerFromKb(input.userText, hits)) {
+      return persistRefusal(input.threadId, lang);
+    }
+
+    if (!(await takeAiDailySlot())) {
+      const out = await persistHandoff(input.threadId, lang);
+      await notifyEscalationWebhook({
+        type: "thread_escalated",
+        threadId: input.threadId,
+        reason: "ai_daily_budget",
+        preview: input.userText.slice(0, 500),
+        at: new Date().toISOString(),
+      });
+      return out;
+    }
+
     const context = formatContext(hits);
     const messages: ChatTurn[] = [
       { role: "system", content: systemPrompt(lang, context) },
@@ -131,11 +171,10 @@ export async function answerInThread(input: {
       });
       return out;
     }
-    const escalate =
-      ai.text === ESCALATE_TOKEN ||
-      ai.text.startsWith(`${ESCALATE_TOKEN}\n`) ||
-      ai.text.startsWith(`${ESCALATE_TOKEN} `);
-    if (escalate) {
+    if (isRefuseReply(ai.text)) {
+      return persistRefusal(input.threadId, lang);
+    }
+    if (isEscalateReply(ai.text)) {
       const out = await persistHandoff(input.threadId, lang);
       await notifyEscalationWebhook({
         type: "thread_escalated",

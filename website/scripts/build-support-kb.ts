@@ -189,7 +189,10 @@ function saleRuleChunks(): KbChunk[] {
     `PPL is credited on the PEOPLE network, chain id ${chainId}. Wallet network name is "PEOPLE".`,
     `Native coin on PEOPLE: PPL, 18 decimals. RPC: ${rpc}.`,
     `On-chain default minBuyUsd6 = MIN_BUY_USD6 = 10e6 = 10 USDC. Do not invent another minimum.`,
-    `maxPerBuy: MAX_BUY_USD6 = 500e6 = 500 USDC per purchase.`,
+    `maxPerBuy: MAX_BUY_USD6 = 500e6 = 500 USDC per purchase. Site SALE.maxPerBuyUsd matches (500).`,
+    `The hub on Base mainnet accepts Circle USDC only (BASE_MAINNET_USDC). It does not take USDT.`,
+    `The /buy page may swap other tokens (including USDT) to USDC on Base via LI.FI; the hub buy is still USDC.`,
+    `TON and Tonkeeper are not supported pay-from chains (PAY_FROM_OTHER_CHAINS.ton = false).`,
     `Per person per rolling 24 hours buy cap: BUY_CAP_DAY_USD6 = 2000e6 = 2000 USDC.`,
     `Buy cooldown: BUY_COOLDOWN = 60 seconds.`,
     `Default window: maxBuysPer24h = 20, maxSellsPer24h = 10, minSellUsd6 = 1e6 (1 USDC).`,
@@ -219,7 +222,8 @@ function saleRuleChunks(): KbChunk[] {
       `RPC URL: ${rpc}.`,
       `Block explorer: https://www.peopleblockchain.network/explorer`,
       `Native currency: People / PPL, 18 decimals.`,
-      `The PPL sale hub is on Base, chain id ${baseId}. You pay USDC on Base; PPL is credited on PEOPLE ${chainId}.`,
+      `The PPL sale hub is on Base, chain id ${baseId}. You pay Circle USDC on Base (USDT only after a LI.FI swap to USDC); PPL is credited on PEOPLE ${chainId}.`,
+      `Do not tell users the hub accepts USDT or that Tonkeeper can pay the sale.`,
       `Add PEOPLE in MetaMask, Trust Wallet or WalletConnect via wallet_addEthereumChain: chainName PEOPLE, chainId ${chainId}.`,
       "Never ask for a seed phrase or private key. Recovery phrases stay on the user's device.",
     ]),
@@ -248,6 +252,7 @@ function collect(): KbChunk[] {
   }
   for (const md of walkFiles(join(websiteRoot, "docs"), [], new Set([".md"]))) {
     if (md.includes("/design/") || md.includes("FIX-RU") || md.includes("i18n-status")) continue;
+    if (/ppl-sale-page/i.test(md)) continue;
     chunks.push(...markdownChunks(md, "website-docs"));
   }
   for (const md of walkFiles(join(repoRoot, "docs"), [], new Set([".md"]))) {
