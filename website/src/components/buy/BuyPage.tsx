@@ -32,6 +32,7 @@ import { SmallPrint } from "./SmallPrint";
 import { TradeFeed } from "./TradeFeed";
 import { WhatIsPpl } from "./WhatIsPpl";
 import { useSaleData } from "./useSaleData";
+import { SHOW_SALE_STATS } from "@/lib/sale/sale-stats-visibility";
 import { BuyV2Panel } from "./v2/BuyV2Panel";
 
 /**
@@ -86,6 +87,12 @@ export function BuyPage({
       : basescanAddressUrl(contractAddress)
     : null;
 
+  // The trade feed is hidden while there are no trades (see TradeFeed), and
+  // then the purchase widget takes the full width instead of leaving a gap.
+  const showExamples = trades.length === 0 && exampleTrades !== null && exampleTrades.length > 0;
+  // Live trade feed is off site-wide while SHOW_SALE_STATS is false.
+  const showTradeFeed = SHOW_SALE_STATS && (trades.length > 0 || showExamples);
+
   const openDateRaw = env.NEXT_PUBLIC_PPL_V2_OPEN_DATE;
   const openDateText = formatOpenDate(parseV2OpenDate(openDateRaw), lang);
 
@@ -104,7 +111,7 @@ export function BuyPage({
       {/* c — What PPL is, with the curve and "you are here" */}
       <WarmSection id="what-is-ppl" eyebrow={t.ppl.eyebrow} title={t.ppl.title} tone="canvas-2">
         <Reveal>
-          <WhatIsPpl position={position} />
+          <WhatIsPpl position={SHOW_SALE_STATS ? position : null} />
         </Reveal>
       </WarmSection>
 
@@ -113,7 +120,11 @@ export function BuyPage({
         <Reveal>
           <HowToBuy />
         </Reveal>
-        <div className="mt-8 grid items-start gap-5 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
+        <div
+          className={`mt-8 grid items-start gap-5 ${
+            showTradeFeed ? "lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]" : ""
+          }`}
+        >
           {/* testId kept as "buy-form-hero" for the existing screenshot specs. */}
           <div id={BUY_FORM_ID} className="scroll-mt-[calc(3.5rem+0.75rem)] lg:scroll-mt-24">
             {v2Buy ? (
@@ -122,9 +133,11 @@ export function BuyPage({
               <BuyForm soldPpl={stats.soldPpl} phase={legacyPhase} hubAcceptsUsdt={hubAcceptsUsdt} testId="buy-form-hero" />
             )}
           </div>
-          <Reveal>
-            <TradeFeed trades={trades} examples={exampleTrades} />
-          </Reveal>
+          {showTradeFeed ? (
+            <Reveal>
+              <TradeFeed trades={trades} examples={exampleTrades} />
+            </Reveal>
+          ) : null}
         </div>
       </WarmSection>
 
