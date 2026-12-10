@@ -168,7 +168,7 @@ export const en = {
         "badgeColor": "amber"
       },
       {
-        "id": "peoples-blockchain",
+        "id": "people-blockchain",
         "title": "PEOPLE Blockchain",
         "desc": "Sovereign decentralized network balancing infrastructure security with community ownership",
         "status": "Architecture v0.1",

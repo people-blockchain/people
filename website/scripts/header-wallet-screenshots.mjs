@@ -2,7 +2,7 @@ import { chromium } from "@playwright/test";
 import { mkdir } from "node:fs/promises";
 
 const base = process.env.SCREENSHOT_BASE ?? "http://localhost:3000";
-const outDir = "/opt/cursor/artifacts/screenshots";
+const outDir = "./screenshots";
 
 async function prime(page, path = "/") {
   await page.goto(`${base}${path}`, { waitUntil: "domcontentloaded" });

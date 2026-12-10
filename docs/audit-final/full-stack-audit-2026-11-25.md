@@ -774,7 +774,7 @@
 5. **CI/CD & Ops (`ops/`, `.github/workflows/`, `contracts/scripts/`)**
    - `yaml.safe_load` по всем 8 `.github/workflows/*.yml`: `YAML_OK`.
    - `bash -n` (`deploy-ppl-sale-mainnet.sh`, `write-deployments-json.sh`) и `node --check` (`runner.mjs`, `seed-97401.mjs`, `migrate-testnet-to-evm.mjs`, `verify-migration.mjs`): `SYNTAX_OPS_OK`.
-   - Проверка `rg -n "aegonet@gmail\.com"` в `contracts/`, `chain/`, `website/`, `people-node/`, `ops/`, `scripts/`, `.github/`: `NO_PERSONAL_EMAIL_IN_CODE`.
+   - Проверка на личный email администратора в `contracts/`, `chain/`, `website/`, `people-node/`, `ops/`, `scripts/`, `.github/`: `NO_PERSONAL_EMAIL_IN_CODE`.
 
 ### Обязательный чеклист ручных действий владельца
 

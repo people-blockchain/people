@@ -5,7 +5,7 @@ import path from "node:path";
 import { test } from "@playwright/test";
 
 const BASE = process.env.PLAYWRIGHT_BASE_URL || "http://127.0.0.1:3000";
-const PREFERRED_ARTIFACT_DIR = process.env.HEADER_WORDMARK_DIR ?? "/opt/cursor/artifacts";
+const PREFERRED_ARTIFACT_DIR = process.env.HEADER_WORDMARK_DIR ?? "./screenshots";
 let ARTIFACT_DIR = PREFERRED_ARTIFACT_DIR;
 
 async function ensureArtifactDir() {

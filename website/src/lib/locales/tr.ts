@@ -170,7 +170,7 @@ export const tr: LocaleContent = {
         "badgeColor": "amber"
       },
       {
-        "id": "peoples-blockchain",
+        "id": "people-blockchain",
         "title": "Topluluk için blokzincir",
         "desc": "Altyapı güvenliğini topluluk mülkiyetiyle dengeleyen egemen merkeziyetsiz ağ",
         "status": "Mimari v0.1",

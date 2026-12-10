@@ -170,7 +170,7 @@ export const ru: LocaleContent = {
         "badgeColor": "amber"
       },
       {
-        "id": "peoples-blockchain",
+        "id": "people-blockchain",
         "title": "Блокчейн для сообщества",
         "desc": "Суверенная децентрализованная сеть, соединяющая безопасность узлов с правами сообщества",
         "status": "Архитектура v0.1",

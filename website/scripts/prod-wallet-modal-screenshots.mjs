@@ -2,7 +2,7 @@ import { chromium, devices } from "@playwright/test";
 import { mkdir } from "node:fs/promises";
 
 const base = process.env.SCREENSHOT_BASE ?? "https://www.peopleblockchain.network";
-const outDir = "/opt/cursor/artifacts/screenshots";
+const outDir = "./screenshots";
 
 async function prime(page, lang) {
   await page.goto(`${base}/`, { waitUntil: "domcontentloaded" });

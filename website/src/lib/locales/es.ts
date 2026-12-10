@@ -170,7 +170,7 @@ export const es: LocaleContent = {
         "badgeColor": "amber"
       },
       {
-        "id": "peoples-blockchain",
+        "id": "people-blockchain",
         "title": "Blockchain para la comunidad",
         "desc": "Red descentralizada y soberana que equilibra la seguridad de infraestructura con la propiedad comunitaria",
         "status": "Arquitectura v0.1",

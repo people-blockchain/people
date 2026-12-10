@@ -2,7 +2,7 @@
 
 **Date:** 2026-09-22  
 **Target Commit:** `90e4330d7468a406090cd0770b5bedeb5a72f067` (`feat: add multi-asset and fee infrastructure`)  
-**Baseline Commit:** `89619f4c11f722e1a84e638c511439b464a864f3` (`chore: establish peoples blockchain baseline`)  
+**Baseline Commit:** `89619f4c11f722e1a84e638c511439b464a864f3`  
 **Status:** VERIFIED & DOCUMENTED  
 
 > **Historical / superseded for native asset naming.** Current runtime native asset is

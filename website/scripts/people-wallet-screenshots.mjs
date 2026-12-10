@@ -2,7 +2,7 @@ import { chromium } from "@playwright/test";
 import { mkdir } from "node:fs/promises";
 
 const base = process.env.SCREENSHOT_BASE ?? "http://localhost:3000";
-const outDir = "/opt/cursor/artifacts/screenshots";
+const outDir = "./screenshots";
 const iosUa =
   "Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.0 Mobile/15E148 Safari/604.1";
 

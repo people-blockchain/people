@@ -8,7 +8,7 @@ const LOCALES = ["en", "ru", "de", "es", "fr", "it", "pt", "tr", "vi", "zh", "id
 
 const DESKTOP_WIDTHS = [1024, 1280, 1440, 1920];
 
-const ARTIFACT_ROOT = process.env.HERO_SCREENSHOT_DIR ?? "/opt/cursor/artifacts";
+const ARTIFACT_ROOT = process.env.HERO_SCREENSHOT_DIR ?? "./screenshots";
 
 async function writableArtifactRoot() {
   try {

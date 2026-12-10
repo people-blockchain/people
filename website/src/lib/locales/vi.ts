@@ -170,7 +170,7 @@ export const vi: LocaleContent = {
         "badgeColor": "amber"
       },
       {
-        "id": "peoples-blockchain",
+        "id": "people-blockchain",
         "title": "Blockchain dành cho cộng đồng",
         "desc": "Mạng lưới phi tập trung có chủ quyền cân bằng giữa an ninh hạ tầng và quyền sở hữu cộng đồng",
         "status": "Kiến trúc v0.1",
