@@ -11,7 +11,7 @@ import { join } from "node:path";
 import { SUPPORT_CHAT_COPY, SUPPORT_LOCALES } from "../src/lib/support-chat/copy.ts";
 
 const ORIGIN = process.env.SUPPORT_SHOT_ORIGIN?.trim() || "http://127.0.0.1:3456";
-const OUT = process.env.SUPPORT_SHOT_DIR?.trim() || "/opt/cursor/artifacts";
+const OUT = process.env.SUPPORT_SHOT_DIR?.trim() || "./screenshots";
 
 const MIN_BUY_REPLY = {
   en: "The minimum buy is 10 USDC on Base (chain 8453). PPL is then credited on the PEOPLE network (chain 97400, wallet name PEOPLE).",
