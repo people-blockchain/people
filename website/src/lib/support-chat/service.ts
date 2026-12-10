@@ -1,13 +1,15 @@
-import { desc, eq } from "drizzle-orm";
+import { desc, eq, inArray } from "drizzle-orm";
 import { getDbReady } from "@/db";
-import { supportMessages, supportThreads } from "@/db/schema";
+import { supportKbEntries, supportMessages, supportThreads } from "@/db/schema";
 import type { SupportReplyRole, SupportThreadStatus } from "./validation";
 
 export type SupportThreadRow = typeof supportThreads.$inferSelect;
 export type SupportMessageRow = typeof supportMessages.$inferSelect;
+export type SupportKbEntryRow = typeof supportKbEntries.$inferSelect;
 
 const MAX_MESSAGES = 200;
 const MAX_THREADS = 100;
+const MAX_KB = 500;
 
 export async function getThreadForUser(userId: string): Promise<SupportThreadRow | null> {
   const db = await getDbReady();
@@ -32,6 +34,8 @@ export async function listMessages(threadId: string): Promise<SupportMessageRow[
   return rows.reverse();
 }
 
+export type MessageSource = "user" | "ai" | "fallback" | "guard" | "agent";
+
 /** Stores a user message, creating the thread on first use and re-opening a closed one. */
 export async function addUserMessage(
   user: { id: string; email?: string | null },
@@ -48,7 +52,14 @@ export async function addUserMessage(
   }
   const [message] = await db
     .insert(supportMessages)
-    .values({ threadId: thread.id, senderRole: "user", senderName: null, body: text, createdAt: now })
+    .values({
+      threadId: thread.id,
+      senderRole: "user",
+      senderName: null,
+      body: text,
+      source: "user",
+      createdAt: now,
+    })
     .returning();
   const [updated] = await db
     .update(supportThreads)
@@ -71,6 +82,23 @@ export async function listThreadsForAdmin(
   return filtered.orderBy(desc(supportThreads.lastMessageAt)).limit(MAX_THREADS);
 }
 
+export async function listOpenOrEscalatedWithMessages(): Promise<
+  { thread: SupportThreadRow; messages: SupportMessageRow[] }[]
+> {
+  const db = await getDbReady();
+  const threads = await db
+    .select()
+    .from(supportThreads)
+    .where(inArray(supportThreads.status, ["open", "escalated"]))
+    .orderBy(desc(supportThreads.lastMessageAt))
+    .limit(MAX_THREADS);
+  const out: { thread: SupportThreadRow; messages: SupportMessageRow[] }[] = [];
+  for (const thread of threads) {
+    out.push({ thread, messages: await listMessages(thread.id) });
+  }
+  return out;
+}
+
 export async function getThreadWithMessages(
   threadId: string,
 ): Promise<{ thread: SupportThreadRow; messages: SupportMessageRow[] } | null> {
@@ -87,6 +115,7 @@ export async function addReply(input: {
   senderRole: SupportReplyRole;
   senderName: string | null;
   status?: SupportThreadStatus;
+  source?: MessageSource;
 }): Promise<{ thread: SupportThreadRow; message: SupportMessageRow } | null> {
   const db = await getDbReady();
   const [existing] = await db
@@ -96,6 +125,8 @@ export async function addReply(input: {
     .limit(1);
   if (!existing) return null;
   const now = new Date();
+  const source =
+    input.source ?? (input.senderRole === "bot" ? "ai" : input.senderRole === "agent" ? "agent" : undefined);
   const [message] = await db
     .insert(supportMessages)
     .values({
@@ -103,6 +134,7 @@ export async function addReply(input: {
       senderRole: input.senderRole,
       senderName: input.senderName ?? (input.senderRole === "bot" ? "PEOPLE Support Bot" : "PEOPLE Support"),
       body: input.text,
+      source: source ?? null,
       createdAt: now,
     })
     .returning();
@@ -112,4 +144,46 @@ export async function addReply(input: {
     .where(eq(supportThreads.id, input.threadId))
     .returning();
   return { thread, message };
+}
+
+export async function setThreadStatus(
+  threadId: string,
+  status: SupportThreadStatus,
+): Promise<SupportThreadRow | null> {
+  const db = await getDbReady();
+  const now = new Date();
+  const [thread] = await db
+    .update(supportThreads)
+    .set({ status, updatedAt: now })
+    .where(eq(supportThreads.id, threadId))
+    .returning();
+  return thread ?? null;
+}
+
+export async function listKbEntries(): Promise<SupportKbEntryRow[]> {
+  const db = await getDbReady();
+  return db.select().from(supportKbEntries).orderBy(desc(supportKbEntries.updatedAt)).limit(MAX_KB);
+}
+
+export async function addKbEntry(input: {
+  question: string;
+  answer: string;
+  locale: string | null;
+}): Promise<SupportKbEntryRow> {
+  const db = await getDbReady();
+  const [row] = await db
+    .insert(supportKbEntries)
+    .values({
+      question: input.question,
+      answer: input.answer,
+      locale: input.locale,
+    })
+    .returning();
+  return row;
+}
+
+export async function getKbEntry(id: string): Promise<SupportKbEntryRow | null> {
+  const db = await getDbReady();
+  const [row] = await db.select().from(supportKbEntries).where(eq(supportKbEntries.id, id)).limit(1);
+  return row ?? null;
 }
