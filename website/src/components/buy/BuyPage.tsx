@@ -32,6 +32,7 @@ import { SmallPrint } from "./SmallPrint";
 import { TradeFeed } from "./TradeFeed";
 import { WhatIsPpl } from "./WhatIsPpl";
 import { useSaleData } from "./useSaleData";
+import { SHOW_SALE_STATS } from "@/lib/sale/sale-stats-visibility";
 import { BuyV2Panel } from "./v2/BuyV2Panel";
 
 /**
@@ -89,7 +90,8 @@ export function BuyPage({
   // The trade feed is hidden while there are no trades (see TradeFeed), and
   // then the purchase widget takes the full width instead of leaving a gap.
   const showExamples = trades.length === 0 && exampleTrades !== null && exampleTrades.length > 0;
-  const showTradeFeed = trades.length > 0 || showExamples;
+  // Live trade feed is off site-wide while SHOW_SALE_STATS is false.
+  const showTradeFeed = SHOW_SALE_STATS && (trades.length > 0 || showExamples);
 
   const openDateRaw = env.NEXT_PUBLIC_PPL_V2_OPEN_DATE;
   const openDateText = formatOpenDate(parseV2OpenDate(openDateRaw), lang);
@@ -109,7 +111,7 @@ export function BuyPage({
       {/* c — What PPL is, with the curve and "you are here" */}
       <WarmSection id="what-is-ppl" eyebrow={t.ppl.eyebrow} title={t.ppl.title} tone="canvas-2">
         <Reveal>
-          <WhatIsPpl position={position} />
+          <WhatIsPpl position={SHOW_SALE_STATS ? position : null} />
         </Reveal>
       </WarmSection>
 

@@ -10,6 +10,7 @@ import { buyCopyVars, type BuyPagePhase } from "@/lib/sale/buy-page";
 import { fillCopy, usd } from "@/lib/sale/format";
 
 import { FootnoteRef } from "./SmallPrint";
+import { SHOW_SALE_STATS } from "@/lib/sale/sale-stats-visibility";
 
 const CARD = "rounded-3xl border border-line bg-surface p-5 shadow-[var(--elev-1)]";
 
@@ -82,7 +83,8 @@ export function SaleRules({
   // A $0 sell-back figure (empty reserve) tells visitors that nobody has bought
   // yet, so the card is hidden while the live figure is zero and comes back
   // once it is above zero.
-  const hideToday = !sellBackClosed && sellBackTodayUsd !== null && sellBackTodayUsd <= 0;
+  const hideToday =
+    !SHOW_SALE_STATS || (!sellBackClosed && sellBackTodayUsd !== null && sellBackTodayUsd <= 0);
 
   const today =
     phase === "upcoming"
