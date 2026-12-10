@@ -3,7 +3,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { test } from "@playwright/test";
 
-const PREFERRED_ARTIFACT_ROOT = process.env.ROADMAP_SCREENSHOT_DIR ?? "/opt/cursor/artifacts/screenshots";
+const PREFERRED_ARTIFACT_ROOT = process.env.ROADMAP_SCREENSHOT_DIR ?? "./screenshots";
 const BASE = process.env.PLAYWRIGHT_BASE_URL ?? "http://127.0.0.1:3000";
 
 async function artifactRoot() {

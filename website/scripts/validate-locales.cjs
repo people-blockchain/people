@@ -32,7 +32,7 @@ const ALLOWED_IDENTICAL = new Set([
   "PPL", "BFT", "PoS", "AMM", "PII", "People", "PEOPLE Blockchain",
   "#concept", "#audiences", "#architecture", "#specifications", "#phase-1", "#phase-2", "#phase-3",
   "emerald", "amber", "sky", "brand", "value", "violet", "warm", "muted",
-  "creators", "token-economy", "community-pool", "human-network", "peoples-blockchain",
+  "creators", "token-economy", "community-pool", "human-network", "people-blockchain",
   "multi-asset-ledger", "feesplitter", "token-factory", "bonding-curve", "creator-vesting",
   "liquidity-migration", "mobile-mining", "proof-of-humanity", "anti-sybil", "participation-power",
   "step-1", "step-2", "step-3", "step-4", "step-5",

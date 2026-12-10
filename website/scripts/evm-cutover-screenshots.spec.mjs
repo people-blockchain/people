@@ -2,7 +2,7 @@ import { test } from "@playwright/test";
 import path from "node:path";
 
 const base = process.env.EVM_SCREENSHOT_BASE ?? "http://127.0.0.1:3010";
-const outDir = "/opt/cursor/artifacts/screenshots";
+const outDir = "./screenshots";
 const mockAddr = "0x74A50ac5Ea07f86fC10f0AD0E543e9321B57EB8c";
 
 async function injectMockEthereum(page) {

@@ -5,7 +5,7 @@ import { createECDH } from "node:crypto";
 import { test, expect } from "@playwright/test";
 
 const BASE = process.env.PLAYWRIGHT_BASE_URL || "http://127.0.0.1:3000";
-const OUT = process.env.BUY_SCREENSHOT_DIR ?? "/opt/cursor/artifacts";
+const OUT = process.env.BUY_SCREENSHOT_DIR ?? "./screenshots";
 
 const privateKey = "2".padStart(64, "0");
 const ecdh = createECDH("secp256k1");

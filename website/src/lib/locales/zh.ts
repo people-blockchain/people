@@ -170,7 +170,7 @@ export const zh: LocaleContent = {
         "badgeColor": "amber"
       },
       {
-        "id": "peoples-blockchain",
+        "id": "people-blockchain",
         "title": "社区区块链",
         "desc": "兼顾底层基础设施安全与社区共有权的主权去中心化网络",
         "status": "架构 v0.1",

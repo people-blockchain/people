@@ -170,7 +170,7 @@ export const ar: LocaleContent = {
         "badgeColor": "amber"
       },
       {
-        "id": "peoples-blockchain",
+        "id": "people-blockchain",
         "title": "بلوك تشين للمجتمع",
         "desc": "شبكة سيادية لامركزية توازن بين أمان البنية التحتية وملكية المجتمع",
         "status": "هندسة معمارية v0.1",

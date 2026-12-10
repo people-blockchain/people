@@ -2,7 +2,7 @@ import { test } from "@playwright/test";
 import path from "node:path";
 
 const base = process.env.PROD_SCREENSHOT_BASE ?? "https://www.peopleblockchain.network";
-const outDir = "/opt/cursor/artifacts/screenshots";
+const outDir = "./screenshots";
 
 const pages = [
   { name: "explorer-prod-ru-desktop-1440", path: "/explorer?lang=ru", width: 1440, height: 900 },
