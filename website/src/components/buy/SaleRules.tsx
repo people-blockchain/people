@@ -79,6 +79,11 @@ export function SaleRules({
   const t = buyCopy[lang].rules;
   const vars = buyCopyVars(lang);
 
+  // A $0 sell-back figure (empty reserve) tells visitors that nobody has bought
+  // yet, so the card is hidden while the live figure is zero and comes back
+  // once it is above zero.
+  const hideToday = !sellBackClosed && sellBackTodayUsd !== null && sellBackTodayUsd <= 0;
+
   const today =
     phase === "upcoming"
       ? fillCopy(t.todayUpcoming, vars)
@@ -99,11 +104,13 @@ export function SaleRules({
         ))}
       </ul>
 
-      <div className="grid gap-4 sm:grid-cols-2">
-        <div className="rounded-3xl border border-brand/40 bg-brand/5 p-5" data-testid="sellback-today">
-          <h3 className="text-sm font-semibold uppercase tracking-[0.1em] text-ink-3">{t.todayTitle}</h3>
-          <p className="mt-2 text-sm font-medium leading-relaxed text-ink sm:text-base">{today}</p>
-        </div>
+      <div className={hideToday ? "grid gap-4" : "grid gap-4 sm:grid-cols-2"}>
+        {hideToday ? null : (
+          <div className="rounded-3xl border border-brand/40 bg-brand/5 p-5" data-testid="sellback-today">
+            <h3 className="text-sm font-semibold uppercase tracking-[0.1em] text-ink-3">{t.todayTitle}</h3>
+            <p className="mt-2 text-sm font-medium leading-relaxed text-ink sm:text-base">{today}</p>
+          </div>
+        )}
 
         <div className={CARD}>
           <h3 className="text-sm font-semibold uppercase tracking-[0.1em] text-ink-3">{t.contractTitle}</h3>

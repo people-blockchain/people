@@ -23,6 +23,10 @@ export function TradeFeed({ trades, examples = null }: { trades: SaleTrade[]; ex
   const showExamples = trades.length === 0 && examples !== null && examples.length > 0;
   const rows = showExamples ? examples : trades;
 
+  // No real trades yet: render nothing, so visitors never see an empty
+  // "No trades yet." state. The block comes back once there are trades.
+  if (rows.length === 0) return null;
+
   return (
     <div
       className="rounded-3xl border border-line bg-surface p-5 shadow-[var(--elev-1)]"
@@ -43,12 +47,7 @@ export function TradeFeed({ trades, examples = null }: { trades: SaleTrade[]; ex
         </p>
       ) : null}
 
-      {rows.length === 0 ? (
-        <p className="mt-4 rounded-2xl border border-dashed border-line px-4 py-6 text-center text-sm text-ink-3">
-          {t.empty}
-        </p>
-      ) : (
-        <ul className="mt-3 divide-y divide-[var(--c-line)]">
+      <ul className="mt-3 divide-y divide-[var(--c-line)]">
           {rows.map((trade) => (
             <li key={trade.id} className="flex items-center justify-between gap-3 py-2.5">
               <div className="flex min-w-0 items-center gap-2">
@@ -90,8 +89,7 @@ export function TradeFeed({ trades, examples = null }: { trades: SaleTrade[]; ex
               </div>
             </li>
           ))}
-        </ul>
-      )}
+      </ul>
     </div>
   );
 }

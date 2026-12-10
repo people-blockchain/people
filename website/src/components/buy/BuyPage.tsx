@@ -86,6 +86,11 @@ export function BuyPage({
       : basescanAddressUrl(contractAddress)
     : null;
 
+  // The trade feed is hidden while there are no trades (see TradeFeed), and
+  // then the purchase widget takes the full width instead of leaving a gap.
+  const showExamples = trades.length === 0 && exampleTrades !== null && exampleTrades.length > 0;
+  const showTradeFeed = trades.length > 0 || showExamples;
+
   const openDateRaw = env.NEXT_PUBLIC_PPL_V2_OPEN_DATE;
   const openDateText = formatOpenDate(parseV2OpenDate(openDateRaw), lang);
 
@@ -113,7 +118,11 @@ export function BuyPage({
         <Reveal>
           <HowToBuy />
         </Reveal>
-        <div className="mt-8 grid items-start gap-5 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
+        <div
+          className={`mt-8 grid items-start gap-5 ${
+            showTradeFeed ? "lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]" : ""
+          }`}
+        >
           {/* testId kept as "buy-form-hero" for the existing screenshot specs. */}
           <div id={BUY_FORM_ID} className="scroll-mt-[calc(3.5rem+0.75rem)] lg:scroll-mt-24">
             {v2Buy ? (
@@ -122,9 +131,11 @@ export function BuyPage({
               <BuyForm soldPpl={stats.soldPpl} phase={legacyPhase} hubAcceptsUsdt={hubAcceptsUsdt} testId="buy-form-hero" />
             )}
           </div>
-          <Reveal>
-            <TradeFeed trades={trades} examples={exampleTrades} />
-          </Reveal>
+          {showTradeFeed ? (
+            <Reveal>
+              <TradeFeed trades={trades} examples={exampleTrades} />
+            </Reveal>
+          ) : null}
         </div>
       </WarmSection>
 
