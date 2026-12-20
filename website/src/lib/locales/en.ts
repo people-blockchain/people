@@ -1,6 +1,6 @@
 export const en = {
   "nav": {
-    "statusBadge": "PEOPLE Mainnet Beta · Opens Dec 10",
+    "statusBadge": "PEOPLE Mainnet Beta · Live",
     "links": [
       {
         "label": "How It Works",

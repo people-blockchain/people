@@ -3,7 +3,7 @@
   "title": "Pahami.\nCoba.\nIkut serta.",
   "description": "Dari dompet pertama hingga node Anda sendiri — panduan praktis ke PEOPLE Blockchain.",
   "notice": "PEOPLE Mainnet Beta",
-  "noticeText": "Dokumentasi ini mencakup PEOPLE Mainnet Beta. PEOPLE Mainnet Beta dibuka pada 10 Desember 2026: Anda membayar dengan USDC atau USDT di Base, dan PPL langsung dikreditkan di PEOPLE Mainnet Beta. Operasi yang tersedia bergantung pada koneksi situs dan versi jaringan. Koin uji bukan janji pendapatan.",
+  "noticeText": "Dokumentasi ini mencakup PEOPLE Mainnet Beta. PEOPLE Mainnet Beta telah dibuka pada 10 Desember 2026: Anda membayar dengan USDC atau USDT di Base, dan PPL langsung dikreditkan di PEOPLE Mainnet Beta. Operasi yang tersedia bergantung pada koneksi situs dan versi jaringan. Koin uji bukan janji pendapatan.",
   "contents": "Dalam panduan ini",
   "search": "Cari dokumentasi",
   "empty": "Tidak ada hasil. Coba “dompet”, “imbalan”, atau “node”.",
@@ -377,7 +377,7 @@
     {
       "id": "product-phases",
       "title": "Yang bisa Anda gunakan",
-      "lead": "Apa yang sudah berjalan di PEOPLE Mainnet Beta dan apa yang datang berikutnya. PEOPLE Mainnet Beta dibuka pada 10 Desember 2026.",
+      "lead": "Apa yang sudah berjalan di PEOPLE Mainnet Beta dan apa yang datang berikutnya. PEOPLE Mainnet Beta telah dibuka pada 10 Desember 2026.",
       "items": [
         {
           "title": "Tersedia sekarang · PEOPLE Mainnet Beta",

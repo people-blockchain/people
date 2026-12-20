@@ -51,8 +51,8 @@
       },
       {
         "title": "PEOPLE Mainnet Beta et vente PPL",
-        "body": "PEOPLE Mainnet Beta ouvre le 10 décembre 2026. Vous payez en USDC ou USDT sur Base (PplCurveHub), et les PPL sont crédités immédiatement sur PEOPLE Mainnet Beta. Les paramètres publiés (courbe exponentielle dès 0,005 $ par PPL, jusqu'à 100M PPL sur la courbe, fin de courbe à 4 M$) sont sur /buy. Les transferts entre personnes ouvrent après environ 1 000 participants vérifiés.",
-        "gate": "10 décembre 2026 · contrat de vente (PplCurveHub sur Base) et multisignature destinataire publiés"
+        "body": "PEOPLE Mainnet Beta a ouvert le 10 décembre 2026. Vous payez en USDC ou USDT sur Base (PplCurveHub), et les PPL sont crédités immédiatement sur PEOPLE Mainnet Beta. Les paramètres publiés (courbe exponentielle dès 0,005 $ par PPL, jusqu'à 100M PPL sur la courbe, fin de courbe à 4 M$) sont sur /buy. Les transferts entre personnes ouvrent après environ 1 000 participants vérifiés.",
+        "gate": "Ouvert le 10 décembre 2026 · contrat de vente (PplCurveHub sur Base) et multisignature destinataire publiés"
       },
       {
         "title": "Mise en jeu et validateurs",

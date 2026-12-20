@@ -71,7 +71,7 @@ Apa yang dapat Anda lakukan tanpa kode:
 | EVM ID rantai | `97401` |
 | Koin asli | PPL (base denom `appl`, 18 decimals) |
 | Prefiks alamat | `people1…` (dan akun yang sama seperti `0x…` di EVM) |
-| Status jaringan | PEOPLE Mainnet Beta aktif; PEOPLE Mainnet Beta dibuka 10 Desember 2026 |
+| Status jaringan | PEOPLE Mainnet Beta aktif; PEOPLE Mainnet Beta telah dibuka 10 Desember 2026 |
 
 **Validator.** Validator menjalankan jaringan dan dibayar dari dana validator pra-alokasi ditambah 30% dari setiap biaya jaringan. Validator PEOPLE Mainnet Beta berjalan untuk pengujian saja; pembukaan validasi dan penyimpanan ke publik adalah tahap roadmap yang lebih lambat.
 
@@ -144,7 +144,7 @@ Setiap biaya protokol, termasuk biaya fraksional, dibagi dengan cara yang sama:
 | Tahap | Apa yang terjadi | Gerbang |
 |---|---|---|
 | **Musim 0 — PEOPLE Mainnet Beta** | Dompet, verifikasi, peluncuran aset, kartu NFT, tukar, poin Satu Juta Founder. | Sekarang |
-| **PEOPLE Mainnet Beta + penjualan PPL** | PEOPLE Mainnet Beta dibuka pada 10 Desember 2026: Anda membayar dengan USDC atau USDT di Base (PplCurveHub), dan PPL langsung dikreditkan di PEOPLE Mainnet Beta. Parameter dipublikasikan (kurva eksponensial dari **$0.005**/PPL, hingga **100M PPL** di kurva, batas kelulusan **$4M**) di `/buy`. Transfer antar orang dibuka setelah sekitar 1.000 peserta terverifikasi. | 10 Desember 2026 · PplCurveHub di Base dan multi-tanda tangan penerima dipublikasikan |
+| **PEOPLE Mainnet Beta + penjualan PPL** | PEOPLE Mainnet Beta telah dibuka pada 10 Desember 2026: Anda membayar dengan USDC atau USDT di Base (PplCurveHub), dan PPL langsung dikreditkan di PEOPLE Mainnet Beta. Parameter dipublikasikan (kurva eksponensial dari **$0.005**/PPL, hingga **100M PPL** di kurva, batas kelulusan **$4M**) di `/buy`. Transfer antar orang dibuka setelah sekitar 1.000 peserta terverifikasi. | Dibuka 10 Desember 2026 · PplCurveHub di Base dan multi-tanda tangan penerima dipublikasikan |
 | **penyimpanan & validator** | penyimpanan dan partisipasi validator terbuka di luar proyek. | Setelah jaringan utama |
 
 Tidak ada tanggal yang dijanjikan. Setiap tahap dimulai ketika gerbangnya terpenuhi.

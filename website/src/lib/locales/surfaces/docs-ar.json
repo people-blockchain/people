@@ -3,7 +3,7 @@
   "title": "افهم.\nجرّب.\nشارك.",
   "description": "من محفظتك الأولى إلى عقدتك — دليل عملي لـ PEOPLE Blockchain.",
   "notice": "شبكة اختبار",
-  "noticeText": "تغطي هذه الوثائق Mainnet Beta العامة. تفتح PEOPLE Mainnet Beta في 10 ديسمبر 2026: تدفع بعملة USDC أو USDT على Base، وتُضاف PPL فورًا على PEOPLE Mainnet Beta. العمليات المتاحة تعتمد على اتصال الموقع وإصدار الشبكة. عملات الاختبار ليست وعد دخل.",
+  "noticeText": "تغطي هذه الوثائق Mainnet Beta العامة. فتحت PEOPLE Mainnet Beta في 10 ديسمبر 2026: تدفع بعملة USDC أو USDT على Base، وتُضاف PPL فورًا على PEOPLE Mainnet Beta. العمليات المتاحة تعتمد على اتصال الموقع وإصدار الشبكة. عملات الاختبار ليست وعد دخل.",
   "contents": "في هذا الدليل",
   "search": "ابحث في التوثيق",
   "empty": "لا نتائج. جرّب «محفظة» أو «مكافآت» أو «عقدة».",
@@ -377,7 +377,7 @@
     {
       "id": "product-phases",
       "title": "ما يمكنك استخدامه",
-      "lead": "ما يعمل بالفعل على PEOPLE Mainnet Beta وما يأتي بعده. تفتح PEOPLE Mainnet Beta في 10 ديسمبر 2026.",
+      "lead": "ما يعمل بالفعل على PEOPLE Mainnet Beta وما يأتي بعده. فتحت PEOPLE Mainnet Beta في 10 ديسمبر 2026.",
       "items": [
         {
           "title": "متاح الآن · PEOPLE Mainnet Beta",

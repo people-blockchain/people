@@ -44,9 +44,9 @@
     ],
     "shareBadge": "حتى 10% حصة المجتمع",
     "peopleLine": "ناسك، لا الحيتان",
-    "saleNote": "يفتح PEOPLE Mainnet Beta في 10 ديسمبر 2026: ادفع بـ USDC أو USDT على Base؛ يُضاف PPL على PEOPLE Mainnet Beta.",
+    "saleNote": "PEOPLE Mainnet Beta مفتوحة الآن: ادفع بـ USDC أو USDT على Base؛ يُضاف PPL على PEOPLE Mainnet Beta.",
     "subheadline": "أطلق رمزاً لمجتمعك في دقيقة — بدون كود. 10% من كل رمز تذهب لناسك، مضمونة.",
-    "betaBadge": "PEOPLE Mainnet Beta · الافتتاح 10 ديسمبر",
+    "betaBadge": "PEOPLE Mainnet Beta · مفتوحة الآن",
     "trustLine": "أشخاص موثَّقون فقط · شخص واحد، عنوان واحد · مبني على Base",
     "ctaWallet": "إنشاء محفظة مجانية",
     "countdown": {
@@ -153,7 +153,7 @@
     "note": "كتل مباشرة من شبكة PEOPLE."
   },
   "final": {
-    "title": "تفتح PEOPLE Mainnet Beta في 10 ديسمبر. احجز مقعدك في Founding 1,000 مبكراً.",
+    "title": "PEOPLE Mainnet Beta مفتوحة الآن. احجز مقعدك في Founding 1,000 مبكراً.",
     "body": "كل تقرير عن خطأ وكل سؤال محيّر يذهب مباشرة إلى ما نبنيه بعد ذلك.",
     "ctaWallet": "إنشاء محفظة مجانية",
     "ctaExplore": "انظر إلى المستكشف",
