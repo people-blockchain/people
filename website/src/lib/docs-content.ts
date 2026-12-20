@@ -22,7 +22,7 @@ export const docsContentBase: Record<Language, Guide> = {
     "title": "Understand.\nTry it.\nTake part.",
     "description": "From your first wallet to your own node — a practical guide to PEOPLE Blockchain.",
     "notice": "Mainnet Beta",
-    "noticeText": "This documentation covers the PEOPLE Mainnet Beta. PEOPLE Mainnet Beta opens on 10 December 2026: you pay in USDC or USDT on Base, and PPL are credited immediately on PEOPLE Mainnet Beta. Available operations depend on the site connection and network version. Test coins are not a promise of income.",
+    "noticeText": "This documentation covers the PEOPLE Mainnet Beta. PEOPLE Mainnet Beta opened on 10 December 2026: you pay in USDC or USDT on Base, and PPL are credited immediately on PEOPLE Mainnet Beta. Available operations depend on the site connection and network version. Test coins are not a promise of income.",
     "contents": "In this guide",
     "search": "Search documentation",
     "empty": "No results. Try “wallet”, “rewards” or “node”.",
@@ -404,7 +404,7 @@ export const docsContentBase: Record<Language, Guide> = {
       {
         "id": "product-phases",
         "title": "What you can use",
-        "lead": "What already works on the Mainnet Beta and what comes next. PEOPLE Mainnet Beta opens on 10 December 2026.",
+        "lead": "What already works on the Mainnet Beta and what comes next. PEOPLE Mainnet Beta opened on 10 December 2026.",
         "items": [
           {
             "title": "Available now · Mainnet Beta",

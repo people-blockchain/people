@@ -3,7 +3,7 @@
   "title": "理解。\n试用。\n参与。",
   "description": "从第一只钱包到你自己的节点 — PEOPLE Blockchain 实用指南。",
   "notice": "Mainnet Beta 网络",
-  "noticeText": "本文档介绍公开Mainnet Beta。PEOPLE Mainnet Beta 将于 2026 年 12 月 10 日开启：您在 Base 上用 USDC 或 USDT 支付，PPL 会立即记入 PEOPLE Mainnet Beta。可用操作取决于站点连接与网络版本。测试币不是收入承诺。",
+  "noticeText": "本文档介绍公开Mainnet Beta。PEOPLE Mainnet Beta 已于 2026 年 12 月 10 日开启：您在 Base 上用 USDC 或 USDT 支付，PPL 会立即记入 PEOPLE Mainnet Beta。可用操作取决于站点连接与网络版本。测试币不是收入承诺。",
   "contents": "本指南中",
   "search": "搜索文档",
   "empty": "无结果。试试 “钱包”、“奖励” 或 “节点”。",
@@ -377,7 +377,7 @@
     {
       "id": "product-phases",
       "title": "你现在可以使用什么",
-      "lead": "Mainnet Beta 上已经可用的功能，以及接下来的内容。PEOPLE Mainnet Beta 将于 2026 年 12 月 10 日开启。",
+      "lead": "Mainnet Beta 上已经可用的功能，以及接下来的内容。PEOPLE Mainnet Beta 已于 2026 年 12 月 10 日开启。",
       "items": [
         {
           "title": "现已可用 · Mainnet Beta",

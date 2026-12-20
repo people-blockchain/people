@@ -3,7 +3,7 @@
   "title": "Entiende.\nPruébalo.\nParticipa.",
   "description": "Desde tu primera cartera hasta tu propio nodo — una guía práctica de PEOPLE Blockchain.",
   "notice": "PEOPLE Mainnet Beta",
-  "noticeText": "Esta documentación describe la PEOPLE Mainnet Beta. PEOPLE Mainnet Beta abre el 10 de diciembre de 2026: pagas con USDC o USDT en Base y los PPL se acreditan de inmediato en PEOPLE Mainnet Beta. Las operaciones disponibles dependen de la conexión del sitio y de la versión de la red. Las monedas de prueba no son una promesa de ingresos.",
+  "noticeText": "Esta documentación describe la PEOPLE Mainnet Beta. PEOPLE Mainnet Beta abrió el 10 de diciembre de 2026: pagas con USDC o USDT en Base y los PPL se acreditan de inmediato en PEOPLE Mainnet Beta. Las operaciones disponibles dependen de la conexión del sitio y de la versión de la red. Las monedas de prueba no son una promesa de ingresos.",
   "contents": "En esta guía",
   "search": "Buscar en la documentación",
   "empty": "Sin resultados. Prueba «cartera», «recompensas» o «nodo».",
@@ -377,7 +377,7 @@
     {
       "id": "product-phases",
       "title": "Qué puedes usar",
-      "lead": "Lo que ya funciona en la PEOPLE Mainnet Beta y lo que viene después. PEOPLE Mainnet Beta abre el 10 de diciembre de 2026.",
+      "lead": "Lo que ya funciona en la PEOPLE Mainnet Beta y lo que viene después. PEOPLE Mainnet Beta abrió el 10 de diciembre de 2026.",
       "items": [
         {
           "title": "Disponible ahora · PEOPLE Mainnet Beta",

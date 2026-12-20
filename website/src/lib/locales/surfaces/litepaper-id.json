@@ -51,8 +51,8 @@
       },
       {
         "title": "PEOPLE Mainnet Beta & penjualan PPL",
-        "body": "PEOPLE Mainnet Beta dibuka pada 10 Desember 2026. Anda membayar dengan USDC atau USDT di Base (PplCurveHub), dan PPL langsung dikreditkan di PEOPLE Mainnet Beta. Parameter dipublikasikan (kurva eksponensial dari $0.005/PPL, hingga 100M PPL di kurva, batas kelulusan $4M) di /buy. Transfer antar orang dibuka setelah sekitar 1.000 peserta terverifikasi.",
-        "gate": "10 Desember 2026 · kontrak penjualan (PplCurveHub di Base) dan multi-tanda tangan penerima dipublikasikan"
+        "body": "PEOPLE Mainnet Beta telah dibuka pada 10 Desember 2026. Anda membayar dengan USDC atau USDT di Base (PplCurveHub), dan PPL langsung dikreditkan di PEOPLE Mainnet Beta. Parameter dipublikasikan (kurva eksponensial dari $0.005/PPL, hingga 100M PPL di kurva, batas kelulusan $4M) di /buy. Transfer antar orang dibuka setelah sekitar 1.000 peserta terverifikasi.",
+        "gate": "Dibuka 10 Desember 2026 · kontrak penjualan (PplCurveHub di Base) dan multi-tanda tangan penerima dipublikasikan"
       },
       {
         "title": "penyimpanan & validator",

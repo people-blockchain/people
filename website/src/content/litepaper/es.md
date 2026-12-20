@@ -70,7 +70,7 @@ Lo que puedes hacer sin código:
 | Id. de cadena EVM | `97401` |
 | Moneda nativa | PPL (denominación base `appl`, 18 decimales) |
 | Prefijo de dirección | `people1…` (y la misma cuenta que `0x…` en EVM) |
-| Estado de la red | PEOPLE Mainnet Beta activa; PEOPLE Mainnet Beta abre el 10 de diciembre de 2026 |
+| Estado de la red | PEOPLE Mainnet Beta activa; PEOPLE Mainnet Beta abrió el 10 de diciembre de 2026 |
 
 **Validadores.** Los validadores ejecutan la red y se pagan desde el fondo de validadores preasignado más el 30% de cada comisión de red. Los validadores de la PEOPLE Mainnet Beta se ejecutan solo para pruebas; abrir validación y apuestas al público es una etapa posterior en el mapa de ruta.
 
@@ -143,7 +143,7 @@ Cada comisión de protocolo, incluidas las comisiones fraccionarias, se divide d
 | Etapa | Qué sucede | Condición |
 |---|---|---|
 | **Temporada 0 — PEOPLE Mainnet Beta** | Carteras, verificación, lanzamientos de tokens, tarjetas NFT, intercambios, puntos de Un Millón de Fundadores. | Ahora |
-| **PEOPLE Mainnet Beta + venta de PPL** | PEOPLE Mainnet Beta abre el 10 de diciembre de 2026: pagas con USDC o USDT en Base (PplCurveHub) y los PPL se acreditan de inmediato en PEOPLE Mainnet Beta. Los parámetros publicados (curva exponencial desde **$0.005** por PPL, hasta **100M PPL** en la curva, graduación en **$4M**) están en `/buy`. Las transferencias entre personas se abren después de unos 1.000 participantes verificados. | 10 de diciembre de 2026 · PplCurveHub en Base y multifirma receptora publicados |
+| **PEOPLE Mainnet Beta + venta de PPL** | PEOPLE Mainnet Beta abrió el 10 de diciembre de 2026: pagas con USDC o USDT en Base (PplCurveHub) y los PPL se acreditan de inmediato en PEOPLE Mainnet Beta. Los parámetros publicados (curva exponencial desde **$0.005** por PPL, hasta **100M PPL** en la curva, graduación en **$4M**) están en `/buy`. Las transferencias entre personas se abren después de unos 1.000 participantes verificados. | Abierto el 10 de diciembre de 2026 · PplCurveHub en Base y multifirma receptora publicados |
 | **Apuestas y validadores** | Las apuestas y la participación de validadores se abren más allá del proyecto. | Después de la red principal |
 
 No se prometen fechas. Cada etapa comienza cuando se cumple su condición.

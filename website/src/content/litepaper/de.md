@@ -71,7 +71,7 @@ Was Sie ohne Code tun können:
 | EVM Chain-ID | `97401` |
 | Systemeigene Münze | PPL (Basis-Denom `appl`, 18 Dezimalstellen) |
 | Adressprefix | `people1…` (und dieselbe Adresse als `0x…` in EVM) |
-| Netzwerk­status | Öffentliches Mainnet Beta live; PEOPLE Mainnet Beta startet am 10. Dezember 2026 |
+| Netzwerk­status | Öffentliches Mainnet Beta live; PEOPLE Mainnet Beta startete am 10. Dezember 2026 |
 
 **Validatoren.** Validatoren betreiben das Netzwerk und werden vom vorab zugeordneten Validator-Fonds plus 30% jeder Netzwerk­gebühr bezahlt. Mainnet Beta-Validatoren laufen nur zum Testen; die Öffnung von Validierung und Delegation für die Öffentlichkeit ist eine spätere Roadmap-Etappe.
 
@@ -144,7 +144,7 @@ Jede Protokollgebühr, einschließlich Bruchgebühren, wird auf die gleiche Weis
 | Etappe | Was passiert | Gate |
 |---|---|---|
 | **Season 0 — Öffentliches Mainnet Beta** | Wallets, Verifizierung, Token-Starts, NFT-Karten, Tauschs, Eine Million Gründer Punkte. | Jetzt |
-| **PEOPLE Mainnet Beta + PPL-Verkauf** | Die PEOPLE Mainnet Beta startet am 10. Dezember 2026: Sie zahlen in USDC oder USDT auf Base (PplCurveHub), und PPL werden sofort in der PEOPLE Mainnet Beta gutgeschrieben. Veröffentlichte Parameter (Exponentialkurve ab **0,005 $** pro PPL, bis **100M PPL** auf der Kurve, Abschluss bei **4 M$**) auf `/buy`. Überweisungen zwischen Menschen öffnen ab etwa 1.000 verifizierten Teilnehmern. | 10. Dezember 2026 · PplCurveHub auf Base und empfangende Multisignatur veröffentlicht |
+| **PEOPLE Mainnet Beta + PPL-Verkauf** | Die PEOPLE Mainnet Beta startete am 10. Dezember 2026: Sie zahlen in USDC oder USDT auf Base (PplCurveHub), und PPL werden sofort in der PEOPLE Mainnet Beta gutgeschrieben. Veröffentlichte Parameter (Exponentialkurve ab **0,005 $** pro PPL, bis **100M PPL** auf der Kurve, Abschluss bei **4 M$**) auf `/buy`. Überweisungen zwischen Menschen öffnen ab etwa 1.000 verifizierten Teilnehmern. | 10. Dezember 2026 · PplCurveHub auf Base und empfangende Multisignatur veröffentlicht |
 | **Delegation & Validatoren** | Delegation und Validator-Beteiligung öffnen sich über das Projekt hinaus. | Nach Hauptnetz |
 
 Es werden keine Daten versprochen. Jede Etappe beginnt, wenn ihr Gate erfüllt ist.
