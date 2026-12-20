@@ -101,9 +101,9 @@ const EN_COPY: FoundingCopy = {
   stickyBar: {
     badge: "Founding 1,000 Vault",
     messageFull:
-      "PEOPLE Mainnet Beta · Dec 10 · first-1,000 list hidden until 1,000 wallets lock in; winners are then picked from it",
-    messageCompact: "PEOPLE Mainnet Beta · Dec 10 · first-1,000 list hidden until 1,000 wallets lock in; winners are then picked from it",
-    messageMobile: "Founding 1,000 Vault · Dec 10",
+      "PEOPLE Mainnet Beta · live now · first-1,000 list hidden until 1,000 wallets lock in; winners are then picked from it",
+    messageCompact: "PEOPLE Mainnet Beta · live now · first-1,000 list hidden until 1,000 wallets lock in; winners are then picked from it",
+    messageMobile: "Founding 1,000 Vault · seats open",
     cta: "Claim Seat (60s)",
     ctaShort: "Claim Seat",
     daysShort: "d",
@@ -117,10 +117,10 @@ const EN_COPY: FoundingCopy = {
     byRoute: {
       docs: {
         title: "Reading the architecture? Lock your Founding 1,000 seat.",
-        body: "Verify in Telegram in 20 seconds (no wallet needed yet). Roster & order stay sealed until 1,000 verified wallets lock in before PEOPLE Mainnet Beta on Dec 10.",
+        body: "Verify in Telegram in 20 seconds (no wallet needed yet). Roster & order stay sealed until 1,000 verified wallets lock in.",
       },
       roadmap: {
-        title: "PEOPLE Mainnet Beta opens Dec 10 — join the Founding 1,000.",
+        title: "PEOPLE Mainnet Beta is live — join the Founding 1,000.",
         body: "Start with a 20-second Telegram check to reserve a pending seat and get your 7% USDC referral link while the roster is still sealed.",
       },
       create: {
@@ -136,22 +136,22 @@ const EN_COPY: FoundingCopy = {
         body: "Step 1 takes 20 seconds in Telegram; Step 2 seals your wallet into the Founding 1,000 roster for the Season 1 Bounty Draw.",
       },
       bounty: {
-        title: "Enter the Founding 1,000 PPL Bounty Draw before Dec 10.",
+        title: "Enter the Founding 1,000 PPL Bounty Draw while the Vault is open.",
         body: "Verify in Telegram in 20 seconds without a wallet, then connect your wallet to seal your seat and activate 50%–100% Season 1 points.",
       },
       home: {
-        title: "Founding 1,000 Vault is open ahead of PEOPLE Mainnet Beta (Dec 10).",
+        title: "Founding 1,000 Vault is open on PEOPLE Mainnet Beta.",
         body: "Roster & order stay sealed until 1,000 verified wallets lock in. Verify in Telegram in 20 seconds to claim your pending seat.",
       },
       default: {
-        title: "Claim a free seat in the Founding 1,000 Vault before Dec 10.",
+        title: "Claim a free seat in the Founding 1,000 Vault while it is open.",
         body: "Roster & order stay sealed until 1,000 verified wallets lock in. Start in Telegram in 20 seconds — no wallet required for Step 1.",
       },
     },
   },
   modal: {
-    eyebrow: "Founding 1,000 Vault · PEOPLE Mainnet Beta (Dec 10)",
-    title: "Claim a free seat in the Founding 1,000 Vault before Dec 10",
+    eyebrow: "Founding 1,000 Vault · PEOPLE Mainnet Beta (live)",
+    title: "Claim a free seat in the Founding 1,000 Vault while it is open",
     lead: "Enter the Founding 1,000 Bounty Draw for bonus PPL from the Season 1 pool and unlock your 7% USDC referral link from the first purchase.",
     rewardNote: "Bounty pool reward, not financial yield.",
     sealedFraming:
@@ -227,9 +227,9 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Хранилище первой тысячи",
       messageFull:
-        "PEOPLE Mainnet Beta · 10 дек · список первой тысячи скрыт, пока не зафиксируются 1 000 кошельков; победителей выберут из него",
-      messageCompact: "PEOPLE Mainnet Beta · 10 дек · список первой тысячи скрыт, пока не зафиксируются 1 000 кошельков; победителей выберут из него",
-      messageMobile: "Хранилище первой тысячи · 10 дек",
+        "PEOPLE Mainnet Beta · в сети · список первой тысячи скрыт, пока не зафиксируются 1 000 кошельков; победителей выберут из него",
+      messageCompact: "PEOPLE Mainnet Beta · в сети · список первой тысячи скрыт, пока не зафиксируются 1 000 кошельков; победителей выберут из него",
+      messageMobile: "Хранилище первой тысячи · места есть",
       cta: "Занять место (60 с)",
       ctaShort: "Занять место",
       daysShort: "д",
@@ -243,10 +243,10 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       byRoute: {
         docs: {
           title: "Читаешь архитектуру? Займи место в первой тысяче.",
-          body: "Проверься в Telegram за 20 секунд (кошелёк пока не нужен). Список и порядок закрыты, пока 1 000 проверенных кошельков не зафиксируются до PEOPLE Mainnet Beta 10 декабря.",
+          body: "Проверься в Telegram за 20 секунд (кошелёк пока не нужен). Список и порядок закрыты, пока 1 000 проверенных кошельков не зафиксируются.",
         },
         roadmap: {
-          title: "PEOPLE Mainnet Beta открывается 10 декабря — присоединяйся к первой тысяче.",
+          title: "PEOPLE Mainnet Beta уже открыта — присоединяйся к первой тысяче.",
           body: "Начни с проверки в Telegram за 20 секунд: зарезервируешь место и получишь реферальную ссылку 7% USDC, пока список ещё закрыт.",
         },
         create: {
@@ -262,22 +262,22 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "Шаг 1 занимает 20 секунд в Telegram; шаг 2 фиксирует кошелёк в списке первой тысячи для розыгрыша Сезона 1.",
         },
         bounty: {
-          title: "Успей в розыгрыш PPL первой тысячи до 10 декабря.",
+          title: "Успей в розыгрыш PPL первой тысячи, пока Хранилище открыто.",
           body: "Проверься в Telegram за 20 секунд без кошелька, затем подключи кошелёк, чтобы зафиксировать место и получить 50%–100% очков Сезона 1.",
         },
         home: {
-          title: "Хранилище первой тысячи открыто до PEOPLE Mainnet Beta (10 дек).",
+          title: "Хранилище первой тысячи открыто в PEOPLE Mainnet Beta.",
           body: "Список и порядок закрыты, пока не зафиксируются 1 000 проверенных кошельков. Проверься в Telegram за 20 секунд и займи место.",
         },
         default: {
-          title: "Займи бесплатное место в Хранилище первой тысячи до 10 декабря.",
+          title: "Займи бесплатное место в Хранилище первой тысячи, пока оно открыто.",
           body: "Список и порядок закрыты, пока не зафиксируются 1 000 проверенных кошельков. Начни в Telegram за 20 секунд — для шага 1 кошелёк не нужен.",
         },
       },
     },
     modal: {
-      eyebrow: "Хранилище первой тысячи · PEOPLE Mainnet Beta (10 дек)",
-      title: "Займи бесплатное место в Хранилище первой тысячи до 10 декабря",
+      eyebrow: "Хранилище первой тысячи · PEOPLE Mainnet Beta (уже открыта)",
+      title: "Займи бесплатное место в Хранилище первой тысячи, пока оно открыто",
       lead: "Участвуй в розыгрыше первой тысячи: бонусные PPL из пула Сезона 1 и реферальная ссылка 7% USDC с первой покупки.",
       rewardNote: "Награда из пула, не финансовая доходность.",
       sealedFraming:
@@ -350,13 +350,13 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Bóveda de los primeros 1.000",
       messageFull:
-        "PEOPLE Mainnet Beta · 10 dic · lista de los primeros 1.000 oculta hasta bloquear 1.000 billeteras; ganadores elegidos de ella",
-      messageCompact: "PEOPLE Mainnet Beta · 10 dic · lista de los primeros 1.000 oculta hasta bloquear 1.000 billeteras; ganadores elegidos de ella",
+        "PEOPLE Mainnet Beta · activa · lista de los primeros 1.000 oculta hasta bloquear 1.000 billeteras; ganadores elegidos de ella",
+      messageCompact: "PEOPLE Mainnet Beta · activa · lista de los primeros 1.000 oculta hasta bloquear 1.000 billeteras; ganadores elegidos de ella",
       cta: "Reclamar asiento (60s)",
       daysShort: "d",
       hoursShort: "h",
       minutesShort: "m",
-      messageMobile: "Bóveda de los primeros 1.000 · 10 dic",
+      messageMobile: "Bóveda de los primeros 1.000 · plazas abiertas",
       ctaShort: "Reclamar asiento",
     },
     drawer: {
@@ -366,10 +366,10 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       byRoute: {
         docs: {
           title: "¿Revisando la arquitectura? Asegura tu asiento en Founding 1,000.",
-          body: "Verifícate en Telegram en 20 segundos (sin billetera aún). La lista y el orden permanecen sellados hasta que 1,000 billeteras verificadas se bloqueen antes de PEOPLE Mainnet Beta el 10 de diciembre.",
+          body: "Verifícate en Telegram en 20 segundos (sin billetera aún). La lista y el orden permanecen sellados hasta que 1,000 billeteras verificadas se bloqueen.",
         },
         roadmap: {
-          title: "PEOPLE Mainnet Beta abre el 10 de diciembre — únete a Founding 1,000.",
+          title: "PEOPLE Mainnet Beta ya está abierta — únete a Founding 1,000.",
           body: "Completa la verificación de 20 segundos en Telegram para reservar tu asiento pendiente y activar tu enlace de referido del 7% en USDC.",
         },
         create: {
@@ -385,22 +385,22 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "El Paso 1 toma 20 segundos en Telegram; el Paso 2 sella tu billetera en la lista Founding 1,000.",
         },
         bounty: {
-          title: "Entra al sorteo Founding 1,000 PPL Bounty Draw antes del 10 dic.",
+          title: "Entra al sorteo Founding 1,000 PPL Bounty Draw mientras la Bóveda esté abierta.",
           body: "Verifica en Telegram en 20 segundos sin billetera y luego conecta tu billetera para sellar tu asiento.",
         },
         home: {
-          title: "Bóveda de los primeros 1.000 abierto antes de PEOPLE Mainnet Beta (10 dic).",
+          title: "Bóveda de los primeros 1.000 abierto en PEOPLE Mainnet Beta.",
           body: "La lista y el orden permanecen sellados hasta que 1,000 billeteras verificadas se bloqueen. Verifica en Telegram en 20 segundos.",
         },
         default: {
-          title: "Reclama un asiento gratis en Bóveda de los primeros 1.000 antes del 10 dic.",
+          title: "Reclama un asiento gratis en Bóveda de los primeros 1.000 mientras la Bóveda esté abierta.",
           body: "La lista y el orden permanecen sellados hasta llegar a 1,000 billeteras verificadas. Empieza en Telegram en 20 segundos.",
         },
       },
     },
     modal: {
-      eyebrow: "Bóveda de los primeros 1.000 · PEOPLE Mainnet Beta (10 dic)",
-      title: "Reclama un asiento gratis en Bóveda de los primeros 1.000 antes del 10 dic",
+      eyebrow: "Bóveda de los primeros 1.000 · PEOPLE Mainnet Beta (abierta)",
+      title: "Reclama un asiento gratis en Bóveda de los primeros 1.000 mientras esté abierta",
       lead: "Participa en el sorteo Founding 1,000 Bounty Draw por PPL adicionales del fondo de la Temporada 1 y activa tu enlace de referido del 7% en USDC.",
       rewardNote: "Recompensa del fondo de incentivos, no rendimiento financiero.",
       sealedFraming:
@@ -473,13 +473,13 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Cofre dos primeiros 1.000",
       messageFull:
-        "PEOPLE Mainnet Beta · 10 dez · lista dos primeiros 1.000 oculta até travar 1.000 carteiras; vencedores escolhidos dela",
-      messageCompact: "PEOPLE Mainnet Beta · 10 dez · lista dos primeiros 1.000 oculta até travar 1.000 carteiras; vencedores escolhidos dela",
+        "PEOPLE Mainnet Beta · aberta · lista dos primeiros 1.000 oculta até travar 1.000 carteiras; vencedores escolhidos dela",
+      messageCompact: "PEOPLE Mainnet Beta · aberta · lista dos primeiros 1.000 oculta até travar 1.000 carteiras; vencedores escolhidos dela",
       cta: "Garantir lugar (60s)",
       daysShort: "d",
       hoursShort: "h",
       minutesShort: "m",
-      messageMobile: "Cofre dos primeiros 1.000 · 10 dez",
+      messageMobile: "Cofre dos primeiros 1.000 · vagas abertas",
       ctaShort: "Garantir lugar",
     },
     drawer: {
@@ -489,10 +489,10 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       byRoute: {
         docs: {
           title: "Lendo a arquitetura? Garanta seu lugar no Founding 1,000.",
-          body: "Verifique no Telegram em 20 segundos (sem precisar de carteira agora). A lista e a ordem permanecem seladas até 1.000 carteiras verificadas antes da PEOPLE Mainnet Beta em 10 dez.",
+          body: "Verifique no Telegram em 20 segundos (sem precisar de carteira agora). A lista e a ordem permanecem seladas até 1.000 carteiras verificadas.",
         },
         roadmap: {
-          title: "A PEOPLE Mainnet Beta abre em 10 de dezembro — entre no Founding 1,000.",
+          title: "A PEOPLE Mainnet Beta já está aberta — entre no Founding 1,000.",
           body: "Comece com a verificação de 20 segundos no Telegram para reservar seu lugar pendente e liberar seu link de 7% em USDC.",
         },
         create: {
@@ -508,22 +508,22 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "O Passo 1 leva 20 segundos no Telegram; o Passo 2 sela sua carteira na lista Founding 1,000.",
         },
         bounty: {
-          title: "Participe do sorteio Founding 1,000 PPL Bounty Draw antes de 10 dez.",
+          title: "Participe do sorteio Founding 1,000 PPL Bounty Draw enquanto o Cofre estiver aberto.",
           body: "Verifique no Telegram em 20 segundos sem carteira e depois conecte sua carteira para selar seu lugar.",
         },
         home: {
-          title: "Cofre dos primeiros 1.000 aberto antes da PEOPLE Mainnet Beta (10 dez).",
+          title: "Cofre dos primeiros 1.000 aberto na PEOPLE Mainnet Beta.",
           body: "A lista e a ordem permanecem seladas até 1.000 carteiras verificadas. Verifique no Telegram em 20 segundos.",
         },
         default: {
-          title: "Garanta um lugar grátis no Cofre dos primeiros 1.000 antes de 10 dez.",
+          title: "Garanta um lugar grátis no Cofre dos primeiros 1.000 enquanto o Cofre estiver aberto.",
           body: "A lista e a ordem permanecem seladas até 1.000 carteiras verificadas. Comece no Telegram em 20 segundos.",
         },
       },
     },
     modal: {
-      eyebrow: "Cofre dos primeiros 1.000 · PEOPLE Mainnet Beta (10 dez)",
-      title: "Garanta um lugar grátis no Cofre dos primeiros 1.000 antes de 10 dez",
+      eyebrow: "Cofre dos primeiros 1.000 · PEOPLE Mainnet Beta (aberta)",
+      title: "Garanta um lugar grátis no Cofre dos primeiros 1.000 enquanto estiver aberto",
       lead: "Participe do sorteio Founding 1,000 Bounty Draw por PPL extras do pool da Temporada 1 e ative seu link de indicação de 7% em USDC.",
       rewardNote: "Recompensa do fundo de incentivos, não rendimento financeiro.",
       sealedFraming:
@@ -596,13 +596,13 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Coffre des 1 000 fondateurs",
       messageFull:
-        "PEOPLE Mainnet Beta · 10 déc · liste des 1 000 premiers masquée jusqu'à 1 000 portefeuilles ; gagnants choisis dedans",
-      messageCompact: "PEOPLE Mainnet Beta · 10 déc · liste des 1 000 premiers masquée jusqu'à 1 000 portefeuilles ; gagnants choisis dedans",
+        "PEOPLE Mainnet Beta · ouverte · liste des 1 000 premiers masquée jusqu'à 1 000 portefeuilles ; gagnants choisis dedans",
+      messageCompact: "PEOPLE Mainnet Beta · ouverte · liste des 1 000 premiers masquée jusqu'à 1 000 portefeuilles ; gagnants choisis dedans",
       cta: "Réserver ma place (60s)",
       daysShort: "j",
       hoursShort: "h",
       minutesShort: "m",
-      messageMobile: "Coffre des 1 000 fondateurs · 10 déc",
+      messageMobile: "Coffre des 1 000 fondateurs · places ouvertes",
       ctaShort: "Réserver ma place",
     },
     drawer: {
@@ -612,10 +612,10 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       byRoute: {
         docs: {
           title: "Vous lisez l'architecture ? Scellez votre place Founding 1,000.",
-          body: "Vérifiez-vous sur Telegram en 20 secondes (sans portefeuille). La liste et l'ordre restent scellés jusqu'à 1 000 portefeuilles vérifiés avant PEOPLE Mainnet Beta le 10 déc.",
+          body: "Vérifiez-vous sur Telegram en 20 secondes (sans portefeuille). La liste et l'ordre restent scellés jusqu'à 1 000 portefeuilles vérifiés.",
         },
         roadmap: {
-          title: "PEOPLE Mainnet Beta ouvre le 10 décembre — rejoignez Founding 1,000.",
+          title: "PEOPLE Mainnet Beta est ouverte — rejoignez Founding 1,000.",
           body: "Vérifiez-vous en 20 secondes sur Telegram pour réserver votre place en attente et obtenir votre lien de parrainage à 7 % USDC.",
         },
         create: {
@@ -631,22 +631,22 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "L'étape 1 prend 20 secondes sur Telegram ; l'étape 2 scelle votre portefeuille dans la liste Founding 1,000.",
         },
         bounty: {
-          title: "Participez au tirage Founding 1,000 PPL Bounty Draw avant le 10 déc.",
+          title: "Participez au tirage Founding 1,000 PPL Bounty Draw tant que le Coffre est ouvert.",
           body: "Vérifiez-vous sur Telegram en 20 secondes sans portefeuille, puis connectez votre portefeuille pour sceller votre place.",
         },
         home: {
-          title: "Coffre des 1 000 fondateurs ouvert avant PEOPLE Mainnet Beta (10 déc).",
+          title: "Coffre des 1 000 fondateurs ouvert sur PEOPLE Mainnet Beta.",
           body: "La liste et l'ordre restent scellés jusqu'à 1 000 portefeuilles vérifiés. Vérifiez-vous sur Telegram en 20 secondes.",
         },
         default: {
-          title: "Réservez une place gratuite dans le Coffre des 1 000 fondateurs avant le 10 déc.",
+          title: "Réservez une place gratuite dans le Coffre des 1 000 fondateurs tant que le Coffre est ouvert.",
           body: "La liste et l'ordre restent scellés jusqu'à 1 000 portefeuilles vérifiés. Commencez sur Telegram en 20 secondes.",
         },
       },
     },
     modal: {
-      eyebrow: "Coffre des 1 000 fondateurs · PEOPLE Mainnet Beta (10 déc)",
-      title: "Réservez une place gratuite dans le Coffre des 1 000 fondateurs avant le 10 déc",
+      eyebrow: "Coffre des 1 000 fondateurs · PEOPLE Mainnet Beta (ouverte)",
+      title: "Réservez une place gratuite dans le Coffre des 1 000 fondateurs tant qu'il est ouvert",
       lead: "Participez au tirage Founding 1,000 Bounty Draw pour des PPL bonus de la Saison 1 et activez votre lien de parrainage à 7 % USDC.",
       rewardNote: "Récompense du fonds d'incitation, pas un rendement financier.",
       sealedFraming:
@@ -719,13 +719,13 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Tresor der ersten 1.000",
       messageFull:
-        "PEOPLE Mainnet Beta · 10. Dez. · Liste der ersten 1.000 verborgen, bis 1.000 Wallets gesichert sind; Gewinner daraus gewählt",
-      messageCompact: "PEOPLE Mainnet Beta · 10. Dez. · Liste der ersten 1.000 verborgen, bis 1.000 Wallets gesichert sind; Gewinner daraus gewählt",
+        "PEOPLE Mainnet Beta · live · Liste der ersten 1.000 verborgen, bis 1.000 Wallets gesichert sind; Gewinner daraus gewählt",
+      messageCompact: "PEOPLE Mainnet Beta · live · Liste der ersten 1.000 verborgen, bis 1.000 Wallets gesichert sind; Gewinner daraus gewählt",
       cta: "Platz sichern (60s)",
       daysShort: "T",
       hoursShort: "Std",
       minutesShort: "Min",
-      messageMobile: "Tresor der ersten 1.000 · 10. Dez.",
+      messageMobile: "Tresor der ersten 1.000 · Plätze offen",
       ctaShort: "Platz sichern",
     },
     drawer: {
@@ -735,10 +735,10 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       byRoute: {
         docs: {
           title: "Sie lesen die Architektur? Sichern Sie Ihren Gründungs-1.000-Platz.",
-          body: "In 20 Sekunden per Telegram verifizieren (noch keine Wallet nötig). Liste & Reihenfolge bleiben bis 1.000 verifizierte Wallets vor der PEOPLE Mainnet Beta am 10. Dez. versiegelt.",
+          body: "In 20 Sekunden per Telegram verifizieren (noch keine Wallet nötig). Liste & Reihenfolge bleiben bis 1.000 verifizierte Wallets versiegelt.",
         },
         roadmap: {
-          title: "PEOPLE Mainnet Beta startet am 10. Dezember — treten Sie den Founding 1,000 bei.",
+          title: "PEOPLE Mainnet Beta ist live — treten Sie den Founding 1,000 bei.",
           body: "Starten Sie mit der 20-Sekunden-Prüfung in Telegram und aktivieren Sie sofort Ihren 7 % USDC Empfehlungslink.",
         },
         create: {
@@ -754,22 +754,22 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "Schritt 1 dauert 20 Sekunden in Telegram; Schritt 2 versiegelt Ihre Wallet in der Gründungs-1.000-Liste.",
         },
         bounty: {
-          title: "Am Founding 1,000 PPL Bounty Draw vor dem 10. Dez. teilnehmen.",
+          title: "Am Founding 1,000 PPL Bounty Draw teilnehmen, solange der Tresor offen ist.",
           body: "In 20 Sekunden in Telegram ohne Wallet verifizieren, dann Wallet verbinden und Platz versiegeln.",
         },
         home: {
-          title: "Tresor der ersten 1.000 ist vor der PEOPLE Mainnet Beta (10. Dez.) geöffnet.",
+          title: "Tresor der ersten 1.000 ist in der PEOPLE Mainnet Beta geöffnet.",
           body: "Liste & Reihenfolge bleiben bis 1.000 verifizierte Wallets versiegelt. Jetzt in 20 Sekunden per Telegram starten.",
         },
         default: {
-          title: "Kostenlosen Platz im Tresor der ersten 1.000 vor dem 10. Dez. sichern.",
+          title: "Kostenlosen Platz im Tresor der ersten 1.000 sichern, solange er offen ist.",
           body: "Liste & Reihenfolge bleiben versiegelt, bis 1.000 verifizierte Wallets erreicht sind. Start in Telegram in 20 Sekunden.",
         },
       },
     },
     modal: {
-      eyebrow: "Tresor der ersten 1.000 · PEOPLE Mainnet Beta (10. Dez.)",
-      title: "Kostenlosen Platz im Tresor der ersten 1.000 vor dem 10. Dez. sichern",
+      eyebrow: "Tresor der ersten 1.000 · PEOPLE Mainnet Beta (live)",
+      title: "Kostenlosen Platz im Tresor der ersten 1.000 sichern, solange er offen ist",
       lead: "Nehmen Sie am Founding 1,000 Bounty Draw für Bonus-PPL aus dem Season-1-Pool teil und aktivieren Sie Ihren 7 % USDC Empfehlungslink.",
       rewardNote: "Belohnung aus dem Incentive-Pool, keine finanzielle Rendite.",
       sealedFraming:
@@ -842,13 +842,13 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Cassaforte dei primi 1.000",
       messageFull:
-        "PEOPLE Mainnet Beta · 10 dic · elenco dei primi 1.000 nascosto fino a 1.000 portafogli bloccati; vincitori scelti dall'elenco",
-      messageCompact: "PEOPLE Mainnet Beta · 10 dic · elenco dei primi 1.000 nascosto fino a 1.000 portafogli bloccati; vincitori scelti dall'elenco",
+        "PEOPLE Mainnet Beta · aperta · elenco dei primi 1.000 nascosto fino a 1.000 portafogli bloccati; vincitori scelti dall'elenco",
+      messageCompact: "PEOPLE Mainnet Beta · aperta · elenco dei primi 1.000 nascosto fino a 1.000 portafogli bloccati; vincitori scelti dall'elenco",
       cta: "Prenota posto (60s)",
       daysShort: "g",
       hoursShort: "h",
       minutesShort: "m",
-      messageMobile: "Cassaforte dei primi 1.000 · 10 dic",
+      messageMobile: "Cassaforte dei primi 1.000 · posti aperti",
       ctaShort: "Prenota posto",
     },
     drawer: {
@@ -858,10 +858,10 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       byRoute: {
         docs: {
           title: "Stai leggendo l'architettura? Blocca il tuo posto in Founding 1,000.",
-          body: "Verifica su Telegram in 20 secondi (nessun portafoglio richiesto ora). Elenco e ordine restano sigillati fino a 1.000 portafogli verificati prima di PEOPLE Mainnet Beta il 10 dic.",
+          body: "Verifica su Telegram in 20 secondi (nessun portafoglio richiesto ora). Elenco e ordine restano sigillati fino a 1.000 portafogli verificati.",
         },
         roadmap: {
-          title: "PEOPLE Mainnet Beta apre il 10 dicembre — entra nei Founding 1,000.",
+          title: "PEOPLE Mainnet Beta è aperta — entra nei Founding 1,000.",
           body: "Inizia con la verifica di 20 secondi su Telegram per prenotare il posto in attesa e ottenere il link di invito al 7% in USDC.",
         },
         create: {
@@ -877,22 +877,22 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "Il Passo 1 richiede 20 secondi su Telegram; il Passo 2 sigilla il tuo portafoglio nell'elenco Founding 1,000.",
         },
         bounty: {
-          title: "Partecipa al Founding 1,000 PPL Bounty Draw prima del 10 dic.",
+          title: "Partecipa al Founding 1,000 PPL Bounty Draw finché la Cassaforte è aperta.",
           body: "Verifica su Telegram in 20 secondi senza portafoglio, poi collega il portafoglio per sigillare il tuo posto.",
         },
         home: {
-          title: "Cassaforte dei primi 1.000 aperto prima di PEOPLE Mainnet Beta (10 dic).",
+          title: "Cassaforte dei primi 1.000 aperto su PEOPLE Mainnet Beta.",
           body: "Elenco e ordine restano sigillati fino a 1.000 portafogli verificati. Verifica su Telegram in 20 secondi.",
         },
         default: {
-          title: "Prenota un posto gratuito nella Cassaforte dei primi 1.000 prima del 10 dic.",
+          title: "Prenota un posto gratuito nella Cassaforte dei primi 1.000 finché la Cassaforte è aperta.",
           body: "Elenco e ordine restano sigillati fino a 1.000 portafogli verificati. Inizia su Telegram in 20 secondi.",
         },
       },
     },
     modal: {
-      eyebrow: "Cassaforte dei primi 1.000 · PEOPLE Mainnet Beta (10 dic)",
-      title: "Prenota un posto gratuito nella Cassaforte dei primi 1.000 prima del 10 dic",
+      eyebrow: "Cassaforte dei primi 1.000 · PEOPLE Mainnet Beta (aperta)",
+      title: "Prenota un posto gratuito nella Cassaforte dei primi 1.000 finché è aperta",
       lead: "Partecipa all'estrazione Founding 1,000 per PPL bonus dal pool della Stagione 1 e attiva il tuo link di invito al 7% in USDC.",
       rewardNote: "Ricompensa del fondo incentivi, non rendimento finanziario.",
       sealedFraming:
@@ -965,13 +965,13 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "İlk 1.000 Kurucular Kasası",
       messageFull:
-        "PEOPLE Mainnet Beta · 10 Ara · ilk 1.000 listesi 1.000 cüzdan kilitlenene kadar gizli; kazananlar sonra bu listeden seçilir",
-      messageCompact: "PEOPLE Mainnet Beta · 10 Ara · ilk 1.000 listesi 1.000 cüzdan kilitlenene kadar gizli; kazananlar sonra bu listeden seçilir",
+        "PEOPLE Mainnet Beta · açık · ilk 1.000 listesi 1.000 cüzdan kilitlenene kadar gizli; kazananlar sonra bu listeden seçilir",
+      messageCompact: "PEOPLE Mainnet Beta · açık · ilk 1.000 listesi 1.000 cüzdan kilitlenene kadar gizli; kazananlar sonra bu listeden seçilir",
       cta: "Koltuk Ayır (60sn)",
       daysShort: "g",
       hoursShort: "s",
       minutesShort: "dk",
-      messageMobile: "İlk 1.000 Kurucular Kasası · 10 Ara",
+      messageMobile: "İlk 1.000 Kurucular Kasası · yerler açık",
       ctaShort: "Koltuk Ayır",
     },
     drawer: {
@@ -981,10 +981,10 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       byRoute: {
         docs: {
           title: "Mimariyi mi inceliyorsunuz? Founding 1,000 koltuğunuzu kilitleyin.",
-          body: "Telegram'da 20 saniyede doğrulayın (henüz cüzdan gerekmez). 10 Aralık'taki PEOPLE Mainnet Beta öncesinde 1.000 doğrulanmış cüzdan tamamlanana kadar liste mühürlü kalır.",
+          body: "Telegram'da 20 saniyede doğrulayın (henüz cüzdan gerekmez). 1.000 doğrulanmış cüzdan tamamlanana kadar liste mühürlü kalır.",
         },
         roadmap: {
-          title: "PEOPLE Mainnet Beta 10 Aralık'ta açılıyor — Founding 1,000'e katılın.",
+          title: "PEOPLE Mainnet Beta açıldı — Founding 1,000'e katılın.",
           body: "Bekleyen koltuğunuzu ayırmak ve %7 USDC referans bağlantınızı almak için 20 saniyelik Telegram doğrulamasıyla başlayın.",
         },
         create: {
@@ -1000,22 +1000,22 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "1. Adım Telegram'da 20 saniye sürer; 2. Adım cüzdanınızı Founding 1,000 listesine mühürler.",
         },
         bounty: {
-          title: "10 Aralık'tan önce Founding 1,000 PPL Ödül Çekilişine katılın.",
+          title: "Kasa açıkken Founding 1,000 PPL Ödül Çekilişine katılın.",
           body: "Cüzdan olmadan 20 saniyede Telegram'da doğrulayın, ardından cüzdanınızı bağlayarak koltuğunuzu mühürleyin.",
         },
         home: {
-          title: "PEOPLE Mainnet Beta (10 Aralık) öncesinde İlk 1.000 Kurucular Kasası açık.",
+          title: "PEOPLE Mainnet Beta'da İlk 1.000 Kurucular Kasası açık.",
           body: "1.000 doğrulanmış cüzdan kilitlenene kadar liste ve sıra mühürlü kalır. Telegram'da 20 saniyede doğrulayın.",
         },
         default: {
-          title: "10 Aralık'tan önce İlk 1.000 Kurucular Kasası'nda ücretsiz koltuk ayırın.",
+          title: "İlk 1.000 Kurucular Kasası açıkken ücretsiz koltuk ayırın.",
           body: "1.000 doğrulanmış cüzdan kilitlenene kadar liste ve sıra mühürlü kalır. Telegram'da 20 saniyede başlayın.",
         },
       },
     },
     modal: {
-      eyebrow: "İlk 1.000 Kurucular Kasası · PEOPLE Mainnet Beta (10 Aralık)",
-      title: "10 Aralık'tan önce İlk 1.000 Kurucular Kasası'nda ücretsiz koltuk ayırın",
+      eyebrow: "İlk 1.000 Kurucular Kasası · PEOPLE Mainnet Beta (açık)",
+      title: "İlk 1.000 Kurucular Kasası açıkken ücretsiz koltuk ayırın",
       lead: "Sezon 1 havuzundan bonus PPL için Founding 1,000 Ödül Çekilişine katılın ve ilk satın alımdan itibaren geçerli %7 USDC referans bağlantınızı açın.",
       rewardNote: "Ödül havuzu teşvikidir, finansal getiri vaadi değildir.",
       sealedFraming:
@@ -1088,13 +1088,13 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Kho báu 1.000 người sáng lập",
       messageFull:
-        "PEOPLE Mainnet Beta · 10/12 · danh sách 1.000 người đầu được ẩn đến khi đủ 1.000 ví; sau đó chọn người thắng từ danh sách",
-      messageCompact: "PEOPLE Mainnet Beta · 10/12 · danh sách 1.000 người đầu được ẩn đến khi đủ 1.000 ví; sau đó chọn người thắng từ danh sách",
+        "PEOPLE Mainnet Beta · đã mở · danh sách 1.000 người đầu được ẩn đến khi đủ 1.000 ví; sau đó chọn người thắng từ danh sách",
+      messageCompact: "PEOPLE Mainnet Beta · đã mở · danh sách 1.000 người đầu được ẩn đến khi đủ 1.000 ví; sau đó chọn người thắng từ danh sách",
       cta: "Giữ vị trí (60 giây)",
       daysShort: "ng",
       hoursShort: "g",
       minutesShort: "p",
-      messageMobile: "Kho báu 1.000 người sáng lập · 10/12",
+      messageMobile: "Kho báu 1.000 người sáng lập · còn chỗ",
       ctaShort: "Giữ vị trí",
     },
     drawer: {
@@ -1104,10 +1104,10 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       byRoute: {
         docs: {
           title: "Đang đọc kiến trúc? Hãy giữ sớm vị trí Founding 1,000.",
-          body: "Xác minh qua Telegram trong 20 giây (chưa cần ví). Danh sách & thứ tự giữ niêm phong cho đến khi đủ 1.000 ví xác minh trước ngày 10/12.",
+          body: "Xác minh qua Telegram trong 20 giây (chưa cần ví). Danh sách & thứ tự giữ niêm phong cho đến khi đủ 1.000 ví xác minh.",
         },
         roadmap: {
-          title: "PEOPLE Mainnet Beta mở ngày 10/12 — tham gia Founding 1,000.",
+          title: "PEOPLE Mainnet Beta đã mở — tham gia Founding 1,000.",
           body: "Bắt đầu với bước kiểm tra 20 giây trên Telegram để giữ chỗ chờ và nhận liên kết giới thiệu 7% USDC.",
         },
         create: {
@@ -1123,22 +1123,22 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "Bước 1 chỉ mất 20 giây trên Telegram; Bước 2 niêm phong ví của bạn vào danh sách Founding 1,000.",
         },
         bounty: {
-          title: "Tham gia Quay thưởng Founding 1,000 PPL trước ngày 10/12.",
+          title: "Tham gia Quay thưởng Founding 1,000 PPL khi Kho báu còn mở.",
           body: "Xác minh Telegram trong 20 giây không cần ví, sau đó kết nối ví để niêm phong vị trí của bạn.",
         },
         home: {
-          title: "Kho báu 1.000 người sáng lập đang mở trước thềm PEOPLE Mainnet Beta (10/12).",
+          title: "Kho báu 1.000 người sáng lập đang mở trên PEOPLE Mainnet Beta.",
           body: "Danh sách & thứ tự được niêm phong cho đến khi đủ 1.000 ví xác minh. Xác minh Telegram trong 20 giây.",
         },
         default: {
-          title: "Giữ vị trí miễn phí trong Kho báu 1.000 người sáng lập trước ngày 10/12.",
+          title: "Giữ vị trí miễn phí trong Kho báu 1.000 người sáng lập khi Kho báu còn mở.",
           body: "Danh sách & thứ tự giữ niêm phong đến khi đủ 1.000 ví xác minh. Bắt đầu trên Telegram trong 20 giây.",
         },
       },
     },
     modal: {
-      eyebrow: "Kho báu 1.000 người sáng lập · PEOPLE Mainnet Beta (10/12)",
-      title: "Giữ vị trí miễn phí trong Kho báu 1.000 người sáng lập trước ngày 10/12",
+      eyebrow: "Kho báu 1.000 người sáng lập · PEOPLE Mainnet Beta (đã mở)",
+      title: "Giữ vị trí miễn phí trong Kho báu 1.000 người sáng lập khi còn mở",
       lead: "Tham gia quay thưởng Founding 1,000 để nhận PPL thưởng từ quỹ Mùa 1 và kích hoạt liên kết giới thiệu 7% USDC ngay từ giao dịch đầu tiên.",
       rewardNote: "Phần thưởng từ quỹ thưởng, không phải lợi tức tài chính.",
       sealedFraming:
@@ -1211,13 +1211,13 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "Brankas 1.000 Pendiri",
       messageFull:
-        "PEOPLE Mainnet Beta · 10 Des · daftar 1.000 pertama disembunyikan hingga 1.000 dompet terkunci; pemenang dipilih dari sana",
-      messageCompact: "PEOPLE Mainnet Beta · 10 Des · daftar 1.000 pertama disembunyikan hingga 1.000 dompet terkunci; pemenang dipilih dari sana",
+        "PEOPLE Mainnet Beta · live · daftar 1.000 pertama disembunyikan hingga 1.000 dompet terkunci; pemenang dipilih dari sana",
+      messageCompact: "PEOPLE Mainnet Beta · live · daftar 1.000 pertama disembunyikan hingga 1.000 dompet terkunci; pemenang dipilih dari sana",
       cta: "Klaim Kursi (60d)",
       daysShort: "h",
       hoursShort: "j",
       minutesShort: "m",
-      messageMobile: "Brankas 1.000 Pendiri · 10 Des",
+      messageMobile: "Brankas 1.000 Pendiri · kursi terbuka",
       ctaShort: "Klaim Kursi",
     },
     drawer: {
@@ -1227,10 +1227,10 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       byRoute: {
         docs: {
           title: "Sedang membaca arsitektur? Kunci kursi Founding 1,000 Anda.",
-          body: "Verifikasi di Telegram dalam 20 detik (belum perlu dompet). Daftar & urutan tetap tersegel hingga 1.000 dompet terverifikasi terkunci sebelum PEOPLE Mainnet Beta pada 10 Des.",
+          body: "Verifikasi di Telegram dalam 20 detik (belum perlu dompet). Daftar & urutan tetap tersegel hingga 1.000 dompet terverifikasi terkunci.",
         },
         roadmap: {
-          title: "PEOPLE Mainnet Beta dibuka 10 Desember — bergabunglah di Founding 1,000.",
+          title: "PEOPLE Mainnet Beta sudah dibuka — bergabunglah di Founding 1,000.",
           body: "Mulai dengan verifikasi 20 detik di Telegram untuk mengamankan kursi tertunda dan tautan undangan 7% USDC Anda.",
         },
         create: {
@@ -1246,22 +1246,22 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "Langkah 1 hanya 20 detik di Telegram; Langkah 2 menyegel dompet Anda ke dalam daftar Founding 1,000.",
         },
         bounty: {
-          title: "Ikuti undian pendiri 1.000 PPL sebelum 10 Des.",
+          title: "Ikuti undian pendiri 1.000 PPL selama Brankas masih terbuka.",
           body: "Verifikasi di Telegram dalam 20 detik tanpa dompet, lalu hubungkan dompet Anda untuk menyegel kursi.",
         },
         home: {
-          title: "Brankas 1.000 Pendiri terbuka menjelang PEOPLE Mainnet Beta (10 Des).",
+          title: "Brankas 1.000 Pendiri terbuka di PEOPLE Mainnet Beta.",
           body: "Daftar & urutan tetap tersegel hingga 1.000 dompet terverifikasi terkunci. Verifikasi di Telegram dalam 20 detik.",
         },
         default: {
-          title: "Klaim kursi gratis di Brankas 1.000 Pendiri sebelum 10 Des.",
+          title: "Klaim kursi gratis di Brankas 1.000 Pendiri selama Brankas masih terbuka.",
           body: "Daftar & urutan tetap tersegel hingga 1.000 dompet terverifikasi terkunci. Mulai di Telegram dalam 20 detik.",
         },
       },
     },
     modal: {
-      eyebrow: "Brankas 1.000 Pendiri · PEOPLE Mainnet Beta (10 Des)",
-      title: "Klaim kursi gratis di Brankas 1.000 Pendiri sebelum 10 Des",
+      eyebrow: "Brankas 1.000 Pendiri · PEOPLE Mainnet Beta (sudah dibuka)",
+      title: "Klaim kursi gratis di Brankas 1.000 Pendiri selama masih terbuka",
       lead: "Ikuti undian pendiri 1.000 untuk bonus PPL dari kolam Musim 1 dan aktifkan tautan undangan 7% USDC Anda sejak pembelian pertama.",
       rewardNote: "Hadiah dari kolam hadiah, bukan imbal hasil finansial.",
       sealedFraming:
@@ -1334,13 +1334,13 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "创始千人金库",
       messageFull:
-        "PEOPLE Mainnet Beta · 12月10日 · 首批千人名单在满 1,000 钱包锁定前隐藏；之后从名单中选出获奖者",
-      messageCompact: "PEOPLE Mainnet Beta · 12月10日 · 首批千人名单在满 1,000 钱包锁定前隐藏；之后从名单中选出获奖者",
+        "PEOPLE Mainnet Beta · 已开放 · 首批千人名单在满 1,000 钱包锁定前隐藏；之后从名单中选出获奖者",
+      messageCompact: "PEOPLE Mainnet Beta · 已开放 · 首批千人名单在满 1,000 钱包锁定前隐藏；之后从名单中选出获奖者",
       cta: "锁定席位 (60秒)",
       daysShort: "天",
       hoursShort: "时",
       minutesShort: "分",
-      messageMobile: "创始千人金库 · 12月10日",
+      messageMobile: "创始千人金库 · 席位开放中",
       ctaShort: "锁定席位",
     },
     drawer: {
@@ -1353,7 +1353,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "在 Telegram 中 20 秒完成验证（暂无需钱包）。名单与顺序在 1,000 个验证钱包锁定前保持密封。",
         },
         roadmap: {
-          title: "PEOPLE Mainnet Beta 于 12 月 10 日开启 — 加入 Founding 1,000。",
+          title: "PEOPLE Mainnet Beta 已开放 — 加入 Founding 1,000。",
           body: "通过 20 秒 Telegram 验证预留待定席位，并立即激活首单即享的 7% USDC 邀请链接。",
         },
         create: {
@@ -1369,22 +1369,22 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "第 1 步在 Telegram 仅需 20 秒；第 2 步连接钱包即可在 Founding 1,000 名单中密封席位。",
         },
         bounty: {
-          title: "在 12 月 10 日前参与 Founding 1,000 PPL 奖金池抽奖。",
+          title: "金库开放期间参与 Founding 1,000 PPL 奖金池抽奖。",
           body: "无需钱包 20 秒在 Telegram 完成验证，再连接钱包锁定席位并激活第 1 季积分。",
         },
         home: {
-          title: "PEOPLE Mainnet Beta（12月10日）开启前，创始千人金库已开放。",
+          title: "PEOPLE Mainnet Beta 上的创始千人金库已开放。",
           body: "名单与顺序在 1,000 个验证钱包锁定前保持密封。20 秒在 Telegram 完成验证。",
         },
         default: {
-          title: "在 12 月 10 日前免费领取 创始千人金库 席位。",
+          title: "金库开放期间免费领取 创始千人金库 席位。",
           body: "名单与顺序在 1,000 个验证钱包锁定前保持密封。20 秒在 Telegram 开始验证。",
         },
       },
     },
     modal: {
-      eyebrow: "创始千人金库 · PEOPLE Mainnet Beta（12月10日）",
-      title: "在 12 月 10 日前免费领取创始千人金库席位",
+      eyebrow: "创始千人金库 · PEOPLE Mainnet Beta（已开放）",
+      title: "金库开放期间免费领取创始千人金库席位",
       lead: "参与创始千人赏金抽奖以获取第 1 季奖池的额外 PPL，并激活首单起即享的 7% USDC 邀请链接。",
       rewardNote: "赏金池奖励，非金融理财收益。",
       sealedFraming:
@@ -1457,13 +1457,13 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
     stickyBar: {
       badge: "خزينة أول 1,000 مؤسِّس",
       messageFull:
-        "PEOPLE Mainnet Beta · 10 ديسمبر · قائمة أول 1,000 مخفية حتى قفل 1,000 محفظة؛ ثم يُختار الفائزون منها",
-      messageCompact: "PEOPLE Mainnet Beta · 10 ديسمبر · قائمة أول 1,000 مخفية حتى قفل 1,000 محفظة؛ ثم يُختار الفائزون منها",
+        "PEOPLE Mainnet Beta · مفتوحة الآن · قائمة أول 1,000 مخفية حتى قفل 1,000 محفظة؛ ثم يُختار الفائزون منها",
+      messageCompact: "PEOPLE Mainnet Beta · مفتوحة الآن · قائمة أول 1,000 مخفية حتى قفل 1,000 محفظة؛ ثم يُختار الفائزون منها",
       cta: "احجز مقعدك (60 ثانية)",
       daysShort: "ي",
       hoursShort: "س",
       minutesShort: "د",
-      messageMobile: "خزينة أول 1,000 مؤسِّس · 10 ديسمبر",
+      messageMobile: "خزينة أول 1,000 مؤسِّس · المقاعد متاحة",
       ctaShort: "احجز مقعدك",
     },
     drawer: {
@@ -1473,10 +1473,10 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
       byRoute: {
         docs: {
           title: "تقرأ بنية الشبكة؟ احجز مقعدك في Founding 1,000.",
-          body: "تحقق عبر Telegram في 20 ثانية (دون محفظة الآن). تظل القائمة والترتيب مختومين حتى يتم قفل 1,000 محفظة موثقة قبل انطلاق PEOPLE Mainnet Beta في 10 ديسمبر.",
+          body: "تحقق عبر Telegram في 20 ثانية (دون محفظة الآن). تظل القائمة والترتيب مختومين حتى يتم قفل 1,000 محفظة موثقة.",
         },
         roadmap: {
-          title: "تفتح PEOPLE Mainnet Beta في 10 ديسمبر — انضم إلى Founding 1,000.",
+          title: "PEOPLE Mainnet Beta مفتوحة الآن — انضم إلى Founding 1,000.",
           body: "ابدأ بتحقق Telegram خلال 20 ثانية لحجز مقعدك المعلق وتفعيل رابط الإحالة بنسبة 7% USDC.",
         },
         create: {
@@ -1492,22 +1492,22 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
           body: "الخطوة 1 تستغرق 20 ثانية في Telegram؛ الخطوة 2 تختم محفظتك في قائمة Founding 1,000.",
         },
         bounty: {
-          title: "ادخل سحب مؤسسي 1,000 PPL قبل 10 ديسمبر.",
+          title: "ادخل سحب مؤسسي 1,000 PPL ما دامت الخزينة مفتوحة.",
           body: "تحقق في Telegram خلال 20 ثانية دون محفظة، ثم اربط محفظتك لختم مقعدك.",
         },
         home: {
-          title: "خزينة أول 1,000 مؤسِّس مفتوح قبل انطلاق PEOPLE Mainnet Beta (10 ديسمبر).",
+          title: "خزينة أول 1,000 مؤسِّس مفتوح في PEOPLE Mainnet Beta.",
           body: "تظل القائمة والترتيب مختومين حتى يتم قفل 1,000 محفظة موثقة. تحقق عبر Telegram في 20 ثانية.",
         },
         default: {
-          title: "احجز مقعداً مجانياً في خزينة أول 1,000 مؤسِّس قبل 10 ديسمبر.",
+          title: "احجز مقعداً مجانياً في خزينة أول 1,000 مؤسِّس ما دامت الخزينة مفتوحة.",
           body: "تظل القائمة والترتيب مختومين حتى اكتمال 1,000 محفظة موثقة. ابدأ عبر Telegram في 20 ثانية.",
         },
       },
     },
     modal: {
-      eyebrow: "خزينة أول 1,000 مؤسِّس · PEOPLE Mainnet Beta (10 ديسمبر)",
-      title: "احجز مقعداً مجانياً في خزينة أول 1,000 مؤسِّس قبل 10 ديسمبر",
+      eyebrow: "خزينة أول 1,000 مؤسِّس · PEOPLE Mainnet Beta (مفتوحة الآن)",
+      title: "احجز مقعداً مجانياً في خزينة أول 1,000 مؤسِّس ما دامت الخزينة مفتوحة",
       lead: "ادخل سحب المؤسسين 1,000 للحصول على PPL إضافية من مجمع الموسم 1 وفعّل رابط الدعوة الخاص بك بنسبة 7% USDC من أول عملية شراء.",
       rewardNote: "مكافأة من مجمع الجوائز وليست عائداً مالياً.",
       sealedFraming:
@@ -1579,7 +1579,7 @@ export const FOUNDING_COPY: Record<Language, FoundingCopy> = {
 };
 
 const STICKY_BAR_SHORT_DEFAULTS = {
-  messageMobile: "Founding 1,000 Vault · Dec 10",
+  messageMobile: "Founding 1,000 Vault · seats open",
   ctaShort: "Claim Seat",
 };
 
