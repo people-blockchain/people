@@ -12,6 +12,7 @@ import {
   LAVKA_SCHEMA_STATEMENTS,
   BUG_REPORTS_SCHEMA_STATEMENTS,
   SUPPORT_CHAT_SCHEMA_STATEMENTS,
+  SUPPORT_ASSISTANT_SCHEMA_STATEMENTS,
   FOUNDER_PASSPORT_WALLET_SCHEMA_STATEMENTS,
   WALLET_VAULT_ACCESS_LOG_SCHEMA_STATEMENTS,
   FACTORY_ICON_SCHEMA_STATEMENTS,
@@ -80,6 +81,10 @@ async function runPartnerSchemaBootstrap(): Promise<void> {
     }
     // drizzle/0026_support_chat.sql — live support chat widget.
     for (const statement of SUPPORT_CHAT_SCHEMA_STATEMENTS) {
+      await client.unsafe(statement);
+    }
+    // drizzle/0030_support_assistant.sql — message source + manual KB rows.
+    for (const statement of SUPPORT_ASSISTANT_SCHEMA_STATEMENTS) {
       await client.unsafe(statement);
     }
     // drizzle/0017_founder_passport_wallet.sql — separate wallet for Human Passport scoring.

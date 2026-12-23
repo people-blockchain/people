@@ -1,21 +1,44 @@
 import { NextResponse } from "next/server";
 import { auth } from "@/auth";
 import { checkSharedRateLimit } from "@/lib/api-rate-limit";
+import { clientIpFromRequest } from "@/lib/request-client-ip";
+import { answerInThread } from "@/lib/support-chat/assistant";
+import {
+  SUPPORT_DAILY_NORMAL,
+  SUPPORT_DAILY_VERIFIED,
+  SUPPORT_DAY_MS,
+  SUPPORT_MAX_USER_MESSAGE_LEN,
+} from "@/lib/support-chat/limits";
 import { addUserMessage, getThreadForUser, listMessages } from "@/lib/support-chat/service";
-import { notifySupportMessage } from "@/lib/support-chat/notify";
 import { validateSupportMessage } from "@/lib/support-chat/validation";
+import { isSupportUserVerified } from "@/lib/support-chat/verified";
 
 const MINUTE_MS = 60 * 1000;
 const HOUR_MS = 60 * MINUTE_MS;
 const MAX_PER_MINUTE = 8;
 const MAX_PER_HOUR = 60;
+const MAX_IP_PER_MINUTE = 12;
 
 function publicThread(t: { id: string; status: string; lastMessageAt: Date }) {
   return { id: t.id, status: t.status, lastMessageAt: t.lastMessageAt };
 }
 
-function publicMessage(m: { id: string; senderRole: string; senderName: string | null; body: string; createdAt: Date }) {
-  return { id: m.id, senderRole: m.senderRole, senderName: m.senderName, body: m.body, createdAt: m.createdAt };
+function publicMessage(m: {
+  id: string;
+  senderRole: string;
+  senderName: string | null;
+  body: string;
+  source: string | null;
+  createdAt: Date;
+}) {
+  return {
+    id: m.id,
+    senderRole: m.senderRole,
+    senderName: m.senderName,
+    body: m.body,
+    source: m.source,
+    createdAt: m.createdAt,
+  };
 }
 
 /**
@@ -36,7 +59,7 @@ export async function GET() {
   return NextResponse.json({ thread: publicThread(thread), messages: messages.map(publicMessage) });
 }
 
-/** POST /api/support/chat — `{ message }`: add a user message (rate-limited, max 2000 chars). */
+/** POST /api/support/chat — `{ message, locale? }`: user message + assistant reply in the same response. */
 export async function POST(request: Request) {
   const session = await auth();
   const userId = session?.user?.id;
@@ -44,11 +67,20 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "sign_in_required" }, { status: 401 });
   }
 
+  const ip = clientIpFromRequest(request);
   if (!(await checkSharedRateLimit("support-chat-minute", userId, MAX_PER_MINUTE, MINUTE_MS))) {
     return NextResponse.json({ error: "rate_limited" }, { status: 429 });
   }
   if (!(await checkSharedRateLimit("support-chat-hour", userId, MAX_PER_HOUR, HOUR_MS))) {
     return NextResponse.json({ error: "rate_limited" }, { status: 429 });
+  }
+  if (!(await checkSharedRateLimit("support-chat-ip-minute", ip, MAX_IP_PER_MINUTE, MINUTE_MS))) {
+    return NextResponse.json({ error: "rate_limited" }, { status: 429 });
+  }
+  const verified = await isSupportUserVerified(userId);
+  const dailyMax = verified ? SUPPORT_DAILY_VERIFIED : SUPPORT_DAILY_NORMAL;
+  if (!(await checkSharedRateLimit("support-chat-day", userId, dailyMax, SUPPORT_DAY_MS))) {
+    return NextResponse.json({ error: "daily_limit" }, { status: 429 });
   }
 
   let body: unknown;
@@ -57,21 +89,28 @@ export async function POST(request: Request) {
   } catch {
     return NextResponse.json({ error: "invalid_json" }, { status: 400 });
   }
-  const raw = (body && typeof body === "object" ? (body as Record<string, unknown>).message : undefined);
-  const validated = validateSupportMessage(raw);
+  const rec = body && typeof body === "object" ? (body as Record<string, unknown>) : {};
+  const validated = validateSupportMessage(rec.message, SUPPORT_MAX_USER_MESSAGE_LEN);
   if (!validated.ok) {
     return NextResponse.json({ error: validated.error }, { status: 400 });
   }
+  const locale = typeof rec.locale === "string" ? rec.locale : undefined;
 
   const email = session?.user?.email ?? null;
   const { thread, message } = await addUserMessage({ id: userId, email }, validated.text);
 
-  // Best effort: a failed Telegram ping must never fail the user's message.
-  await notifySupportMessage({
+  const outcome = await answerInThread({
     threadId: thread.id,
-    from: email ?? userId,
-    text: validated.text,
-  }).catch(() => {});
+    userText: validated.text,
+    locale,
+  }).catch(() => null);
 
-  return NextResponse.json({ ok: true, thread: publicThread(thread), message: publicMessage(message) });
+  const status = outcome?.status ?? thread.status;
+  return NextResponse.json({
+    ok: true,
+    thread: { ...publicThread(thread), status },
+    message: publicMessage(message),
+    reply: outcome ? publicMessage(outcome.reply) : null,
+    escalated: outcome?.escalated ?? false,
+  });
 }

@@ -421,6 +421,20 @@ export const SUPPORT_CHAT_SCHEMA_STATEMENTS = [
   `CREATE INDEX IF NOT EXISTS "support_message_thread_idx" ON "support_message" ("thread_id", "created_at")`,
 ];
 
+/** Keep in sync with `website/drizzle/0030_support_assistant.sql`. */
+export const SUPPORT_ASSISTANT_SCHEMA_STATEMENTS = [
+  `ALTER TABLE "support_message" ADD COLUMN IF NOT EXISTS "source" text`,
+  `CREATE TABLE IF NOT EXISTS "support_kb_entry" (
+  "id" text PRIMARY KEY NOT NULL,
+  "locale" text,
+  "question" text NOT NULL,
+  "answer" text NOT NULL,
+  "created_at" timestamp NOT NULL DEFAULT now(),
+  "updated_at" timestamp NOT NULL DEFAULT now()
+)`,
+  `CREATE INDEX IF NOT EXISTS "support_kb_entry_locale_idx" ON "support_kb_entry" ("locale")`,
+];
+
 /**
  * Keep in sync with `website/drizzle/0017_founder_passport_wallet.sql`. A separate wallet
  * scored for Human Passport; anti-sybil via the unique index (also checked at the app layer
